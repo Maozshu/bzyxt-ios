@@ -1,0 +1,83 @@
+
+anqityhit.png
+size: 316,108
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+jianty0001
+  rotate: false
+  xy: 308, 57
+  size: 5, 47
+  orig: 45, 150
+  offset: 24, 93
+  index: -1
+jianty0002
+  rotate: true
+  xy: 2, 7
+  size: 18, 83
+  orig: 45, 150
+  offset: 15, 56
+  index: -1
+jianty0003
+  rotate: true
+  xy: 143, 37
+  size: 29, 109
+  orig: 45, 150
+  offset: 5, 35
+  index: -1
+jianty0004
+  rotate: true
+  xy: 96, 2
+  size: 33, 108
+  orig: 45, 150
+  offset: 2, 35
+  index: -1
+jianty0005
+  rotate: true
+  xy: 143, 68
+  size: 36, 123
+  orig: 45, 150
+  offset: 4, 22
+  index: -1
+jianty0006
+  rotate: true
+  xy: 2, 66
+  size: 38, 139
+  orig: 45, 150
+  offset: 4, 8
+  index: -1
+jianty0007
+  rotate: true
+  xy: 2, 27
+  size: 37, 92
+  orig: 45, 150
+  offset: 5, 18
+  index: -1
+jianty0008
+  rotate: false
+  xy: 268, 48
+  size: 38, 56
+  orig: 45, 150
+  offset: 5, 54
+  index: -1
+jianty0009
+  rotate: true
+  xy: 254, 9
+  size: 37, 50
+  orig: 45, 150
+  offset: 6, 60
+  index: -1
+jianty0010
+  rotate: true
+  xy: 206, 4
+  size: 31, 44
+  orig: 45, 150
+  offset: 6, 66
+  index: -1
+jianty0011
+  rotate: true
+  xy: 96, 37
+  size: 27, 43
+  orig: 45, 150
+  offset: 10, 66
+  index: -1

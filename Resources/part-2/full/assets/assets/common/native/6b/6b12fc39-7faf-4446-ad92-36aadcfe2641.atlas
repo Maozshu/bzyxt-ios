@@ -1,0 +1,34 @@
+
+Gemlight.png
+size: 250,250
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+guang/Gemfusion_bjguan
+  rotate: false
+  xy: 2, 14
+  size: 264, 200
+  orig: 264, 200
+  offset: 0, 0
+  index: -1
+guang/Gemfusion_tx_guang03
+  rotate: false
+  xy: 179, 216
+  size: 74, 50
+  orig: 74, 50
+  offset: 0, 0
+  index: -1
+guang/Gf_guang05
+  rotate: true
+  xy: 2, 248
+  size: 18, 98
+  orig: 23, 100
+  offset: 3, 1
+  index: -1
+guang/Gf_guang06
+  rotate: false
+  xy: 102, 245
+  size: 75, 21
+  orig: 80, 25
+  offset: 5, 2
+  index: -1

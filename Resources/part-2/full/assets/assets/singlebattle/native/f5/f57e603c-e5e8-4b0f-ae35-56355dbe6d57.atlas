@@ -1,0 +1,230 @@
+
+GunStrongtx3.png
+size: 860,860
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+texiao/gunqiaodi0042
+  rotate: true
+  xy: 509, 21
+  size: 107, 116
+  orig: 307, 307
+  offset: 97, 74
+  index: -1
+texiao/gunqiaodi0044
+  rotate: false
+  xy: 490, 654
+  size: 168, 204
+  orig: 307, 307
+  offset: 71, 63
+  index: -1
+texiao/gunqiaodi0046
+  rotate: false
+  xy: 246, 400
+  size: 213, 220
+  orig: 307, 307
+  offset: 49, 53
+  index: -1
+texiao/gunqiaodi0048
+  rotate: false
+  xy: 246, 622
+  size: 242, 236
+  orig: 307, 307
+  offset: 37, 47
+  index: -1
+texiao/gunqiaodi0050
+  rotate: false
+  xy: 2, 606
+  size: 242, 252
+  orig: 307, 307
+  offset: 37, 45
+  index: -1
+texiao/gunqiaodi0052
+  rotate: false
+  xy: 2, 364
+  size: 242, 240
+  orig: 307, 307
+  offset: 37, 44
+  index: -1
+texiao/gunqiaodi0054
+  rotate: false
+  xy: 2, 157
+  size: 241, 205
+  orig: 307, 307
+  offset: 38, 44
+  index: -1
+texiao/gunqiaodi0056
+  rotate: false
+  xy: 660, 691
+  size: 194, 167
+  orig: 307, 307
+  offset: 65, 52
+  index: -1
+texiao/gunqiaodi0058
+  rotate: false
+  xy: 660, 535
+  size: 194, 154
+  orig: 307, 307
+  offset: 65, 51
+  index: -1
+texiao/gunqiaodi0060
+  rotate: false
+  xy: 461, 439
+  size: 193, 136
+  orig: 307, 307
+  offset: 66, 52
+  index: -1
+texiao/gunqiaodi0062
+  rotate: true
+  xy: 627, 36
+  size: 92, 84
+  orig: 307, 307
+  offset: 111, 78
+  index: -1
+texiao/gunqiaodi0064
+  rotate: false
+  xy: 377, 14
+  size: 92, 35
+  orig: 307, 307
+  offset: 111, 78
+  index: -1
+texiao/quangedang_sj_00
+  rotate: false
+  xy: 765, 261
+  size: 75, 63
+  orig: 160, 140
+  offset: 30, 34
+  index: -1
+texiao/quangedang_sj_01
+  rotate: false
+  xy: 377, 51
+  size: 130, 98
+  orig: 160, 140
+  offset: 12, 25
+  index: -1
+texiao/quangedang_sj_02
+  rotate: true
+  xy: 266, 12
+  size: 143, 109
+  orig: 160, 140
+  offset: 8, 20
+  index: -1
+texiao/quangedang_sj_03
+  rotate: false
+  xy: 245, 206
+  size: 154, 122
+  orig: 160, 140
+  offset: 4, 11
+  index: -1
+texiao/quangedang_sj_04
+  rotate: false
+  xy: 656, 402
+  size: 157, 131
+  orig: 160, 140
+  offset: 3, 4
+  index: -1
+texiao/quangedang_sj_05
+  rotate: true
+  xy: 2, 2
+  size: 153, 129
+  orig: 160, 140
+  offset: 4, 4
+  index: -1
+texiao/quangedang_sj_06
+  rotate: true
+  xy: 133, 3
+  size: 152, 131
+  orig: 160, 140
+  offset: 5, 2
+  index: -1
+texiao/yanwuzadi_00
+  rotate: false
+  xy: 627, 9
+  size: 90, 25
+  orig: 180, 80
+  offset: 39, 12
+  index: -1
+texiao/yanwuzadi_01
+  rotate: true
+  xy: 815, 407
+  size: 126, 37
+  orig: 180, 80
+  offset: 23, 12
+  index: -1
+texiao/yanwuzadi_02
+  rotate: false
+  xy: 245, 157
+  size: 148, 47
+  orig: 180, 80
+  offset: 13, 11
+  index: -1
+texiao/yanwuzadi_03
+  rotate: false
+  xy: 401, 151
+  size: 157, 58
+  orig: 180, 80
+  offset: 9, 8
+  index: -1
+texiao/yanwuzadi_04
+  rotate: false
+  xy: 562, 197
+  size: 168, 63
+  orig: 180, 80
+  offset: 5, 6
+  index: -1
+texiao/yanwuzadi_05
+  rotate: false
+  xy: 593, 262
+  size: 170, 62
+  orig: 180, 80
+  offset: 4, 7
+  index: -1
+texiao/yanwuzadi_06
+  rotate: false
+  xy: 246, 330
+  size: 172, 68
+  orig: 180, 80
+  offset: 3, 4
+  index: -1
+texiao/yanwuzadi_07
+  rotate: false
+  xy: 461, 365
+  size: 174, 72
+  orig: 180, 80
+  offset: 2, 2
+  index: -1
+texiao/yanwuzadi_08
+  rotate: false
+  xy: 637, 326
+  size: 172, 74
+  orig: 180, 80
+  offset: 3, 2
+  index: -1
+texiao/yanwuzadi_09
+  rotate: false
+  xy: 420, 287
+  size: 171, 76
+  orig: 180, 80
+  offset: 4, 1
+  index: -1
+texiao/yanwuzadi_10
+  rotate: false
+  xy: 490, 577
+  size: 168, 75
+  orig: 180, 80
+  offset: 5, 2
+  index: -1
+texiao/yanwuzadi_11
+  rotate: false
+  xy: 401, 211
+  size: 159, 74
+  orig: 180, 80
+  offset: 11, 3
+  index: -1
+texiao/yanwuzadi_12
+  rotate: false
+  xy: 560, 130
+  size: 156, 65
+  orig: 180, 80
+  offset: 12, 5
+  index: -1

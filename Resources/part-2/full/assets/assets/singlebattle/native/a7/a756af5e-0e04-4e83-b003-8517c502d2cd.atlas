@@ -1,0 +1,146 @@
+
+Quannailongtx2.png
+size: 1020,772
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+2836atk1_00
+  rotate: false
+  xy: 672, 58
+  size: 249, 53
+  orig: 256, 64
+  offset: 1, 1
+  index: -1
+2836atk1_02
+  rotate: false
+  xy: 2, 103
+  size: 224, 51
+  orig: 256, 64
+  offset: 24, 3
+  index: -1
+2836atk1_04
+  rotate: false
+  xy: 115, 41
+  size: 202, 50
+  orig: 256, 64
+  offset: 44, 5
+  index: -1
+2836atk1_06
+  rotate: false
+  xy: 319, 33
+  size: 143, 47
+  orig: 256, 64
+  offset: 97, 8
+  index: -1
+2836atk1_08
+  rotate: false
+  xy: 672, 140
+  size: 94, 42
+  orig: 256, 64
+  offset: 150, 12
+  index: -1
+2837atk_bz_00
+  rotate: false
+  xy: 816, 366
+  size: 145, 147
+  orig: 275, 325
+  offset: 130, 87
+  index: -1
+2837atk_bz_01
+  rotate: false
+  xy: 795, 515
+  size: 220, 253
+  orig: 275, 325
+  offset: 47, 35
+  index: -1
+2837atk_bz_02
+  rotate: false
+  xy: 571, 184
+  size: 243, 278
+  orig: 275, 325
+  offset: 26, 23
+  index: -1
+2837atk_bz_03
+  rotate: true
+  xy: 273, 201
+  size: 261, 296
+  orig: 275, 325
+  offset: 10, 14
+  index: -1
+2837atk_bz_04
+  rotate: false
+  xy: 2, 464
+  size: 269, 304
+  orig: 275, 325
+  offset: 4, 10
+  index: -1
+2837atk_bz_05
+  rotate: false
+  xy: 273, 466
+  size: 262, 302
+  orig: 275, 325
+  offset: 10, 8
+  index: -1
+2837atk_bz_06
+  rotate: false
+  xy: 537, 464
+  size: 256, 304
+  orig: 275, 325
+  offset: 13, 5
+  index: -1
+2837atk_bz_07
+  rotate: false
+  xy: 2, 156
+  size: 240, 306
+  orig: 275, 325
+  offset: 15, 2
+  index: -1
+bro19_atk1_00
+  rotate: false
+  xy: 244, 93
+  size: 163, 106
+  orig: 181, 143
+  offset: 1, 5
+  index: -1
+bro19_atk1_01
+  rotate: false
+  xy: 816, 238
+  size: 167, 126
+  orig: 181, 143
+  offset: 8, 13
+  index: -1
+bro19_atk1_02
+  rotate: false
+  xy: 816, 113
+  size: 148, 123
+  orig: 181, 143
+  offset: 22, 17
+  index: -1
+bro19_atk1_03
+  rotate: false
+  xy: 409, 82
+  size: 130, 117
+  orig: 181, 143
+  offset: 33, 22
+  index: -1
+bro19_atk1_04
+  rotate: false
+  xy: 541, 74
+  size: 129, 108
+  orig: 181, 143
+  offset: 33, 31
+  index: -1
+bro19_atk1_05
+  rotate: false
+  xy: 2, 2
+  size: 111, 99
+  orig: 181, 143
+  offset: 45, 36
+  index: -1
+bro19_atk1_06
+  rotate: true
+  xy: 923, 2
+  size: 109, 89
+  orig: 181, 143
+  offset: 45, 39
+  index: -1

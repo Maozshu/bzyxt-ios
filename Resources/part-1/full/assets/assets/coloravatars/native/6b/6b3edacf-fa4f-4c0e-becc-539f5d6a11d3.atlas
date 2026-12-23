@@ -1,0 +1,104 @@
+
+friend_partner8.png
+size: 256,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+friend_partner8_01
+  rotate: false
+  xy: 100, 74
+  size: 76, 100
+  orig: 76, 100
+  offset: 0, 0
+  index: -1
+friend_partner8_02
+  rotate: true
+  xy: 100, 24
+  size: 48, 55
+  orig: 48, 55
+  offset: 0, 0
+  index: -1
+friend_partner8_03
+  rotate: true
+  xy: 178, 67
+  size: 59, 53
+  orig: 59, 53
+  offset: 0, 0
+  index: -1
+friend_partner8_04
+  rotate: 270
+  xy: 109, 2
+  size: 21, 29
+  orig: 22, 29
+  offset: 0, 0
+  index: -1
+friend_partner8_05
+  rotate: true
+  xy: 139, 10
+  size: 17, 67
+  orig: 17, 67
+  offset: 0, 0
+  index: -1
+friend_partner8_06
+  rotate: 270
+  xy: 39, 15
+  size: 17, 69
+  orig: 17, 69
+  offset: 0, 0
+  index: -1
+friend_partner8_07
+  rotate: true
+  xy: 178, 117
+  size: 57, 52
+  orig: 57, 53
+  offset: 0, 1
+  index: -1
+friend_partner8_08
+  rotate: false
+  xy: 214, 25
+  size: 42, 42
+  orig: 42, 43
+  offset: 0, 1
+  index: -1
+friend_partner8_09
+  rotate: false
+  xy: 157, 28
+  size: 40, 37
+  orig: 40, 38
+  offset: 0, 0
+  index: -1
+friend_partner8_10
+  rotate: false
+  xy: 232, 80
+  size: 16, 28
+  orig: 16, 28
+  offset: 0, 0
+  index: -1
+friend_partner8_11
+  rotate: false
+  xy: 231, 110
+  size: 18, 64
+  orig: 18, 64
+  offset: 0, 0
+  index: -1
+friend_partner8_12
+  rotate: true
+  xy: 0, 13
+  size: 33, 37
+  orig: 33, 37
+  offset: 0, 0
+  index: -1
+friend_partner8_13
+  rotate: true
+  xy: 207, 7
+  size: 16, 28
+  orig: 16, 28
+  offset: 0, 0
+  index: -1
+p8_hua_00
+  rotate: false
+  xy: 0, 48
+  size: 98, 126
+  orig: 128, 128
+  offset: 13, 1
+  index: -1

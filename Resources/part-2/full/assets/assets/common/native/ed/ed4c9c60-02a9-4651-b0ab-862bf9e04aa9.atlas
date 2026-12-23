@@ -1,0 +1,236 @@
+statue.png
+size: 648,648
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+qiyanda_00
+  rotate: true
+  xy: 400, 387
+  size: 89, 137
+  orig: 110, 150
+  offset: 11, 5
+  index: -1
+qiyanda_01
+  rotate: true
+  xy: 2, 306
+  size: 89, 132
+  orig: 110, 150
+  offset: 11, 6
+  index: -1
+qiyanda_02
+  rotate: true
+  xy: 136, 302
+  size: 89, 137
+  orig: 110, 150
+  offset: 11, 4
+  index: -1
+qiyanda_03
+  rotate: true
+  xy: 403, 478
+  size: 87, 139
+  orig: 110, 150
+  offset: 11, 4
+  index: -1
+qiyanda_04
+  rotate: true
+  xy: 259, 393
+  size: 88, 139
+  orig: 110, 150
+  offset: 10, 5
+  index: -1
+qiyanda_05
+  rotate: true
+  xy: 131, 210
+  size: 90, 136
+  orig: 110, 150
+  offset: 7, 7
+  index: -1
+qiyanda_06
+  rotate: true
+  xy: 269, 203
+  size: 91, 133
+  orig: 110, 150
+  offset: 6, 9
+  index: -1
+qiyanda_07
+  rotate: true
+  xy: 130, 116
+  size: 92, 134
+  orig: 110, 150
+  offset: 5, 8
+  index: -1
+qiyanda_08
+  rotate: true
+  xy: 404, 198
+  size: 91, 135
+  orig: 110, 150
+  offset: 5, 5
+  index: -1
+qiyanda_09
+  rotate: true
+  xy: 266, 109
+  size: 92, 135
+  orig: 110, 150
+  offset: 5, 4
+  index: -1
+qiyanda_10
+  rotate: true
+  xy: 403, 102
+  size: 94, 134
+  orig: 110, 150
+  offset: 5, 6
+  index: -1
+qiyanda_11
+  rotate: true
+  xy: 2, 18
+  size: 96, 132
+  orig: 110, 150
+  offset: 5, 8
+  index: -1
+qiyanda_12
+  rotate: true
+  xy: 265, 10
+  size: 97, 128
+  orig: 110, 150
+  offset: 5, 11
+  index: -1
+qiyanda_13
+  rotate: true
+  xy: 395, 2
+  size: 98, 127
+  orig: 110, 150
+  offset: 6, 10
+  index: -1
+qiyanda_14
+  rotate: false
+  xy: 539, 64
+  size: 98, 126
+  orig: 110, 150
+  offset: 7, 10
+  index: -1
+qiyanda_15
+  rotate: false
+  xy: 541, 192
+  size: 98, 125
+  orig: 110, 150
+  offset: 8, 11
+  index: -1
+qiyanda_16
+  rotate: true
+  xy: 136, 18
+  size: 96, 127
+  orig: 110, 150
+  offset: 10, 11
+  index: -1
+qiyanda_17
+  rotate: true
+  xy: 2, 117
+  size: 95, 126
+  orig: 110, 150
+  offset: 11, 12
+  index: -1
+qiyanda_18
+  rotate: false
+  xy: 539, 319
+  size: 95, 123
+  orig: 110, 150
+  offset: 9, 12
+  index: -1
+qiyanda_19
+  rotate: true
+  xy: 413, 291
+  size: 94, 124
+  orig: 110, 150
+  offset: 8, 12
+  index: -1
+qiyanda_20
+  rotate: true
+  xy: 2, 214
+  size: 90, 127
+  orig: 110, 150
+  offset: 11, 11
+  index: -1
+qiyanda_21
+  rotate: true
+  xy: 126, 397
+  size: 88, 131
+  orig: 110, 150
+  offset: 11, 9
+  index: -1
+qiyanda_22
+  rotate: true
+  xy: 275, 296
+  size: 89, 136
+  orig: 110, 150
+  offset: 10, 5
+  index: -1
+success_00
+  rotate: true
+  xy: 2, 576
+  size: 70, 112
+  orig: 110, 150
+  offset: 21, 15
+  index: -1
+success_01
+  rotate: true
+  xy: 226, 571
+  size: 75, 118
+  orig: 110, 150
+  offset: 18, 15
+  index: -1
+success_02
+  rotate: true
+  xy: 457, 567
+  size: 79, 130
+  orig: 110, 150
+  offset: 15, 9
+  index: -1
+success_03
+  rotate: true
+  xy: 2, 490
+  size: 81, 135
+  orig: 110, 150
+  offset: 14, 7
+  index: -1
+success_04
+  rotate: true
+  xy: 265, 483
+  size: 85, 136
+  orig: 110, 150
+  offset: 11, 8
+  index: -1
+success_18
+  rotate: false
+  xy: 544, 444
+  size: 91, 121
+  orig: 110, 150
+  offset: 12, 13
+  index: -1
+success_19
+  rotate: true
+  xy: 2, 401
+  size: 87, 122
+  orig: 110, 150
+  offset: 13, 14
+  index: -1
+success_20
+  rotate: true
+  xy: 139, 487
+  size: 82, 124
+  orig: 110, 150
+  offset: 15, 14
+  index: -1
+success_21
+  rotate: true
+  xy: 346, 570
+  size: 76, 109
+  orig: 110, 150
+  offset: 17, 17
+  index: -1
+success_22
+  rotate: true
+  xy: 116, 573
+  size: 73, 108
+  orig: 110, 150
+  offset: 17, 19
+  index: -1

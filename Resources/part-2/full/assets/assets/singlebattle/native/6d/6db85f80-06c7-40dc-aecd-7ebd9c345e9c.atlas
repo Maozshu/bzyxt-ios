@@ -1,0 +1,118 @@
+
+BianNvwangtx1.png
+size: 476,476
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+texiao/bian_beijidimian0001
+  rotate: false
+  xy: 388, 392
+  size: 53, 82
+  orig: 186, 108
+  offset: 96, 21
+  index: -1
+texiao/bian_beijidimian0002
+  rotate: true
+  xy: 106, 241
+  size: 129, 97
+  orig: 186, 108
+  offset: 32, 10
+  index: -1
+texiao/bian_beijidimian0003
+  rotate: true
+  xy: 2, 207
+  size: 163, 102
+  orig: 186, 108
+  offset: 11, 6
+  index: -1
+texiao/bian_beijidimian0004
+  rotate: true
+  xy: 209, 288
+  size: 186, 106
+  orig: 186, 108
+  offset: 0, 2
+  index: -1
+texiao/bian_beijidimian0005
+  rotate: true
+  xy: 430, 261
+  size: 129, 28
+  orig: 186, 108
+  offset: 32, 10
+  index: -1
+texiao/bian_feng0002
+  rotate: true
+  xy: 317, 289
+  size: 185, 69
+  orig: 210, 108
+  offset: 21, 10
+  index: -1
+texiao/bian_feng0003
+  rotate: false
+  xy: 2, 372
+  size: 205, 102
+  orig: 210, 108
+  offset: 2, 6
+  index: -1
+texiao/bian_feng0004
+  rotate: false
+  xy: 106, 152
+  size: 202, 87
+  orig: 210, 108
+  offset: 6, 6
+  index: -1
+texiao/hualbian_00000
+  rotate: false
+  xy: 205, 253
+  size: 139, 33
+  orig: 250, 120
+  offset: 31, 47
+  index: -1
+texiao/hualbian_00002
+  rotate: true
+  xy: 376, 111
+  size: 176, 52
+  orig: 250, 120
+  offset: 21, 35
+  index: -1
+texiao/hualbian_00004
+  rotate: false
+  xy: 106, 93
+  size: 180, 57
+  orig: 250, 120
+  offset: 23, 36
+  index: -1
+texiao/hualbian_00006
+  rotate: false
+  xy: 286, 2
+  size: 175, 67
+  orig: 250, 120
+  offset: 33, 31
+  index: -1
+texiao/hualbian_00008
+  rotate: false
+  xy: 106, 15
+  size: 178, 76
+  orig: 250, 120
+  offset: 30, 21
+  index: -1
+texiao/hualbian_00010
+  rotate: true
+  xy: 310, 71
+  size: 180, 64
+  orig: 250, 120
+  offset: 28, 32
+  index: -1
+texiao/hualbian_00012
+  rotate: true
+  xy: 56, 21
+  size: 184, 48
+  orig: 250, 120
+  offset: 23, 44
+  index: -1
+texiao/hualbian_00014
+  rotate: true
+  xy: 2, 16
+  size: 189, 52
+  orig: 250, 120
+  offset: 20, 43
+  index: -1

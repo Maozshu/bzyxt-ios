@@ -1,0 +1,48 @@
+
+Tfeilun.png
+size: 128,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+flun00010001
+  rotate: true
+  xy: 38, 86
+  size: 77, 33
+  orig: 89, 40
+  offset: 6, 2
+  index: -1
+flun00010002
+  rotate: true
+  xy: 37, 1
+  size: 80, 33
+  orig: 89, 40
+  offset: 5, 2
+  index: -1
+flun00010003
+  rotate: true
+  xy: 38, 165
+  size: 79, 33
+  orig: 89, 40
+  offset: 5, 3
+  index: -1
+flun00010004
+  rotate: true
+  xy: 1, 164
+  size: 80, 35
+  orig: 89, 40
+  offset: 4, 1
+  index: -1
+flun00010005
+  rotate: true
+  xy: 1, 83
+  size: 79, 35
+  orig: 89, 40
+  offset: 4, 2
+  index: -1
+flun00010006
+  rotate: true
+  xy: 1, 2
+  size: 79, 34
+  orig: 89, 40
+  offset: 4, 2
+  index: -1

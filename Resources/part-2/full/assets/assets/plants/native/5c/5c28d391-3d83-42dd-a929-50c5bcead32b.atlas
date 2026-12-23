@@ -1,0 +1,13 @@
+
+water_shuiweng.png
+size: 240,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+water_11193
+  rotate: false
+  xy: 2, 2
+  size: 235, 121
+  orig: 240, 160
+  offset: 0, 13
+  index: -1

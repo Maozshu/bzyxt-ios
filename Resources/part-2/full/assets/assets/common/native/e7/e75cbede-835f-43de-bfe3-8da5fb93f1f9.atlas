@@ -1,0 +1,13 @@
+
+change.png
+size: 56,56
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+chongxuan
+  rotate: false
+  xy: 2, 2
+  size: 50, 49
+  orig: 50, 49
+  offset: 0, 0
+  index: -1

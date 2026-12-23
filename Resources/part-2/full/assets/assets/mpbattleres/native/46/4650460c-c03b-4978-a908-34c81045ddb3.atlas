@@ -1,0 +1,41 @@
+
+QliufenghuixueS.png
+size: 556,560
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+baguanei
+  rotate: false
+  xy: 260, 40
+  size: 138, 142
+  orig: 138, 142
+  offset: 0, 0
+  index: -1
+baguawai
+  rotate: false
+  xy: 2, 258
+  size: 295, 297
+  orig: 295, 297
+  offset: 0, 0
+  index: -1
+di1mian
+  rotate: false
+  xy: 2, 2
+  size: 256, 254
+  orig: 258, 258
+  offset: 0, 4
+  index: -1
+dilieda
+  rotate: false
+  xy: 299, 334
+  size: 218, 221
+  orig: 260, 260
+  offset: 13, 29
+  index: -1
+dilieguang
+  rotate: true
+  xy: 299, 184
+  size: 148, 253
+  orig: 164, 264
+  offset: 8, 4
+  index: -1

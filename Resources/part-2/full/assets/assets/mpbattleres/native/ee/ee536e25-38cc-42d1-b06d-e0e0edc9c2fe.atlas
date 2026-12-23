@@ -1,0 +1,13 @@
+
+cjdan.png
+size: 200,200
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/cjdan_jc
+  rotate: false
+  xy: 2, 2
+  size: 180, 193
+  orig: 200, 200
+  offset: 14, 7
+  index: -1

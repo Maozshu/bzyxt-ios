@@ -1,0 +1,55 @@
+
+5152Event_eff.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+5152_baolie_00
+  rotate: false
+  xy: 750, 67
+  size: 180, 195
+  orig: 284, 300
+  offset: 63, 59
+  index: -1
+5152_baolie_01
+  rotate: false
+  xy: 544, 24
+  size: 204, 238
+  orig: 284, 300
+  offset: 47, 34
+  index: -1
+5152_baolie_02
+  rotate: true
+  xy: 281, 17
+  size: 242, 261
+  orig: 284, 300
+  offset: 22, 19
+  index: -1
+5152_baolie_03
+  rotate: true
+  xy: 2, 2
+  size: 257, 277
+  orig: 284, 300
+  offset: 15, 11
+  index: -1
+5152_baolie_04
+  rotate: false
+  xy: 523, 264
+  size: 258, 283
+  orig: 284, 300
+  offset: 16, 8
+  index: -1
+5152_baolie_05
+  rotate: false
+  xy: 2, 263
+  size: 260, 284
+  orig: 284, 300
+  offset: 15, 7
+  index: -1
+5152_baolie_06
+  rotate: false
+  xy: 264, 261
+  size: 257, 286
+  orig: 284, 300
+  offset: 15, 6
+  index: -1

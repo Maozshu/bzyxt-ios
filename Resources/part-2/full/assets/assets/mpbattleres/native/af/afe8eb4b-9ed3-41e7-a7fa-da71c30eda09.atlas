@@ -1,0 +1,83 @@
+
+hztysj.png
+size: 336,336
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/hz_sj_00
+  rotate: false
+  xy: 265, 45
+  size: 40, 25
+  orig: 152, 128
+  offset: 61, 4
+  index: -1
+images/hz_sj_01
+  rotate: true
+  xy: 108, 119
+  size: 53, 34
+  orig: 152, 128
+  offset: 60, 0
+  index: -1
+images/hz_sj_02
+  rotate: false
+  xy: 255, 72
+  size: 61, 46
+  orig: 152, 128
+  offset: 60, 1
+  index: -1
+images/hz_sj_03
+  rotate: true
+  xy: 255, 120
+  size: 77, 60
+  orig: 152, 128
+  offset: 45, 1
+  index: -1
+images/hz_sj_04
+  rotate: false
+  xy: 151, 2
+  size: 112, 65
+  orig: 152, 128
+  offset: 29, 5
+  index: -1
+images/hz_sj_05
+  rotate: false
+  xy: 2, 17
+  size: 147, 93
+  orig: 152, 128
+  offset: 0, 3
+  index: -1
+images/hz_sj_06
+  rotate: true
+  xy: 152, 69
+  size: 128, 101
+  orig: 152, 128
+  offset: 18, 5
+  index: -1
+images/hz_sj_07
+  rotate: false
+  xy: 2, 225
+  size: 149, 109
+  orig: 152, 128
+  offset: 0, 3
+  index: -1
+images/hz_sj_08
+  rotate: true
+  xy: 153, 199
+  size: 135, 115
+  orig: 152, 128
+  offset: 11, 8
+  index: -1
+images/hz_sj_09
+  rotate: true
+  xy: 2, 112
+  size: 111, 104
+  orig: 152, 128
+  offset: 37, 19
+  index: -1
+images/hz_sj_10
+  rotate: false
+  xy: 108, 174
+  size: 42, 49
+  orig: 152, 128
+  offset: 69, 62
+  index: -1

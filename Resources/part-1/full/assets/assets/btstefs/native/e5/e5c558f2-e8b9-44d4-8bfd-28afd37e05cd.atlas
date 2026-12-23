@@ -1,0 +1,13 @@
+
+chanraotx.png
+size: 512,64
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/jumanzhongjizhi01
+  rotate: false
+  xy: 0, 1
+  size: 450, 36
+  orig: 450, 36
+  offset: 0, 0
+  index: -1

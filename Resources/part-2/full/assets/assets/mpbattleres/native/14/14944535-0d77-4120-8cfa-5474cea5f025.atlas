@@ -1,0 +1,104 @@
+
+Sxins.png
+size: 88,144
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/anqi_xin0001
+  rotate: false
+  xy: 20, 121
+  size: 20, 20
+  orig: 50, 42
+  offset: 14, 6
+  index: -1
+images/anqi_xin0002
+  rotate: false
+  xy: 42, 121
+  size: 20, 20
+  orig: 50, 42
+  offset: 14, 7
+  index: -1
+images/anqi_xin0003
+  rotate: false
+  xy: 64, 120
+  size: 21, 21
+  orig: 50, 42
+  offset: 14, 6
+  index: -1
+images/anqi_xin0004
+  rotate: false
+  xy: 2, 97
+  size: 22, 22
+  orig: 50, 42
+  offset: 13, 6
+  index: -1
+images/anqi_xin0005
+  rotate: true
+  xy: 26, 97
+  size: 22, 23
+  orig: 50, 42
+  offset: 13, 5
+  index: -1
+images/anqi_xin0006
+  rotate: true
+  xy: 51, 96
+  size: 22, 24
+  orig: 50, 42
+  offset: 13, 5
+  index: -1
+images/anqi_xin0007
+  rotate: true
+  xy: 2, 72
+  size: 23, 24
+  orig: 50, 42
+  offset: 12, 5
+  index: -1
+images/anqi_xin0008
+  rotate: false
+  xy: 28, 68
+  size: 26, 26
+  orig: 50, 42
+  offset: 11, 5
+  index: -1
+images/anqi_xin0009
+  rotate: false
+  xy: 56, 67
+  size: 29, 27
+  orig: 50, 42
+  offset: 9, 5
+  index: -1
+images/anqi_xin0010
+  rotate: false
+  xy: 2, 39
+  size: 31, 27
+  orig: 50, 42
+  offset: 8, 6
+  index: -1
+images/anqi_xin0011
+  rotate: false
+  xy: 35, 36
+  size: 35, 29
+  orig: 50, 42
+  offset: 6, 5
+  index: -1
+images/anqi_xin0012
+  rotate: false
+  xy: 2, 3
+  size: 37, 31
+  orig: 50, 42
+  offset: 5, 4
+  index: -1
+images/anqi_xin0013
+  rotate: false
+  xy: 41, 2
+  size: 40, 32
+  orig: 50, 42
+  offset: 3, 5
+  index: -1
+images/anqi_xin0014
+  rotate: true
+  xy: 2, 126
+  size: 15, 16
+  orig: 50, 42
+  offset: 18, 9
+  index: -1

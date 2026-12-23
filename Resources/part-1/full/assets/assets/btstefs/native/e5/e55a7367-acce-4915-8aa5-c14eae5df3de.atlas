@@ -1,0 +1,90 @@
+
+kuangbao1_eff.png
+size: 189,509
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+kb1_eff_st_00
+  rotate: false
+  xy: 96, 339
+  size: 92, 83
+  orig: 99, 83
+  offset: 3, 0
+  index: -1
+kb1_eff_st_02
+  rotate: false
+  xy: 1, 425
+  size: 91, 83
+  orig: 99, 83
+  offset: 4, 0
+  index: -1
+kb1_eff_st_04
+  rotate: false
+  xy: 99, 170
+  size: 88, 83
+  orig: 99, 83
+  offset: 7, 0
+  index: -1
+kb1_eff_st_06
+  rotate: false
+  xy: 99, 86
+  size: 89, 82
+  orig: 99, 83
+  offset: 7, 0
+  index: -1
+kb1_eff_st_08
+  rotate: false
+  xy: 99, 1
+  size: 89, 83
+  orig: 99, 83
+  offset: 7, 0
+  index: -1
+kb1_eff_st_10
+  rotate: false
+  xy: 98, 255
+  size: 90, 82
+  orig: 99, 83
+  offset: 6, 0
+  index: -1
+kb1_eff_st_12
+  rotate: false
+  xy: 96, 424
+  size: 92, 83
+  orig: 99, 83
+  offset: 3, 0
+  index: -1
+kb1_eff_st_14
+  rotate: false
+  xy: 1, 256
+  size: 93, 83
+  orig: 99, 83
+  offset: 4, 0
+  index: -1
+kb1_eff_st_16
+  rotate: false
+  xy: 1, 341
+  size: 93, 82
+  orig: 99, 83
+  offset: 3, 1
+  index: -1
+kb1_eff_st_18
+  rotate: false
+  xy: 1, 1
+  size: 96, 83
+  orig: 99, 83
+  offset: 0, 0
+  index: -1
+kb1_eff_st_20
+  rotate: false
+  xy: 1, 86
+  size: 96, 83
+  orig: 99, 83
+  offset: 0, 0
+  index: -1
+kb1_eff_st_22
+  rotate: false
+  xy: 1, 171
+  size: 95, 83
+  orig: 99, 83
+  offset: 0, 0
+  index: -1

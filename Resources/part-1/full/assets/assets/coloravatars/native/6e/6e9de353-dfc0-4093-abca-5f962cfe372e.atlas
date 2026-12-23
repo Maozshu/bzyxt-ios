@@ -1,0 +1,76 @@
+
+friend_partner3.png
+size: 256,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+friend_partner3_01
+  rotate: false
+  xy: 126, 1
+  size: 38, 47
+  orig: 38, 47
+  offset: 0, 0
+  index: -1
+friend_partner3_02
+  rotate: false
+  xy: 80, 111
+  size: 14, 11
+  orig: 15, 11
+  offset: 0, 0
+  index: -1
+friend_partner3_03
+  rotate: false
+  xy: 118, 65
+  size: 23, 30
+  orig: 23, 30
+  offset: 0, 0
+  index: -1
+friend_partner3_04
+  rotate: false
+  xy: 80, 84
+  size: 38, 18
+  orig: 38, 18
+  offset: 0, 0
+  index: -1
+friend_partner3_05
+  rotate: 180
+  xy: 80, 50
+  size: 82, 119
+  orig: 82, 119
+  offset: 0, 0
+  index: -1
+friend_partner3_06
+  rotate: false
+  xy: 128, 96
+  size: 30, 44
+  orig: 30, 44
+  offset: 0, 0
+  index: -1
+friend_partner3_07
+  rotate: false
+  xy: 0, 75
+  size: 78, 93
+  orig: 83, 93
+  offset: 0, 0
+  index: -1
+friend_partner3_08
+  rotate: false
+  xy: 75, 17
+  size: 50, 59
+  orig: 53, 63
+  offset: 2, 4
+  index: -1
+friend_partner3_09
+  rotate: false
+  xy: 139, 128
+  size: 26, 42
+  orig: 26, 42
+  offset: 0, 0
+  index: -1
+friend_partner3_10
+  rotate: true
+  xy: 0, 2
+  size: 71, 75
+  orig: 71, 75
+  offset: 0, 0
+  index: -1

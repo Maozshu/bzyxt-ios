@@ -1,0 +1,76 @@
+
+yingfs_eff.png
+size: 255,215
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+yingfs_ef_gz_00
+  rotate: false
+  xy: 1, 1
+  size: 73, 63
+  orig: 74, 63
+  offset: 1, 0
+  index: -1
+yingfs_ef_gz_01
+  rotate: false
+  xy: 76, 1
+  size: 73, 63
+  orig: 74, 63
+  offset: 1, 0
+  index: -1
+yingfs_ef_gz_02
+  rotate: true
+  xy: 66, 131
+  size: 73, 62
+  orig: 74, 63
+  offset: 1, 1
+  index: -1
+yingfs_ef_gz_03
+  rotate: true
+  xy: 130, 131
+  size: 73, 62
+  orig: 74, 63
+  offset: 1, 1
+  index: -1
+yingfs_ef_gz_04
+  rotate: true
+  xy: 194, 131
+  size: 73, 60
+  orig: 74, 63
+  offset: 1, 1
+  index: -1
+yingfs_ef_gz_05
+  rotate: false
+  xy: 151, 1
+  size: 73, 63
+  orig: 74, 63
+  offset: 1, 0
+  index: -1
+yingfs_ef_gz_06
+  rotate: true
+  xy: 1, 66
+  size: 73, 63
+  orig: 74, 63
+  offset: 1, 0
+  index: -1
+yingfs_ef_gz_07
+  rotate: true
+  xy: 1, 141
+  size: 73, 63
+  orig: 74, 63
+  offset: 1, 0
+  index: -1
+yingfs_ef_gz_08
+  rotate: false
+  xy: 66, 66
+  size: 73, 63
+  orig: 74, 63
+  offset: 1, 0
+  index: -1
+yingfs_ef_gz_09
+  rotate: false
+  xy: 141, 66
+  size: 73, 63
+  orig: 74, 63
+  offset: 1, 0
+  index: -1

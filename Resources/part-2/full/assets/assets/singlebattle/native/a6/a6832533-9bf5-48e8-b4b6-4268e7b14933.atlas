@@ -1,0 +1,153 @@
+
+188701001atk.png
+size: 512,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+db/glow_add/glow_01
+  rotate: false
+  xy: 2, 164
+  size: 112, 115
+  orig: 140, 140
+  offset: 14, 12
+  index: -1
+db/jj_add/jj_05
+  rotate: false
+  xy: 301, 183
+  size: 95, 96
+  orig: 114, 114
+  offset: 8, 14
+  index: -1
+db/jjlz_add/lizi_01
+  rotate: true
+  xy: 473, 250
+  size: 29, 28
+  orig: 41, 41
+  offset: 6, 6
+  index: -1
+db/kk_add/kk_03
+  rotate: false
+  xy: 219, 129
+  size: 48, 21
+  orig: 79, 86
+  offset: 24, 56
+  index: -1
+db/kk_add/kk_05
+  rotate: true
+  xy: 427, 7
+  size: 55, 64
+  orig: 79, 86
+  offset: 5, 14
+  index: -1
+db/kk_add/kk_07
+  rotate: true
+  xy: 60, 2
+  size: 47, 68
+  orig: 79, 86
+  offset: 5, 10
+  index: -1
+db/kk_add/kk_09
+  rotate: false
+  xy: 2, 22
+  size: 56, 71
+  orig: 79, 86
+  offset: 11, 6
+  index: -1
+db/kk_add/kk_11
+  rotate: true
+  xy: 130, 4
+  size: 45, 62
+  orig: 79, 86
+  offset: 25, 11
+  index: -1
+db/ks_add/ks_05
+  rotate: true
+  xy: 116, 172
+  size: 107, 106
+  orig: 134, 127
+  offset: 13, 11
+  index: -1
+db/xlt_add/xlt_01
+  rotate: false
+  xy: 219, 57
+  size: 107, 52
+  orig: 154, 90
+  offset: 39, 7
+  index: -1
+db/xlt_add/xlt_02
+  rotate: false
+  xy: 301, 111
+  size: 129, 50
+  orig: 154, 90
+  offset: 16, 5
+  index: -1
+db/xlt_add/xlt_03
+  rotate: true
+  xy: 224, 152
+  size: 127, 75
+  orig: 154, 90
+  offset: 11, 6
+  index: -1
+db/xlt_add/xlt_04
+  rotate: true
+  xy: 398, 163
+  size: 116, 73
+  orig: 154, 90
+  offset: 10, 9
+  index: -1
+db/xlt_add/xlt_05
+  rotate: false
+  xy: 116, 101
+  size: 101, 69
+  orig: 154, 90
+  offset: 14, 14
+  index: -1
+db/xlt_add/xlt_06
+  rotate: false
+  xy: 2, 95
+  size: 94, 67
+  orig: 154, 90
+  offset: 22, 14
+  index: -1
+db/xlt_add/xlt_07
+  rotate: true
+  xy: 432, 64
+  size: 97, 61
+  orig: 154, 90
+  offset: 24, 16
+  index: -1
+db/xlt_add/xlt_08
+  rotate: false
+  xy: 328, 54
+  size: 97, 55
+  orig: 154, 90
+  offset: 25, 20
+  index: -1
+db/xlt_add/xlt_09
+  rotate: false
+  xy: 98, 51
+  size: 96, 48
+  orig: 154, 90
+  offset: 25, 25
+  index: -1
+db/xlt_add/xlt_10
+  rotate: false
+  xy: 196, 10
+  size: 95, 45
+  orig: 154, 90
+  offset: 26, 27
+  index: -1
+db/xlt_add/xlt_11
+  rotate: false
+  xy: 293, 9
+  size: 94, 43
+  orig: 154, 90
+  offset: 27, 28
+  index: -1
+db/xlt_add/xlt_12
+  rotate: false
+  xy: 301, 172
+  size: 69, 9
+  orig: 154, 90
+  offset: 51, 61
+  index: -1

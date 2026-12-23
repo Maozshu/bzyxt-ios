@@ -1,0 +1,27 @@
+
+Qldcf.png
+size: 164,164
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fo_00
+  rotate: false
+  xy: 2, 66
+  size: 90, 94
+  orig: 93, 99
+  offset: 2, 3
+  index: -1
+jinguang_00
+  rotate: true
+  xy: 2, 2
+  size: 62, 58
+  orig: 71, 71
+  offset: 4, 7
+  index: -1
+t_yun_00
+  rotate: true
+  xy: 62, 7
+  size: 57, 23
+  orig: 57, 23
+  offset: 0, 0
+  index: -1

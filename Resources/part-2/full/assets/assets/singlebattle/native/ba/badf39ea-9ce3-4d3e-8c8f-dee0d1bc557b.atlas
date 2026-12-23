@@ -1,0 +1,62 @@
+
+1500tx1.png
+size: 220,220
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+quanTX/70612-11_00006
+  rotate: false
+  xy: 38, 185
+  size: 114, 33
+  orig: 153, 63
+  offset: 23, 14
+  index: -1
+quanTX/70612-11_00007
+  rotate: false
+  xy: 0, 90
+  size: 109, 51
+  orig: 153, 63
+  offset: 23, 9
+  index: -1
+quanTX/70612-11_00008
+  rotate: false
+  xy: 111, 76
+  size: 107, 52
+  orig: 153, 63
+  offset: 23, 8
+  index: -1
+quanTX/70612-11_00009
+  rotate: false
+  xy: 116, 130
+  size: 88, 47
+  orig: 153, 63
+  offset: 40, 13
+  index: -1
+quanTX/70612-11_00010
+  rotate: false
+  xy: 0, 145
+  size: 72, 38
+  orig: 153, 63
+  offset: 48, 17
+  index: -1
+quanTX/70612-11_00011
+  rotate: false
+  xy: 74, 143
+  size: 40, 40
+  orig: 153, 63
+  offset: 70, 16
+  index: -1
+quanTX/70612-11_00012
+  rotate: true
+  xy: 154, 179
+  size: 39, 40
+  orig: 153, 63
+  offset: 67, 20
+  index: -1
+quanTX/70612-11_00013
+  rotate: false
+  xy: 0, 186
+  size: 36, 32
+  orig: 153, 63
+  offset: 70, 26
+  index: -1

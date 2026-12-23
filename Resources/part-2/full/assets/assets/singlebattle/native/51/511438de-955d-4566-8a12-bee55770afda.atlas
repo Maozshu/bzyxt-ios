@@ -1,0 +1,62 @@
+
+117701001atk.png
+size: 512,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+byan0001
+  rotate: false
+  xy: 138, 219
+  size: 92, 127
+  orig: 260, 160
+  offset: 82, 18
+  index: -1
+byan0002
+  rotate: false
+  xy: 242, 215
+  size: 238, 137
+  orig: 260, 160
+  offset: 12, 7
+  index: -1
+byan0003
+  rotate: false
+  xy: 2, 348
+  size: 238, 147
+  orig: 260, 160
+  offset: 13, 5
+  index: -1
+byan0004
+  rotate: false
+  xy: 242, 354
+  size: 238, 141
+  orig: 260, 160
+  offset: 12, 6
+  index: -1
+byan0006
+  rotate: true
+  xy: 2, 104
+  size: 242, 134
+  orig: 260, 160
+  offset: 8, 13
+  index: -1
+byan0008
+  rotate: false
+  xy: 138, 74
+  size: 215, 139
+  orig: 260, 160
+  offset: 13, 13
+  index: -1
+byan0010
+  rotate: false
+  xy: 355, 86
+  size: 82, 127
+  orig: 260, 160
+  offset: 87, 28
+  index: -1
+byan0012
+  rotate: false
+  xy: 439, 134
+  size: 56, 79
+  orig: 260, 160
+  offset: 100, 75
+  index: -1

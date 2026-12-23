@@ -1,0 +1,41 @@
+
+Tsheying.png
+size: 128,32
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+sheying_xunhuan0001
+  rotate: true
+  xy: 1, 1
+  size: 30, 15
+  orig: 36, 24
+  offset: 6, 2
+  index: -1
+sheying_xunhuan0003
+  rotate: false
+  xy: 18, 17
+  size: 32, 14
+  orig: 36, 24
+  offset: 4, 4
+  index: -1
+sheying_xunhuan0005
+  rotate: false
+  xy: 54, 3
+  size: 31, 13
+  orig: 36, 24
+  offset: 4, 5
+  index: -1
+sheying_xunhuan0007
+  rotate: false
+  xy: 18, 2
+  size: 34, 13
+  orig: 36, 24
+  offset: 2, 4
+  index: -1
+sheying_xunhuan0009
+  rotate: false
+  xy: 52, 18
+  size: 33, 13
+  orig: 36, 24
+  offset: 2, 4
+  index: -1

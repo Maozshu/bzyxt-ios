@@ -1,0 +1,167 @@
+
+Qjueqingzhan.png
+size: 1160,96
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+daoA_18
+  rotate: false
+  xy: 1084, 9
+  size: 15, 29
+  orig: 25, 31
+  offset: 6, 2
+  index: -1
+daoA_19
+  rotate: false
+  xy: 1101, 12
+  size: 14, 26
+  orig: 25, 31
+  offset: 6, 5
+  index: -1
+daoA_20
+  rotate: false
+  xy: 1117, 20
+  size: 15, 18
+  orig: 25, 31
+  offset: 6, 13
+  index: -1
+daoA_21
+  rotate: true
+  xy: 1134, 18
+  size: 14, 15
+  orig: 25, 31
+  offset: 6, 16
+  index: -1
+daoA_22
+  rotate: true
+  xy: 1003, 2
+  size: 13, 16
+  orig: 25, 31
+  offset: 6, 15
+  index: -1
+daoA_23
+  rotate: true
+  xy: 1021, 2
+  size: 13, 15
+  orig: 25, 31
+  offset: 6, 16
+  index: -1
+daoB_26
+  rotate: true
+  xy: 941, 26
+  size: 17, 62
+  orig: 31, 65
+  offset: 4, 1
+  index: -1
+daoB_27
+  rotate: true
+  xy: 941, 7
+  size: 17, 60
+  orig: 31, 65
+  offset: 4, 1
+  index: -1
+daoB_28
+  rotate: false
+  xy: 1134, 34
+  size: 17, 60
+  orig: 31, 65
+  offset: 4, 1
+  index: -1
+daoB_29
+  rotate: true
+  xy: 1005, 31
+  size: 12, 44
+  orig: 31, 65
+  offset: 7, 1
+  index: -1
+daoB_30
+  rotate: true
+  xy: 1005, 17
+  size: 12, 44
+  orig: 31, 65
+  offset: 7, 1
+  index: -1
+daoB_31
+  rotate: false
+  xy: 1153, 84
+  size: 5, 10
+  orig: 31, 65
+  offset: 13, 0
+  index: -1
+gun_00017
+  rotate: false
+  xy: 1051, 7
+  size: 31, 31
+  orig: 31, 31
+  offset: 0, 0
+  index: -1
+jueqing2_26
+  rotate: true
+  xy: 941, 45
+  size: 49, 114
+  orig: 124, 124
+  offset: 44, 4
+  index: -1
+jueqing_26
+  rotate: true
+  xy: 1057, 40
+  size: 54, 75
+  orig: 124, 124
+  offset: 32, 21
+  index: -1
+qingzi_14
+  rotate: true
+  xy: 473, 4
+  size: 90, 115
+  orig: 109, 124
+  offset: 3, 2
+  index: -1
+qingzi_15
+  rotate: true
+  xy: 590, 4
+  size: 90, 115
+  orig: 109, 124
+  offset: 3, 2
+  index: -1
+qingzi_16
+  rotate: true
+  xy: 707, 4
+  size: 90, 115
+  orig: 109, 124
+  offset: 3, 2
+  index: -1
+qingzi_17
+  rotate: true
+  xy: 824, 4
+  size: 90, 115
+  orig: 109, 124
+  offset: 3, 2
+  index: -1
+qingzi_18
+  rotate: true
+  xy: 356, 2
+  size: 92, 115
+  orig: 109, 124
+  offset: 2, 2
+  index: -1
+qingzi_19
+  rotate: true
+  xy: 2, 2
+  size: 92, 116
+  orig: 109, 124
+  offset: 2, 2
+  index: -1
+qingzi_20
+  rotate: true
+  xy: 120, 2
+  size: 92, 116
+  orig: 109, 124
+  offset: 2, 2
+  index: -1
+qingzi_21
+  rotate: true
+  xy: 238, 2
+  size: 92, 116
+  orig: 109, 124
+  offset: 2, 2
+  index: -1

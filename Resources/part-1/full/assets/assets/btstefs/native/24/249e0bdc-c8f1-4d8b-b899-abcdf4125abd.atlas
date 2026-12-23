@@ -1,0 +1,55 @@
+
+2360_eff.png
+size: 284,284
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+2360_suolianxl_01
+  rotate: false
+  xy: 2, 2
+  size: 38, 280
+  orig: 38, 280
+  offset: 0, 0
+  index: -1
+2360_suolianxl_02
+  rotate: false
+  xy: 42, 2
+  size: 38, 280
+  orig: 38, 280
+  offset: 0, 0
+  index: -1
+2360_suolianxl_03
+  rotate: false
+  xy: 82, 2
+  size: 38, 280
+  orig: 38, 280
+  offset: 0, 0
+  index: -1
+2360_suolianxl_04
+  rotate: false
+  xy: 122, 2
+  size: 38, 280
+  orig: 38, 280
+  offset: 0, 0
+  index: -1
+2360_suolianxl_05
+  rotate: false
+  xy: 162, 2
+  size: 38, 280
+  orig: 38, 280
+  offset: 0, 0
+  index: -1
+2360_suolianxl_06
+  rotate: false
+  xy: 202, 2
+  size: 38, 280
+  orig: 38, 280
+  offset: 0, 0
+  index: -1
+2360_suolianxl_07
+  rotate: false
+  xy: 242, 2
+  size: 38, 280
+  orig: 38, 280
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,48 @@
+
+water_shuiche.png
+size: 332,672
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+JYshuiche_01
+  rotate: true
+  xy: 2, 2
+  size: 231, 157
+  orig: 232, 157
+  offset: 1, 0
+  index: -1
+JYshuiche_02
+  rotate: false
+  xy: 2, 451
+  size: 219, 217
+  orig: 220, 217
+  offset: 1, 0
+  index: -1
+JYshuiche_03
+  rotate: false
+  xy: 223, 424
+  size: 105, 244
+  orig: 105, 245
+  offset: 0, 0
+  index: -1
+JYshuiche_04
+  rotate: false
+  xy: 220, 179
+  size: 100, 243
+  orig: 105, 245
+  offset: 0, 2
+  index: -1
+JYshuiche_05
+  rotate: true
+  xy: 2, 235
+  size: 214, 216
+  orig: 214, 216
+  offset: 0, 0
+  index: -1
+JYshuiche_06
+  rotate: true
+  xy: 161, 20
+  size: 157, 158
+  orig: 157, 158
+  offset: 0, 0
+  index: -1

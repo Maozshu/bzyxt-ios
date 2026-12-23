@@ -1,0 +1,125 @@
+
+1025qg.png
+size: 340,340
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+texiao/1025/shuishangpiao_00
+  rotate: false
+  xy: 48, 3
+  size: 76, 34
+  orig: 180, 180
+  offset: 51, 77
+  index: -1
+texiao/1025/shuishangpiao_01
+  rotate: true
+  xy: 297, 248
+  size: 92, 40
+  orig: 180, 180
+  offset: 42, 73
+  index: -1
+texiao/1025/shuishangpiao_02
+  rotate: true
+  xy: 286, 102
+  size: 110, 50
+  orig: 180, 180
+  offset: 33, 67
+  index: -1
+texiao/1025/shuishangpiao_03
+  rotate: true
+  xy: 231, 12
+  size: 115, 53
+  orig: 180, 180
+  offset: 31, 63
+  index: -1
+texiao/1025/shuishangpiao_04
+  rotate: true
+  xy: 239, 214
+  size: 126, 56
+  orig: 180, 180
+  offset: 24, 61
+  index: -1
+texiao/1025/shuishangpiao_05
+  rotate: false
+  xy: 138, 129
+  size: 132, 64
+  orig: 180, 180
+  offset: 24, 55
+  index: -1
+texiao/1025/shuishangpiao_06
+  rotate: true
+  xy: 70, 126
+  size: 137, 66
+  orig: 180, 180
+  offset: 18, 54
+  index: -1
+texiao/1025/shuishangpiao_07
+  rotate: true
+  xy: 167, 195
+  size: 145, 70
+  orig: 180, 180
+  offset: 15, 52
+  index: -1
+texiao/1025/shuishangpiao_08
+  rotate: true
+  xy: 0, 110
+  size: 153, 68
+  orig: 180, 180
+  offset: 10, 52
+  index: -1
+texiao/1025/shuishangpiao_09
+  rotate: false
+  xy: 0, 265
+  size: 165, 75
+  orig: 180, 180
+  offset: 3, 47
+  index: -1
+texiao/1025/shuishangpiao_10
+  rotate: true
+  xy: 138, 218
+  size: 45, 24
+  orig: 180, 180
+  offset: 24, 64
+  index: -1
+texiao/1025/shuisp_00
+  rotate: false
+  xy: 286, 0
+  size: 44, 35
+  orig: 102, 78
+  offset: 24, 5
+  index: -1
+texiao/1025/shuisp_02
+  rotate: true
+  xy: 286, 37
+  size: 63, 54
+  orig: 102, 78
+  offset: 13, 4
+  index: -1
+texiao/1025/shuisp_04
+  rotate: true
+  xy: 70, 39
+  size: 85, 58
+  orig: 102, 78
+  offset: 4, 1
+  index: -1
+texiao/1025/shuisp_06
+  rotate: false
+  xy: 138, 64
+  size: 91, 63
+  orig: 102, 78
+  offset: 1, 1
+  index: -1
+texiao/1025/shuisp_08
+  rotate: false
+  xy: 130, 7
+  size: 90, 55
+  orig: 102, 78
+  offset: 4, 3
+  index: -1
+texiao/1025/shuisp_10
+  rotate: true
+  xy: 0, 16
+  size: 92, 46
+  orig: 102, 78
+  offset: 2, 1
+  index: -1

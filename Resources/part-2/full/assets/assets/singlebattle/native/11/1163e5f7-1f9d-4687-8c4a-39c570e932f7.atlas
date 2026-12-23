@@ -1,0 +1,41 @@
+
+1937atk.png
+size: 388,496
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+baguanei
+  rotate: true
+  xy: 242, 179
+  size: 110, 114
+  orig: 110, 114
+  offset: 0, 0
+  index: -1
+baguawai
+  rotate: true
+  xy: 2, 258
+  size: 236, 238
+  orig: 236, 238
+  offset: 0, 0
+  index: -1
+di1mian
+  rotate: false
+  xy: 2, 53
+  size: 205, 203
+  orig: 206, 206
+  offset: 0, 3
+  index: -1
+dilieda
+  rotate: true
+  xy: 209, 2
+  size: 175, 177
+  orig: 208, 208
+  offset: 10, 23
+  index: -1
+dilieguang
+  rotate: false
+  xy: 242, 291
+  size: 119, 203
+  orig: 131, 211
+  offset: 6, 3
+  index: -1

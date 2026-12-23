@@ -1,0 +1,13 @@
+
+cy.png
+size: 32,296
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1
+  rotate: false
+  xy: 2, 2
+  size: 27, 291
+  orig: 31, 294
+  offset: 2, 2
+  index: -1

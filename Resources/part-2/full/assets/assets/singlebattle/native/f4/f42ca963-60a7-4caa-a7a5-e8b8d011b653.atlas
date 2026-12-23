@@ -1,0 +1,48 @@
+
+GunLiumangtx1.png
+size: 416,416
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+texiao/liumanggun/liumanggun_pugong0101_00016
+  rotate: false
+  xy: 2, 297
+  size: 211, 117
+  orig: 216, 128
+  offset: 3, 4
+  index: -1
+texiao/liumanggun/liumanggun_pugong0101_00018
+  rotate: true
+  xy: 215, 211
+  size: 203, 117
+  orig: 216, 128
+  offset: 13, 8
+  index: -1
+texiao/liumanggun/liumanggun_pugong0101_00019
+  rotate: false
+  xy: 2, 181
+  size: 205, 114
+  orig: 216, 128
+  offset: 11, 11
+  index: -1
+texiao/liumanggun/liumanggun_pugong0101_00020
+  rotate: false
+  xy: 209, 99
+  size: 205, 110
+  orig: 216, 128
+  offset: 10, 15
+  index: -1
+texiao/liumanggun/liumanggun_pugong0101_00021
+  rotate: false
+  xy: 2, 93
+  size: 204, 86
+  orig: 216, 128
+  offset: 10, 38
+  index: -1
+texiao/liumanggun/liumanggun_pugong0101_00022
+  rotate: true
+  xy: 334, 214
+  size: 200, 65
+  orig: 216, 128
+  offset: 10, 59
+  index: -1

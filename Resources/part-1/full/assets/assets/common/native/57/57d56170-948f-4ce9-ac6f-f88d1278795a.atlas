@@ -1,0 +1,97 @@
+
+mutong_1.png
+size: 412,696
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+mutong_1
+  rotate: false
+  xy: 244, 81
+  size: 34, 32
+  orig: 100, 100
+  offset: 33, 34
+  index: -1
+mutong_2
+  rotate: false
+  xy: 347, 637
+  size: 62, 56
+  orig: 100, 100
+  offset: 17, 19
+  index: -1
+mutong_3
+  rotate: true
+  xy: 312, 66
+  size: 99, 88
+  orig: 100, 100
+  offset: 1, 2
+  index: -1
+shuiwen_00
+  rotate: true
+  xy: 254, 115
+  size: 147, 56
+  orig: 370, 120
+  offset: 126, 49
+  index: -1
+shuiwen_02
+  rotate: true
+  xy: 347, 471
+  size: 164, 60
+  orig: 370, 120
+  offset: 121, 47
+  index: -1
+shuiwen_04
+  rotate: false
+  xy: 2, 2
+  size: 211, 70
+  orig: 370, 120
+  offset: 94, 43
+  index: -1
+shuiwen_06
+  rotate: false
+  xy: 2, 160
+  size: 250, 102
+  orig: 370, 120
+  offset: 76, 18
+  index: -1
+shuiwen_08
+  rotate: false
+  xy: 2, 264
+  size: 286, 109
+  orig: 370, 120
+  offset: 52, 10
+  index: -1
+shuiwen_10
+  rotate: false
+  xy: 2, 375
+  size: 312, 113
+  orig: 370, 120
+  offset: 33, 5
+  index: -1
+shuiwen_12
+  rotate: false
+  xy: 2, 490
+  size: 331, 113
+  orig: 370, 120
+  offset: 22, 2
+  index: -1
+shuiwen_14
+  rotate: false
+  xy: 2, 605
+  size: 343, 88
+  orig: 370, 120
+  offset: 13, 32
+  index: -1
+shuiwen_16
+  rotate: true
+  xy: 316, 167
+  size: 302, 90
+  orig: 370, 120
+  offset: 5, 28
+  index: -1
+shuiwen_18
+  rotate: false
+  xy: 2, 74
+  size: 240, 84
+  orig: 370, 120
+  offset: 72, 25
+  index: -1

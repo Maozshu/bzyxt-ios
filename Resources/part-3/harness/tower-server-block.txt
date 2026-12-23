@@ -1,0 +1,211 @@
+// ---------------------------------------------------------------------------
+// 琅嬛福地：原版楼层/地图/奇遇/熊猫人信物
+//
+// 原版流程：
+//   GetClimbingTowerData -> TowerStartUI
+//   chanllengeTower(lv) -> { mapID, npcArr, eventID, muscle, eggNpc }
+//   client enterNextTower(mapID) 进入 410xx / 411xx 地图
+//   地图里的 monster/nextfloor/eventnpc 由 TowerScene 生成
+//   战斗胜利后记录最高层/幻境之尘，下一层再返回新的 mapID
+// ---------------------------------------------------------------------------
+function ensureTowerState() {
+  if (!savedRole) return null;
+  if (!savedRole.tower || typeof savedRole.tower !== "object") savedRole.tower = {};
+  const t = savedRole.tower;
+  if (!t.items || typeof t.items !== "object") t.items = {};
+  if (!Array.isArray(t.eggNpc)) t.eggNpc = [];
+  if (!Array.isArray(t.pandaEventOptions)) t.pandaEventOptions = [];
+  if (!Array.isArray(t.npcArr)) t.npcArr = [];
+  t.floor = Math.max(1, Number(t.floor) || 1);
+  t.maxFloor = Math.max(0, Number(t.maxFloor) || 0);
+  t.dust = Math.max(0, Number(t.dust) || 0);
+  t.muscle = Number.isFinite(Number(t.muscle)) ? Number(t.muscle) : 10;
+  t.active = !!t.active;
+  t.inEventMap = !!t.inEventMap;
+  t.eventID = Math.max(0, Number(t.eventID) || 0);
+  t.attriType = Number(t.attriType) || 0;
+  t.floorMapID = Number(t.floorMapID) || 0;
+  t.floorNpcID = Number(t.floorNpcID) || 0;
+  t.floorLv = Number(t.floorLv) || 100;
+  t.lastMapID = Number(t.lastMapID) || 0;
+  return t;
+}
+
+function towerPandaSetComplete(t) {
+  return [4542, 4543, 4544, 4545, 4546, 4547].every(function (id) {
+    return Number(t.items[String(id)] || 0) >= 1;
+  });
+}
+
+function towerConsumePandaSet(t) {
+  [4542, 4543, 4544, 4545, 4546, 4547].forEach(function (id) {
+    t.items[String(id)] = Math.max(0, Number(t.items[String(id)] || 0) - 1);
+  });
+}
+
+function towerGrantReward(t, itemID, count) {
+  const id = Number(itemID) || 0;
+  const n = Number(count) || 0;
+  if (id <= 0 || n <= 0) return;
+  if (id === 5) {
+    t.dust += n;
+    return;
+  }
+  const temporary = (id >= 4542 && id <= 4547) || !!LH_TEMPORARY_TABLE[String(id)];
+  if (temporary) {
+    t.items[String(id)] = (Number(t.items[String(id)]) || 0) + n;
+  } else {
+    grantItems({ [String(id)]: n });
+  }
+}
+
+function towerFloorRow(floor) {
+  return LH_LEVEL_TABLE[String(floor)] || {};
+}
+
+function towerPickEnemy(row) {
+  const bossFloor = Number(row.type) === 2;
+  let list = bossFloor ? (row.boss || []) : (row.monster || []);
+  if (!list.length) list = (row.monster || []).length ? row.monster : (row.boss || []);
+  if (!list.length) return null;
+  const id = Number(list[Math.floor(Math.random() * list.length)]) || 0;
+  if (!id) return null;
+  return {
+    id: id,
+    l: Number(row.bosslevel) || 100,
+    boss: bossFloor
+  };
+}
+
+function towerPickMap(previous) {
+  const groups = Object.keys(LH_RANDOM_MAP_TABLE).map(function (k) {
+    const row = LH_RANDOM_MAP_TABLE[k] || {};
+    return Array.isArray(row.map) ? row.map.map(Number) : [];
+  }).filter(function (a) { return a.length; });
+  let all = [];
+  groups.forEach(function (a) { all = all.concat(a); });
+  if (!all.length) all = [41001, 41002, 41003, 41004, 41005, 41101, 41102, 41103, 41104, 41105];
+  const pool = all.filter(function (id) { return id !== Number(previous); });
+  const arr = pool.length ? pool : all;
+  return arr[Math.floor(Math.random() * arr.length)] || all[0];
+}
+
+function towerPickEvent(row, floor, t) {
+  if (Number(floor) < 40) return null;
+  if (towerPandaSetComplete(t)) {
+    towerConsumePandaSet(t);
+    return { eventID: 5, eggNpc: [], kind: "panda" };
+  }
+  const groups = [
+    { list: row.event1 || [], w: Number(row.event_raio1) || 0, kind: "map" },
+    { list: row.event2 || [], w: Number(row.event_raio2) || 0, kind: "shop" },
+    { list: row.event3 || [], w: Number(row.event_raio3) || 0, kind: "box" },
+    { list: row.event4 || [], w: Number(row.event_raio4) || 0, kind: "elite" },
+    { list: row.event5 || [], w: Number(row.event_raio5) || 0, kind: "other" }
+  ];
+  const total = groups.reduce(function (n, g) { return n + g.w; }, 0);
+  if (total <= 0) return null;
+  let roll = Math.random() * 1000;
+  let chosen = null;
+  for (const g of groups) {
+    if (!g.list.length || g.w <= 0) continue;
+    if (roll < g.w) { chosen = g; break; }
+    roll -= g.w;
+  }
+  if (!chosen) return null;
+  let list = chosen.list;
+  let kind = chosen.kind;
+  // 离线版不接 type 1/4 的事件地图和商店；退化成同层 box 奇遇。
+  if (kind === "map" || kind === "shop" || kind === "other") {
+    list = row.event3 || [];
+    kind = "box";
+    if (!list.length) return null;
+  }
+  const eventID = Number(list[Math.floor(Math.random() * list.length)]) || 0;
+  if (!eventID) return null;
+  const event = LH_EVENT_TABLE[String(eventID)] || {};
+  if (kind === "elite" || Number(event.type) === 11) {
+    const param = Array.isArray(event.parameter) ? event.parameter : [];
+    return {
+      eventID: eventID,
+      eggNpc: param.length > 1 ? [Number(param[1])] : [],
+      kind: "elite"
+    };
+  }
+  return { eventID: eventID, eggNpc: [], kind: kind };
+}
+
+function towerWin(floor, npcID, mapID) {
+  const t = ensureTowerState();
+  if (!t) return { eRet: 2 };
+  const f = Number(floor) || t.floor;
+  const m = Number(mapID) || 0;
+  const inEvent = t.inEventMap || (m >= 41201 && m <= 41204) ||
+    (m >= 1184 && m <= 1192) || m === 42003;
+  if (inEvent) {
+    const ev = LH_EVENT_TABLE[String(t.eventID || 0)] || {};
+    let reward = Number(ev.reward) || 0;
+    if (!reward) reward = Math.random() < 0.5 ? 4554 : 4556;
+    const rewardArray = {};
+    towerGrantReward(t, reward, 1);
+    rewardArray[String(reward)] = 1;
+    // 保留 inEventMap，直到玩家点 nextfloor2 返回原层地图。
+    t.eventID = 0;
+    t.eggNpc = [];
+    writeSave(savedRole);
+    return {
+      eRet: 1,
+      rewardArray: rewardArray,
+      maxFloor: t.maxFloor,
+      dust: t.dust,
+      muscle: t.muscle
+    };
+  }
+  const row = towerFloorRow(f);
+  const gain = Math.max(0, Number(row.dust && row.dust[0]) || 0);
+  t.maxFloor = Math.max(t.maxFloor, f);
+  t.dust += gain;
+  t.floor = Math.max(t.floor, f + 1);
+  t.muscle = Math.max(0, t.muscle - 1);
+  let pandaChoices = null;
+  if (Number(row.type) === 2) {
+    pandaChoices = [4542, 4543, 4544, 4545, 4546, 4547].filter(function (id) {
+      return Number(t.items[String(id)] || 0) < 1;
+    });
+    if (!pandaChoices.length) pandaChoices = [4542, 4543, 4544, 4545, 4546, 4547];
+  }
+  writeSave(savedRole);
+  return {
+    eRet: 1,
+    rewardArray: { 5: gain },
+    maxFloor: t.maxFloor,
+    dust: t.dust,
+    muscle: t.muscle,
+    pandaChoices: pandaChoices
+  };
+}
+
+function handleTowerWin(res, body) {
+  let p = {};
+  try { p = JSON.parse(body || "{}"); } catch (e) { p = {}; }
+  ensureRole();
+  if (!savedRole) {
+    return send(res, 200, Buffer.from(JSON.stringify({ eRet: 2 })), MIME[".json"]);
+  }
+  const result = towerWin(Number(p.floor) || 0, Number(p.npcID) || 0, Number(p.mapID) || 0);
+  return send(res, 200, Buffer.from(JSON.stringify(result)), MIME[".json"]);
+}
+
+function handleTowerPandaItem(res, body) {
+  let p = {};
+  try { p = JSON.parse(body || "{}"); } catch (e) { p = {}; }
+  ensureRole();
+  const t = ensureTowerState();
+  const id = Number(p.itemID) || 0;
+  if (!t || [4542, 4543, 4544, 4545, 4546, 4547].indexOf(id) < 0) {
+    return send(res, 200, Buffer.from(JSON.stringify({ eRet: 2 })), MIME[".json"]);
+  }
+  t.items[String(id)] = (Number(t.items[String(id)]) || 0) + 1;
+  writeSave(savedRole);
+  return send(res, 200, Buffer.from(JSON.stringify({ eRet: 1, items: t.items })), MIME[".json"]);
+}

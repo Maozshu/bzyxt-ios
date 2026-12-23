@@ -1,0 +1,139 @@
+
+1323atk.png
+size: 812,812
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+texiao/1323/1323bao_00
+  rotate: true
+  xy: 562, 187
+  size: 171, 82
+  orig: 220, 102
+  offset: 30, 9
+  index: -1
+texiao/1323/1323bao_01
+  rotate: false
+  xy: 188, 99
+  size: 186, 84
+  orig: 220, 102
+  offset: 21, 8
+  index: -1
+texiao/1323/1323bao_02
+  rotate: false
+  xy: 262, 537
+  size: 193, 87
+  orig: 220, 102
+  offset: 13, 6
+  index: -1
+texiao/1323/1323bao_03
+  rotate: true
+  xy: 646, 240
+  size: 200, 90
+  orig: 220, 102
+  offset: 8, 4
+  index: -1
+texiao/1323/1323bao_04
+  rotate: false
+  xy: 384, 360
+  size: 210, 93
+  orig: 220, 102
+  offset: 3, 4
+  index: -1
+texiao/1323/1323bao_05
+  rotate: true
+  xy: 643, 608
+  size: 204, 98
+  orig: 220, 102
+  offset: 10, 1
+  index: -1
+texiao/1323/1323bao_06
+  rotate: true
+  xy: 643, 442
+  size: 164, 95
+  orig: 220, 102
+  offset: 13, 4
+  index: -1
+texiao/1323/1323fg_00
+  rotate: false
+  xy: 187, 2
+  size: 94, 95
+  orig: 102, 102
+  offset: 4, 5
+  index: -1
+texiao/1323/1323jy_00
+  rotate: false
+  xy: 0, 553
+  size: 260, 259
+  orig: 260, 260
+  offset: 0, 1
+  index: -1
+texiao/1323/1323jy_01
+  rotate: false
+  xy: 376, 11
+  size: 176, 175
+  orig: 200, 200
+  offset: 7, 25
+  index: -1
+texiao/1323/1323jy_03
+  rotate: false
+  xy: 457, 455
+  size: 184, 176
+  orig: 200, 200
+  offset: 5, 24
+  index: -1
+texiao/1323/1323jy_05
+  rotate: false
+  xy: 188, 185
+  size: 185, 175
+  orig: 200, 200
+  offset: 9, 23
+  index: -1
+texiao/1323/1323jy_07
+  rotate: false
+  xy: 0, 0
+  size: 185, 178
+  orig: 200, 200
+  offset: 11, 16
+  index: -1
+texiao/1323/1323jy_09
+  rotate: false
+  xy: 262, 626
+  size: 187, 186
+  orig: 200, 200
+  offset: 12, 10
+  index: -1
+texiao/1323/1323jy_11
+  rotate: false
+  xy: 451, 633
+  size: 190, 179
+  orig: 200, 200
+  offset: 10, 13
+  index: -1
+texiao/1323/1323jy_13
+  rotate: false
+  xy: 0, 367
+  size: 193, 184
+  orig: 200, 200
+  offset: 7, 10
+  index: -1
+texiao/1323/1323jy_15
+  rotate: false
+  xy: 0, 180
+  size: 186, 185
+  orig: 200, 200
+  offset: 8, 10
+  index: -1
+texiao/1323/1323jy_17
+  rotate: true
+  xy: 195, 362
+  size: 173, 187
+  orig: 200, 200
+  offset: 17, 8
+  index: -1
+texiao/1323/1323jy_19
+  rotate: true
+  xy: 375, 188
+  size: 170, 185
+  orig: 200, 200
+  offset: 12, 8
+  index: -1

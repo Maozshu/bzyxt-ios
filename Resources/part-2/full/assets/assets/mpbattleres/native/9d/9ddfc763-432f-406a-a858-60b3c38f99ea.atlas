@@ -1,0 +1,13 @@
+
+Tjgpg.png
+size: 60,16
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Tjgpg_tz_00
+  rotate: false
+  xy: 2, 2
+  size: 53, 11
+  orig: 54, 16
+  offset: 0, 3
+  index: -1

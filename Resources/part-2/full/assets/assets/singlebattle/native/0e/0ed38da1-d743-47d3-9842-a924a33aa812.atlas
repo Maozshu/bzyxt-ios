@@ -1,0 +1,174 @@
+
+125601001atk.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+texiao/bian_fenghuang0001
+  rotate: false
+  xy: 879, 325
+  size: 108, 90
+  orig: 128, 100
+  offset: 13, 8
+  index: -1
+texiao/bian_fenghuang0002
+  rotate: false
+  xy: 2, 265
+  size: 111, 76
+  orig: 128, 100
+  offset: 9, 8
+  index: -1
+texiao/bian_fenghuang0003
+  rotate: true
+  xy: 941, 490
+  size: 120, 76
+  orig: 128, 100
+  offset: 2, 8
+  index: -1
+texiao/bian_fenghuang0004
+  rotate: false
+  xy: 221, 279
+  size: 118, 76
+  orig: 128, 100
+  offset: 4, 8
+  index: -1
+texiao/bian_quan
+  rotate: false
+  xy: 546, 312
+  size: 132, 132
+  orig: 132, 132
+  offset: 0, 0
+  index: -1
+texiao/bian_youlongjingfeng_beiji0008
+  rotate: false
+  xy: 680, 328
+  size: 197, 87
+  orig: 280, 220
+  offset: 51, 3
+  index: -1
+texiao/bian_youlongjingfeng_beiji0009
+  rotate: true
+  xy: 438, 605
+  size: 190, 78
+  orig: 280, 220
+  offset: 60, 9
+  index: -1
+texiao/bian_youlongjingfeng_beiji0010
+  rotate: false
+  xy: 749, 499
+  size: 190, 111
+  orig: 280, 220
+  offset: 50, 7
+  index: -1
+texiao/bian_youlongjingfeng_beiji0011
+  rotate: false
+  xy: 2, 618
+  size: 214, 183
+  orig: 280, 220
+  offset: 47, 13
+  index: -1
+texiao/bian_youlongjingfeng_beiji0012
+  rotate: true
+  xy: 2, 425
+  size: 191, 195
+  orig: 280, 220
+  offset: 61, 9
+  index: -1
+texiao/bian_youlongjingfeng_beiji0013
+  rotate: true
+  xy: 199, 432
+  size: 182, 203
+  orig: 280, 220
+  offset: 54, 8
+  index: -1
+texiao/bian_youlongjingfeng_beiji0014
+  rotate: true
+  xy: 218, 616
+  size: 179, 218
+  orig: 280, 220
+  offset: 56, 2
+  index: -1
+texiao/bian_youlongjingfeng_beiji0015
+  rotate: true
+  xy: 527, 596
+  size: 214, 220
+  orig: 280, 220
+  offset: 24, 0
+  index: -1
+texiao/bian_youlongjingfeng_beiji0016
+  rotate: false
+  xy: 275, 797
+  size: 250, 220
+  orig: 280, 220
+  offset: 14, 0
+  index: -1
+texiao/bian_youlongjingfeng_beiji0017
+  rotate: false
+  xy: 2, 803
+  size: 271, 214
+  orig: 280, 220
+  offset: 9, 6
+  index: -1
+texiao/bian_youlongjingfeng_beiji0018
+  rotate: false
+  xy: 765, 809
+  size: 231, 208
+  orig: 280, 220
+  offset: 5, 12
+  index: -1
+texiao/bian_youlongjingfeng_beiji0019
+  rotate: false
+  xy: 527, 812
+  size: 236, 205
+  orig: 280, 220
+  offset: 1, 15
+  index: -1
+texiao/bian_youlongjingfeng_beiji0020
+  rotate: false
+  xy: 749, 612
+  size: 235, 195
+  orig: 280, 220
+  offset: 0, 9
+  index: -1
+texiao/bian_youlongjingfeng_beijilong0001
+  rotate: false
+  xy: 221, 357
+  size: 160, 73
+  orig: 280, 80
+  offset: 5, 2
+  index: -1
+texiao/bian_youlongjingfeng_beijilong0003
+  rotate: false
+  xy: 404, 520
+  size: 273, 74
+  orig: 280, 80
+  offset: 7, 0
+  index: -1
+texiao/bian_youlongjingfeng_beijilong0005
+  rotate: false
+  xy: 404, 446
+  size: 277, 72
+  orig: 280, 80
+  offset: 3, 5
+  index: -1
+texiao/bian_youlongjingfeng_beijilong0007
+  rotate: false
+  xy: 683, 417
+  size: 249, 80
+  orig: 280, 80
+  offset: 21, 0
+  index: -1
+texiao/bian_youlongjingfeng_beijilong0009
+  rotate: false
+  xy: 2, 343
+  size: 217, 80
+  orig: 280, 80
+  offset: 52, 0
+  index: -1
+texiao/bian_youlongjingfeng_long
+  rotate: false
+  xy: 404, 308
+  size: 140, 136
+  orig: 140, 140
+  offset: 0, 0
+  index: -1

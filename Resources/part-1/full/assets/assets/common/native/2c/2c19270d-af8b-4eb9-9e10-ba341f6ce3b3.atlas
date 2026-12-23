@@ -1,0 +1,90 @@
+
+box2_break.png
+size: 168,416
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+box1_break
+  rotate: false
+  xy: 2, 303
+  size: 119, 109
+  orig: 120, 120
+  offset: 0, 0
+  index: -1
+box1_break1
+  rotate: false
+  xy: 2, 218
+  size: 118, 83
+  orig: 120, 120
+  offset: 1, 0
+  index: -1
+box2_break
+  rotate: false
+  xy: 2, 132
+  size: 90, 84
+  orig: 100, 100
+  offset: 5, 5
+  index: -1
+box2_break1
+  rotate: false
+  xy: 80, 57
+  size: 86, 60
+  orig: 100, 100
+  offset: 8, 5
+  index: -1
+suipian1
+  rotate: true
+  xy: 123, 302
+  size: 52, 41
+  orig: 52, 41
+  offset: 0, 0
+  index: -1
+suipian2
+  rotate: true
+  xy: 122, 248
+  size: 52, 34
+  orig: 52, 34
+  offset: 0, 0
+  index: -1
+suipian3
+  rotate: true
+  xy: 123, 356
+  size: 56, 42
+  orig: 56, 43
+  offset: 0, 1
+  index: -1
+suipian4
+  rotate: false
+  xy: 122, 216
+  size: 43, 30
+  orig: 43, 30
+  offset: 0, 0
+  index: -1
+suipian5
+  rotate: false
+  xy: 78, 2
+  size: 61, 53
+  orig: 61, 53
+  offset: 0, 0
+  index: -1
+suipian6
+  rotate: true
+  xy: 94, 119
+  size: 95, 69
+  orig: 95, 69
+  offset: 0, 0
+  index: -1
+破损小箱
+  rotate: false
+  xy: 2, 62
+  size: 76, 68
+  orig: 80, 80
+  offset: 4, 4
+  index: -1
+破损小箱2
+  rotate: false
+  xy: 2, 4
+  size: 74, 56
+  orig: 80, 80
+  offset: 6, 4
+  index: -1

@@ -1,0 +1,97 @@
+
+HandJiuyintx2.png
+size: 364,364
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+quanTX/e88ba3bdezhua_00000_00024
+  rotate: false
+  xy: 88, 75
+  size: 72, 140
+  orig: 91, 156
+  offset: 10, 0
+  index: -1
+quanTX/e88ba3bdezhua_00000_00025
+  rotate: true
+  xy: 0, 0
+  size: 73, 140
+  orig: 91, 156
+  offset: 10, 3
+  index: -1
+quanTX/e88ba3bdezhua_00000_00026
+  rotate: false
+  xy: 88, 217
+  size: 71, 147
+  orig: 91, 156
+  offset: 9, 4
+  index: -1
+quanTX/e88ba3bdezhua_00000_00027
+  rotate: false
+  xy: 244, 232
+  size: 67, 132
+  orig: 91, 156
+  offset: 14, 21
+  index: -1
+quanTX/e88ba3bdezhua_00000_00028
+  rotate: false
+  xy: 162, 113
+  size: 63, 122
+  orig: 91, 156
+  offset: 19, 30
+  index: -1
+quanTX/e88ba3bdezhua_00000_00029
+  rotate: false
+  xy: 227, 8
+  size: 61, 110
+  orig: 91, 156
+  offset: 20, 43
+  index: -1
+quanTX/e88ba3bdezhua_00000_00030
+  rotate: false
+  xy: 227, 120
+  size: 62, 110
+  orig: 91, 156
+  offset: 20, 43
+  index: -1
+quanTX/e88ba3bdezhua_00000_00031
+  rotate: false
+  xy: 162, 0
+  size: 63, 111
+  orig: 91, 156
+  offset: 20, 42
+  index: -1
+quanTX/e88ba3bdezhua_00000_00032
+  rotate: false
+  xy: 291, 124
+  size: 63, 106
+  orig: 91, 156
+  offset: 21, 47
+  index: -1
+quanTX/zhuasj_00
+  rotate: false
+  xy: 313, 248
+  size: 43, 116
+  orig: 100, 150
+  offset: 27, 18
+  index: -1
+quanTX/zhuasj_01
+  rotate: false
+  xy: 161, 237
+  size: 81, 127
+  orig: 100, 150
+  offset: 8, 14
+  index: -1
+quanTX/zhuasj_02
+  rotate: false
+  xy: 0, 75
+  size: 86, 143
+  orig: 100, 150
+  offset: 6, 5
+  index: -1
+quanTX/zhuasj_03
+  rotate: false
+  xy: 0, 220
+  size: 86, 144
+  orig: 100, 150
+  offset: 6, 4
+  index: -1

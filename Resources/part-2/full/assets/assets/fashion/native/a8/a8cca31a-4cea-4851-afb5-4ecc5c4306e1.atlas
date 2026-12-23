@@ -1,0 +1,206 @@
+
+skincrown.png
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+20260525-13330212
+  rotate: true
+  xy: 2, 2
+  size: 593, 834
+  orig: 960, 960
+  offset: 194, 42
+  index: -1
+20260525-13330219
+  rotate: false
+  xy: 2, 1210
+  size: 740, 823
+  orig: 960, 960
+  offset: 194, 43
+  index: -1
+20260525-13330230
+  rotate: false
+  xy: 744, 1197
+  size: 695, 836
+  orig: 960, 960
+  offset: 206, 14
+  index: -1
+20260525-13330239
+  rotate: true
+  xy: 2, 597
+  size: 598, 858
+  orig: 960, 960
+  offset: 194, 0
+  index: -1
+20260525-13330240
+  rotate: false
+  xy: 1441, 1149
+  size: 590, 884
+  orig: 960, 960
+  offset: 194, 0
+  index: -1
+20260525-13330245
+  rotate: true
+  xy: 838, 2
+  size: 557, 843
+  orig: 960, 960
+  offset: 194, 26
+  index: -1
+20260525-13330247
+  rotate: true
+  xy: 862, 561
+  size: 586, 869
+  orig: 960, 960
+  offset: 199, 0
+  index: -1
+
+skincrown2.png
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+20260525-13330210
+  rotate: true
+  xy: 2, 584
+  size: 588, 816
+  orig: 960, 960
+  offset: 199, 42
+  index: -1
+20260525-13330215
+  rotate: true
+  xy: 820, 591
+  size: 581, 824
+  orig: 960, 960
+  offset: 200, 42
+  index: -1
+20260525-13330222
+  rotate: true
+  xy: 820, 2
+  size: 587, 815
+  orig: 960, 960
+  offset: 200, 42
+  index: -1
+20260525-13330229
+  rotate: true
+  xy: 2, 36
+  size: 546, 812
+  orig: 960, 960
+  offset: 206, 38
+  index: -1
+20260525-13330242
+  rotate: false
+  xy: 2, 1183
+  size: 583, 859
+  orig: 960, 960
+  offset: 194, 10
+  index: -1
+20260525-13330244
+  rotate: false
+  xy: 587, 1174
+  size: 574, 868
+  orig: 960, 960
+  offset: 178, 1
+  index: -1
+20260525-13330249
+  rotate: false
+  xy: 1163, 1201
+  size: 571, 841
+  orig: 960, 960
+  offset: 218, 16
+  index: -1
+
+skincrown3.png
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+20260525-13330224
+  rotate: true
+  xy: 2, 2
+  size: 559, 712
+  orig: 960, 960
+  offset: 206, 145
+  index: -1
+20260525-13330227
+  rotate: true
+  xy: 832, 38
+  size: 546, 769
+  orig: 960, 960
+  offset: 206, 87
+  index: -1
+20260525-13330232
+  rotate: false
+  xy: 1132, 1113
+  size: 543, 844
+  orig: 960, 960
+  offset: 208, 8
+  index: -1
+20260525-13330234
+  rotate: true
+  xy: 2, 563
+  size: 542, 828
+  orig: 960, 960
+  offset: 208, 20
+  index: -1
+20260525-13330235
+  rotate: false
+  xy: 579, 1107
+  size: 551, 850
+  orig: 960, 960
+  offset: 200, 0
+  index: -1
+20260525-13330237
+  rotate: false
+  xy: 2, 1129
+  size: 575, 828
+  orig: 960, 960
+  offset: 178, 26
+  index: -1
+20260525-13330250
+  rotate: true
+  xy: 832, 586
+  size: 519, 856
+  orig: 960, 960
+  offset: 218, 0
+  index: -1
+
+skincrown4.png
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+20260525-13330214
+  rotate: false
+  xy: 2, 2
+  size: 557, 480
+  orig: 960, 960
+  offset: 200, 386
+  index: -1
+20260525-13330217
+  rotate: true
+  xy: 571, 448
+  size: 558, 544
+  orig: 960, 960
+  offset: 194, 322
+  index: -1
+20260525-13330220
+  rotate: false
+  xy: 2, 484
+  size: 567, 618
+  orig: 960, 960
+  offset: 194, 252
+  index: -1
+20260525-13330225
+  rotate: false
+  xy: 2, 1104
+  size: 548, 724
+  orig: 960, 960
+  offset: 206, 133
+  index: -1
+20260525-13330252
+  rotate: false
+  xy: 571, 1008
+  size: 423, 820
+  orig: 960, 960
+  offset: 270, 0
+  index: -1

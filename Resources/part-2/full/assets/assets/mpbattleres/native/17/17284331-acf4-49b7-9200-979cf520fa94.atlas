@@ -1,0 +1,167 @@
+
+Qxuehpd.png
+size: 284,60
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+taxxm0001
+  rotate: true
+  xy: 2, 2
+  size: 22, 31
+  orig: 22, 57
+  offset: 0, 26
+  index: -1
+taxxm0002
+  rotate: true
+  xy: 35, 3
+  size: 22, 28
+  orig: 22, 57
+  offset: 0, 25
+  index: -1
+taxxm0003
+  rotate: true
+  xy: 65, 3
+  size: 22, 26
+  orig: 22, 57
+  offset: 0, 24
+  index: -1
+taxxm0004
+  rotate: true
+  xy: 93, 4
+  size: 22, 26
+  orig: 22, 57
+  offset: 0, 22
+  index: -1
+taxxm0005
+  rotate: true
+  xy: 121, 4
+  size: 22, 26
+  orig: 22, 57
+  offset: 0, 21
+  index: -1
+taxxm0006
+  rotate: false
+  xy: 232, 32
+  size: 20, 26
+  orig: 22, 57
+  offset: 1, 20
+  index: -1
+taxxm0007
+  rotate: false
+  xy: 238, 4
+  size: 20, 26
+  orig: 22, 57
+  offset: 1, 19
+  index: -1
+taxxm0008
+  rotate: false
+  xy: 254, 32
+  size: 19, 26
+  orig: 22, 57
+  offset: 2, 18
+  index: -1
+taxxm0009
+  rotate: false
+  xy: 260, 4
+  size: 19, 26
+  orig: 22, 57
+  offset: 2, 17
+  index: -1
+taxxm0010
+  rotate: true
+  xy: 209, 7
+  size: 20, 27
+  orig: 22, 57
+  offset: 1, 15
+  index: -1
+taxxm0011
+  rotate: false
+  xy: 210, 31
+  size: 20, 27
+  orig: 22, 57
+  offset: 1, 14
+  index: -1
+taxxm0012
+  rotate: true
+  xy: 149, 7
+  size: 20, 28
+  orig: 22, 57
+  offset: 1, 12
+  index: -1
+taxxm0013
+  rotate: true
+  xy: 179, 7
+  size: 20, 28
+  orig: 22, 57
+  offset: 1, 12
+  index: -1
+taxxm0014
+  rotate: false
+  xy: 147, 29
+  size: 20, 29
+  orig: 22, 57
+  offset: 1, 10
+  index: -1
+taxxm0015
+  rotate: false
+  xy: 169, 29
+  size: 19, 29
+  orig: 22, 57
+  offset: 2, 9
+  index: -1
+taxxm0016
+  rotate: false
+  xy: 190, 29
+  size: 18, 29
+  orig: 22, 57
+  offset: 2, 8
+  index: -1
+taxxm0017
+  rotate: false
+  xy: 107, 28
+  size: 18, 30
+  orig: 22, 57
+  offset: 2, 7
+  index: -1
+taxxm0018
+  rotate: false
+  xy: 127, 28
+  size: 18, 30
+  orig: 22, 57
+  offset: 2, 6
+  index: -1
+taxxm0019
+  rotate: false
+  xy: 65, 27
+  size: 18, 31
+  orig: 22, 57
+  offset: 2, 5
+  index: -1
+taxxm0020
+  rotate: false
+  xy: 22, 27
+  size: 20, 31
+  orig: 22, 57
+  offset: 1, 4
+  index: -1
+taxxm0021
+  rotate: false
+  xy: 85, 28
+  size: 20, 30
+  orig: 22, 57
+  offset: 1, 4
+  index: -1
+taxxm0022
+  rotate: false
+  xy: 44, 27
+  size: 19, 31
+  orig: 22, 57
+  offset: 2, 2
+  index: -1
+taxxm0023
+  rotate: false
+  xy: 2, 26
+  size: 18, 32
+  orig: 22, 57
+  offset: 2, 1
+  index: -1

@@ -1,0 +1,132 @@
+
+QlangjiTY.png
+size: 92,360
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+dixuanhui_01
+  rotate: false
+  xy: 2, 3
+  size: 45, 14
+  orig: 71, 25
+  offset: 13, 5
+  index: -1
+dixuanhui_02
+  rotate: false
+  xy: 2, 69
+  size: 51, 16
+  orig: 71, 25
+  offset: 11, 5
+  index: -1
+dixuanhui_03
+  rotate: true
+  xy: 66, 128
+  size: 54, 16
+  orig: 71, 25
+  offset: 8, 6
+  index: -1
+dixuanhui_04
+  rotate: false
+  xy: 2, 87
+  size: 57, 14
+  orig: 71, 25
+  offset: 7, 5
+  index: -1
+dixuanhui_05
+  rotate: true
+  xy: 68, 184
+  size: 58, 17
+  orig: 71, 25
+  offset: 7, 4
+  index: -1
+dixuanhui_06
+  rotate: true
+  xy: 70, 244
+  size: 62, 18
+  orig: 71, 25
+  offset: 4, 4
+  index: -1
+dixuanhui_07
+  rotate: false
+  xy: 2, 291
+  size: 66, 15
+  orig: 71, 25
+  offset: 2, 4
+  index: -1
+dixuanhui_08
+  rotate: false
+  xy: 2, 103
+  size: 58, 9
+  orig: 71, 25
+  offset: 7, 4
+  index: -1
+dixuanhui_09
+  rotate: false
+  xy: 2, 168
+  size: 62, 8
+  orig: 71, 25
+  offset: 4, 4
+  index: -1
+dixuanhui_10
+  rotate: false
+  xy: 2, 281
+  size: 66, 8
+  orig: 71, 25
+  offset: 2, 4
+  index: -1
+langji_00
+  rotate: false
+  xy: 2, 114
+  size: 58, 52
+  orig: 99, 63
+  offset: 37, 5
+  index: -1
+langji_01
+  rotate: true
+  xy: 2, 19
+  size: 48, 50
+  orig: 99, 63
+  offset: 49, 7
+  index: -1
+langji_02
+  rotate: false
+  xy: 2, 308
+  size: 81, 47
+  orig: 99, 63
+  offset: 16, 11
+  index: -1
+langji_03
+  rotate: false
+  xy: 2, 178
+  size: 62, 50
+  orig: 99, 63
+  offset: 5, 7
+  index: -1
+langji_04
+  rotate: false
+  xy: 2, 230
+  size: 64, 49
+  orig: 99, 63
+  offset: 7, 4
+  index: -1
+zhuanying01
+  rotate: false
+  xy: 54, 2
+  size: 27, 40
+  orig: 37, 40
+  offset: 0, 0
+  index: -1
+zhuanying02
+  rotate: false
+  xy: 55, 44
+  size: 33, 40
+  orig: 37, 40
+  offset: 2, 0
+  index: -1
+zhuanying03
+  rotate: false
+  xy: 62, 86
+  size: 27, 40
+  orig: 37, 40
+  offset: 10, 0
+  index: -1

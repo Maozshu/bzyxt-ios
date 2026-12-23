@@ -1,0 +1,97 @@
+
+AnqiFeipaitx3.png
+size: 524,524
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+texiao/anqifeipai_00
+  rotate: false
+  xy: 277, 432
+  size: 236, 87
+  orig: 285, 105
+  offset: 22, 2
+  index: -1
+texiao/anqifeipai_01
+  rotate: true
+  xy: 396, 96
+  size: 256, 87
+  orig: 285, 105
+  offset: 22, 2
+  index: -1
+texiao/anqifeipai_02
+  rotate: false
+  xy: 2, 316
+  size: 273, 100
+  orig: 285, 105
+  offset: 1, 2
+  index: -1
+texiao/anqifeipai_03
+  rotate: false
+  xy: 2, 418
+  size: 273, 101
+  orig: 285, 105
+  offset: 1, 2
+  index: -1
+texiao/anqifeipai_04
+  rotate: true
+  xy: 2, 37
+  size: 277, 92
+  orig: 285, 105
+  offset: 3, 2
+  index: -1
+texiao/anqifeipai_05
+  rotate: true
+  xy: 198, 46
+  size: 268, 94
+  orig: 285, 105
+  offset: 13, 2
+  index: -1
+texiao/anqifeipai_06
+  rotate: true
+  xy: 96, 47
+  size: 267, 100
+  orig: 285, 105
+  offset: 14, 2
+  index: -1
+texiao/anqifeipai_07
+  rotate: true
+  xy: 294, 85
+  size: 267, 100
+  orig: 285, 105
+  offset: 14, 2
+  index: -1
+texiao/anqifeipai_08
+  rotate: false
+  xy: 277, 354
+  size: 225, 76
+  orig: 285, 105
+  offset: 37, 2
+  index: -1
+texiao/anqifeipai_09
+  rotate: false
+  xy: 294, 7
+  size: 178, 76
+  orig: 285, 105
+  offset: 37, 2
+  index: -1
+texiao/anqifeipai_10
+  rotate: true
+  xy: 105, 2
+  size: 43, 55
+  orig: 285, 105
+  offset: 37, 15
+  index: -1
+texiao/anqifeipai_11
+  rotate: false
+  xy: 2, 6
+  size: 52, 29
+  orig: 189, 58
+  offset: 102, 0
+  index: -1
+texiao/anqifeipai_12
+  rotate: false
+  xy: 56, 7
+  size: 47, 28
+  orig: 189, 58
+  offset: 109, 2
+  index: -1

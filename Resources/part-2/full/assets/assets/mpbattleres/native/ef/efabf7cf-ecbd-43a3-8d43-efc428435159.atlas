@@ -1,0 +1,13 @@
+
+Truodianbiaoji.png
+size: 64,64
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+apple_00
+  rotate: false
+  xy: 2, 2
+  size: 55, 58
+  orig: 64, 64
+  offset: 4, 4
+  index: -1

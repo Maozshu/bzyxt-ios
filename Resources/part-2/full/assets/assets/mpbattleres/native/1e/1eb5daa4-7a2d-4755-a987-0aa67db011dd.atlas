@@ -1,0 +1,293 @@
+
+Qbawangxiejia.png
+size: 512,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Electricity010001
+  rotate: false
+  xy: 2, 669
+  size: 125, 344
+  orig: 140, 358
+  offset: 9, 6
+  index: -1
+Electricity010002
+  rotate: false
+  xy: 2, 365
+  size: 129, 302
+  orig: 140, 358
+  offset: 4, 12
+  index: -1
+Electricity010003
+  rotate: true
+  xy: 2, 108
+  size: 106, 235
+  orig: 140, 358
+  offset: 18, 20
+  index: -1
+Electricity010004
+  rotate: false
+  xy: 220, 780
+  size: 67, 233
+  orig: 140, 358
+  offset: 50, 28
+  index: -1
+Electricity010005
+  rotate: true
+  xy: 2, 31
+  size: 75, 232
+  orig: 140, 358
+  offset: 48, 28
+  index: -1
+Electricity010006
+  rotate: false
+  xy: 187, 217
+  size: 62, 217
+  orig: 140, 358
+  offset: 57, 44
+  index: -1
+Light070001
+  rotate: false
+  xy: 239, 2
+  size: 53, 213
+  orig: 57, 230
+  offset: 1, 15
+  index: -1
+Light070002
+  rotate: false
+  xy: 289, 807
+  size: 28, 206
+  orig: 57, 230
+  offset: 13, 3
+  index: -1
+Light070003
+  rotate: false
+  xy: 332, 710
+  size: 9, 186
+  orig: 57, 230
+  offset: 23, 18
+  index: -1
+Light070004
+  rotate: false
+  xy: 357, 774
+  size: 9, 122
+  orig: 57, 230
+  offset: 23, 54
+  index: -1
+Light070005
+  rotate: false
+  xy: 357, 774
+  size: 9, 122
+  orig: 57, 230
+  offset: 23, 54
+  index: -1
+Light_030001
+  rotate: true
+  xy: 2, 216
+  size: 147, 183
+  orig: 186, 262
+  offset: 24, 14
+  index: -1
+Light_030002
+  rotate: false
+  xy: 133, 569
+  size: 85, 444
+  orig: 114, 508
+  offset: 0, 26
+  index: -1
+Light_030003
+  rotate: false
+  xy: 220, 577
+  size: 56, 201
+  orig: 82, 207
+  offset: 1, 6
+  index: -1
+Light_030004
+  rotate: false
+  xy: 304, 708
+  size: 26, 97
+  orig: 329, 508
+  offset: 295, 13
+  index: -1
+Light_040001
+  rotate: true
+  xy: 255, 474
+  size: 101, 100
+  orig: 126, 173
+  offset: 10, 0
+  index: -1
+Light_040002
+  rotate: false
+  xy: 133, 436
+  size: 120, 131
+  orig: 126, 173
+  offset: 0, 42
+  index: -1
+Light_040003
+  rotate: true
+  xy: 251, 313
+  size: 121, 90
+  orig: 126, 173
+  offset: 5, 78
+  index: -1
+Rock_010001
+  rotate: true
+  xy: 343, 791
+  size: 105, 12
+  orig: 166, 24
+  offset: 29, 12
+  index: -1
+Rock_010002
+  rotate: true
+  xy: 278, 612
+  size: 166, 24
+  orig: 166, 24
+  offset: 0, 0
+  index: -1
+Rock_020001
+  rotate: false
+  xy: 319, 869
+  size: 8, 7
+  orig: 8, 9
+  offset: 0, 0
+  index: -1
+Rock_020002
+  rotate: false
+  xy: 289, 791
+  size: 11, 14
+  orig: 11, 18
+  offset: 0, 4
+  index: -1
+Rock_020003
+  rotate: false
+  xy: 319, 878
+  size: 8, 8
+  orig: 15, 16
+  offset: 7, 0
+  index: -1
+Rock_020004
+  rotate: false
+  xy: 294, 23
+  size: 16, 12
+  orig: 20, 12
+  offset: 4, 0
+  index: -1
+Rock_020005
+  rotate: false
+  xy: 343, 753
+  size: 15, 19
+  orig: 15, 19
+  offset: 0, 0
+  index: -1
+Rock_020006
+  rotate: false
+  xy: 338, 636
+  size: 17, 15
+  orig: 17, 15
+  offset: 0, 0
+  index: -1
+Rock_020007
+  rotate: false
+  xy: 319, 888
+  size: 9, 8
+  orig: 20, 20
+  offset: 6, 4
+  index: -1
+Rock_020008
+  rotate: false
+  xy: 294, 12
+  size: 11, 9
+  orig: 11, 13
+  offset: 0, 0
+  index: -1
+Rock_030001
+  rotate: false
+  xy: 342, 108
+  size: 30, 35
+  orig: 37, 38
+  offset: 3, 3
+  index: -1
+Rock_030002
+  rotate: false
+  xy: 294, 8
+  size: 61, 73
+  orig: 61, 73
+  offset: 0, 0
+  index: -1
+Rock_030003
+  rotate: false
+  xy: 251, 208
+  size: 118, 104
+  orig: 118, 107
+  offset: 0, 0
+  index: -1
+Rock_030004
+  rotate: true
+  xy: 341, 54
+  size: 49, 46
+  orig: 49, 50
+  offset: 0, 0
+  index: -1
+Rock_030005
+  rotate: false
+  xy: 299, 578
+  size: 63, 58
+  orig: 67, 64
+  offset: 0, 2
+  index: -1
+Rock_030006
+  rotate: false
+  xy: 304, 652
+  size: 60, 58
+  orig: 77, 71
+  offset: 5, 6
+  index: -1
+Rock_030007
+  rotate: 180
+  xy: 337, 296
+  size: 38, 58
+  orig: 62, 81
+  offset: 14, 18
+  index: -1
+Smoke_010001
+  rotate: false
+  xy: 294, 146
+  size: 59, 61
+  orig: 81, 75
+  offset: 6, 7
+  index: -1
+Smoke_010002
+  rotate: false
+  xy: 294, 83
+  size: 46, 61
+  orig: 61, 77
+  offset: 5, 8
+  index: -1
+Smoke_010003
+  rotate: false
+  xy: 319, 898
+  size: 38, 50
+  orig: 55, 69
+  offset: 10, 10
+  index: -1
+Smoke_010004
+  rotate: false
+  xy: 319, 950
+  size: 37, 63
+  orig: 50, 74
+  offset: 6, 11
+  index: -1
+Smoke_010005
+  rotate: true
+  xy: 255, 437
+  size: 35, 51
+  orig: 49, 69
+  offset: 7, 11
+  index: -1
+Smoke_010006
+  rotate: true
+  xy: 308, 437
+  size: 35, 49
+  orig: 45, 61
+  offset: 6, 6
+  index: -1

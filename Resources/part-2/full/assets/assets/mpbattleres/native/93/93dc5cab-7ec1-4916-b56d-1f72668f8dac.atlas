@@ -1,0 +1,48 @@
+
+SzhiqiCT.png
+size: 120,204
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Szhiqichuantou_00
+  rotate: true
+  xy: 2, 6
+  size: 72, 42
+  orig: 93, 62
+  offset: 17, 10
+  index: -1
+Szhiqichuantou_01
+  rotate: true
+  xy: 74, 121
+  size: 78, 42
+  orig: 93, 62
+  offset: 13, 10
+  index: -1
+Szhiqichuantou_02
+  rotate: true
+  xy: 61, 57
+  size: 62, 49
+  orig: 93, 62
+  offset: 13, 7
+  index: -1
+Szhiqichuantou_03
+  rotate: false
+  xy: 46, 2
+  size: 55, 53
+  orig: 93, 62
+  offset: 12, 5
+  index: -1
+Szhiqichuantou_04
+  rotate: false
+  xy: 2, 80
+  size: 57, 55
+  orig: 93, 62
+  offset: 12, 4
+  index: -1
+Szhiqichuantou_05
+  rotate: false
+  xy: 2, 137
+  size: 70, 62
+  orig: 93, 62
+  offset: 5, 0
+  index: -1

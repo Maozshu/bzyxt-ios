@@ -1,0 +1,41 @@
+
+mapmist_big.png
+size: 380,508
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+yun1
+  rotate: true
+  xy: 133, 11
+  size: 295, 127
+  orig: 320, 160
+  offset: 25, 17
+  index: -1
+yun2
+  rotate: true
+  xy: 2, 7
+  size: 299, 129
+  orig: 320, 160
+  offset: 12, 15
+  index: -1
+yun3
+  rotate: true
+  xy: 262, 2
+  size: 304, 115
+  orig: 320, 160
+  offset: 7, 24
+  index: -1
+yun4
+  rotate: false
+  xy: 2, 308
+  size: 306, 197
+  orig: 320, 240
+  offset: 9, 22
+  index: -1
+yun5
+  rotate: true
+  xy: 310, 365
+  size: 140, 68
+  orig: 160, 80
+  offset: 7, 10
+  index: -1

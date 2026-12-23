@@ -1,0 +1,20 @@
+
+1173atk.png
+size: 308,308
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+texiao/1173/daxiang1
+  rotate: false
+  xy: 0, 134
+  size: 188, 172
+  orig: 188, 179
+  offset: 0, 0
+  index: -1
+texiao/1495/zhenmang
+  rotate: true
+  xy: 190, 186
+  size: 120, 116
+  orig: 120, 120
+  offset: 0, 4
+  index: -1

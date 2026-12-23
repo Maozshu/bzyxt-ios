@@ -1,0 +1,20 @@
+
+1612_st.png
+size: 256,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1612_bing
+  rotate: false
+  xy: 2, 3
+  size: 205, 99
+  orig: 205, 102
+  offset: 0, 1
+  index: -1
+1612bs_00
+  rotate: false
+  xy: 209, 2
+  size: 41, 100
+  orig: 51, 102
+  offset: 5, 0
+  index: -1

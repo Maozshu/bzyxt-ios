@@ -1,0 +1,27 @@
+
+yangguang.png
+size: 1024,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fx/sun/sun
+  rotate: 270
+  xy: 2, 108
+  size: 1319, 868
+  orig: 1509, 945
+  offset: 190, 77
+  index: -1
+fx/sun/sun 2
+  rotate: false
+  xy: 2, 1169
+  size: 637, 436
+  orig: 644, 443
+  offset: 0, 7
+  index: -1
+fx/sun/sun 3
+  rotate: 270
+  xy: 550, 3
+  size: 769, 317
+  orig: 769, 515
+  offset: 0, 198
+  index: -1

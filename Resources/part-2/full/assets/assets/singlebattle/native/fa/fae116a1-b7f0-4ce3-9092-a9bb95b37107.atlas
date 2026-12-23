@@ -1,0 +1,209 @@
+
+BianNvwangtx3.png
+size: 524,524
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bian_beijidimian0001
+  rotate: true
+  xy: 175, 4
+  size: 36, 54
+  orig: 124, 72
+  offset: 64, 14
+  index: -1
+bian_beijidimian0002
+  rotate: false
+  xy: 413, 66
+  size: 86, 65
+  orig: 124, 72
+  offset: 21, 6
+  index: -1
+bian_beijidimian0003
+  rotate: true
+  xy: 413, 133
+  size: 109, 68
+  orig: 124, 72
+  offset: 7, 4
+  index: -1
+bian_beijidimian0004
+  rotate: true
+  xy: 410, 244
+  size: 124, 71
+  orig: 124, 72
+  offset: 0, 1
+  index: -1
+bian_beijidimian0005
+  rotate: true
+  xy: 493, 436
+  size: 86, 20
+  orig: 124, 72
+  offset: 21, 6
+  index: -1
+bian_canyin2g
+  rotate: true
+  xy: 171, 179
+  size: 160, 94
+  orig: 184, 94
+  offset: 6, 0
+  index: -1
+bian_common2_00
+  rotate: false
+  xy: 235, 41
+  size: 77, 113
+  orig: 137, 205
+  offset: 28, 46
+  index: -1
+bian_common2_01
+  rotate: false
+  xy: 382, 370
+  size: 109, 152
+  orig: 137, 205
+  offset: 18, 27
+  index: -1
+bian_common2_02
+  rotate: false
+  xy: 2, 143
+  size: 126, 178
+  orig: 137, 205
+  offset: 9, 10
+  index: -1
+bian_common2_03
+  rotate: false
+  xy: 2, 323
+  size: 129, 199
+  orig: 137, 205
+  offset: 6, 1
+  index: -1
+bian_common2_04
+  rotate: false
+  xy: 133, 341
+  size: 135, 181
+  orig: 137, 205
+  offset: 2, 1
+  index: -1
+bian_common2_05
+  rotate: false
+  xy: 270, 358
+  size: 110, 164
+  orig: 137, 205
+  offset: 2, 0
+  index: -1
+bian_feng0002
+  rotate: true
+  xy: 365, 85
+  size: 124, 46
+  orig: 140, 72
+  offset: 14, 7
+  index: -1
+bian_feng0003
+  rotate: true
+  xy: 54, 5
+  size: 136, 68
+  orig: 140, 72
+  offset: 2, 4
+  index: -1
+bian_feng0004
+  rotate: true
+  xy: 175, 42
+  size: 135, 58
+  orig: 140, 72
+  offset: 4, 4
+  index: -1
+bian_fuxiutexiao0003
+  rotate: true
+  xy: 130, 141
+  size: 180, 39
+  orig: 200, 60
+  offset: 9, 14
+  index: -1
+bian_fuxiutexiao0004
+  rotate: true
+  xy: 267, 156
+  size: 183, 44
+  orig: 200, 60
+  offset: 4, 13
+  index: -1
+bian_fuxiutexiao0005
+  rotate: true
+  xy: 313, 173
+  size: 183, 46
+  orig: 200, 60
+  offset: 2, 12
+  index: -1
+bian_fuxiutexiao0006
+  rotate: true
+  xy: 361, 211
+  size: 145, 47
+  orig: 200, 60
+  offset: 2, 12
+  index: -1
+bian_fuxiutexiao0007
+  rotate: true
+  xy: 314, 29
+  size: 142, 49
+  orig: 200, 60
+  offset: 2, 9
+  index: -1
+bian_fuxiutexiao0008
+  rotate: true
+  xy: 2, 2
+  size: 139, 50
+  orig: 200, 60
+  offset: 2, 8
+  index: -1
+bian_fuxiutexiao0009
+  rotate: true
+  xy: 124, 3
+  size: 136, 49
+  orig: 200, 60
+  offset: 3, 8
+  index: -1
+bian_tui1
+  rotate: true
+  xy: 483, 241
+  size: 127, 34
+  orig: 129, 34
+  offset: 2, 0
+  index: -1
+bianfx_yan0001
+  rotate: true
+  xy: 493, 377
+  size: 57, 27
+  orig: 84, 48
+  offset: 27, 11
+  index: -1
+bianfx_yan0002
+  rotate: true
+  xy: 483, 176
+  size: 63, 35
+  orig: 84, 48
+  offset: 16, 8
+  index: -1
+bianfx_yan0003
+  rotate: false
+  xy: 401, 32
+  size: 54, 32
+  orig: 84, 48
+  offset: 18, 8
+  index: -1
+bianfx_yan0004
+  rotate: false
+  xy: 457, 32
+  size: 51, 32
+  orig: 84, 48
+  offset: 18, 8
+  index: -1
+bianfx_yan0005
+  rotate: false
+  xy: 231, 5
+  size: 53, 34
+  orig: 84, 48
+  offset: 14, 8
+  index: -1
+bianfx_yan0006
+  rotate: true
+  xy: 365, 28
+  size: 55, 34
+  orig: 84, 48
+  offset: 11, 8
+  index: -1

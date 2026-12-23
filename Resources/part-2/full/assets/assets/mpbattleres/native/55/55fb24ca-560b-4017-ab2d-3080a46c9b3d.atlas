@@ -1,0 +1,48 @@
+
+Tldcf.png
+size: 140,140
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+anni_01
+  rotate: true
+  xy: 2, 2
+  size: 40, 37
+  orig: 40, 37
+  offset: 0, 0
+  index: -1
+anni_02
+  rotate: true
+  xy: 41, 2
+  size: 40, 36
+  orig: 40, 37
+  offset: 0, 1
+  index: -1
+fanzi_02
+  rotate: true
+  xy: 47, 50
+  size: 38, 34
+  orig: 40, 37
+  offset: 1, 2
+  index: -1
+fanzi_03
+  rotate: true
+  xy: 50, 98
+  size: 40, 25
+  orig: 40, 37
+  offset: 0, 7
+  index: -1
+fozi_00_00
+  rotate: false
+  xy: 2, 90
+  size: 46, 48
+  orig: 50, 50
+  offset: 2, 1
+  index: -1
+wan_00_00
+  rotate: false
+  xy: 2, 44
+  size: 43, 44
+  orig: 47, 47
+  offset: 2, 1
+  index: -1

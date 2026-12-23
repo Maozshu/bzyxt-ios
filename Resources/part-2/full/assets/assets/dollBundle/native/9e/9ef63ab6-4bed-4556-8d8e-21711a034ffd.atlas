@@ -1,0 +1,90 @@
+
+doll_draw.png
+size: 148,532
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+doll_draw_hange_00
+  rotate: true
+  xy: 2, 283
+  size: 105, 114
+  orig: 110, 118
+  offset: 2, 3
+  index: -1
+doll_draw_quan_00
+  rotate: false
+  xy: 2, 390
+  size: 138, 138
+  orig: 140, 140
+  offset: 1, 1
+  index: -1
+doll_hook_roll_light_00
+  rotate: false
+  xy: 118, 340
+  size: 19, 13
+  orig: 100, 60
+  offset: 50, 43
+  index: -1
+doll_hook_roll_light_01
+  rotate: true
+  xy: 118, 355
+  size: 33, 20
+  orig: 100, 60
+  offset: 31, 37
+  index: -1
+doll_hook_roll_light_02
+  rotate: true
+  xy: 95, 51
+  size: 52, 40
+  orig: 100, 60
+  offset: 8, 17
+  index: -1
+doll_hook_roll_light_03
+  rotate: true
+  xy: 97, 105
+  size: 83, 44
+  orig: 100, 60
+  offset: 3, 11
+  index: -1
+doll_hook_roll_light_04
+  rotate: true
+  xy: 98, 190
+  size: 91, 48
+  orig: 100, 60
+  offset: 5, 6
+  index: -1
+doll_hook_roll_light_05
+  rotate: false
+  xy: 2, 2
+  size: 88, 55
+  orig: 100, 60
+  offset: 9, 0
+  index: -1
+doll_hook_roll_light_06
+  rotate: false
+  xy: 2, 168
+  size: 93, 56
+  orig: 100, 60
+  offset: 4, 0
+  index: -1
+doll_hook_roll_light_07
+  rotate: false
+  xy: 2, 226
+  size: 94, 55
+  orig: 100, 60
+  offset: 1, 0
+  index: -1
+doll_hook_roll_light_08
+  rotate: false
+  xy: 2, 111
+  size: 93, 55
+  orig: 100, 60
+  offset: 3, 2
+  index: -1
+doll_hook_roll_light_09
+  rotate: false
+  xy: 2, 59
+  size: 91, 50
+  orig: 100, 60
+  offset: 7, 5
+  index: -1

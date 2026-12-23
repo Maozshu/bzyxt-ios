@@ -1,0 +1,76 @@
+
+Q105401001.png
+size: 160,468
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+lianhua_03
+  rotate: false
+  xy: 80, 207
+  size: 33, 25
+  orig: 34, 25
+  offset: 1, 0
+  index: -1
+sanhua_06
+  rotate: false
+  xy: 80, 234
+  size: 74, 75
+  orig: 78, 78
+  offset: 2, 2
+  index: -1
+sanhua_07
+  rotate: false
+  xy: 80, 388
+  size: 75, 75
+  orig: 78, 78
+  offset: 2, 2
+  index: -1
+sanhua_08
+  rotate: false
+  xy: 2, 310
+  size: 76, 75
+  orig: 78, 78
+  offset: 1, 2
+  index: -1
+sanhua_09
+  rotate: false
+  xy: 2, 233
+  size: 76, 75
+  orig: 78, 78
+  offset: 1, 2
+  index: -1
+sanhua_10
+  rotate: false
+  xy: 2, 156
+  size: 76, 75
+  orig: 78, 78
+  offset: 1, 2
+  index: -1
+sanhua_11
+  rotate: false
+  xy: 2, 79
+  size: 76, 75
+  orig: 78, 78
+  offset: 1, 2
+  index: -1
+sanhua_12
+  rotate: false
+  xy: 2, 387
+  size: 76, 76
+  orig: 78, 78
+  offset: 1, 2
+  index: -1
+sanhua_13
+  rotate: false
+  xy: 2, 2
+  size: 76, 75
+  orig: 78, 78
+  offset: 1, 2
+  index: -1
+sanhua_14
+  rotate: false
+  xy: 80, 311
+  size: 75, 75
+  orig: 78, 78
+  offset: 1, 2
+  index: -1

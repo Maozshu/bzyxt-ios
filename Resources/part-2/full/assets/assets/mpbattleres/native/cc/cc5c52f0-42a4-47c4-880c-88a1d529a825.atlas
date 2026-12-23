@@ -1,0 +1,20 @@
+
+Qsxzl.png
+size: 164,96
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+daxiang1
+  rotate: false
+  xy: 2, 2
+  size: 97, 90
+  orig: 97, 93
+  offset: 0, 0
+  index: -1
+zhenmang
+  rotate: true
+  xy: 101, 30
+  size: 62, 59
+  orig: 62, 62
+  offset: 0, 2
+  index: -1

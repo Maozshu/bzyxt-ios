@@ -1,0 +1,139 @@
+
+1365_st.png
+size: 1024, 1024
+format: RGBA8888
+filter: Linear, Linear
+repeat: none
+10001
+  rotate: false
+  xy:  2, 159
+  size: 280, 161
+  orig: 290, 175
+  offset: 6, 9
+  index: -1
+10002
+  rotate: true
+  xy:  848, 443
+  size: 278, 163
+  orig: 290, 175
+  offset: 10, 9
+  index: -1
+10003
+  rotate: true
+  xy:  836, 723
+  size: 272, 163
+  orig: 290, 175
+  offset: 15, 7
+  index: -1
+10004
+  rotate: false
+  xy:  282, 477
+  size: 276, 161
+  orig: 290, 175
+  offset: 9, 8
+  index: -1
+10005
+  rotate: false
+  xy:  2, 487
+  size: 276, 159
+  orig: 290, 175
+  offset: 7, 9
+  index: -1
+10006
+  rotate: false
+  xy:  582, 157
+  size: 284, 157
+  orig: 290, 175
+  offset: 3, 10
+  index: -1
+10007
+  rotate: false
+  xy:  2, 2
+  size: 290, 155
+  orig: 290, 175
+  offset: 0, 10
+  index: -1
+10008
+  rotate: true
+  xy:  868, 157
+  size: 284, 153
+  orig: 290, 175
+  offset: 6, 12
+  index: -1
+10009
+  rotate: false
+  xy:  284, 318
+  size: 280, 157
+  orig: 290, 175
+  offset: 10, 10
+  index: -1
+10010
+  rotate: false
+  xy:  566, 475
+  size: 278, 161
+  orig: 290, 175
+  offset: 12, 9
+  index: -1
+10011
+  rotate: false
+  xy:  2, 322
+  size: 278, 163
+  orig: 290, 175
+  offset: 9, 8
+  index: -1
+10012
+  rotate: false
+  xy:  2, 648
+  size: 272, 163
+  orig: 290, 175
+  offset: 10, 7
+  index: -1
+10013
+  rotate: false
+  xy:  280, 640
+  size: 274, 161
+  orig: 290, 175
+  offset: 13, 9
+  index: -1
+10014
+  rotate: false
+  xy:  560, 638
+  size: 274, 161
+  orig: 290, 175
+  offset: 15, 8
+  index: -1
+10015
+  rotate: false
+  xy:  566, 316
+  size: 280, 157
+  orig: 290, 175
+  offset: 10, 10
+  index: -1
+10016
+  rotate: false
+  xy:  294, 2
+  size: 286, 155
+  orig: 290, 175
+  offset: 4, 10
+  index: -1
+10017
+  rotate: false
+  xy:  582, 2
+  size: 286, 153
+  orig: 290, 175
+  offset: 4, 12
+  index: -1
+10018
+  rotate: false
+  xy:  582, 2
+  size: 286, 153
+  orig: 290, 175
+  offset: 4, 12
+  index: -1
+10019
+  rotate: false
+  xy:  284, 159
+  size: 280, 157
+  orig: 290, 175
+  offset: 7, 11
+  index: -1

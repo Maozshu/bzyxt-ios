@@ -1,0 +1,398 @@
+
+1959atk.png
+size: 2044,556
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1059atk_qiege_01
+  rotate: true
+  xy: 2002, 245
+  size: 306, 34
+  orig: 410, 69
+  offset: 47, 18
+  index: -1
+1059atk_qiege_02
+  rotate: false
+  xy: 1227, 248
+  size: 372, 56
+  orig: 410, 69
+  offset: 16, 8
+  index: -1
+1059atk_qiege_03
+  rotate: false
+  xy: 1227, 194
+  size: 395, 52
+  orig: 410, 69
+  offset: 8, 10
+  index: -1
+1059atk_qiege_04
+  rotate: false
+  xy: 1442, 56
+  size: 407, 33
+  orig: 410, 69
+  offset: 2, 21
+  index: -1
+1059atk_qiege_05
+  rotate: false
+  xy: 1582, 32
+  size: 405, 10
+  orig: 410, 69
+  offset: 3, 30
+  index: -1
+1059atk_qiege_06
+  rotate: false
+  xy: 346, 33
+  size: 407, 10
+  orig: 410, 69
+  offset: 2, 30
+  index: -1
+1140jian_01
+  rotate: false
+  xy: 1028, 137
+  size: 351, 55
+  orig: 400, 80
+  offset: 19, 7
+  index: -1
+1140jian_02
+  rotate: false
+  xy: 738, 85
+  size: 346, 50
+  orig: 400, 80
+  offset: 30, 10
+  index: -1
+1140jian_03
+  rotate: false
+  xy: 1381, 118
+  size: 367, 51
+  orig: 400, 80
+  offset: 2, 9
+  index: -1
+1140jian_04
+  rotate: true
+  xy: 1714, 171
+  size: 380, 61
+  orig: 400, 80
+  offset: 20, 4
+  index: -1
+1140jian_05
+  rotate: false
+  xy: 738, 45
+  size: 333, 38
+  orig: 400, 80
+  offset: 48, 16
+  index: -1
+1959atk_cr1_01
+  rotate: false
+  xy: 1134, 197
+  size: 29, 27
+  orig: 76, 47
+  offset: 18, 4
+  index: -1
+1959atk_cr1_02
+  rotate: false
+  xy: 1243, 2
+  size: 36, 35
+  orig: 76, 47
+  offset: 14, 0
+  index: -1
+1959atk_cr1_03
+  rotate: false
+  xy: 991, 4
+  size: 48, 39
+  orig: 76, 47
+  offset: 13, 0
+  index: -1
+1959atk_cr1_04
+  rotate: false
+  xy: 1851, 49
+  size: 51, 40
+  orig: 76, 47
+  offset: 12, 0
+  index: -1
+1959atk_cr1_05
+  rotate: false
+  xy: 1624, 191
+  size: 53, 41
+  orig: 76, 47
+  offset: 12, 0
+  index: -1
+1959atk_cr1_06
+  rotate: false
+  xy: 1553, 335
+  size: 54, 41
+  orig: 76, 47
+  offset: 12, 0
+  index: -1
+1959atk_cr1_07
+  rotate: false
+  xy: 126, 23
+  size: 54, 36
+  orig: 76, 47
+  offset: 12, 6
+  index: -1
+1959atk_cr1_08
+  rotate: false
+  xy: 1553, 307
+  size: 54, 26
+  orig: 76, 47
+  offset: 13, 16
+  index: -1
+1959atk_cr1_09
+  rotate: false
+  xy: 1028, 195
+  size: 54, 29
+  orig: 76, 47
+  offset: 13, 11
+  index: -1
+1959atk_cr1_10
+  rotate: false
+  xy: 1084, 195
+  size: 48, 29
+  orig: 76, 47
+  offset: 11, 9
+  index: -1
+1959atk_xuedi_01
+  rotate: false
+  xy: 346, 48
+  size: 17, 100
+  orig: 26, 102
+  offset: 8, 0
+  index: -1
+huahua_01
+  rotate: false
+  xy: 1679, 208
+  size: 33, 31
+  orig: 42, 42
+  offset: 4, 4
+  index: -1
+huahua_02
+  rotate: false
+  xy: 1320, 6
+  size: 35, 31
+  orig: 42, 42
+  offset: 2, 10
+  index: -1
+huahua_03
+  rotate: false
+  xy: 1281, 4
+  size: 37, 33
+  orig: 42, 42
+  offset: 4, 5
+  index: -1
+huahua_04
+  rotate: false
+  xy: 1041, 5
+  size: 36, 38
+  orig: 42, 42
+  offset: 1, 2
+  index: -1
+huahua_05
+  rotate: false
+  xy: 1679, 176
+  size: 33, 30
+  orig: 42, 42
+  offset: 6, 7
+  index: -1
+jianxhci_00
+  rotate: false
+  xy: 1624, 234
+  size: 53, 142
+  orig: 120, 180
+  offset: 32, 20
+  index: -1
+jianxhci_01
+  rotate: true
+  xy: 1086, 36
+  size: 99, 155
+  orig: 120, 180
+  offset: 8, 16
+  index: -1
+jianxhci_02
+  rotate: true
+  xy: 386, 46
+  size: 106, 174
+  orig: 120, 180
+  offset: 6, 5
+  index: -1
+jianxhci_03
+  rotate: true
+  xy: 562, 48
+  size: 104, 174
+  orig: 120, 180
+  offset: 7, 4
+  index: -1
+laolq_00047
+  rotate: false
+  xy: 1442, 20
+  size: 138, 34
+  orig: 254, 205
+  offset: 51, 85
+  index: -1
+laolq_00048
+  rotate: true
+  xy: 1679, 241
+  size: 135, 33
+  orig: 254, 205
+  offset: 53, 86
+  index: -1
+lieguang_03
+  rotate: false
+  xy: 1609, 257
+  size: 12, 121
+  orig: 42, 144
+  offset: 18, 22
+  index: -1
+lieguang_04
+  rotate: true
+  xy: 880, 10
+  size: 33, 109
+  orig: 42, 144
+  offset: 0, 29
+  index: -1
+lieguang_05
+  rotate: true
+  xy: 755, 12
+  size: 31, 123
+  orig: 42, 144
+  offset: 8, 16
+  index: -1
+lieguang_06
+  rotate: false
+  xy: 1956, 420
+  size: 35, 131
+  orig: 42, 144
+  offset: 6, 5
+  index: -1
+lieguang_07
+  rotate: false
+  xy: 1956, 327
+  size: 35, 91
+  orig: 42, 144
+  offset: 6, 13
+  index: -1
+lieguang_08
+  rotate: true
+  xy: 1989, 7
+  size: 35, 49
+  orig: 42, 144
+  offset: 6, 47
+  index: -1
+szd_daog_01
+  rotate: false
+  xy: 386, 154
+  size: 378, 397
+  orig: 410, 410
+  offset: 29, 6
+  index: -1
+szd_daog_02
+  rotate: false
+  xy: 2, 150
+  size: 382, 401
+  orig: 410, 410
+  offset: 24, 7
+  index: -1
+szd_daog_03
+  rotate: false
+  xy: 766, 149
+  size: 260, 402
+  orig: 410, 410
+  offset: 147, 6
+  index: -1
+szd_daog_04
+  rotate: false
+  xy: 1028, 226
+  size: 197, 325
+  orig: 410, 410
+  offset: 213, 5
+  index: -1
+szd_daog_05
+  rotate: false
+  xy: 1408, 306
+  size: 143, 245
+  orig: 410, 410
+  offset: 266, 5
+  index: -1
+texiao/xuejian_00
+  rotate: false
+  xy: 2, 15
+  size: 122, 44
+  orig: 256, 102
+  offset: 8, 9
+  index: -1
+texiao/xuejian_01
+  rotate: false
+  xy: 1243, 39
+  size: 197, 77
+  orig: 256, 102
+  offset: 9, 8
+  index: -1
+texiao/xuejian_02
+  rotate: false
+  xy: 2, 61
+  size: 206, 87
+  orig: 256, 102
+  offset: 12, 5
+  index: -1
+texiao/xuejian_03
+  rotate: false
+  xy: 1777, 225
+  size: 223, 89
+  orig: 256, 102
+  offset: 16, 5
+  index: -1
+texiao/xuejian_04
+  rotate: true
+  xy: 1777, 317
+  size: 234, 88
+  orig: 256, 102
+  offset: 15, 6
+  index: -1
+texiao/xuejian_05
+  rotate: true
+  xy: 1867, 316
+  size: 235, 87
+  orig: 256, 102
+  offset: 16, 8
+  index: -1
+zhakai_gedang_tex2_01
+  rotate: false
+  xy: 1922, 44
+  size: 107, 59
+  orig: 240, 205
+  offset: 69, 58
+  index: -1
+zhakai_gedang_tex2_02
+  rotate: false
+  xy: 1777, 91
+  size: 143, 132
+  orig: 240, 205
+  offset: 60, 13
+  index: -1
+zhakai_gedang_tex2_03
+  rotate: true
+  xy: 1553, 378
+  size: 173, 159
+  orig: 240, 205
+  offset: 36, 8
+  index: -1
+zhakai_gedang_tex2_04
+  rotate: true
+  xy: 1227, 333
+  size: 218, 179
+  orig: 240, 205
+  offset: 10, 18
+  index: -1
+zhakai_gedang_tex2_05
+  rotate: false
+  xy: 210, 23
+  size: 134, 125
+  orig: 240, 205
+  offset: 53, 22
+  index: -1
+zhakai_gedang_tex2_06
+  rotate: true
+  xy: 1922, 105
+  size: 118, 117
+  orig: 240, 205
+  offset: 64, 25
+  index: -1

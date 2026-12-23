@@ -1,0 +1,83 @@
+
+Sdzxyfj.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+247802atk_bz_00
+  rotate: false
+  xy: 2, 157
+  size: 198, 160
+  orig: 220, 220
+  offset: 4, 17
+  index: -1
+247802atk_bz_01
+  rotate: false
+  xy: 398, 324
+  size: 195, 203
+  orig: 220, 220
+  offset: 22, 11
+  index: -1
+247802atk_bz_02
+  rotate: false
+  xy: 2, 319
+  size: 196, 208
+  orig: 220, 220
+  offset: 21, 1
+  index: -1
+247802atk_bz_03
+  rotate: false
+  xy: 200, 319
+  size: 196, 208
+  orig: 220, 220
+  offset: 20, 3
+  index: -1
+247802atk_bz_04
+  rotate: true
+  xy: 595, 330
+  size: 197, 191
+  orig: 220, 220
+  offset: 19, 23
+  index: -1
+247802atk_bz_05
+  rotate: true
+  xy: 788, 152
+  size: 183, 189
+  orig: 220, 220
+  offset: 19, 26
+  index: -1
+247802atk_bz_06
+  rotate: false
+  xy: 788, 337
+  size: 183, 190
+  orig: 220, 220
+  offset: 19, 25
+  index: -1
+247802atk_bz_07
+  rotate: false
+  xy: 595, 152
+  size: 183, 176
+  orig: 220, 220
+  offset: 19, 26
+  index: -1
+247802atk_bz_08
+  rotate: true
+  xy: 398, 149
+  size: 173, 176
+  orig: 220, 220
+  offset: 19, 27
+  index: -1
+247802atk_bz_09
+  rotate: false
+  xy: 202, 146
+  size: 172, 171
+  orig: 220, 220
+  offset: 19, 32
+  index: -1
+247802atk_bz_10
+  rotate: true
+  xy: 2, 2
+  size: 153, 166
+  orig: 220, 220
+  offset: 38, 36
+  index: -1

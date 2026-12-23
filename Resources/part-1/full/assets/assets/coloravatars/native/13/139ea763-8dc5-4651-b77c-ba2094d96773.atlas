@@ -1,0 +1,328 @@
+
+mount_1068.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+mount_1068_B_L_bi
+  rotate: false
+  xy: 676, 38
+  size: 66, 158
+  orig: 66, 158
+  offset: 0, 0
+  index: -1
+mount_1068_B_L_tui
+  rotate: 270
+  xy: 479, 21
+  size: 89, 92
+  orig: 89, 92
+  offset: 0, 0
+  index: -1
+mount_1068_B_R_bi
+  rotate: true
+  xy: 181, 29
+  size: 67, 131
+  orig: 67, 131
+  offset: 0, 0
+  index: -1
+mount_1068_B_R_tui
+  rotate: false
+  xy: 571, 9
+  size: 81, 77
+  orig: 81, 77
+  offset: 0, 0
+  index: -1
+mount_1068_B_guajian
+  rotate: false
+  xy: 650, 16
+  size: 24, 70
+  orig: 24, 70
+  offset: 0, 0
+  index: -1
+mount_1068_B_guajian2
+  rotate: 270
+  xy: 299, 3
+  size: 70, 121
+  orig: 70, 121
+  offset: 0, 0
+  index: -1
+mount_1068_B_hulu
+  rotate: false
+  xy: 870, 551
+  size: 135, 161
+  orig: 135, 161
+  offset: 0, 0
+  index: -1
+mount_1068_B_kuang
+  rotate: false
+  xy: 2, 435
+  size: 276, 277
+  orig: 276, 277
+  offset: 0, 0
+  index: -1
+mount_1068_B_san
+  rotate: false
+  xy: 2, 120
+  size: 259, 174
+  orig: 259, 174
+  offset: 0, 0
+  index: -1
+mount_1068_B_shenti
+  rotate: false
+  xy: 467, 489
+  size: 204, 223
+  orig: 204, 223
+  offset: 0, 0
+  index: -1
+mount_1068_B_tou
+  rotate: true
+  xy: 829, 336
+  size: 200, 193
+  orig: 200, 193
+  offset: 0, 0
+  index: -1
+mount_1068_B_weiba
+  rotate: false
+  xy: 870, 45
+  size: 140, 80
+  orig: 140, 80
+  offset: 0, 0
+  index: -1
+mount_1068_F_L_beidai1
+  rotate: false
+  xy: 781, 394
+  size: 47, 92
+  orig: 47, 92
+  offset: 0, 0
+  index: -1
+mount_1068_F_L_beidai2
+  rotate: false
+  xy: 968, 5
+  size: 54, 62
+  orig: 54, 62
+  offset: 0, 0
+  index: -1
+mount_1068_F_L_bi
+  rotate: false
+  xy: 2, 96
+  size: 62, 145
+  orig: 62, 145
+  offset: 0, 0
+  index: -1
+mount_1068_F_L_tui
+  rotate: false
+  xy: 940, 253
+  size: 82, 84
+  orig: 82, 84
+  offset: 0, 0
+  index: -1
+mount_1068_F_L_yanjing1
+  rotate: false
+  xy: 778, 351
+  size: 48, 41
+  orig: 48, 41
+  offset: 0, 0
+  index: -1
+mount_1068_F_L_yanjing2
+  rotate: false
+  xy: 817, 682
+  size: 45, 30
+  orig: 45, 30
+  offset: 0, 0
+  index: -1
+mount_1068_F_R_beidai
+  rotate: false
+  xy: 221, 165
+  size: 38, 95
+  orig: 38, 95
+  offset: 0, 0
+  index: -1
+mount_1068_F_R_bi
+  rotate: true
+  xy: 744, 24
+  size: 80, 127
+  orig: 80, 127
+  offset: 0, 0
+  index: -1
+mount_1068_F_R_tui
+  rotate: true
+  xy: 2, 12
+  size: 83, 71
+  orig: 83, 71
+  offset: 0, 0
+  index: -1
+mount_1068_F_R_yanjing02
+  rotate: false
+  xy: 936, 224
+  size: 34, 27
+  orig: 35, 27
+  offset: 0, 0
+  index: -1
+mount_1068_F_R_yanjing2
+  rotate: false
+  xy: 425, 284
+  size: 34, 36
+  orig: 34, 36
+  offset: 0, 0
+  index: -1
+mount_1068_F_guajian
+  rotate: true
+  xy: 144, 237
+  size: 23, 68
+  orig: 23, 68
+  offset: 0, 0
+  index: -1
+mount_1068_F_han
+  rotate: false
+  xy: 272, 196
+  size: 151, 124
+  orig: 151, 124
+  offset: 0, 0
+  index: -1
+mount_1068_F_hulu
+  rotate: true
+  xy: 280, 322
+  size: 117, 180
+  orig: 117, 180
+  offset: 0, 0
+  index: -1
+mount_1068_F_kuang1
+  rotate: false
+  xy: 280, 441
+  size: 185, 271
+  orig: 186, 271
+  offset: 0, 0
+  index: -1
+mount_1068_F_kuang2
+  rotate: false
+  xy: 2, 295
+  size: 148, 138
+  orig: 148, 138
+  offset: 0, 0
+  index: -1
+mount_1068_F_kuang3
+  rotate: false
+  xy: 540, 455
+  size: 40, 32
+  orig: 40, 32
+  offset: 0, 0
+  index: -1
+mount_1068_F_san
+  rotate: false
+  xy: 425, 156
+  size: 137, 104
+  orig: 137, 104
+  offset: 0, 0
+  index: -1
+mount_1068_F_shenti
+  rotate: 180
+  xy: 672, 485
+  size: 196, 227
+  orig: 196, 227
+  offset: 0, 0
+  index: -1
+mount_1068_F_tou
+  rotate: 180
+  xy: 577, 310
+  size: 200, 193
+  orig: 200, 193
+  offset: 0, 0
+  index: -1
+mount_1068_F_weiba
+  rotate: false
+  xy: 467, 456
+  size: 71, 59
+  orig: 71, 59
+  offset: 0, 0
+  index: -1
+mount_1068_F_zui1
+  rotate: false
+  xy: 870, 530
+  size: 47, 19
+  orig: 47, 19
+  offset: 0, 0
+  index: -1
+mount_1068_F_zui2
+  rotate: false
+  xy: 94, 254
+  size: 53, 39
+  orig: 53, 39
+  offset: 0, 0
+  index: -1
+mount_1068_F_zui3
+  rotate: false
+  xy: 666, 689
+  size: 15, 23
+  orig: 15, 23
+  offset: 0, 0
+  index: -1
+tx/bro19_fire_00
+  rotate: false
+  xy: 871, 126
+  size: 137, 92
+  orig: 235, 156
+  offset: 86, 37
+  index: -1
+tx/bro19_fire_01
+  rotate: false
+  xy: 577, 198
+  size: 166, 110
+  orig: 235, 156
+  offset: 54, 27
+  index: -1
+tx/bro19_fire_02
+  rotate: true
+  xy: 462, 262
+  size: 177, 113
+  orig: 235, 156
+  offset: 37, 20
+  index: -1
+tx/bro19_fire_03
+  rotate: true
+  xy: 152, 262
+  size: 171, 118
+  orig: 235, 156
+  offset: 32, 19
+  index: -1
+tx/bro19_fire_04
+  rotate: false
+  xy: 764, 220
+  size: 170, 114
+  orig: 235, 156
+  offset: 24, 25
+  index: -1
+tx/bro19_fire_05
+  rotate: false
+  xy: 745, 105
+  size: 124, 113
+  orig: 235, 156
+  offset: 26, 24
+  index: -1
+tx/bro19_fire_06
+  rotate: true
+  xy: 564, 88
+  size: 108, 110
+  orig: 235, 156
+  offset: 26, 24
+  index: -1
+tx/bro19_fire_07
+  rotate: true
+  xy: 263, 90
+  size: 104, 107
+  orig: 235, 156
+  offset: 24, 27
+  index: -1
+tx/bro19_fire_08
+  rotate: false
+  xy: 372, 52
+  size: 105, 102
+  orig: 235, 156
+  offset: 22, 31
+  index: -1
+tx/bro19_fire_09
+  rotate: true
+  xy: 78, 32
+  size: 98, 101
+  orig: 235, 156
+  offset: 24, 34
+  index: -1

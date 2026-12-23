@@ -1,0 +1,132 @@
+
+Q103701001.png
+size: 1016,412
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+quanTX/7061gangmeng_00000
+  rotate: false
+  xy: 914, 83
+  size: 85, 102
+  orig: 128, 128
+  offset: 32, 5
+  index: -1
+quanTX/7061gangmeng_00001
+  rotate: false
+  xy: 919, 299
+  size: 83, 111
+  orig: 128, 128
+  offset: 34, 6
+  index: -1
+quanTX/7061gangmeng_00002
+  rotate: false
+  xy: 919, 187
+  size: 79, 110
+  orig: 128, 128
+  offset: 34, 7
+  index: -1
+quanTX/7061gangmeng_00003
+  rotate: true
+  xy: 914, 7
+  size: 74, 101
+  orig: 128, 128
+  offset: 35, 8
+  index: -1
+quanTX/7061gangmeng_00004
+  rotate: true
+  xy: 742, 3
+  size: 72, 91
+  orig: 128, 128
+  offset: 36, 15
+  index: -1
+quanTX/7061gangmeng_00005
+  rotate: true
+  xy: 550, 0
+  size: 71, 92
+  orig: 128, 128
+  offset: 35, 16
+  index: -1
+quanTX/7061gangmeng_00006
+  rotate: true
+  xy: 644, 3
+  size: 68, 93
+  orig: 128, 128
+  offset: 36, 15
+  index: -1
+quanTX/taiji_57
+  rotate: true
+  xy: 742, 77
+  size: 155, 170
+  orig: 200, 200
+  offset: 19, 8
+  index: -1
+quanTX/taiji_58
+  rotate: true
+  xy: 375, 68
+  size: 166, 173
+  orig: 200, 200
+  offset: 9, 12
+  index: -1
+quanTX/taiji_59
+  rotate: false
+  xy: 0, 233
+  size: 187, 177
+  orig: 200, 200
+  offset: 7, 14
+  index: -1
+quanTX/taiji_60
+  rotate: false
+  xy: 189, 234
+  size: 184, 176
+  orig: 200, 200
+  offset: 8, 15
+  index: -1
+quanTX/taiji_61
+  rotate: false
+  xy: 560, 73
+  size: 180, 168
+  orig: 200, 200
+  offset: 10, 15
+  index: -1
+quanTX/taiji_62
+  rotate: false
+  xy: 560, 243
+  size: 183, 167
+  orig: 200, 200
+  offset: 9, 14
+  index: -1
+quanTX/taiji_63
+  rotate: false
+  xy: 375, 236
+  size: 183, 174
+  orig: 200, 200
+  offset: 11, 9
+  index: -1
+quanTX/taiji_64
+  rotate: true
+  xy: 745, 234
+  size: 176, 172
+  orig: 200, 200
+  offset: 19, 14
+  index: -1
+quanTX/taiji_65
+  rotate: false
+  xy: 189, 66
+  size: 170, 166
+  orig: 200, 200
+  offset: 25, 17
+  index: -1
+quanTX/taiji_67
+  rotate: false
+  xy: 0, 69
+  size: 155, 162
+  orig: 200, 200
+  offset: 40, 21
+  index: -1
+quanTX/taiji_66
+  rotate: false
+  xy: 0, 69
+  size: 155, 162
+  orig: 200, 200
+  offset: 40, 21
+  index: -1

@@ -1,0 +1,13 @@
+
+TlihuaZ.png
+size: 16,52
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/zhen222_23
+  rotate: false
+  xy: 2, 2
+  size: 7, 46
+  orig: 16, 56
+  offset: 4, 5
+  index: -1

@@ -1,0 +1,90 @@
+
+QtaijizhengA.png
+size: 88,56
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/QXtaiji_01
+  rotate: false
+  xy: 58, 16
+  size: 21, 12
+  orig: 31, 14
+  offset: 5, 1
+  index: -1
+images/QXtaiji_02
+  rotate: false
+  xy: 2, 3
+  size: 23, 13
+  orig: 31, 14
+  offset: 4, 0
+  index: -1
+images/QXtaiji_03
+  rotate: false
+  xy: 27, 3
+  size: 29, 12
+  orig: 31, 14
+  offset: 1, 1
+  index: -1
+images/QXtaiji_04
+  rotate: false
+  xy: 2, 42
+  size: 22, 10
+  orig: 31, 14
+  offset: 5, 2
+  index: -1
+images/QXtaiji_05
+  rotate: false
+  xy: 26, 42
+  size: 28, 10
+  orig: 31, 14
+  offset: 2, 2
+  index: -1
+images/QXtaiji_06
+  rotate: false
+  xy: 56, 42
+  size: 26, 10
+  orig: 31, 14
+  offset: 3, 2
+  index: -1
+images/QXtaiji_07
+  rotate: false
+  xy: 2, 30
+  size: 26, 10
+  orig: 31, 14
+  offset: 3, 2
+  index: -1
+images/QXtaiji_08
+  rotate: false
+  xy: 30, 17
+  size: 26, 11
+  orig: 31, 14
+  offset: 2, 1
+  index: -1
+images/QXtaiji_09
+  rotate: false
+  xy: 30, 30
+  size: 26, 10
+  orig: 31, 14
+  offset: 2, 2
+  index: -1
+images/QXtaiji_10
+  rotate: false
+  xy: 58, 2
+  size: 27, 12
+  orig: 31, 14
+  offset: 2, 1
+  index: -1
+images/QXtaiji_11
+  rotate: false
+  xy: 58, 30
+  size: 26, 10
+  orig: 31, 14
+  offset: 3, 2
+  index: -1
+images/QXtaiji_12
+  rotate: false
+  xy: 2, 18
+  size: 26, 10
+  orig: 31, 14
+  offset: 2, 2
+  index: -1

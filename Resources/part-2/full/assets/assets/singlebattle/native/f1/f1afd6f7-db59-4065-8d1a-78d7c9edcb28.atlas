@@ -1,0 +1,55 @@
+
+JianManroutx3.png
+size: 184,184
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+manrouj3_107
+  rotate: false
+  xy: 2, 141
+  size: 137, 41
+  orig: 150, 54
+  offset: 10, 8
+  index: -1
+manrouj3_108
+  rotate: false
+  xy: 2, 98
+  size: 137, 41
+  orig: 150, 54
+  offset: 10, 8
+  index: -1
+manrouj3_109
+  rotate: false
+  xy: 2, 65
+  size: 137, 31
+  orig: 150, 54
+  offset: 10, 13
+  index: -1
+manrouj3_110
+  rotate: false
+  xy: 2, 2
+  size: 136, 29
+  orig: 150, 54
+  offset: 11, 14
+  index: -1
+manrouj3_111
+  rotate: false
+  xy: 2, 33
+  size: 136, 30
+  orig: 150, 54
+  offset: 11, 14
+  index: -1
+manrouj3_112
+  rotate: true
+  xy: 141, 91
+  size: 91, 31
+  orig: 150, 54
+  offset: 22, 14
+  index: -1
+manrouj3_113
+  rotate: true
+  xy: 141, 6
+  size: 83, 31
+  orig: 150, 54
+  offset: 19, 14
+  index: -1

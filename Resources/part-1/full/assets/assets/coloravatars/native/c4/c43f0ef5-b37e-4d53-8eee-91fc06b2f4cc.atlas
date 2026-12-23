@@ -1,0 +1,132 @@
+
+mount_1027.png
+size: 525,799
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+longzhou_B_chuan
+  rotate: false
+  xy: 2, 274
+  size: 376, 237
+  orig: 377, 237
+  offset: 1, 0
+  index: -1
+longzhou_B_chuan1
+  rotate: false
+  xy: 469, 406
+  size: 45, 28
+  orig: 45, 28
+  offset: 0, 0
+  index: -1
+longzhou_B_chuand
+  rotate: false
+  xy: 399, 726
+  size: 113, 71
+  orig: 113, 71
+  offset: 0, 0
+  index: -1
+longzhou_B_jiang
+  rotate: false
+  xy: 2, 138
+  size: 212, 134
+  orig: 212, 135
+  offset: 0, 1
+  index: -1
+longzhou_B_tou
+  rotate: false
+  xy: 376, 60
+  size: 143, 139
+  orig: 143, 139
+  offset: 0, 0
+  index: -1
+longzhou_B_zhui
+  rotate: true
+  xy: 353, 33
+  size: 25, 67
+  orig: 25, 67
+  offset: 0, 0
+  index: -1
+longzhou_chuan
+  rotate: false
+  xy: 2, 513
+  size: 395, 284
+  orig: 395, 284
+  offset: 0, 0
+  index: -1
+longzhou_chuan1
+  rotate: false
+  xy: 422, 28
+  size: 44, 30
+  orig: 44, 30
+  offset: 0, 0
+  index: -1
+longzhou_chuand
+  rotate: true
+  xy: 380, 201
+  size: 203, 143
+  orig: 203, 143
+  offset: 0, 0
+  index: -1
+longzhou_jiang
+  rotate: false
+  xy: 2, 2
+  size: 212, 134
+  orig: 212, 135
+  offset: 0, 1
+  index: -1
+longzhou_tou
+  rotate: true
+  xy: 216, 98
+  size: 174, 158
+  orig: 174, 158
+  offset: 0, 0
+  index: -1
+longzhou_xing1
+  rotate: false
+  xy: 468, 31
+  size: 27, 27
+  orig: 29, 30
+  offset: 1, 2
+  index: -1
+longzhou_xu
+  rotate: true
+  xy: 477, 436
+  size: 178, 46
+  orig: 179, 46
+  offset: 0, 0
+  index: -1
+longzhou_yun1
+  rotate: false
+  xy: 399, 616
+  size: 106, 50
+  orig: 106, 50
+  offset: 0, 0
+  index: -1
+longzhou_yun2
+  rotate: false
+  xy: 216, 36
+  size: 135, 60
+  orig: 135, 60
+  offset: 0, 0
+  index: -1
+longzhou_yun3
+  rotate: true
+  xy: 399, 424
+  size: 162, 68
+  orig: 162, 68
+  offset: 0, 0
+  index: -1
+longzhou_yun4
+  rotate: false
+  xy: 399, 668
+  size: 111, 56
+  orig: 111, 56
+  offset: 0, 0
+  index: -1
+longzhou_zhui
+  rotate: true
+  xy: 399, 588
+  size: 26, 76
+  orig: 26, 76
+  offset: 0, 0
+  index: -1

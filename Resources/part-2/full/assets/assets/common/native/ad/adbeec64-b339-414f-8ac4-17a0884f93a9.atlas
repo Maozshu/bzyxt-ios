@@ -1,0 +1,258 @@
+
+Gemfusion2.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Gemfusion_01
+  rotate: false
+  xy: 170, 81
+  size: 17, 32
+  orig: 17, 32
+  offset: 0, 0
+  index: -1
+Gemfusion_02
+  rotate: true
+  xy: 154, 115
+  size: 38, 28
+  orig: 38, 28
+  offset: 0, 0
+  index: -1
+Gemfusion_03
+  rotate: false
+  xy: 170, 47
+  size: 17, 32
+  orig: 17, 32
+  offset: 0, 0
+  index: -1
+Gemfusion_04
+  rotate: false
+  xy: 68, 52
+  size: 27, 34
+  orig: 27, 34
+  offset: 0, 0
+  index: -1
+Gemfusion_05
+  rotate: true
+  xy: 2, 31
+  size: 23, 28
+  orig: 23, 28
+  offset: 0, 0
+  index: -1
+Gemfusion_06
+  rotate: true
+  xy: 2, 56
+  size: 47, 34
+  orig: 47, 34
+  offset: 0, 0
+  index: -1
+Gemfusion_07
+  rotate: false
+  xy: 38, 56
+  size: 28, 30
+  orig: 28, 30
+  offset: 0, 0
+  index: -1
+Gemfusion_08
+  rotate: false
+  xy: 141, 23
+  size: 50, 20
+  orig: 50, 20
+  offset: 0, 0
+  index: -1
+Gemfusion_09
+  rotate: false
+  xy: 2, 105
+  size: 36, 60
+  orig: 36, 60
+  offset: 0, 0
+  index: -1
+Gemfusion_10
+  rotate: true
+  xy: 117, 35
+  size: 74, 22
+  orig: 74, 22
+  offset: 0, 0
+  index: -1
+Gemfusion_11
+  rotate: false
+  xy: 76, 111
+  size: 17, 26
+  orig: 17, 26
+  offset: 0, 0
+  index: -1
+Gemfusion_12
+  rotate: false
+  xy: 40, 113
+  size: 34, 24
+  orig: 34, 24
+  offset: 0, 0
+  index: -1
+Gemfusion_13
+  rotate: true
+  xy: 141, 45
+  size: 64, 27
+  orig: 64, 27
+  offset: 0, 0
+  index: -1
+Gemfusion_14
+  rotate: false
+  xy: 40, 139
+  size: 54, 26
+  orig: 54, 26
+  offset: 0, 0
+  index: -1
+Gemfusion_15
+  rotate: true
+  xy: 193, 627
+  size: 138, 133
+  orig: 138, 133
+  offset: 0, 0
+  index: -1
+Gemfusion_28black
+  rotate: false
+  xy: 32, 44
+  size: 10, 10
+  orig: 10, 10
+  offset: 0, 0
+  index: -1
+Gemfusion_wuqi_chui
+  rotate: false
+  xy: 2, 767
+  size: 334, 252
+  orig: 334, 270
+  offset: 0, 0
+  index: -1
+guang/GF_red00
+  rotate: false
+  xy: 193, 357
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+guang/Gemfusion_bjguan
+  rotate: true
+  xy: 338, 755
+  size: 264, 200
+  orig: 264, 200
+  offset: 0, 0
+  index: -1
+guang/Gemfusion_suiguang
+  rotate: false
+  xy: 193, 33
+  size: 123, 322
+  orig: 144, 344
+  offset: 9, 6
+  index: -1
+guang/Gemfusion_tx_guang
+  rotate: false
+  xy: 154, 155
+  size: 30, 30
+  orig: 30, 30
+  offset: 0, 0
+  index: -1
+guang/Gemfusion_tx_guang03
+  rotate: true
+  xy: 102, 111
+  size: 74, 50
+  orig: 74, 50
+  offset: 0, 0
+  index: -1
+guang/Gf_guang05
+  rotate: true
+  xy: 2, 167
+  size: 18, 98
+  orig: 23, 100
+  offset: 3, 1
+  index: -1
+guang/Gf_guang06
+  rotate: false
+  xy: 40, 88
+  size: 75, 21
+  orig: 80, 25
+  offset: 5, 2
+  index: -1
+guang/Gf_guang15
+  rotate: true
+  xy: 193, 487
+  size: 138, 133
+  orig: 138, 133
+  offset: 0, 0
+  index: -1
+guang/guang2_00061
+  rotate: false
+  xy: 608, 92
+  size: 242, 180
+  orig: 264, 200
+  offset: 11, 10
+  index: -1
+tx/1_00017
+  rotate: true
+  xy: 2, 477
+  size: 288, 189
+  orig: 288, 189
+  offset: 0, 0
+  index: -1
+tx/1_00019
+  rotate: true
+  xy: 328, 465
+  size: 288, 189
+  orig: 288, 189
+  offset: 0, 0
+  index: -1
+tx/1_00021
+  rotate: true
+  xy: 2, 187
+  size: 288, 189
+  orig: 288, 189
+  offset: 0, 0
+  index: -1
+tx/1_00023
+  rotate: false
+  xy: 323, 274
+  size: 288, 189
+  orig: 288, 189
+  offset: 0, 0
+  index: -1
+tx/1_00025
+  rotate: false
+  xy: 519, 564
+  size: 288, 189
+  orig: 288, 189
+  offset: 0, 0
+  index: -1
+tx/1_00027
+  rotate: false
+  xy: 540, 830
+  size: 288, 189
+  orig: 288, 189
+  offset: 0, 0
+  index: -1
+tx/1_00029
+  rotate: true
+  xy: 613, 274
+  size: 288, 189
+  orig: 288, 189
+  offset: 0, 0
+  index: -1
+tx/1_00031
+  rotate: true
+  xy: 804, 274
+  size: 288, 189
+  orig: 288, 189
+  offset: 0, 0
+  index: -1
+tx/1_00033
+  rotate: true
+  xy: 830, 731
+  size: 288, 189
+  orig: 288, 189
+  offset: 0, 0
+  index: -1
+tx/1_00035
+  rotate: false
+  xy: 318, 83
+  size: 288, 189
+  orig: 288, 189
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,188 @@
+
+mount_1002.png
+size: 142,427
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+CMshengti
+  rotate: false
+  xy: 2, 290
+  size: 100, 63
+  orig: 100, 63
+  offset: 0, 0
+  index: -1
+CMtou
+  rotate: true
+  xy: 2, 211
+  size: 77, 79
+  orig: 77, 79
+  offset: 0, 0
+  index: -1
+CMtui_01
+  rotate: true
+  xy: 2, 39
+  size: 28, 48
+  orig: 28, 49
+  offset: 0, 1
+  index: -1
+CMtui_02
+  rotate: false
+  xy: 130, 86
+  size: 10, 31
+  orig: 10, 31
+  offset: 0, 0
+  index: -1
+CMtui_03
+  rotate: true
+  xy: 71, 75
+  size: 42, 57
+  orig: 42, 57
+  offset: 0, 0
+  index: -1
+CMtui_04
+  rotate: false
+  xy: 83, 260
+  size: 11, 28
+  orig: 11, 28
+  offset: 0, 0
+  index: -1
+CMtui_05
+  rotate: true
+  xy: 58, 48
+  size: 25, 51
+  orig: 25, 51
+  offset: 0, 0
+  index: -1
+CMtui_06
+  rotate: false
+  xy: 130, 57
+  size: 10, 27
+  orig: 10, 27
+  offset: 0, 0
+  index: -1
+CMtui_07
+  rotate: false
+  xy: 116, 392
+  size: 24, 33
+  orig: 24, 33
+  offset: 0, 0
+  index: -1
+CMtui_08
+  rotate: false
+  xy: 131, 125
+  size: 9, 28
+  orig: 9, 28
+  offset: 0, 0
+  index: -1
+CMweiba
+  rotate: false
+  xy: 2, 2
+  size: 41, 35
+  orig: 41, 35
+  offset: 0, 0
+  index: -1
+CMzuodian
+  rotate: false
+  xy: 2, 69
+  size: 54, 28
+  orig: 54, 28
+  offset: 0, 0
+  index: -1
+mabozi
+  rotate: true
+  xy: 2, 156
+  size: 53, 74
+  orig: 53, 78
+  offset: 0, 4
+  index: -1
+mashengzi
+  rotate: false
+  xy: 2, 355
+  size: 112, 70
+  orig: 112, 70
+  offset: 0, 0
+  index: -1
+matou
+  rotate: false
+  xy: 83, 191
+  size: 57, 65
+  orig: 57, 65
+  offset: 0, 0
+  index: -1
+matou2
+  rotate: true
+  xy: 2, 99
+  size: 55, 67
+  orig: 55, 67
+  offset: 0, 0
+  index: -1
+matoufa
+  rotate: true
+  xy: 104, 258
+  size: 43, 36
+  orig: 43, 36
+  offset: 0, 0
+  index: -1
+matui_01
+  rotate: false
+  xy: 104, 303
+  size: 36, 46
+  orig: 36, 46
+  offset: 0, 0
+  index: -1
+matui_02
+  rotate: true
+  xy: 116, 382
+  size: 8, 24
+  orig: 8, 24
+  offset: 0, 0
+  index: -1
+matui_03
+  rotate: false
+  xy: 111, 12
+  size: 29, 43
+  orig: 29, 43
+  offset: 0, 0
+  index: -1
+matui_04
+  rotate: true
+  xy: 116, 351
+  size: 7, 20
+  orig: 7, 20
+  offset: 0, 0
+  index: -1
+matui_05
+  rotate: true
+  xy: 78, 155
+  size: 34, 58
+  orig: 34, 59
+  offset: 0, 1
+  index: -1
+matui_06
+  rotate: true
+  xy: 116, 371
+  size: 9, 23
+  orig: 9, 23
+  offset: 0, 0
+  index: -1
+matui_07
+  rotate: true
+  xy: 71, 119
+  size: 34, 58
+  orig: 34, 59
+  offset: 0, 1
+  index: -1
+matui_08
+  rotate: true
+  xy: 116, 360
+  size: 9, 23
+  orig: 9, 23
+  offset: 0, 0
+  index: -1
+maweiba
+  rotate: false
+  xy: 52, 19
+  size: 45, 27
+  orig: 45, 27
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,69 @@
+
+SyanwuSJ.png
+size: 112,112
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+shoujiyan_23
+  rotate: true
+  xy: 11, 86
+  size: 24, 28
+  orig: 56, 56
+  offset: 17, 2
+  index: -1
+shoujiyan_24
+  rotate: true
+  xy: 41, 80
+  size: 30, 31
+  orig: 56, 56
+  offset: 13, 1
+  index: -1
+shoujiyan_25
+  rotate: false
+  xy: 74, 80
+  size: 34, 30
+  orig: 56, 56
+  offset: 11, 0
+  index: -1
+shoujiyan_26
+  rotate: false
+  xy: 2, 52
+  size: 36, 32
+  orig: 56, 56
+  offset: 9, 0
+  index: -1
+shoujiyan_27
+  rotate: true
+  xy: 2, 3
+  size: 41, 46
+  orig: 56, 56
+  offset: 8, 0
+  index: -1
+shoujiyan_28
+  rotate: true
+  xy: 50, 2
+  size: 42, 50
+  orig: 56, 56
+  offset: 6, 1
+  index: -1
+shoujiyan_29
+  rotate: false
+  xy: 40, 46
+  size: 33, 32
+  orig: 56, 56
+  offset: 11, 1
+  index: -1
+shoujiyan_30
+  rotate: false
+  xy: 75, 46
+  size: 32, 32
+  orig: 56, 56
+  offset: 12, 1
+  index: -1
+shoujiyan_31
+  rotate: false
+  xy: 2, 103
+  size: 7, 7
+  orig: 56, 56
+  offset: 21, 24
+  index: -1

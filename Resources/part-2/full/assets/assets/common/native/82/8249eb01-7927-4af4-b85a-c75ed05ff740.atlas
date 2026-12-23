@@ -1,0 +1,27 @@
+
+SZdianji.png
+size: 192,120
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+dianjiSZ
+  rotate: true
+  xy: 118, 6
+  size: 38, 58
+  orig: 38, 58
+  offset: 0, 0
+  index: -1
+guangquanDJ1
+  rotate: false
+  xy: 2, 2
+  size: 114, 114
+  orig: 114, 114
+  offset: 0, 0
+  index: -1
+guangquanDJ2
+  rotate: false
+  xy: 118, 46
+  size: 70, 70
+  orig: 70, 70
+  offset: 0, 0
+  index: -1

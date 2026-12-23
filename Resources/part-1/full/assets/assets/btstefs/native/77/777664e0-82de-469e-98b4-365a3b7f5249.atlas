@@ -1,0 +1,13 @@
+
+magic_ring.png
+size: 128,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+tsglow
+  rotate: false
+  xy: 0, 0
+  size: 120, 68
+  orig: 121, 68
+  offset: 0, 0
+  index: -1

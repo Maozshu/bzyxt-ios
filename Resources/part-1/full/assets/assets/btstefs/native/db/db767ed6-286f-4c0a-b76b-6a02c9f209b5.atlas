@@ -1,0 +1,104 @@
+
+2562_eff1.png
+size: 136,224
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fire1_00
+  rotate: false
+  xy: 2, 58
+  size: 75, 52
+  orig: 79, 56
+  offset: 2, 1
+  index: -1
+fire1_13
+  rotate: false
+  xy: 2, 58
+  size: 75, 52
+  orig: 79, 56
+  offset: 2, 1
+  index: -1
+fire1_01
+  rotate: false
+  xy: 2, 167
+  size: 75, 53
+  orig: 79, 56
+  offset: 2, 1
+  index: -1
+fire1_02
+  rotate: false
+  xy: 2, 167
+  size: 75, 53
+  orig: 79, 56
+  offset: 2, 1
+  index: -1
+fire1_03
+  rotate: false
+  xy: 2, 112
+  size: 75, 53
+  orig: 79, 56
+  offset: 1, 1
+  index: -1
+fire1_04
+  rotate: false
+  xy: 2, 112
+  size: 75, 53
+  orig: 79, 56
+  offset: 1, 1
+  index: -1
+fire1_05
+  rotate: false
+  xy: 2, 2
+  size: 71, 54
+  orig: 79, 56
+  offset: 3, 1
+  index: -1
+fire1_06
+  rotate: false
+  xy: 2, 2
+  size: 71, 54
+  orig: 79, 56
+  offset: 3, 1
+  index: -1
+fire1_07
+  rotate: true
+  xy: 79, 81
+  size: 67, 54
+  orig: 79, 56
+  offset: 5, 1
+  index: -1
+fire1_08
+  rotate: true
+  xy: 79, 81
+  size: 67, 54
+  orig: 79, 56
+  offset: 5, 1
+  index: -1
+fire1_09
+  rotate: true
+  xy: 79, 11
+  size: 68, 53
+  orig: 79, 56
+  offset: 3, 1
+  index: -1
+fire1_10
+  rotate: true
+  xy: 79, 11
+  size: 68, 53
+  orig: 79, 56
+  offset: 3, 1
+  index: -1
+fire1_11
+  rotate: true
+  xy: 79, 150
+  size: 70, 53
+  orig: 79, 56
+  offset: 5, 1
+  index: -1
+fire1_12
+  rotate: true
+  xy: 79, 150
+  size: 70, 53
+  orig: 79, 56
+  offset: 5, 1
+  index: -1

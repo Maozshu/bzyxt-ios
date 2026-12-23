@@ -1,0 +1,111 @@
+
+Fuchentx3.png
+size: 356,356
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+texiao/bian_beijidimian0001
+  rotate: false
+  xy: 309, 12
+  size: 44, 68
+  orig: 155, 90
+  offset: 80, 18
+  index: -1
+texiao/bian_beijidimian0002
+  rotate: true
+  xy: 264, 82
+  size: 107, 81
+  orig: 155, 90
+  offset: 27, 8
+  index: -1
+texiao/bian_beijidimian0003
+  rotate: false
+  xy: 2, 122
+  size: 136, 85
+  orig: 155, 90
+  offset: 9, 5
+  index: -1
+texiao/bian_beijidimian0004
+  rotate: false
+  xy: 175, 191
+  size: 155, 88
+  orig: 155, 90
+  offset: 0, 2
+  index: -1
+texiao/bian_beijidimian0005
+  rotate: true
+  xy: 2, 13
+  size: 107, 24
+  orig: 155, 90
+  offset: 27, 8
+  index: -1
+texiao/bian_feng0002
+  rotate: false
+  xy: 2, 209
+  size: 154, 57
+  orig: 175, 90
+  offset: 18, 9
+  index: -1
+texiao/bian_feng0003
+  rotate: false
+  xy: 2, 268
+  size: 171, 85
+  orig: 175, 90
+  offset: 2, 5
+  index: -1
+texiao/bian_feng0004
+  rotate: false
+  xy: 175, 281
+  size: 168, 72
+  orig: 175, 90
+  offset: 5, 5
+  index: -1
+texiao/bianfx_yan0001
+  rotate: true
+  xy: 140, 136
+  size: 71, 33
+  orig: 105, 60
+  offset: 34, 14
+  index: -1
+texiao/bianfx_yan0002
+  rotate: true
+  xy: 264, 2
+  size: 78, 43
+  orig: 105, 60
+  offset: 20, 10
+  index: -1
+texiao/bianfx_yan0003
+  rotate: false
+  xy: 28, 81
+  size: 68, 39
+  orig: 105, 60
+  offset: 22, 11
+  index: -1
+texiao/bianfx_yan0004
+  rotate: true
+  xy: 98, 56
+  size: 64, 40
+  orig: 105, 60
+  offset: 22, 10
+  index: -1
+texiao/bianfx_yan0005
+  rotate: false
+  xy: 28, 37
+  size: 66, 42
+  orig: 105, 60
+  offset: 18, 10
+  index: -1
+texiao/bianfx_yan0006
+  rotate: false
+  xy: 175, 147
+  size: 68, 42
+  orig: 105, 60
+  offset: 14, 10
+  index: -1
+texiao/texiaocanying
+  rotate: true
+  xy: 140, 10
+  size: 124, 122
+  orig: 124, 129
+  offset: 0, 2
+  index: -1

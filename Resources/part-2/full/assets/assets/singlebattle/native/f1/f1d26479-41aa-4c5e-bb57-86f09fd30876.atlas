@@ -1,0 +1,83 @@
+
+GunBasetx1.png
+size: 672,672
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+texiao/jianbasejg2_00
+  rotate: false
+  xy: 2, 255
+  size: 214, 216
+  orig: 232, 232
+  offset: 4, 4
+  index: -1
+texiao/jianbasejg2_01
+  rotate: true
+  xy: 218, 257
+  size: 214, 188
+  orig: 232, 232
+  offset: 4, 33
+  index: -1
+texiao/jianbasejg2_02
+  rotate: false
+  xy: 471, 511
+  size: 199, 159
+  orig: 232, 232
+  offset: 18, 61
+  index: -1
+texiao/jianbasejg2_03
+  rotate: true
+  xy: 535, 69
+  size: 189, 62
+  orig: 232, 232
+  offset: 21, 151
+  index: -1
+texiao/quangedang_sj_00
+  rotate: true
+  xy: 574, 397
+  size: 112, 96
+  orig: 240, 210
+  offset: 46, 50
+  index: -1
+texiao/quangedang_sj_01
+  rotate: true
+  xy: 386, 61
+  size: 194, 147
+  orig: 240, 210
+  offset: 19, 37
+  index: -1
+texiao/quangedang_sj_02
+  rotate: true
+  xy: 408, 260
+  size: 214, 164
+  orig: 240, 210
+  offset: 12, 29
+  index: -1
+texiao/quangedang_sj_03
+  rotate: true
+  xy: 200, 22
+  size: 231, 184
+  orig: 240, 210
+  offset: 6, 17
+  index: -1
+texiao/quangedang_sj_04
+  rotate: false
+  xy: 2, 473
+  size: 235, 197
+  orig: 240, 210
+  offset: 5, 6
+  index: -1
+texiao/quangedang_sj_05
+  rotate: false
+  xy: 239, 476
+  size: 230, 194
+  orig: 240, 210
+  offset: 7, 6
+  index: -1
+texiao/quangedang_sj_06
+  rotate: true
+  xy: 2, 25
+  size: 228, 196
+  orig: 240, 210
+  offset: 7, 3
+  index: -1

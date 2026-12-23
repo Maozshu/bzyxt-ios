@@ -1,0 +1,13 @@
+
+Ttaijq.png
+size: 60,64
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+taijiQ6
+  rotate: false
+  xy: 2, 2
+  size: 55, 58
+  orig: 63, 67
+  offset: 3, 4
+  index: -1

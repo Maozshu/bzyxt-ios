@@ -1,0 +1,83 @@
+
+TZhuaguzhang.png
+size: 60,408
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+817-10
+  rotate: true
+  xy: 30, 49
+  size: 84, 22
+  orig: 94, 22
+  offset: 10, 0
+  index: -1
+817-2
+  rotate: true
+  xy: 2, 16
+  size: 46, 21
+  orig: 52, 21
+  offset: 6, 0
+  index: -1
+817-3
+  rotate: true
+  xy: 31, 135
+  size: 76, 27
+  orig: 82, 27
+  offset: 6, 0
+  index: -1
+817-4
+  rotate: true
+  xy: 2, 144
+  size: 77, 27
+  orig: 85, 27
+  offset: 8, 0
+  index: -1
+817-5
+  rotate: true
+  xy: 2, 64
+  size: 78, 26
+  orig: 85, 26
+  offset: 7, 0
+  index: -1
+817-6
+  rotate: true
+  xy: 2, 223
+  size: 83, 25
+  orig: 92, 25
+  offset: 8, 0
+  index: -1
+817-7
+  rotate: true
+  xy: 31, 314
+  size: 90, 26
+  orig: 100, 26
+  offset: 8, 0
+  index: -1
+817-8
+  rotate: true
+  xy: 2, 308
+  size: 96, 27
+  orig: 103, 27
+  offset: 5, 0
+  index: -1
+817-9
+  rotate: true
+  xy: 31, 213
+  size: 99, 21
+  orig: 102, 23
+  offset: 1, 1
+  index: -1
+Sanzhang_02
+  rotate: true
+  xy: 2, 2
+  size: 12, 15
+  orig: 14, 16
+  offset: 1, 0
+  index: -1
+Sanzhang_03
+  rotate: false
+  xy: 25, 15
+  size: 32, 32
+  orig: 32, 35
+  offset: 0, 1
+  index: -1

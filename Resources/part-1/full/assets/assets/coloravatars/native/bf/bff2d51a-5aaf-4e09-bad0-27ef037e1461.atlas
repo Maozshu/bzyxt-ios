@@ -1,0 +1,104 @@
+
+friend_partner33.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+partner33daog_00
+  rotate: false
+  xy: 285, 108
+  size: 84, 84
+  orig: 128, 128
+  offset: 18, 4
+  index: -1
+partner33daog_01
+  rotate: true
+  xy: 198, 106
+  size: 86, 85
+  orig: 128, 128
+  offset: 17, 6
+  index: -1
+partner33daog_03
+  rotate: false
+  xy: 112, 104
+  size: 84, 88
+  orig: 128, 128
+  offset: 22, 12
+  index: -1
+partner33daog_05
+  rotate: true
+  xy: 198, 33
+  size: 71, 90
+  orig: 128, 128
+  offset: 37, 20
+  index: -1
+partner33daog_07
+  rotate: false
+  xy: 96, 31
+  size: 87, 71
+  orig: 128, 128
+  offset: 21, 49
+  index: -1
+partner33houfa
+  rotate: false
+  xy: 371, 65
+  size: 95, 127
+  orig: 95, 127
+  offset: 0, 0
+  index: -1
+partner33qunzi
+  rotate: 270
+  xy: 290, 19
+  size: 87, 83
+  orig: 87, 83
+  offset: 0, 0
+  index: -1
+partner33shanzi
+  rotate: false
+  xy: 371, 157
+  size: 28, 35
+  orig: 28, 35
+  offset: 0, 0
+  index: -1
+partner33shenti
+  rotate: false
+  xy: 455, 43
+  size: 55, 76
+  orig: 55, 76
+  offset: 0, 0
+  index: -1
+partner33tou
+  rotate: false
+  xy: 2, 62
+  size: 108, 130
+  orig: 108, 130
+  offset: 0, 0
+  index: -1
+partner33youdabi
+  rotate: false
+  xy: 426, 39
+  size: 27, 49
+  orig: 27, 49
+  offset: 0, 0
+  index: -1
+partner33youxiaobi
+  rotate: true
+  xy: 2, 3
+  size: 73, 93
+  orig: 73, 93
+  offset: 0, 0
+  index: -1
+partner33zuodabi
+  rotate: true
+  xy: 375, 19
+  size: 18, 64
+  orig: 19, 65
+  offset: 1, 1
+  index: -1
+partner33zuoxiaobi
+  rotate: false
+  xy: 468, 126
+  size: 36, 66
+  orig: 36, 66
+  offset: 0, 0
+  index: -1

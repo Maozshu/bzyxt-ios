@@ -1,0 +1,76 @@
+
+canzhuo.png
+size: 796,208
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+muban
+  rotate: true
+  xy: 768, 29
+  size: 35, 10
+  orig: 35, 10
+  offset: 0, 0
+  index: -1
+xiaoyanwu_01
+  rotate: false
+  xy: 768, 89
+  size: 23, 21
+  orig: 23, 21
+  offset: 0, 0
+  index: -1
+xiaoyanwu_02
+  rotate: false
+  xy: 768, 66
+  size: 21, 21
+  orig: 21, 21
+  offset: 0, 0
+  index: -1
+yanjian
+  rotate: false
+  xy: 686, 2
+  size: 83, 19
+  orig: 83, 19
+  offset: 0, 0
+  index: -1
+yanwu_A_01
+  rotate: true
+  xy: 2, 6
+  size: 199, 177
+  orig: 199, 177
+  offset: 0, 0
+  index: -1
+yanwu_A_02
+  rotate: true
+  xy: 355, 2
+  size: 203, 162
+  orig: 203, 162
+  offset: 0, 0
+  index: -1
+yanwu_A_03
+  rotate: true
+  xy: 181, 6
+  size: 199, 172
+  orig: 199, 172
+  offset: 0, 0
+  index: -1
+yanwu_A_04
+  rotate: true
+  xy: 519, 10
+  size: 195, 165
+  orig: 195, 165
+  offset: 0, 0
+  index: -1
+zgchuizi
+  rotate: true
+  xy: 686, 23
+  size: 87, 80
+  orig: 87, 80
+  offset: 0, 0
+  index: -1
+zgjuzi
+  rotate: true
+  xy: 686, 112
+  size: 93, 99
+  orig: 93, 99
+  offset: 0, 0
+  index: -1

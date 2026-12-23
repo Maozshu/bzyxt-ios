@@ -1,0 +1,118 @@
+
+Qjuqqf.png
+size: 120,252
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+jichuquan
+  rotate: false
+  xy: 54, 198
+  size: 63, 14
+  orig: 65, 31
+  offset: 0, 9
+  index: -1
+tongyongjuqi0001
+  rotate: false
+  xy: 2, 100
+  size: 30, 56
+  orig: 63, 60
+  offset: 20, 2
+  index: -1
+tongyongjuqi0002
+  rotate: true
+  xy: 54, 214
+  size: 35, 52
+  orig: 63, 60
+  offset: 13, 4
+  index: -1
+tongyongjuqi0003
+  rotate: false
+  xy: 2, 49
+  size: 34, 49
+  orig: 63, 60
+  offset: 13, 6
+  index: -1
+tongyongjuqi0004
+  rotate: false
+  xy: 2, 203
+  size: 50, 46
+  orig: 63, 60
+  offset: 8, 8
+  index: -1
+tongyongjuqi0005
+  rotate: false
+  xy: 2, 158
+  size: 47, 43
+  orig: 63, 60
+  offset: 9, 9
+  index: -1
+tongyongjuqi0006
+  rotate: true
+  xy: 2, 2
+  size: 45, 40
+  orig: 63, 60
+  offset: 11, 11
+  index: -1
+tongyongjuqi0007
+  rotate: false
+  xy: 34, 115
+  size: 42, 41
+  orig: 63, 60
+  offset: 12, 11
+  index: -1
+tongyongjuqi0008
+  rotate: false
+  xy: 51, 158
+  size: 43, 38
+  orig: 63, 60
+  offset: 9, 13
+  index: -1
+tongyongjuqi0009
+  rotate: true
+  xy: 38, 70
+  size: 43, 38
+  orig: 63, 60
+  offset: 8, 11
+  index: -1
+tongyongjuqi0010
+  rotate: false
+  xy: 78, 77
+  size: 37, 38
+  orig: 63, 60
+  offset: 12, 8
+  index: -1
+tongyongjuqi0011
+  rotate: true
+  xy: 78, 117
+  size: 39, 37
+  orig: 63, 60
+  offset: 8, 8
+  index: -1
+tongyongjuqi0012
+  rotate: true
+  xy: 44, 30
+  size: 38, 35
+  orig: 63, 60
+  offset: 8, 9
+  index: -1
+tongyongjuqi0013
+  rotate: false
+  xy: 81, 40
+  size: 34, 35
+  orig: 63, 60
+  offset: 10, 16
+  index: -1
+tongyongjuqi0014
+  rotate: true
+  xy: 44, 2
+  size: 26, 30
+  orig: 63, 60
+  offset: 16, 20
+  index: -1
+tongyongjuqi0015
+  rotate: false
+  xy: 96, 168
+  size: 22, 28
+  orig: 63, 60
+  offset: 20, 21
+  index: -1

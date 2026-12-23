@@ -1,0 +1,90 @@
+
+QhanqiRS.png
+size: 80,696
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+xuanbinghuti_00
+  rotate: true
+  xy: 2, 616
+  size: 75, 76
+  orig: 78, 78
+  offset: 3, 0
+  index: -1
+xuanbinghuti_01
+  rotate: false
+  xy: 2, 537
+  size: 69, 77
+  orig: 78, 78
+  offset: 5, 0
+  index: -1
+xuanbinghuti_02
+  rotate: true
+  xy: 2, 337
+  size: 66, 70
+  orig: 78, 78
+  offset: 7, 7
+  index: -1
+xuanbinghuti_03
+  rotate: true
+  xy: 2, 468
+  size: 67, 70
+  orig: 78, 78
+  offset: 6, 7
+  index: -1
+xuanbinghuti_04
+  rotate: true
+  xy: 2, 148
+  size: 64, 68
+  orig: 78, 78
+  offset: 5, 9
+  index: -1
+xuanbinghuti_05
+  rotate: true
+  xy: 2, 274
+  size: 61, 75
+  orig: 78, 78
+  offset: 5, 2
+  index: -1
+xuanbinghuti_06
+  rotate: true
+  xy: 2, 405
+  size: 61, 76
+  orig: 78, 78
+  offset: 5, 2
+  index: -1
+xuanbinghuti_07
+  rotate: true
+  xy: 2, 214
+  size: 58, 75
+  orig: 78, 78
+  offset: 6, 2
+  index: -1
+xuanbinghuti_08
+  rotate: true
+  xy: 2, 96
+  size: 50, 74
+  orig: 78, 78
+  offset: 10, 2
+  index: -1
+xuanbinghuti_09
+  rotate: true
+  xy: 2, 49
+  size: 45, 64
+  orig: 78, 78
+  offset: 14, 2
+  index: -1
+xuanbinghuti_10
+  rotate: false
+  xy: 2, 4
+  size: 45, 43
+  orig: 78, 78
+  offset: 13, 5
+  index: -1
+xuanbinghuti_11
+  rotate: true
+  xy: 49, 2
+  size: 45, 26
+  orig: 78, 78
+  offset: 13, 22
+  index: -1

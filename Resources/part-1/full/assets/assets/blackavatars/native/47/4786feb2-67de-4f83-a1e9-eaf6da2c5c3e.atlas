@@ -1,0 +1,139 @@
+
+friend_partner11.png
+size: 892,324
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+gdfj_zhang_00
+  rotate: false
+  xy: 2, 2
+  size: 182, 139
+  orig: 256, 200
+  offset: 74, 25
+  index: -1
+gdfj_zhang_01
+  rotate: false
+  xy: 679, 143
+  size: 209, 179
+  orig: 256, 200
+  offset: 47, 6
+  index: -1
+gdfj_zhang_02
+  rotate: false
+  xy: 458, 141
+  size: 219, 181
+  orig: 256, 200
+  offset: 27, 6
+  index: -1
+gdfj_zhang_03
+  rotate: false
+  xy: 232, 142
+  size: 224, 180
+  orig: 256, 200
+  offset: 23, 6
+  index: -1
+gdfj_zhang_04
+  rotate: false
+  xy: 2, 143
+  size: 228, 179
+  orig: 256, 200
+  offset: 20, 6
+  index: -1
+partner11_binjiao01
+  rotate: false
+  xy: 418, 11
+  size: 10, 33
+  orig: 10, 33
+  offset: 0, 0
+  index: -1
+partner11_binjiao02
+  rotate: false
+  xy: 825, 4
+  size: 18, 38
+  orig: 18, 38
+  offset: 0, 0
+  index: -1
+partner11_houfa
+  rotate: false
+  xy: 186, 8
+  size: 77, 133
+  orig: 77, 133
+  offset: 0, 0
+  index: -1
+partner11_qunzi01
+  rotate: false
+  xy: 418, 11
+  size: 96, 61
+  orig: 96, 61
+  offset: 0, 0
+  index: -1
+partner11_qunzi02
+  rotate: false
+  xy: 509, 3
+  size: 87, 53
+  orig: 87, 53
+  offset: 0, 0
+  index: -1
+partner11_shenti
+  rotate: false
+  xy: 598, 3
+  size: 70, 70
+  orig: 70, 70
+  offset: 0, 0
+  index: -1
+partner11_tou
+  rotate: false
+  xy: 265, 52
+  size: 87, 88
+  orig: 87, 88
+  offset: 0, 0
+  index: -1
+partner11_youdabi
+  rotate: false
+  xy: 804, 18
+  size: 20, 29
+  orig: 21, 29
+  offset: 0, 0
+  index: -1
+partner11_youtui
+  rotate: false
+  xy: 695, 5
+  size: 50, 46
+  orig: 50, 46
+  offset: 0, 0
+  index: -1
+partner11_youxiaobi
+  rotate: false
+  xy: 742, 7
+  size: 42, 38
+  orig: 42, 38
+  offset: 0, 0
+  index: -1
+partner11_zuodabi
+  rotate: false
+  xy: 845, 29
+  size: 22, 23
+  orig: 22, 24
+  offset: 0, 1
+  index: -1
+partner11_zuotui
+  rotate: false
+  xy: 664, 3
+  size: 32, 54
+  orig: 32, 54
+  offset: 0, 0
+  index: -1
+partner11_zuoxiaobi
+  rotate: false
+  xy: 783, 17
+  size: 22, 52
+  orig: 22, 53
+  offset: 0, 0
+  index: -1
+yingzi
+  rotate: false
+  xy: 261, 4
+  size: 155, 46
+  orig: 155, 46
+  offset: 0, 0
+  index: -1

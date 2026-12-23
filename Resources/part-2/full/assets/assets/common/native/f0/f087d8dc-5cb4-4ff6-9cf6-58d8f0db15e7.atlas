@@ -1,0 +1,20 @@
+
+tusk_track.png
+size: 75,56
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+tusk_track_1
+  rotate: true
+  xy: 40, 2
+  size: 52, 33
+  orig: 54, 34
+  offset: 1, 0
+  index: -1
+tusk_track_2
+  rotate: false
+  xy: 2, 5
+  size: 36, 49
+  orig: 38, 51
+  offset: 1, 1
+  index: -1

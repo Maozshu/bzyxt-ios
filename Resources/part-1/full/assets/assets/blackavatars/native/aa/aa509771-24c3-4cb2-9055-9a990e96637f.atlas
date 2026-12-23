@@ -1,0 +1,251 @@
+
+friend_brother11.png
+size: 396,996
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+friend_brother11_01
+  rotate: false
+  xy: 365, 191
+  size: 17, 21
+  orig: 17, 31
+  offset: 0, 10
+  index: -1
+friend_brother11_02
+  rotate: false
+  xy: 365, 171
+  size: 15, 18
+  orig: 15, 19
+  offset: 0, 0
+  index: -1
+friend_brother11_03
+  rotate: false
+  xy: 354, 53
+  size: 38, 22
+  orig: 38, 22
+  offset: 0, 0
+  index: -1
+friend_brother11_04
+  rotate: false
+  xy: 294, 93
+  size: 42, 26
+  orig: 42, 26
+  offset: 0, 0
+  index: -1
+friend_brother11_05
+  rotate: false
+  xy: 290, 121
+  size: 61, 57
+  orig: 61, 57
+  offset: 0, 0
+  index: -1
+friend_brother11_06
+  rotate: false
+  xy: 293, 194
+  size: 22, 30
+  orig: 22, 31
+  offset: 0, 1
+  index: -1
+friend_brother11_07
+  rotate: false
+  xy: 336, 4
+  size: 22, 18
+  orig: 23, 18
+  offset: 0, 0
+  index: -1
+friend_brother11_08
+  rotate: false
+  xy: 345, 191
+  size: 18, 15
+  orig: 18, 16
+  offset: 0, 0
+  index: -1
+friend_brother11_09
+  rotate: false
+  xy: 294, 61
+  size: 42, 30
+  orig: 42, 30
+  offset: 0, 0
+  index: -1
+friend_brother11_090
+  rotate: false
+  xy: 294, 31
+  size: 45, 29
+  orig: 45, 29
+  offset: 0, 0
+  index: -1
+friend_brother11_10
+  rotate: false
+  xy: 366, 231
+  size: 22, 15
+  orig: 47, 52
+  offset: 3, 0
+  index: -1
+friend_brother11_11
+  rotate: false
+  xy: 363, 151
+  size: 24, 18
+  orig: 24, 18
+  offset: 0, 0
+  index: -1
+friend_brother11_12
+  rotate: false
+  xy: 366, 214
+  size: 18, 16
+  orig: 18, 16
+  offset: 0, 0
+  index: -1
+friend_brother11_13
+  rotate: false
+  xy: 360, 17
+  size: 23, 18
+  orig: 23, 18
+  offset: 0, 0
+  index: -1
+friend_brother11_14
+  rotate: false
+  xy: 366, 126
+  size: 20, 23
+  orig: 20, 23
+  offset: 0, 0
+  index: -1
+friend_brother11_15
+  rotate: false
+  xy: 364, 37
+  size: 24, 19
+  orig: 24, 19
+  offset: 0, 0
+  index: -1
+friend_brother11_16
+  rotate: false
+  xy: 374, 99
+  size: 18, 25
+  orig: 18, 25
+  offset: 0, 0
+  index: -1
+friend_brother11_17
+  rotate: false
+  xy: 370, 74
+  size: 21, 23
+  orig: 21, 23
+  offset: 0, 0
+  index: -1
+friend_brother11_18
+  rotate: false
+  xy: 294, 3
+  size: 41, 27
+  orig: 41, 27
+  offset: 0, 0
+  index: -1
+tx/gedang_00
+  rotate: false
+  xy: 221, 784
+  size: 102, 103
+  orig: 124, 128
+  offset: 17, 10
+  index: -1
+tx/gedang_01
+  rotate: true
+  xy: 221, 889
+  size: 105, 102
+  orig: 124, 128
+  offset: 14, 11
+  index: -1
+tx/gedang_02
+  rotate: false
+  xy: 206, 539
+  size: 113, 117
+  orig: 124, 128
+  offset: 6, 11
+  index: -1
+tx/gedang_03
+  rotate: false
+  xy: 176, 322
+  size: 115, 117
+  orig: 124, 128
+  offset: 4, 11
+  index: -1
+tx/gedang_04
+  rotate: false
+  xy: 172, 169
+  size: 119, 117
+  orig: 124, 128
+  offset: 0, 11
+  index: -1
+tx/gedang_05
+  rotate: false
+  xy: 185, 658
+  size: 115, 116
+  orig: 124, 128
+  offset: 3, 12
+  index: -1
+tx/gedang_06
+  rotate: false
+  xy: 293, 436
+  size: 99, 101
+  orig: 124, 128
+  offset: 19, 12
+  index: -1
+tx/stone_00
+  rotate: false
+  xy: 293, 225
+  size: 47, 52
+  orig: 64, 64
+  offset: 7, 0
+  index: -1
+tx/stone_hit_00
+  rotate: false
+  xy: 2, 441
+  size: 202, 151
+  orig: 289, 240
+  offset: 41, 42
+  index: -1
+tx/stone_hit_01
+  rotate: false
+  xy: 2, 776
+  size: 217, 218
+  orig: 289, 240
+  offset: 36, 1
+  index: -1
+tx/stone_hit_02
+  rotate: true
+  xy: 2, 594
+  size: 180, 181
+  orig: 289, 240
+  offset: 55, 20
+  index: -1
+tx/stone_hit_03
+  rotate: false
+  xy: 2, 288
+  size: 172, 151
+  orig: 289, 240
+  offset: 67, 39
+  index: -1
+tx/stone_hit_04
+  rotate: false
+  xy: 2, 142
+  size: 168, 144
+  orig: 289, 240
+  offset: 72, 41
+  index: -1
+tx/stone_hit_05
+  rotate: false
+  xy: 2, 2
+  size: 162, 138
+  orig: 289, 240
+  offset: 76, 43
+  index: -1
+tx/stone_hit_06
+  rotate: true
+  xy: 166, 10
+  size: 130, 126
+  orig: 289, 240
+  offset: 86, 48
+  index: -1
+yingzi
+  rotate: true
+  xy: 293, 279
+  size: 155, 46
+  orig: 155, 46
+  offset: 0, 0
+  index: -1

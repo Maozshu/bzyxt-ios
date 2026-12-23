@@ -1,0 +1,13 @@
+
+shengzhang_3923.png
+size: 80,112
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+renshen_01
+  rotate: false
+  xy: 2, 2
+  size: 75, 107
+  orig: 150, 150
+  offset: 34, 0
+  index: -1

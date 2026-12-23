@@ -1,0 +1,41 @@
+
+lotus_open.png
+size: 280,120
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+gua
+  rotate: false
+  xy: 2, 2
+  size: 258, 114
+  orig: 258, 114
+  offset: 0, 0
+  index: -1
+zx1
+  rotate: true
+  xy: 262, 86
+  size: 15, 10
+  orig: 15, 10
+  offset: 0, 0
+  index: -1
+zx2
+  rotate: true
+  xy: 262, 71
+  size: 13, 12
+  orig: 13, 12
+  offset: 0, 0
+  index: -1
+zx3
+  rotate: false
+  xy: 262, 58
+  size: 12, 11
+  orig: 12, 11
+  offset: 0, 0
+  index: -1
+zx4
+  rotate: false
+  xy: 262, 103
+  size: 13, 13
+  orig: 13, 13
+  offset: 0, 0
+  index: -1

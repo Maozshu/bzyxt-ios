@@ -1,0 +1,83 @@
+
+Sbaoxue.png
+size: 100,216
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+baoxue0001
+  rotate: true
+  xy: 54, 6
+  size: 18, 22
+  orig: 67, 56
+  offset: 26, 16
+  index: -1
+baoxue0002
+  rotate: false
+  xy: 55, 26
+  size: 40, 26
+  orig: 67, 56
+  offset: 18, 18
+  index: -1
+baoxue0003
+  rotate: true
+  xy: 60, 104
+  size: 53, 38
+  orig: 67, 56
+  offset: 6, 10
+  index: -1
+baoxue0004
+  rotate: true
+  xy: 62, 159
+  size: 54, 34
+  orig: 67, 56
+  offset: 5, 11
+  index: -1
+baoxue0005
+  rotate: false
+  xy: 2, 43
+  size: 51, 28
+  orig: 67, 56
+  offset: 10, 17
+  index: -1
+baoxue0006
+  rotate: false
+  xy: 2, 183
+  size: 58, 30
+  orig: 67, 56
+  offset: 9, 15
+  index: -1
+baoxue0007
+  rotate: false
+  xy: 2, 150
+  size: 56, 31
+  orig: 67, 56
+  offset: 2, 15
+  index: -1
+baoxue0008
+  rotate: false
+  xy: 2, 73
+  size: 51, 29
+  orig: 67, 56
+  offset: 11, 15
+  index: -1
+baoxue0009
+  rotate: false
+  xy: 2, 2
+  size: 50, 39
+  orig: 67, 56
+  offset: 6, 13
+  index: -1
+baoxue0010
+  rotate: false
+  xy: 2, 104
+  size: 55, 44
+  orig: 67, 56
+  offset: 5, 8
+  index: -1
+baoxue0011
+  rotate: true
+  xy: 55, 54
+  size: 48, 43
+  orig: 67, 56
+  offset: 1, 9
+  index: -1

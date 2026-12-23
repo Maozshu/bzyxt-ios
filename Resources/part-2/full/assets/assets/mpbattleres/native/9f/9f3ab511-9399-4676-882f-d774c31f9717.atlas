@@ -1,0 +1,195 @@
+
+S_npc_13015.png
+size: 684,280
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+hailang1
+  rotate: false
+  xy: 441, 6
+  size: 39, 41
+  orig: 171, 171
+  offset: 118, 11
+  index: -1
+hailang1_1
+  rotate: false
+  xy: 261, 125
+  size: 139, 42
+  orig: 171, 171
+  offset: 18, 11
+  index: -1
+hailang1_2
+  rotate: false
+  xy: 372, 220
+  size: 139, 56
+  orig: 171, 171
+  offset: 14, 17
+  index: -1
+hailang1_3
+  rotate: false
+  xy: 217, 49
+  size: 133, 67
+  orig: 171, 171
+  offset: 20, 22
+  index: -1
+hailang1_4
+  rotate: true
+  xy: 2, 113
+  size: 163, 93
+  orig: 171, 171
+  offset: 4, 13
+  index: -1
+hailang1_5
+  rotate: false
+  xy: 202, 219
+  size: 168, 57
+  orig: 171, 171
+  offset: 3, 15
+  index: -1
+hailang1_6
+  rotate: false
+  xy: 97, 118
+  size: 162, 49
+  orig: 171, 171
+  offset: 5, 12
+  index: -1
+hailang1_7
+  rotate: false
+  xy: 202, 169
+  size: 165, 48
+  orig: 171, 171
+  offset: 4, 3
+  index: -1
+hailang1_8
+  rotate: false
+  xy: 369, 191
+  size: 171, 26
+  orig: 171, 171
+  offset: 0, 4
+  index: -1
+hailang2
+  rotate: false
+  xy: 549, 68
+  size: 48, 55
+  orig: 171, 171
+  offset: 105, 18
+  index: -1
+hailang3
+  rotate: true
+  xy: 482, 2
+  size: 53, 67
+  orig: 171, 171
+  offset: 100, 22
+  index: -1
+hailang4
+  rotate: false
+  xy: 119, 18
+  size: 96, 98
+  orig: 171, 171
+  offset: 71, 8
+  index: -1
+hailang5
+  rotate: false
+  xy: 592, 220
+  size: 65, 56
+  orig: 171, 171
+  offset: 106, 16
+  index: -1
+hailang6
+  rotate: false
+  xy: 275, 7
+  size: 60, 40
+  orig: 171, 171
+  offset: 107, 13
+  index: -1
+hailang7
+  rotate: false
+  xy: 217, 3
+  size: 56, 44
+  orig: 171, 171
+  offset: 113, 7
+  index: -1
+hailang8
+  rotate: false
+  xy: 542, 192
+  size: 50, 26
+  orig: 171, 171
+  offset: 121, 4
+  index: -1
+sl_kaipao_00
+  rotate: false
+  xy: 397, 4
+  size: 42, 43
+  orig: 121, 121
+  offset: 38, 41
+  index: -1
+sl_kaipao_01
+  rotate: false
+  xy: 352, 49
+  size: 93, 74
+  orig: 121, 121
+  offset: 4, 36
+  index: -1
+sl_kaipao_02
+  rotate: false
+  xy: 594, 129
+  size: 88, 89
+  orig: 121, 121
+  offset: 14, 23
+  index: -1
+sl_kaipao_03
+  rotate: false
+  xy: 97, 169
+  size: 103, 107
+  orig: 121, 121
+  offset: 13, 8
+  index: -1
+sl_kaipao_04
+  rotate: false
+  xy: 494, 125
+  size: 85, 64
+  orig: 121, 121
+  offset: 18, 51
+  index: -1
+sl_zj_00
+  rotate: true
+  xy: 337, 7
+  size: 40, 58
+  orig: 70, 104
+  offset: 14, 23
+  index: -1
+sl_zj_01
+  rotate: true
+  xy: 513, 220
+  size: 56, 77
+  orig: 70, 104
+  offset: 9, 14
+  index: -1
+sl_zj_02
+  rotate: true
+  xy: 402, 125
+  size: 64, 90
+  orig: 70, 104
+  offset: 5, 5
+  index: -1
+sl_zj_03
+  rotate: true
+  xy: 447, 57
+  size: 66, 100
+  orig: 70, 104
+  offset: 3, 1
+  index: -1
+sl_zj_04
+  rotate: false
+  xy: 599, 36
+  size: 69, 91
+  orig: 70, 104
+  offset: 1, 1
+  index: -1
+weixiu
+  rotate: false
+  xy: 2, 3
+  size: 115, 108
+  orig: 134, 134
+  offset: 7, 13
+  index: -1

@@ -1,0 +1,83 @@
+
+1139atk.png
+size: 752,144
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+texiao/jianjuexhuihun_0
+  rotate: false
+  xy: 575, 2
+  size: 65, 12
+  orig: 72, 15
+  offset: 6, 1
+  index: -1
+texiao/jianjuexuezhuihun_00048
+  rotate: false
+  xy: 238, 5
+  size: 109, 134
+  orig: 140, 176
+  offset: 18, 20
+  index: -1
+texiao/jianjuexuezhuihun_00049
+  rotate: false
+  xy: 122, 7
+  size: 114, 132
+  orig: 140, 176
+  offset: 13, 22
+  index: -1
+texiao/jianjuexuezhuihun_00050
+  rotate: false
+  xy: 2, 8
+  size: 118, 131
+  orig: 140, 176
+  offset: 9, 23
+  index: -1
+texiao/jianjuexuezhuihun_00051
+  rotate: false
+  xy: 463, 9
+  size: 110, 130
+  orig: 140, 176
+  offset: 17, 23
+  index: -1
+texiao/jianjuexuezhuihun_00052
+  rotate: false
+  xy: 349, 10
+  size: 112, 129
+  orig: 140, 176
+  offset: 15, 23
+  index: -1
+texiao/jianjuexuezhuihun_00053
+  rotate: false
+  xy: 575, 16
+  size: 106, 123
+  orig: 140, 176
+  offset: 18, 26
+  index: -1
+texiao/jianxiao_yan_06_00000
+  rotate: false
+  xy: 683, 2
+  size: 29, 39
+  orig: 77, 77
+  offset: 31, 26
+  index: -1
+texiao/jianxiao_yan_06_00001
+  rotate: true
+  xy: 683, 43
+  size: 45, 47
+  orig: 77, 77
+  offset: 26, 26
+  index: -1
+texiao/jianxiao_yan_06_00002
+  rotate: true
+  xy: 683, 90
+  size: 49, 56
+  orig: 77, 77
+  offset: 6, 15
+  index: -1
+texiao/jianxiao_yan_06_00003
+  rotate: true
+  xy: 714, 17
+  size: 24, 33
+  orig: 77, 77
+  offset: 24, 28
+  index: -1

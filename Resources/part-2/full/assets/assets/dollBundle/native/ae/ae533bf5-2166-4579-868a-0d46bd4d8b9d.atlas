@@ -1,0 +1,216 @@
+
+doll_hook_line.png
+size: 1756,132
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+doll_dianzi2_00
+  rotate: true
+  xy: 1536, 5
+  size: 45, 64
+  orig: 100, 100
+  offset: 8, 32
+  index: -1
+doll_dianzi2_01
+  rotate: true
+  xy: 1202, 3
+  size: 37, 48
+  orig: 100, 100
+  offset: 9, 43
+  index: -1
+doll_dianzi2_02
+  rotate: true
+  xy: 1033, 3
+  size: 32, 39
+  orig: 100, 100
+  offset: 13, 52
+  index: -1
+doll_dianzi2_03
+  rotate: false
+  xy: 1033, 37
+  size: 81, 93
+  orig: 100, 100
+  offset: 12, 5
+  index: -1
+doll_dianzi2_04
+  rotate: false
+  xy: 1292, 44
+  size: 83, 86
+  orig: 100, 100
+  offset: 10, 4
+  index: -1
+doll_dianzi2_05
+  rotate: false
+  xy: 1461, 2
+  size: 73, 48
+  orig: 100, 100
+  offset: 13, 8
+  index: -1
+doll_dianzi2_06
+  rotate: true
+  xy: 1602, 2
+  size: 50, 44
+  orig: 100, 100
+  offset: 16, 11
+  index: -1
+doll_dianzi2_07
+  rotate: true
+  xy: 1116, 42
+  size: 88, 85
+  orig: 100, 100
+  offset: 10, 3
+  index: -1
+doll_dianzi2_08
+  rotate: false
+  xy: 1578, 54
+  size: 66, 76
+  orig: 100, 100
+  offset: 12, 2
+  index: -1
+doll_dianzi2_09
+  rotate: false
+  xy: 1646, 67
+  size: 49, 63
+  orig: 100, 100
+  offset: 14, 3
+  index: -1
+doll_dianzi2_10
+  rotate: false
+  xy: 1203, 43
+  size: 87, 87
+  orig: 100, 100
+  offset: 11, 5
+  index: -1
+doll_dianzi2_11
+  rotate: true
+  xy: 1461, 52
+  size: 78, 69
+  orig: 100, 100
+  offset: 19, 22
+  index: -1
+doll_dianzi2_12
+  rotate: true
+  xy: 1139, 2
+  size: 38, 61
+  orig: 100, 100
+  offset: 57, 26
+  index: -1
+doll_dianzi2_13
+  rotate: true
+  xy: 1377, 46
+  size: 84, 82
+  orig: 100, 100
+  offset: 9, 5
+  index: -1
+doll_dianzi2_14
+  rotate: true
+  xy: 1532, 52
+  size: 78, 44
+  orig: 100, 100
+  offset: 10, 9
+  index: -1
+doll_dianzi2_15
+  rotate: false
+  xy: 1107, 5
+  size: 30, 30
+  orig: 100, 100
+  offset: 12, 12
+  index: -1
+doll_dianzi_00
+  rotate: true
+  xy: 1252, 13
+  size: 28, 27
+  orig: 130, 130
+  offset: 58, 102
+  index: -1
+doll_dianzi_01
+  rotate: true
+  xy: 1281, 19
+  size: 22, 20
+  orig: 130, 130
+  offset: 58, 109
+  index: -1
+doll_dianzi_02
+  rotate: true
+  xy: 1074, 3
+  size: 32, 31
+  orig: 130, 130
+  offset: 45, 98
+  index: -1
+doll_dianzi_03
+  rotate: false
+  xy: 1648, 6
+  size: 59, 59
+  orig: 130, 130
+  offset: 18, 70
+  index: -1
+doll_dianzi_04
+  rotate: false
+  xy: 965, 2
+  size: 66, 128
+  orig: 130, 130
+  offset: 15, 1
+  index: -1
+doll_dianzi_06
+  rotate: false
+  xy: 757, 2
+  size: 102, 128
+  orig: 130, 130
+  offset: 1, 1
+  index: -1
+doll_dianzi_07
+  rotate: false
+  xy: 2, 2
+  size: 128, 128
+  orig: 130, 130
+  offset: 1, 1
+  index: -1
+doll_dianzi_08
+  rotate: false
+  xy: 522, 2
+  size: 127, 128
+  orig: 130, 130
+  offset: 1, 1
+  index: -1
+doll_dianzi_09
+  rotate: true
+  xy: 861, 2
+  size: 128, 102
+  orig: 130, 130
+  offset: 1, 27
+  index: -1
+doll_dianzi_10
+  rotate: false
+  xy: 132, 2
+  size: 128, 128
+  orig: 130, 130
+  offset: 1, 1
+  index: -1
+doll_dianzi_11
+  rotate: false
+  xy: 262, 2
+  size: 128, 128
+  orig: 130, 130
+  offset: 1, 1
+  index: -1
+doll_dianzi_12
+  rotate: false
+  xy: 651, 2
+  size: 104, 128
+  orig: 130, 130
+  offset: 1, 1
+  index: -1
+doll_dianzi_13
+  rotate: false
+  xy: 392, 2
+  size: 128, 128
+  orig: 130, 130
+  offset: 1, 1
+  index: -1
+shine_zww
+  rotate: false
+  xy: 1697, 71
+  size: 57, 59
+  orig: 64, 64
+  offset: 4, 3
+  index: -1

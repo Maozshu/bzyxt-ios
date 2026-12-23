@@ -1,0 +1,118 @@
+
+huimaq_eff.png
+size: 439,127
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+blood03_00
+  rotate: false
+  xy: 102, 106
+  size: 68, 20
+  orig: 100, 40
+  offset: 0, 20
+  index: -1
+blood03_01
+  rotate: false
+  xy: 340, 1
+  size: 98, 24
+  orig: 100, 40
+  offset: 0, 16
+  index: -1
+blood03_02
+  rotate: false
+  xy: 202, 76
+  size: 94, 28
+  orig: 100, 40
+  offset: 0, 9
+  index: -1
+blood03_03
+  rotate: false
+  xy: 1, 81
+  size: 99, 30
+  orig: 100, 40
+  offset: 0, 2
+  index: -1
+blood03_04
+  rotate: false
+  xy: 102, 76
+  size: 98, 28
+  orig: 100, 40
+  offset: 2, 1
+  index: -1
+blood03_05
+  rotate: false
+  xy: 172, 106
+  size: 68, 18
+  orig: 100, 40
+  offset: 7, 4
+  index: -1
+ty_xueye1_00
+  rotate: false
+  xy: 388, 77
+  size: 40, 40
+  orig: 80, 80
+  offset: 3, 25
+  index: -1
+ty_xueye1_01
+  rotate: true
+  xy: 397, 27
+  size: 48, 40
+  orig: 80, 80
+  offset: 4, 26
+  index: -1
+ty_xueye1_02
+  rotate: true
+  xy: 298, 63
+  size: 57, 54
+  orig: 80, 80
+  offset: 5, 18
+  index: -1
+ty_xueye1_03
+  rotate: false
+  xy: 280, 1
+  size: 58, 60
+  orig: 80, 80
+  offset: 3, 12
+  index: -1
+ty_xueye1_04
+  rotate: false
+  xy: 211, 1
+  size: 67, 68
+  orig: 80, 80
+  offset: 2, 8
+  index: -1
+ty_xueye1_05
+  rotate: false
+  xy: 1, 1
+  size: 67, 78
+  orig: 80, 80
+  offset: 5, 0
+  index: -1
+ty_xueye1_06
+  rotate: true
+  xy: 70, 1
+  size: 73, 71
+  orig: 80, 80
+  offset: 7, 7
+  index: -1
+ty_xueye1_07
+  rotate: false
+  xy: 143, 1
+  size: 66, 73
+  orig: 80, 80
+  offset: 9, 2
+  index: -1
+ty_xueye1_08
+  rotate: false
+  xy: 354, 63
+  size: 32, 53
+  orig: 80, 80
+  offset: 10, 12
+  index: -1
+ty_xueye1_09
+  rotate: true
+  xy: 340, 27
+  size: 34, 55
+  orig: 80, 80
+  offset: 10, 7
+  index: -1

@@ -1,0 +1,41 @@
+
+Qduzhua.png
+size: 124,20
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+duzhua_00
+  rotate: false
+  xy: 2, 5
+  size: 17, 12
+  orig: 31, 31
+  offset: 12, 17
+  index: -1
+duzhua_01
+  rotate: true
+  xy: 75, 2
+  size: 15, 21
+  orig: 31, 31
+  offset: 8, 7
+  index: -1
+duzhua_02
+  rotate: true
+  xy: 98, 2
+  size: 15, 24
+  orig: 31, 31
+  offset: 8, 4
+  index: -1
+duzhua_03
+  rotate: true
+  xy: 48, 3
+  size: 14, 25
+  orig: 31, 31
+  offset: 9, 3
+  index: -1
+duzhua_04
+  rotate: true
+  xy: 21, 3
+  size: 14, 25
+  orig: 31, 31
+  offset: 9, 3
+  index: -1

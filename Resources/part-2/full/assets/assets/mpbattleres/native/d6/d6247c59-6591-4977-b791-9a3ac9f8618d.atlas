@@ -1,0 +1,27 @@
+
+QZhuaguzhang.png
+size: 76,36
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Sanzhang_01
+  rotate: false
+  xy: 36, 17
+  size: 35, 17
+  orig: 36, 17
+  offset: 1, 0
+  index: -1
+Sanzhang_02
+  rotate: true
+  xy: 36, 3
+  size: 12, 15
+  orig: 14, 16
+  offset: 1, 0
+  index: -1
+Sanzhang_03
+  rotate: false
+  xy: 2, 2
+  size: 32, 32
+  orig: 32, 35
+  offset: 0, 1
+  index: -1

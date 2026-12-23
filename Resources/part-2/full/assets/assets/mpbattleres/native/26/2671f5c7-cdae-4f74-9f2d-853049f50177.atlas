@@ -1,0 +1,111 @@
+
+Qyanm.png
+size: 44,292
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+qis0001
+  rotate: false
+  xy: 19, 273
+  size: 17, 15
+  orig: 47, 34
+  offset: 15, 6
+  index: -1
+qis0002
+  rotate: false
+  xy: 2, 202
+  size: 31, 25
+  orig: 47, 34
+  offset: 8, 4
+  index: -1
+qis0003
+  rotate: false
+  xy: 2, 175
+  size: 33, 25
+  orig: 47, 34
+  offset: 7, 4
+  index: -1
+qis0004
+  rotate: false
+  xy: 2, 147
+  size: 35, 26
+  orig: 47, 34
+  offset: 6, 4
+  index: -1
+qis0005
+  rotate: false
+  xy: 2, 90
+  size: 36, 27
+  orig: 47, 34
+  offset: 5, 3
+  index: -1
+qis0006
+  rotate: false
+  xy: 2, 2
+  size: 38, 28
+  orig: 47, 34
+  offset: 4, 3
+  index: -1
+qis0007
+  rotate: false
+  xy: 2, 119
+  size: 36, 26
+  orig: 47, 34
+  offset: 5, 4
+  index: -1
+qis0008
+  rotate: false
+  xy: 2, 61
+  size: 37, 27
+  orig: 47, 34
+  offset: 5, 4
+  index: -1
+qis0009
+  rotate: false
+  xy: 2, 32
+  size: 38, 27
+  orig: 47, 34
+  offset: 4, 4
+  index: -1
+qis0010
+  rotate: false
+  xy: 2, 229
+  size: 33, 21
+  orig: 47, 34
+  offset: 4, 10
+  index: -1
+qis0011
+  rotate: false
+  xy: 2, 252
+  size: 31, 19
+  orig: 47, 34
+  offset: 5, 10
+  index: -1
+qis0012
+  rotate: false
+  xy: 6, 286
+  size: 2, 2
+  orig: 47, 34
+  offset: 18, 11
+  index: -1
+qis0013
+  rotate: false
+  xy: 10, 286
+  size: 2, 2
+  orig: 47, 34
+  offset: 18, 11
+  index: -1
+qis0014
+  rotate: true
+  xy: 2, 287
+  size: 1, 2
+  orig: 47, 34
+  offset: 18, 11
+  index: -1
+qis0015
+  rotate: false
+  xy: 14, 285
+  size: 3, 3
+  orig: 47, 34
+  offset: 17, 11
+  index: -1

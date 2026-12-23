@@ -1,0 +1,83 @@
+
+feng.png
+size: 504,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+HSfeng_01
+  rotate: true
+  xy: 425, 422
+  size: 89, 73
+  orig: 720, 212
+  offset: 0, 94
+  index: -1
+HSfeng_02
+  rotate: false
+  xy: 283, 6
+  size: 216, 130
+  orig: 720, 212
+  offset: 0, 39
+  index: -1
+HSfeng_03
+  rotate: false
+  xy: 0, 354
+  size: 423, 157
+  orig: 720, 212
+  offset: 0, 11
+  index: -1
+HSfeng_04
+  rotate: false
+  xy: 0, 266
+  size: 452, 86
+  orig: 720, 212
+  offset: 85, 8
+  index: -1
+HSfeng_05
+  rotate: false
+  xy: 0, 75
+  size: 281, 76
+  orig: 720, 212
+  offset: 247, 7
+  index: -1
+HSfeng_06
+  rotate: false
+  xy: 318, 138
+  size: 166, 76
+  orig: 720, 212
+  offset: 383, 7
+  index: -1
+HSfeng_07
+  rotate: false
+  xy: 0, 0
+  size: 257, 73
+  orig: 720, 212
+  offset: 407, 11
+  index: -1
+HSfeng_08
+  rotate: false
+  xy: 0, 204
+  size: 314, 60
+  orig: 720, 212
+  offset: 406, 23
+  index: -1
+HSfeng_09
+  rotate: false
+  xy: 0, 153
+  size: 316, 49
+  orig: 720, 212
+  offset: 404, 25
+  index: -1
+HSfeng_10
+  rotate: false
+  xy: 316, 216
+  size: 158, 48
+  orig: 720, 212
+  offset: 562, 27
+  index: -1
+HSyezi
+  rotate: false
+  xy: 425, 374
+  size: 79, 46
+  orig: 82, 47
+  offset: 3, 1
+  index: -1

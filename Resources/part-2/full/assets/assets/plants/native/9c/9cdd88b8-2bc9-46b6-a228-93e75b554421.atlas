@@ -1,0 +1,13 @@
+
+chengshu_3928.png
+size: 144,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+jianxue_02
+  rotate: false
+  xy: 2, 2
+  size: 140, 122
+  orig: 150, 150
+  offset: 5, 5
+  index: -1

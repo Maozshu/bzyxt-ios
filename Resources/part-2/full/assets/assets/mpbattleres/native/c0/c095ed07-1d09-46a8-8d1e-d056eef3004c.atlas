@@ -1,0 +1,76 @@
+
+Tdufen.png
+size: 68,120
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fen_00
+  rotate: true
+  xy: 38, 73
+  size: 20, 27
+  orig: 25, 37
+  offset: 2, 9
+  index: -1
+fen_01
+  rotate: true
+  xy: 37, 50
+  size: 21, 29
+  orig: 25, 37
+  offset: 2, 7
+  index: -1
+fen_02
+  rotate: true
+  xy: 36, 6
+  size: 21, 30
+  orig: 25, 37
+  offset: 2, 6
+  index: -1
+fen_03
+  rotate: true
+  xy: 2, 23
+  size: 22, 32
+  orig: 25, 37
+  offset: 1, 4
+  index: -1
+fen_04
+  rotate: true
+  xy: 2, 68
+  size: 22, 33
+  orig: 25, 37
+  offset: 1, 3
+  index: -1
+fen_05
+  rotate: true
+  xy: 2, 92
+  size: 23, 34
+  orig: 25, 37
+  offset: 1, 2
+  index: -1
+fen_06
+  rotate: true
+  xy: 2, 47
+  size: 19, 33
+  orig: 25, 37
+  offset: 3, 2
+  index: -1
+fen_07
+  rotate: true
+  xy: 2, 2
+  size: 19, 26
+  orig: 25, 37
+  offset: 3, 11
+  index: -1
+fen_08
+  rotate: true
+  xy: 37, 29
+  size: 19, 27
+  orig: 25, 37
+  offset: 3, 10
+  index: -1
+fen_09
+  rotate: true
+  xy: 38, 95
+  size: 20, 27
+  orig: 25, 37
+  offset: 2, 9
+  index: -1

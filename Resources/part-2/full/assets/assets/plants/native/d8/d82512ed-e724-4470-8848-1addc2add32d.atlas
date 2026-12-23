@@ -1,0 +1,202 @@
+
+11193_dogaction.png
+size: 436,328
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+gouhan_01
+  rotate: false
+  xy: 2, 244
+  size: 142, 82
+  orig: 148, 82
+  offset: 1, 0
+  index: -1
+gouhan_02
+  rotate: false
+  xy: 2, 160
+  size: 132, 82
+  orig: 148, 82
+  offset: 1, 0
+  index: -1
+gouniao_01
+  rotate: false
+  xy: 2, 68
+  size: 112, 90
+  orig: 114, 90
+  offset: 2, 0
+  index: -1
+gouniao_02
+  rotate: true
+  xy: 414, 59
+  size: 13, 16
+  orig: 13, 17
+  offset: 0, 0
+  index: -1
+gouniao_03
+  rotate: true
+  xy: 375, 32
+  size: 25, 18
+  orig: 25, 18
+  offset: 0, 0
+  index: -1
+gouniao_04
+  rotate: true
+  xy: 414, 74
+  size: 21, 16
+  orig: 25, 18
+  offset: 1, 2
+  index: -1
+gouniao_05
+  rotate: true
+  xy: 375, 59
+  size: 29, 13
+  orig: 29, 14
+  offset: 0, 0
+  index: -1
+goupaoshen
+  rotate: true
+  xy: 391, 250
+  size: 76, 39
+  orig: 76, 44
+  offset: 0, 4
+  index: -1
+goupaotou
+  rotate: false
+  xy: 179, 4
+  size: 84, 77
+  orig: 86, 77
+  offset: 1, 0
+  index: -1
+goupaotui1
+  rotate: false
+  xy: 390, 68
+  size: 22, 27
+  orig: 22, 27
+  offset: 0, 0
+  index: -1
+goupaotui2
+  rotate: true
+  xy: 413, 42
+  size: 15, 17
+  orig: 28, 18
+  offset: 1, 1
+  index: -1
+goupaotui3
+  rotate: false
+  xy: 375, 6
+  size: 22, 24
+  orig: 23, 25
+  offset: 1, 1
+  index: -1
+goupaotui4
+  rotate: false
+  xy: 395, 45
+  size: 16, 21
+  orig: 16, 22
+  offset: 0, 1
+  index: -1
+goupaowei
+  rotate: false
+  xy: 399, 24
+  size: 14, 16
+  orig: 15, 16
+  offset: 0, 0
+  index: -1
+gouqiA
+  rotate: true
+  xy: 179, 83
+  size: 84, 78
+  orig: 86, 78
+  offset: 1, 0
+  index: -1
+gouqiB
+  rotate: true
+  xy: 329, 90
+  size: 83, 53
+  orig: 86, 54
+  offset: 2, 1
+  index: -1
+goushenA_01
+  rotate: true
+  xy: 116, 64
+  size: 94, 61
+  orig: 94, 61
+  offset: 0, 0
+  index: -1
+goutang_01
+  rotate: true
+  xy: 385, 166
+  size: 82, 47
+  orig: 92, 47
+  offset: 8, 0
+  index: -1
+goutang_02
+  rotate: false
+  xy: 265, 12
+  size: 82, 69
+  orig: 82, 69
+  offset: 0, 0
+  index: -1
+goutang_03
+  rotate: false
+  xy: 83, 10
+  size: 89, 52
+  orig: 90, 54
+  offset: 1, 0
+  index: -1
+goutang_04
+  rotate: true
+  xy: 259, 83
+  size: 84, 68
+  orig: 85, 70
+  offset: 0, 2
+  index: -1
+goutouA_01
+  rotate: false
+  xy: 2, 2
+  size: 79, 64
+  orig: 79, 64
+  offset: 0, 0
+  index: -1
+goutuxue_01
+  rotate: false
+  xy: 146, 169
+  size: 115, 79
+  orig: 117, 79
+  offset: 2, 0
+  index: -1
+goutuxue_02
+  rotate: false
+  xy: 270, 251
+  size: 119, 75
+  orig: 119, 75
+  offset: 0, 0
+  index: -1
+gouyanA
+  rotate: true
+  xy: 384, 97
+  size: 67, 42
+  orig: 69, 43
+  offset: 2, 0
+  index: -1
+gouyaowei_01
+  rotate: false
+  xy: 146, 250
+  size: 122, 76
+  orig: 124, 85
+  offset: 0, 9
+  index: -1
+gouyaowei_02
+  rotate: false
+  xy: 270, 175
+  size: 113, 74
+  orig: 121, 83
+  offset: 0, 9
+  index: -1
+xdxue
+  rotate: true
+  xy: 349, 7
+  size: 81, 24
+  orig: 84, 28
+  offset: 0, 3
+  index: -1

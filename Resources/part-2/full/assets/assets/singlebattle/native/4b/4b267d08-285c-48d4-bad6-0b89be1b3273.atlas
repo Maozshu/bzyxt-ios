@@ -1,0 +1,76 @@
+
+JianXieetx1.png
+size: 492,492
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+jianbasejg2_00
+  rotate: false
+  xy: 77, 310
+  size: 179, 180
+  orig: 193, 193
+  offset: 3, 3
+  index: -1
+jianbasejg2_01
+  rotate: false
+  xy: 258, 333
+  size: 179, 157
+  orig: 193, 193
+  offset: 3, 27
+  index: -1
+jianbasejg2_02
+  rotate: false
+  xy: 77, 176
+  size: 165, 132
+  orig: 193, 193
+  offset: 15, 51
+  index: -1
+jianbasejg2_03
+  rotate: true
+  xy: 439, 333
+  size: 157, 51
+  orig: 193, 193
+  offset: 18, 126
+  index: -1
+xieejg1_00
+  rotate: false
+  xy: 2, 186
+  size: 73, 304
+  orig: 100, 325
+  offset: 20, 10
+  index: -1
+xieejg1_01
+  rotate: true
+  xy: 2, 6
+  size: 73, 257
+  orig: 100, 325
+  offset: 18, 53
+  index: -1
+xieejg1_02
+  rotate: true
+  xy: 2, 81
+  size: 93, 259
+  orig: 100, 325
+  offset: 0, 54
+  index: -1
+xieejg1_03
+  rotate: false
+  xy: 342, 83
+  size: 76, 248
+  orig: 100, 325
+  offset: 9, 69
+  index: -1
+xieejg1_04
+  rotate: false
+  xy: 263, 81
+  size: 77, 250
+  orig: 100, 325
+  offset: 12, 67
+  index: -1
+xieejg1_05
+  rotate: false
+  xy: 420, 75
+  size: 66, 256
+  orig: 100, 325
+  offset: 12, 61
+  index: -1

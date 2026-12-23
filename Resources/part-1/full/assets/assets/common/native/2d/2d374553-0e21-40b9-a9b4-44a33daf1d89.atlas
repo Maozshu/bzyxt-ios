@@ -1,0 +1,41 @@
+
+shuangxiu_chuang.png
+size: 1804,588
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+beijing
+  rotate: false
+  xy: 724, 111
+  size: 720, 473
+  orig: 720, 498
+  offset: 0, 25
+  index: -1
+chuang
+  rotate: false
+  xy: 2, 2
+  size: 720, 56
+  orig: 720, 69
+  offset: 0, 13
+  index: -1
+chuangyan
+  rotate: false
+  xy: 724, 33
+  size: 720, 76
+  orig: 720, 76
+  offset: 0, 0
+  index: -1
+lianzi
+  rotate: false
+  xy: 2, 60
+  size: 720, 524
+  orig: 720, 524
+  offset: 0, 0
+  index: -1
+suti
+  rotate: true
+  xy: 1446, 149
+  size: 435, 353
+  orig: 435, 354
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,132 @@
+
+QuanShangshentx3.png
+size: 1008,428
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1140xueye_00
+  rotate: false
+  xy: 251, 2
+  size: 94, 92
+  orig: 150, 140
+  offset: 0, 5
+  index: -1
+1140xueye_01
+  rotate: false
+  xy: 799, 238
+  size: 116, 119
+  orig: 150, 140
+  offset: 27, 15
+  index: -1
+1140xueye_02
+  rotate: false
+  xy: 893, 113
+  size: 111, 123
+  orig: 150, 140
+  offset: 38, 13
+  index: -1
+1140xueye_03
+  rotate: true
+  xy: 696, 42
+  size: 98, 127
+  orig: 150, 140
+  offset: 44, 10
+  index: -1
+1140xueye_04
+  rotate: true
+  xy: 2, 15
+  size: 97, 121
+  orig: 150, 140
+  offset: 48, 3
+  index: -1
+1140xueye_05
+  rotate: true
+  xy: 825, 29
+  size: 82, 125
+  orig: 150, 140
+  offset: 52, 0
+  index: -1
+1140xueye_06
+  rotate: true
+  xy: 125, 14
+  size: 80, 124
+  orig: 150, 140
+  offset: 55, 0
+  index: -1
+changspg_c1_00
+  rotate: false
+  xy: 159, 96
+  size: 250, 57
+  orig: 280, 100
+  offset: 21, 3
+  index: -1
+changspg_c1_01
+  rotate: false
+  xy: 221, 155
+  size: 265, 88
+  orig: 280, 100
+  offset: 8, 4
+  index: -1
+changspg_c1_02
+  rotate: false
+  xy: 488, 142
+  size: 201, 94
+  orig: 280, 100
+  offset: 7, 1
+  index: -1
+changspg_c1_03
+  rotate: false
+  xy: 691, 142
+  size: 200, 94
+  orig: 280, 100
+  offset: 7, 1
+  index: -1
+changspg_c1_04
+  rotate: false
+  xy: 556, 49
+  size: 138, 91
+  orig: 280, 100
+  offset: 6, 7
+  index: -1
+jiugu_zj_00
+  rotate: false
+  xy: 435, 252
+  size: 200, 171
+  orig: 243, 225
+  offset: 39, 33
+  index: -1
+jiugu_zj_01
+  rotate: false
+  xy: 221, 245
+  size: 212, 178
+  orig: 243, 225
+  offset: 25, 26
+  index: -1
+jiugu_zj_02
+  rotate: false
+  xy: 2, 242
+  size: 217, 181
+  orig: 243, 225
+  offset: 20, 25
+  index: -1
+jiugu_zj_03
+  rotate: true
+  xy: 637, 238
+  size: 185, 160
+  orig: 243, 225
+  offset: 19, 31
+  index: -1
+jiugu_zj_04
+  rotate: true
+  xy: 2, 114
+  size: 126, 155
+  orig: 243, 225
+  offset: 24, 34
+  index: -1
+jiugu_zj_05
+  rotate: true
+  xy: 411, 50
+  size: 90, 143
+  orig: 243, 225
+  offset: 20, 38
+  index: -1

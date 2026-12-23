@@ -1,0 +1,104 @@
+
+125701001atk.png
+size: 512,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+texiao/bianTX_01
+  rotate: false
+  xy: 381, 84
+  size: 99, 74
+  orig: 103, 76
+  offset: 0, 0
+  index: -1
+texiao/bianTX_02
+  rotate: false
+  xy: 277, 84
+  size: 102, 74
+  orig: 103, 76
+  offset: 0, 0
+  index: -1
+texiao/bian_feng0002
+  rotate: true
+  xy: 297, 295
+  size: 185, 69
+  orig: 210, 108
+  offset: 21, 10
+  index: -1
+texiao/bian_feng0003
+  rotate: false
+  xy: 2, 378
+  size: 205, 102
+  orig: 210, 108
+  offset: 2, 6
+  index: -1
+texiao/bian_feng0004
+  rotate: false
+  xy: 2, 289
+  size: 202, 87
+  orig: 210, 108
+  offset: 6, 6
+  index: -1
+texiao/texiaofucheng_guang
+  rotate: false
+  xy: 107, 133
+  size: 168, 51
+  orig: 180, 60
+  offset: 6, 5
+  index: -1
+texiao/texiaofucheng_guang2
+  rotate: true
+  xy: 209, 331
+  size: 149, 86
+  orig: 150, 108
+  offset: 1, 15
+  index: -1
+texiao/yan01
+  rotate: false
+  xy: 116, 196
+  size: 86, 91
+  orig: 130, 131
+  offset: 27, 23
+  index: -1
+texiao/yan02
+  rotate: true
+  xy: 2, 87
+  size: 99, 103
+  orig: 130, 131
+  offset: 18, 16
+  index: -1
+texiao/yan03
+  rotate: true
+  xy: 206, 186
+  size: 107, 109
+  orig: 130, 131
+  offset: 13, 13
+  index: -1
+texiao/yan04
+  rotate: true
+  xy: 368, 254
+  size: 111, 112
+  orig: 130, 131
+  offset: 11, 11
+  index: -1
+texiao/yan05
+  rotate: false
+  xy: 368, 367
+  size: 112, 113
+  orig: 130, 131
+  offset: 10, 11
+  index: -1
+texiao/yan06
+  rotate: false
+  xy: 2, 188
+  size: 112, 99
+  orig: 130, 131
+  offset: 9, 24
+  index: -1
+texiao/yan07
+  rotate: false
+  xy: 317, 160
+  size: 112, 92
+  orig: 130, 131
+  offset: 10, 31
+  index: -1

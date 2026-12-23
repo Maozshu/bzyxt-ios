@@ -1,0 +1,41 @@
+
+huaban.png
+size: 1024,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+flower1
+  rotate: false
+  xy: 248, 28
+  size: 106, 108
+  orig: 107, 109
+  offset: 0, 0
+  index: -1
+flower2_00
+  rotate: true
+  xy: 144, 7
+  size: 129, 102
+  orig: 130, 110
+  offset: 0, 3
+  index: -1
+flower3_00
+  rotate: true
+  xy: 356, 20
+  size: 116, 98
+  orig: 128, 108
+  offset: 5, 5
+  index: -1
+flower4_00
+  rotate: false
+  xy: 456, 70
+  size: 159, 66
+  orig: 160, 70
+  offset: 1, 1
+  index: -1
+huahua
+  rotate: false
+  xy: 2, 2
+  size: 140, 134
+  orig: 150, 150
+  offset: 4, 7
+  index: -1

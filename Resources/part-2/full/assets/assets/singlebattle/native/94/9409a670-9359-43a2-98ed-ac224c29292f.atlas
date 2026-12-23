@@ -1,0 +1,48 @@
+
+DaoXieetx1.png
+size: 448,448
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+texiao/xieedao/xieepugong_00000
+  rotate: true
+  xy: 2, 42
+  size: 213, 124
+  orig: 304, 208
+  offset: 4, 5
+  index: -1
+texiao/xieedao/xieepugong_00001
+  rotate: false
+  xy: 2, 257
+  size: 288, 187
+  orig: 304, 208
+  offset: 4, 5
+  index: -1
+texiao/xieedao/xieepugong_00003
+  rotate: false
+  xy: 128, 65
+  size: 131, 190
+  orig: 304, 208
+  offset: 162, 8
+  index: -1
+texiao/xieedao/xieepugong_00005
+  rotate: false
+  xy: 292, 282
+  size: 152, 162
+  orig: 304, 208
+  offset: 144, 37
+  index: -1
+texiao/xieedao/xieepugong_00006
+  rotate: true
+  xy: 292, 126
+  size: 154, 138
+  orig: 304, 208
+  offset: 142, 61
+  index: -1
+texiao/xieedao/xieepugong_00012
+  rotate: false
+  xy: 261, 31
+  size: 159, 93
+  orig: 304, 208
+  offset: 122, 99
+  index: -1

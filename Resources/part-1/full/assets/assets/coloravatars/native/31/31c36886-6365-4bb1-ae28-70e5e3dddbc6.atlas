@@ -1,0 +1,132 @@
+
+friend_partner25.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+anqi_tongyong
+  rotate: false
+  xy: 0, 164
+  size: 276, 47
+  orig: 276, 47
+  offset: 0, 0
+  index: -1
+anqi_tongyong_00
+  rotate: false
+  xy: 0, 47
+  size: 138, 24
+  orig: 138, 24
+  offset: 0, 0
+  index: -1
+friend_partner25_01
+  rotate: false
+  xy: 258, 24
+  size: 83, 82
+  orig: 83, 82
+  offset: 0, 0
+  index: -1
+friend_partner25_02
+  rotate: false
+  xy: 468, 140
+  size: 10, 18
+  orig: 10, 18
+  offset: 0, 0
+  index: -1
+friend_partner25_03
+  rotate: true
+  xy: 111, 14
+  size: 21, 64
+  orig: 21, 64
+  offset: 0, 0
+  index: -1
+friend_partner25_04
+  rotate: false
+  xy: 472, 25
+  size: 32, 47
+  orig: 32, 47
+  offset: 0, 0
+  index: -1
+friend_partner25_05
+  rotate: false
+  xy: 45, 20
+  size: 64, 25
+  orig: 64, 25
+  offset: 0, 0
+  index: -1
+friend_partner25_06
+  rotate: false
+  xy: 194, 42
+  size: 50, 29
+  orig: 50, 29
+  offset: 0, 0
+  index: -1
+friend_partner25_07
+  rotate: 270
+  xy: 343, 48
+  size: 58, 94
+  orig: 58, 94
+  offset: 0, 0
+  index: -1
+friend_partner25_08
+  rotate: true
+  xy: 0, 5
+  size: 40, 43
+  orig: 40, 46
+  offset: 0, 0
+  index: -1
+friend_partner25_09
+  rotate: false
+  xy: 459, 74
+  size: 45, 85
+  orig: 45, 85
+  offset: 0, 0
+  index: -1
+friend_partner25_10
+  rotate: true
+  xy: 345, 21
+  size: 32, 83
+  orig: 33, 83
+  offset: 0, 0
+  index: -1
+friend_partner25_11
+  rotate: false
+  xy: 439, 1
+  size: 32, 83
+  orig: 33, 83
+  offset: 0, 0
+  index: -1
+friend_partner25_12
+  rotate: false
+  xy: 140, 1
+  size: 101, 70
+  orig: 101, 70
+  offset: 0, 0
+  index: -1
+line_00
+  rotate: true
+  xy: 258, 108
+  size: 50, 208
+  orig: 87, 256
+  offset: 18, 47
+  index: -1
+line_01
+  rotate: true
+  xy: 278, 160
+  size: 51, 227
+  orig: 87, 256
+  offset: 19, 0
+  index: -1
+line_02
+  rotate: true
+  xy: 0, 119
+  size: 43, 256
+  orig: 87, 256
+  offset: 24, 0
+  index: -1
+line_03
+  rotate: true
+  xy: 0, 73
+  size: 33, 256
+  orig: 87, 256
+  offset: 29, 0
+  index: -1

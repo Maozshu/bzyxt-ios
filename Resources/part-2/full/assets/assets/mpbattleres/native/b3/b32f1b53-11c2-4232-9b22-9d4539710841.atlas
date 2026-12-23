@@ -1,0 +1,90 @@
+
+Qqishang.png
+size: 184,80
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fsg_00
+  rotate: false
+  xy: 162, 13
+  size: 14, 13
+  orig: 37, 31
+  offset: 12, 6
+  index: -1
+fsg_01
+  rotate: true
+  xy: 2, 2
+  size: 28, 22
+  orig: 37, 31
+  offset: 5, 4
+  index: -1
+fsg_02
+  rotate: false
+  xy: 131, 4
+  size: 29, 22
+  orig: 37, 31
+  offset: 5, 4
+  index: -1
+fsg_03
+  rotate: false
+  xy: 99, 4
+  size: 30, 23
+  orig: 37, 31
+  offset: 4, 4
+  index: -1
+fsg_04
+  rotate: false
+  xy: 151, 54
+  size: 31, 24
+  orig: 37, 31
+  offset: 3, 3
+  index: -1
+fsg_05
+  rotate: false
+  xy: 116, 54
+  size: 33, 24
+  orig: 37, 31
+  offset: 2, 3
+  index: -1
+fsg_06
+  rotate: false
+  xy: 116, 29
+  size: 31, 23
+  orig: 37, 31
+  offset: 3, 4
+  index: -1
+fsg_07
+  rotate: false
+  xy: 149, 28
+  size: 31, 24
+  orig: 37, 31
+  offset: 3, 4
+  index: -1
+fsg_08
+  rotate: false
+  xy: 64, 6
+  size: 33, 24
+  orig: 37, 31
+  offset: 2, 4
+  index: -1
+fsg_09
+  rotate: true
+  xy: 26, 2
+  size: 28, 18
+  orig: 37, 31
+  offset: 2, 10
+  index: -1
+fsg_10
+  rotate: true
+  xy: 46, 2
+  size: 28, 16
+  orig: 37, 31
+  offset: 2, 10
+  index: -1
+qishang
+  rotate: false
+  xy: 2, 32
+  size: 112, 46
+  orig: 140, 93
+  offset: 4, 25
+  index: -1

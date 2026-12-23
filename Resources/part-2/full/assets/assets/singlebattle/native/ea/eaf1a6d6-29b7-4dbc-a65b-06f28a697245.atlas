@@ -1,0 +1,55 @@
+
+neijinhit.png
+size: 256,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+neijin_tx_00
+  rotate: true
+  xy: 166, 188
+  size: 63, 59
+  orig: 98, 90
+  offset: 11, 16
+  index: -1
+neijin_tx_01
+  rotate: false
+  xy: 93, 2
+  size: 82, 71
+  orig: 98, 90
+  offset: 7, 9
+  index: -1
+neijin_tx_02
+  rotate: true
+  xy: 91, 163
+  size: 88, 73
+  orig: 98, 90
+  offset: 8, 9
+  index: -1
+neijin_tx_03
+  rotate: true
+  xy: 93, 75
+  size: 86, 74
+  orig: 98, 90
+  offset: 6, 8
+  index: -1
+neijin_tx_04
+  rotate: false
+  xy: 2, 6
+  size: 89, 77
+  orig: 98, 90
+  offset: 5, 7
+  index: -1
+neijin_tx_05
+  rotate: false
+  xy: 2, 85
+  size: 87, 81
+  orig: 98, 90
+  offset: 9, 5
+  index: -1
+neijin_tx_06
+  rotate: false
+  xy: 2, 168
+  size: 87, 83
+  orig: 98, 90
+  offset: 9, 2
+  index: -1

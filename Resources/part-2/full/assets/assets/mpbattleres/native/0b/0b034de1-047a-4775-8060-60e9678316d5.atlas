@@ -1,0 +1,160 @@
+
+Sanqitysj.png
+size: 240,532
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+baoxue0001
+  rotate: false
+  xy: 219, 508
+  size: 18, 22
+  orig: 67, 56
+  offset: 26, 16
+  index: -1
+baoxue0002
+  rotate: true
+  xy: 170, 2
+  size: 40, 26
+  orig: 67, 56
+  offset: 18, 18
+  index: -1
+baoxue0003
+  rotate: false
+  xy: 119, 134
+  size: 53, 38
+  orig: 67, 56
+  offset: 6, 10
+  index: -1
+baoxue0004
+  rotate: false
+  xy: 174, 138
+  size: 54, 34
+  orig: 67, 56
+  offset: 5, 11
+  index: -1
+baoxue0005
+  rotate: false
+  xy: 179, 75
+  size: 51, 28
+  orig: 67, 56
+  offset: 10, 17
+  index: -1
+baoxue0006
+  rotate: false
+  xy: 119, 102
+  size: 58, 30
+  orig: 67, 56
+  offset: 9, 15
+  index: -1
+baoxue0007
+  rotate: false
+  xy: 179, 105
+  size: 56, 31
+  orig: 67, 56
+  offset: 2, 15
+  index: -1
+baoxue0008
+  rotate: false
+  xy: 173, 44
+  size: 51, 29
+  orig: 67, 56
+  offset: 11, 15
+  index: -1
+baoxue0009
+  rotate: false
+  xy: 77, 4
+  size: 50, 39
+  orig: 67, 56
+  offset: 6, 13
+  index: -1
+baoxue0010
+  rotate: true
+  xy: 77, 45
+  size: 55, 44
+  orig: 67, 56
+  offset: 5, 8
+  index: -1
+baoxue0011
+  rotate: false
+  xy: 123, 57
+  size: 48, 43
+  orig: 67, 56
+  offset: 1, 9
+  index: -1
+tb_00
+  rotate: true
+  xy: 129, 9
+  size: 46, 39
+  orig: 149, 127
+  offset: 47, 33
+  index: -1
+tb_01
+  rotate: true
+  xy: 2, 2
+  size: 98, 73
+  orig: 149, 127
+  offset: 22, 27
+  index: -1
+tb_02
+  rotate: false
+  xy: 126, 174
+  size: 104, 76
+  orig: 149, 127
+  offset: 18, 26
+  index: -1
+tb_03
+  rotate: false
+  xy: 128, 252
+  size: 110, 79
+  orig: 149, 127
+  offset: 17, 25
+  index: -1
+tb_04
+  rotate: false
+  xy: 2, 102
+  size: 115, 82
+  orig: 149, 127
+  offset: 14, 23
+  index: -1
+tb_05
+  rotate: false
+  xy: 2, 269
+  size: 124, 84
+  orig: 149, 127
+  offset: 11, 21
+  index: -1
+tb_06
+  rotate: false
+  xy: 2, 186
+  size: 122, 81
+  orig: 149, 127
+  offset: 11, 22
+  index: -1
+tb_07
+  rotate: false
+  xy: 2, 355
+  size: 125, 85
+  orig: 149, 127
+  offset: 8, 20
+  index: -1
+tb_08
+  rotate: false
+  xy: 2, 442
+  size: 131, 88
+  orig: 149, 127
+  offset: 5, 18
+  index: -1
+tb_09
+  rotate: false
+  xy: 129, 333
+  size: 109, 82
+  orig: 149, 127
+  offset: 28, 26
+  index: -1
+tb_10
+  rotate: true
+  xy: 135, 417
+  size: 113, 82
+  orig: 149, 127
+  offset: 26, 25
+  index: -1

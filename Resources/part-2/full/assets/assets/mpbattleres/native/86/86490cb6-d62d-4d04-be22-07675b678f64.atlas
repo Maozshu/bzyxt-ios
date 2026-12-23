@@ -1,0 +1,90 @@
+
+Ssuilie.png
+size: 68,192
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+suilie0001
+  rotate: false
+  xy: 42, 123
+  size: 21, 30
+  orig: 42, 38
+  offset: 12, 4
+  index: -1
+suilie0002
+  rotate: false
+  xy: 42, 155
+  size: 20, 34
+  orig: 42, 38
+  offset: 13, 2
+  index: -1
+suilie0003
+  rotate: true
+  xy: 2, 22
+  size: 29, 33
+  orig: 42, 38
+  offset: 5, 3
+  index: -1
+suilie0004
+  rotate: false
+  xy: 2, 92
+  size: 34, 33
+  orig: 42, 38
+  offset: 3, 3
+  index: -1
+suilie0005
+  rotate: false
+  xy: 2, 159
+  size: 38, 30
+  orig: 42, 38
+  offset: 1, 6
+  index: -1
+suilie0006
+  rotate: false
+  xy: 2, 127
+  size: 38, 30
+  orig: 42, 38
+  offset: 1, 6
+  index: -1
+suilie0007
+  rotate: true
+  xy: 34, 53
+  size: 36, 30
+  orig: 42, 38
+  offset: 3, 7
+  index: -1
+suilie0008
+  rotate: true
+  xy: 2, 53
+  size: 37, 30
+  orig: 42, 38
+  offset: 3, 7
+  index: -1
+suilie0009
+  rotate: true
+  xy: 37, 30
+  size: 21, 29
+  orig: 42, 38
+  offset: 20, 9
+  index: -1
+suilie0010
+  rotate: false
+  xy: 38, 91
+  size: 21, 30
+  orig: 42, 38
+  offset: 19, 8
+  index: -1
+suilie0011
+  rotate: true
+  xy: 37, 7
+  size: 21, 28
+  orig: 42, 38
+  offset: 18, 10
+  index: -1
+suilie0012
+  rotate: true
+  xy: 2, 2
+  size: 18, 25
+  orig: 42, 38
+  offset: 19, 13
+  index: -1

@@ -1,0 +1,27 @@
+
+xiaxuetian.png
+size: 448,152
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+heiyeS
+  rotate: true
+  xy: 0, 0
+  size: 149, 265
+  orig: 149, 265
+  offset: 0, 0
+  index: -1
+xuehuaL
+  rotate: false
+  xy: 409, 111
+  size: 38, 38
+  orig: 53, 59
+  offset: 7, 11
+  index: -1
+xuehuaS
+  rotate: true
+  xy: 267, 2
+  size: 147, 140
+  orig: 195, 172
+  offset: 22, 16
+  index: -1

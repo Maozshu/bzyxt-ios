@@ -1,0 +1,83 @@
+
+Stongy.png
+size: 356,356
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+tb_0000
+  rotate: false
+  xy: 2, 26
+  size: 53, 43
+  orig: 149, 127
+  offset: 44, 30
+  index: -1
+tb_0001
+  rotate: false
+  xy: 129, 2
+  size: 107, 80
+  orig: 149, 127
+  offset: 17, 23
+  index: -1
+tb_0002
+  rotate: true
+  xy: 270, 241
+  size: 113, 84
+  orig: 149, 127
+  offset: 13, 20
+  index: -1
+tb_0003
+  rotate: false
+  xy: 136, 84
+  size: 119, 87
+  orig: 149, 127
+  offset: 12, 20
+  index: -1
+tb_0004
+  rotate: false
+  xy: 2, 71
+  size: 125, 91
+  orig: 149, 127
+  offset: 9, 18
+  index: -1
+tb_0005
+  rotate: false
+  xy: 2, 164
+  size: 132, 93
+  orig: 149, 127
+  offset: 6, 16
+  index: -1
+tb_0006
+  rotate: false
+  xy: 139, 173
+  size: 125, 88
+  orig: 149, 127
+  offset: 10, 20
+  index: -1
+tb_0007
+  rotate: false
+  xy: 139, 263
+  size: 129, 91
+  orig: 149, 127
+  offset: 7, 19
+  index: -1
+tb_0008
+  rotate: false
+  xy: 2, 259
+  size: 135, 95
+  orig: 149, 127
+  offset: 4, 17
+  index: -1
+tb_0009
+  rotate: true
+  xy: 257, 6
+  size: 116, 89
+  orig: 149, 127
+  offset: 23, 24
+  index: -1
+tb_0010
+  rotate: true
+  xy: 266, 124
+  size: 115, 88
+  orig: 149, 127
+  offset: 25, 24
+  index: -1

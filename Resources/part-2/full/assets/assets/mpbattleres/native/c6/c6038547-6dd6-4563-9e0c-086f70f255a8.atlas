@@ -1,0 +1,139 @@
+
+Qyingrsdl.png
+size: 800,144
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+dao0001
+  rotate: true
+  xy: 250, 3
+  size: 33, 4
+  orig: 155, 47
+  offset: 52, 21
+  index: -1
+dao0002
+  rotate: false
+  xy: 742, 25
+  size: 56, 16
+  orig: 155, 47
+  offset: 44, 13
+  index: -1
+dao0003
+  rotate: false
+  xy: 446, 20
+  size: 84, 18
+  orig: 155, 47
+  offset: 29, 13
+  index: -1
+dao0004
+  rotate: false
+  xy: 2, 7
+  size: 114, 27
+  orig: 155, 47
+  offset: 20, 9
+  index: -1
+dao0005
+  rotate: false
+  xy: 135, 5
+  size: 113, 31
+  orig: 155, 47
+  offset: 20, 9
+  index: -1
+dao0006
+  rotate: false
+  xy: 267, 3
+  size: 130, 35
+  orig: 155, 47
+  offset: 12, 7
+  index: -1
+dao0007
+  rotate: false
+  xy: 546, 2
+  size: 143, 37
+  orig: 155, 47
+  offset: 6, 5
+  index: -1
+dao0008
+  rotate: false
+  xy: 691, 7
+  size: 49, 34
+  orig: 155, 47
+  offset: 39, 9
+  index: -1
+dao0009
+  rotate: false
+  xy: 399, 4
+  size: 45, 34
+  orig: 155, 47
+  offset: 40, 9
+  index: -1
+dao0010
+  rotate: false
+  xy: 742, 2
+  size: 42, 21
+  orig: 155, 47
+  offset: 40, 12
+  index: -1
+dao0011
+  rotate: true
+  xy: 776, 101
+  size: 41, 21
+  orig: 155, 47
+  offset: 41, 12
+  index: -1
+dao0012
+  rotate: true
+  xy: 776, 64
+  size: 35, 17
+  orig: 155, 47
+  offset: 41, 16
+  index: -1
+dao0013
+  rotate: true
+  xy: 118, 8
+  size: 26, 11
+  orig: 155, 47
+  offset: 46, 22
+  index: -1
+daoguang_00
+  rotate: true
+  xy: 674, 43
+  size: 99, 100
+  orig: 124, 146
+  offset: 16, 11
+  index: -1
+daoguang_01
+  rotate: true
+  xy: 546, 41
+  size: 101, 126
+  orig: 124, 146
+  offset: 14, 4
+  index: -1
+daoguang_02
+  rotate: true
+  xy: 409, 40
+  size: 102, 135
+  orig: 124, 146
+  offset: 14, 4
+  index: -1
+daoguang_03
+  rotate: true
+  xy: 267, 40
+  size: 102, 140
+  orig: 124, 146
+  offset: 15, 4
+  index: -1
+daoguang_04
+  rotate: true
+  xy: 2, 36
+  size: 106, 131
+  orig: 124, 146
+  offset: 11, 12
+  index: -1
+daoguang_05
+  rotate: true
+  xy: 135, 38
+  size: 104, 130
+  orig: 124, 146
+  offset: 13, 14
+  index: -1

@@ -1,0 +1,20 @@
+
+1109qg.png
+size: 160,160
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+texiao/1109/caofei_00
+  rotate: false
+  xy: 0, 36
+  size: 157, 121
+  orig: 160, 128
+  offset: 0, 6
+  index: -1
+texiao/1109/caofei_01
+  rotate: false
+  xy: 0, 36
+  size: 157, 121
+  orig: 160, 128
+  offset: 0, 6
+  index: -1

@@ -1,0 +1,171 @@
+
+skinlight.png
+size: 2048,1616
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skinlight08
+  rotate: true
+  xy: 672, 25
+  size: 540, 663
+  orig: 1080, 1080
+  offset: 251, 217
+  index: -1
+skinlight12
+  rotate: true
+  xy: 1366, 546
+  size: 537, 664
+  orig: 1080, 1080
+  offset: 253, 216
+  index: -1
+skinlight15
+  rotate: true
+  xy: 1378, 1085
+  size: 527, 665
+  orig: 1080, 1080
+  offset: 259, 215
+  index: -1
+skinlight19
+  rotate: true
+  xy: 2, 1101
+  size: 511, 672
+  orig: 1080, 1080
+  offset: 271, 213
+  index: -1
+skinlight60
+  rotate: true
+  xy: 676, 1099
+  size: 513, 700
+  orig: 1080, 1080
+  offset: 267, 193
+  index: -1
+skinlight64
+  rotate: true
+  xy: 2, 574
+  size: 523, 684
+  orig: 1080, 1080
+  offset: 261, 207
+  index: -1
+skinlight67
+  rotate: true
+  xy: 688, 567
+  size: 530, 676
+  orig: 1080, 1080
+  offset: 257, 212
+  index: -1
+skinlight71
+  rotate: true
+  xy: 2, 35
+  size: 537, 668
+  orig: 1080, 1080
+  offset: 253, 216
+  index: -1
+skinlight75
+  rotate: true
+  xy: 1337, 2
+  size: 542, 663
+  orig: 1080, 1080
+  offset: 251, 217
+  index: -1
+
+skinlight2.png
+size: 1700,2044
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skinlight39
+  rotate: false
+  xy: 725, 567
+  size: 966, 712
+  orig: 1080, 1080
+  offset: 42, 178
+  index: -1
+skinlight43
+  rotate: false
+  xy: 2, 1323
+  size: 972, 717
+  orig: 1080, 1080
+  offset: 39, 171
+  index: -1
+skinlight47
+  rotate: true
+  xy: 2, 412
+  size: 909, 721
+  orig: 1080, 1080
+  offset: 71, 167
+  index: -1
+skinlight51
+  rotate: true
+  xy: 976, 1281
+  size: 759, 722
+  orig: 1080, 1080
+  offset: 145, 167
+  index: -1
+skinlight56
+  rotate: true
+  xy: 725, 2
+  size: 563, 719
+  orig: 1080, 1080
+  offset: 246, 173
+  index: -1
+
+skinlight3.png
+size: 2032,1372
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skinlight23
+  rotate: false
+  xy: 1388, 693
+  size: 642, 674
+  orig: 1080, 1080
+  offset: 205, 213
+  index: -1
+skinlight26
+  rotate: false
+  xy: 2, 83
+  size: 726, 677
+  orig: 1080, 1080
+  offset: 162, 213
+  index: -1
+skinlight30
+  rotate: false
+  xy: 730, 2
+  size: 847, 689
+  orig: 1080, 1080
+  offset: 100, 203
+  index: -1
+skinlight54
+  rotate: true
+  xy: 667, 762
+  size: 605, 719
+  orig: 1080, 1080
+  offset: 224, 171
+  index: -1
+skinlight78
+  rotate: true
+  xy: 2, 822
+  size: 545, 663
+  orig: 1080, 1080
+  offset: 249, 217
+  index: -1
+
+skinlight4.png
+size: 1808,712
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skinlight32
+  rotate: false
+  xy: 933, 14
+  size: 871, 694
+  orig: 1080, 1080
+  offset: 88, 198
+  index: -1
+skinlight36
+  rotate: false
+  xy: 2, 2
+  size: 929, 706
+  orig: 1080, 1080
+  offset: 60, 186
+  index: -1

@@ -1,0 +1,20 @@
+
+Tlianhuazhi.png
+size: 248,120
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+64-10
+  rotate: false
+  xy: 214, 70
+  size: 32, 46
+  orig: 47, 47
+  offset: 8, 1
+  index: -1
+lianhua2
+  rotate: true
+  xy: 2, 2
+  size: 114, 210
+  orig: 139, 252
+  offset: 10, 17
+  index: -1

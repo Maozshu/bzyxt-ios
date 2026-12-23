@@ -1,0 +1,27 @@
+
+bulie.png
+size: 216,80
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+gong
+  rotate: true
+  xy: 2, 3
+  size: 74, 84
+  orig: 74, 84
+  offset: 0, 0
+  index: -1
+gongjian
+  rotate: true
+  xy: 88, 2
+  size: 75, 68
+  orig: 75, 68
+  offset: 0, 0
+  index: -1
+gongxian
+  rotate: false
+  xy: 158, 7
+  size: 56, 70
+  orig: 56, 70
+  offset: 0, 0
+  index: -1

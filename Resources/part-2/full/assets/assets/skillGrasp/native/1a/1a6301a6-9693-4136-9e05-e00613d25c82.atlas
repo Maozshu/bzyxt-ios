@@ -1,0 +1,97 @@
+
+xiangzi_ol.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+image/icon_anqi
+  rotate: true
+  xy: 506, 60
+  size: 106, 114
+  orig: 160, 160
+  offset: 28, 21
+  index: -1
+image/icon_bian
+  rotate: true
+  xy: 781, 177
+  size: 125, 122
+  orig: 160, 160
+  offset: 18, 18
+  index: -1
+image/icon_dao
+  rotate: true
+  xy: 781, 73
+  size: 102, 119
+  orig: 160, 160
+  offset: 27, 19
+  index: -1
+image/icon_gun
+  rotate: true
+  xy: 139, 2
+  size: 101, 111
+  orig: 160, 160
+  offset: 30, 24
+  index: -1
+image/icon_jian
+  rotate: true
+  xy: 2, 18
+  size: 85, 135
+  orig: 160, 160
+  offset: 38, 15
+  index: -1
+image/icon_neigong
+  rotate: true
+  xy: 622, 44
+  size: 106, 112
+  orig: 160, 160
+  offset: 24, 31
+  index: -1
+image/icon_qingong
+  rotate: false
+  xy: 816, 304
+  size: 94, 139
+  orig: 160, 160
+  offset: 27, 17
+  index: -1
+image/icon_quan
+  rotate: false
+  xy: 252, 19
+  size: 127, 84
+  orig: 160, 160
+  offset: 20, 31
+  index: -1
+image/open_fx_1
+  rotate: true
+  xy: 694, 304
+  size: 150, 120
+  orig: 150, 120
+  offset: 0, 0
+  index: -1
+image/open_fx_2
+  rotate: false
+  xy: 506, 168
+  size: 150, 134
+  orig: 150, 134
+  offset: 0, 0
+  index: -1
+image/open_fx_3
+  rotate: true
+  xy: 658, 152
+  size: 150, 121
+  orig: 150, 121
+  offset: 0, 0
+  index: -1
+image/open_sui_lie
+  rotate: false
+  xy: 2, 105
+  size: 502, 386
+  orig: 502, 386
+  offset: 0, 0
+  index: -1
+image/xiangzi_yuan_2
+  rotate: false
+  xy: 506, 304
+  size: 186, 187
+  orig: 187, 187
+  offset: 1, 0
+  index: -1

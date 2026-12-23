@@ -1,0 +1,62 @@
+
+Sranshao.png
+size: 152,92
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ranshao_00
+  rotate: false
+  xy: 39, 2
+  size: 30, 25
+  orig: 47, 78
+  offset: 11, 3
+  index: -1
+ranshao_01
+  rotate: true
+  xy: 2, 53
+  size: 36, 48
+  orig: 47, 78
+  offset: 6, 2
+  index: -1
+ranshao_02
+  rotate: false
+  xy: 2, 6
+  size: 35, 45
+  orig: 47, 78
+  offset: 6, 9
+  index: -1
+ranshao_03
+  rotate: false
+  xy: 113, 32
+  size: 35, 57
+  orig: 47, 78
+  offset: 5, 11
+  index: -1
+ranshao_04
+  rotate: true
+  xy: 52, 58
+  size: 31, 59
+  orig: 47, 78
+  offset: 7, 18
+  index: -1
+ranshao_05
+  rotate: true
+  xy: 52, 29
+  size: 27, 55
+  orig: 47, 78
+  offset: 9, 22
+  index: -1
+ranshao_06
+  rotate: true
+  xy: 109, 4
+  size: 26, 37
+  orig: 47, 78
+  offset: 10, 35
+  index: -1
+ranshao_07
+  rotate: true
+  xy: 71, 3
+  size: 24, 36
+  orig: 47, 78
+  offset: 11, 37
+  index: -1

@@ -1,0 +1,83 @@
+
+QshupaiDG.png
+size: 496,76
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+daoguang_00
+  rotate: true
+  xy: 2, 2
+  size: 72, 84
+  orig: 93, 93
+  offset: 13, 6
+  index: -1
+daoguang_01
+  rotate: true
+  xy: 88, 2
+  size: 72, 55
+  orig: 93, 93
+  offset: 13, 35
+  index: -1
+daoguang_02
+  rotate: true
+  xy: 362, 14
+  size: 60, 24
+  orig: 93, 93
+  offset: 15, 56
+  index: -1
+daoguang_03
+  rotate: false
+  xy: 432, 58
+  size: 48, 16
+  orig: 93, 93
+  offset: 19, 61
+  index: -1
+shupaidaoguang_00
+  rotate: false
+  xy: 197, 5
+  size: 57, 69
+  orig: 93, 93
+  offset: 18, 11
+  index: -1
+shupaidaoguang_01
+  rotate: false
+  xy: 256, 5
+  size: 50, 69
+  orig: 93, 93
+  offset: 26, 14
+  index: -1
+shupaidaoguang_02
+  rotate: false
+  xy: 145, 4
+  size: 50, 70
+  orig: 93, 93
+  offset: 27, 15
+  index: -1
+shupaidaoguang_03
+  rotate: false
+  xy: 308, 11
+  size: 52, 63
+  orig: 93, 93
+  offset: 24, 22
+  index: -1
+shupaidaoguang_04
+  rotate: false
+  xy: 388, 15
+  size: 42, 59
+  orig: 93, 93
+  offset: 32, 22
+  index: -1
+shupaidaoguang_05
+  rotate: false
+  xy: 465, 11
+  size: 29, 45
+  orig: 93, 93
+  offset: 39, 36
+  index: -1
+shupaidaoguang_06
+  rotate: false
+  xy: 432, 10
+  size: 31, 46
+  orig: 93, 93
+  offset: 37, 34
+  index: -1

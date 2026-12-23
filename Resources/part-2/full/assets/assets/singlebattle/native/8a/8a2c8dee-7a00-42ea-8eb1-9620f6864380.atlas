@@ -1,0 +1,125 @@
+
+QuanGedoutx3.png
+size: 476,476
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+quanTX/70612-11_00014
+  rotate: true
+  xy: 181, 182
+  size: 53, 18
+  orig: 255, 106
+  offset: 193, 19
+  index: -1
+quanTX/70612-11_00015
+  rotate: false
+  xy: 356, 137
+  size: 117, 75
+  orig: 255, 106
+  offset: 122, 11
+  index: -1
+quanTX/70612-11_00016
+  rotate: false
+  xy: 0, 401
+  size: 190, 75
+  orig: 255, 106
+  offset: 46, 11
+  index: -1
+quanTX/70612-11_00017
+  rotate: true
+  xy: 0, 2
+  size: 172, 82
+  orig: 255, 106
+  offset: 30, 11
+  index: -1
+quanTX/70612-11_00018
+  rotate: false
+  xy: 217, 153
+  size: 137, 82
+  orig: 255, 106
+  offset: 53, 11
+  index: -1
+quanTX/70612-11_00019
+  rotate: true
+  xy: 217, 13
+  size: 122, 83
+  orig: 255, 106
+  offset: 63, 10
+  index: -1
+quanTX/70612-11_00020
+  rotate: true
+  xy: 302, 13
+  size: 122, 83
+  orig: 255, 106
+  offset: 63, 10
+  index: -1
+quanTX/70612-11_00021
+  rotate: false
+  xy: 368, 214
+  size: 97, 80
+  orig: 255, 106
+  offset: 61, 12
+  index: -1
+quanTX/70612-11_00022
+  rotate: false
+  xy: 368, 214
+  size: 97, 80
+  orig: 255, 106
+  offset: 61, 12
+  index: -1
+quanTX/70612-11_00023
+  rotate: false
+  xy: 368, 214
+  size: 97, 80
+  orig: 255, 106
+  offset: 61, 12
+  index: -1
+quanTX/70612-11_00024
+  rotate: true
+  xy: 387, 38
+  size: 97, 78
+  orig: 255, 106
+  offset: 58, 14
+  index: -1
+quanTX/gedouquan_pugong_01_00000
+  rotate: true
+  xy: 84, 15
+  size: 159, 131
+  orig: 220, 165
+  offset: 42, 17
+  index: -1
+quanTX/gedouquan_pugong_01_00001
+  rotate: false
+  xy: 192, 344
+  size: 186, 132
+  orig: 220, 165
+  offset: 19, 17
+  index: -1
+quanTX/gedouquan_pugong_01_00002
+  rotate: false
+  xy: 0, 275
+  size: 185, 124
+  orig: 220, 165
+  offset: 20, 25
+  index: -1
+quanTX/gedouquan_pugong_01_00003
+  rotate: false
+  xy: 187, 237
+  size: 179, 105
+  orig: 220, 165
+  offset: 22, 44
+  index: -1
+quanTX/gedouquan_pugong_01_00004
+  rotate: false
+  xy: 0, 176
+  size: 179, 97
+  orig: 220, 165
+  offset: 20, 52
+  index: -1
+quanTX/gedouquan_pugong_01_00005
+  rotate: true
+  xy: 380, 296
+  size: 180, 96
+  orig: 220, 165
+  offset: 20, 52
+  index: -1

@@ -1,0 +1,34 @@
+
+diujidan.png
+size: 256,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+dan
+  rotate: false
+  xy: 127, 14
+  size: 90, 72
+  orig: 90, 72
+  offset: 0, 0
+  index: -1
+danke1
+  rotate: true
+  xy: 181, 138
+  size: 69, 68
+  orig: 69, 68
+  offset: 0, 0
+  index: -1
+danke2
+  rotate: true
+  xy: 2, 3
+  size: 54, 67
+  orig: 54, 67
+  offset: 0, 0
+  index: -1
+danye
+  rotate: false
+  xy: 2, 20
+  size: 238, 231
+  orig: 238, 231
+  offset: 0, 0
+  index: -1

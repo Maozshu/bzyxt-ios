@@ -1,0 +1,76 @@
+
+1241atk.png
+size: 432,432
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+quanTX/1241/s1
+  rotate: false
+  xy: 0, 93
+  size: 268, 82
+  orig: 273, 85
+  offset: 4, 1
+  index: -1
+quanTX/1241/s10
+  rotate: false
+  xy: 0, 250
+  size: 232, 38
+  orig: 239, 40
+  offset: 3, 1
+  index: -1
+quanTX/1241/s2
+  rotate: true
+  xy: 270, 4
+  size: 253, 92
+  orig: 259, 95
+  offset: 4, 2
+  index: -1
+quanTX/1241/s3
+  rotate: true
+  xy: 291, 259
+  size: 173, 94
+  orig: 179, 97
+  offset: 4, 2
+  index: -1
+quanTX/1241/s4
+  rotate: false
+  xy: 0, 2
+  size: 139, 89
+  orig: 144, 91
+  offset: 4, 1
+  index: -1
+quanTX/1241/s5
+  rotate: false
+  xy: 141, 5
+  size: 120, 86
+  orig: 121, 88
+  offset: 0, 1
+  index: -1
+quanTX/1241/s6
+  rotate: false
+  xy: 0, 290
+  size: 225, 88
+  orig: 227, 91
+  offset: 1, 2
+  index: -1
+quanTX/1241/s7
+  rotate: false
+  xy: 0, 184
+  size: 226, 64
+  orig: 234, 66
+  offset: 6, 1
+  index: -1
+quanTX/1241/s8
+  rotate: true
+  xy: 387, 177
+  size: 255, 45
+  orig: 261, 48
+  offset: 4, 2
+  index: -1
+quanTX/1241/s9
+  rotate: false
+  xy: 0, 380
+  size: 289, 52
+  orig: 292, 55
+  offset: 1, 2
+  index: -1

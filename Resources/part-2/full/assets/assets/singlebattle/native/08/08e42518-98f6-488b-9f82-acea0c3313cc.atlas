@@ -1,0 +1,97 @@
+
+142801002atk.png
+size: 304,268
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1428atk_daorenglow_00
+  rotate: true
+  xy: 272, 34
+  size: 93, 26
+  orig: 128, 32
+  offset: 15, 5
+  index: -1
+1428atk_daorenglow_01
+  rotate: true
+  xy: 25, 86
+  size: 97, 27
+  orig: 128, 32
+  offset: 14, 4
+  index: -1
+1428atk_daorenglow_02
+  rotate: true
+  xy: 203, 129
+  size: 96, 26
+  orig: 128, 32
+  offset: 14, 5
+  index: -1
+1428atk_daorenglow_03
+  rotate: true
+  xy: 216, 31
+  size: 96, 26
+  orig: 128, 32
+  offset: 14, 5
+  index: -1
+1428atk_daorenglow_04
+  rotate: true
+  xy: 231, 129
+  size: 96, 26
+  orig: 128, 32
+  offset: 15, 5
+  index: -1
+1428atk_daorenglow_05
+  rotate: false
+  xy: 198, 3
+  size: 93, 26
+  orig: 128, 32
+  offset: 15, 5
+  index: -1
+1428atk_daorenglow_06
+  rotate: false
+  xy: 2, 12
+  size: 97, 27
+  orig: 128, 32
+  offset: 14, 4
+  index: -1
+1428atk_daorenglow_07
+  rotate: false
+  xy: 164, 237
+  size: 96, 26
+  orig: 128, 32
+  offset: 14, 5
+  index: -1
+1428atk_daorenglow_08
+  rotate: true
+  xy: 244, 31
+  size: 96, 26
+  orig: 128, 32
+  offset: 14, 5
+  index: -1
+1428atk_daorenglow_09
+  rotate: true
+  xy: 259, 129
+  size: 96, 26
+  orig: 128, 32
+  offset: 15, 5
+  index: -1
+heidi_00
+  rotate: false
+  xy: 2, 257
+  size: 8, 8
+  orig: 8, 8
+  offset: 0, 0
+  index: -1
+sanqianguiying01
+  rotate: 180
+  xy: 8, 18
+  size: 206, 218
+  orig: 206, 221
+  offset: 0, 0
+  index: -1
+sanqianguiying02
+  rotate: false
+  xy: 2, 62
+  size: 160, 205
+  orig: 160, 208
+  offset: 0, 1
+  index: -1

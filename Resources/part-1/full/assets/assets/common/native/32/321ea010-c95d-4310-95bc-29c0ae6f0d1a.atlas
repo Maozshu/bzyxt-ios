@@ -1,0 +1,167 @@
+
+rw_nlbp_defeat.png
+size: 512,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+defeat_00
+  rotate: false
+  xy: 2, 373
+  size: 91, 137
+  orig: 110, 150
+  offset: 10, 5
+  index: -1
+defeat_01
+  rotate: false
+  xy: 182, 378
+  size: 87, 132
+  orig: 110, 150
+  offset: 12, 6
+  index: -1
+defeat_02
+  rotate: false
+  xy: 2, 100
+  size: 85, 134
+  orig: 110, 150
+  offset: 13, 6
+  index: -1
+defeat_03
+  rotate: false
+  xy: 95, 374
+  size: 85, 136
+  orig: 110, 150
+  offset: 11, 6
+  index: -1
+defeat_04
+  rotate: true
+  xy: 271, 426
+  size: 84, 135
+  orig: 110, 150
+  offset: 11, 8
+  index: -1
+defeat_05
+  rotate: true
+  xy: 271, 341
+  size: 83, 129
+  orig: 110, 150
+  offset: 11, 11
+  index: -1
+defeat_06
+  rotate: true
+  xy: 259, 20
+  size: 80, 119
+  orig: 110, 150
+  offset: 12, 16
+  index: -1
+defeat_07
+  rotate: true
+  xy: 260, 178
+  size: 78, 120
+  orig: 110, 150
+  offset: 12, 17
+  index: -1
+defeat_08
+  rotate: true
+  xy: 260, 102
+  size: 74, 121
+  orig: 110, 150
+  offset: 13, 10
+  index: -1
+defeat_09
+  rotate: false
+  xy: 382, 219
+  size: 76, 120
+  orig: 110, 150
+  offset: 13, 11
+  index: -1
+defeat_10
+  rotate: true
+  xy: 260, 258
+  size: 81, 120
+  orig: 110, 150
+  offset: 13, 13
+  index: -1
+defeat_11
+  rotate: false
+  xy: 383, 101
+  size: 80, 116
+  orig: 110, 150
+  offset: 13, 15
+  index: -1
+defeat_12
+  rotate: true
+  xy: 402, 343
+  size: 81, 108
+  orig: 110, 150
+  offset: 13, 18
+  index: -1
+defeat_13
+  rotate: true
+  xy: 380, 18
+  size: 81, 107
+  orig: 110, 150
+  offset: 14, 24
+  index: -1
+defeat_14
+  rotate: false
+  xy: 2, 6
+  size: 84, 92
+  orig: 110, 150
+  offset: 14, 28
+  index: -1
+defeat_15
+  rotate: false
+  xy: 89, 51
+  size: 84, 90
+  orig: 110, 150
+  offset: 15, 29
+  index: -1
+defeat_16
+  rotate: false
+  xy: 89, 143
+  size: 84, 91
+  orig: 110, 150
+  offset: 15, 31
+  index: -1
+defeat_17
+  rotate: true
+  xy: 408, 426
+  size: 84, 102
+  orig: 110, 150
+  offset: 15, 24
+  index: -1
+defeat_18
+  rotate: false
+  xy: 175, 11
+  size: 82, 115
+  orig: 110, 150
+  offset: 17, 18
+  index: -1
+defeat_19
+  rotate: false
+  xy: 175, 128
+  size: 83, 117
+  orig: 110, 150
+  offset: 15, 18
+  index: -1
+defeat_20
+  rotate: false
+  xy: 175, 247
+  size: 83, 125
+  orig: 110, 150
+  offset: 14, 13
+  index: -1
+defeat_21
+  rotate: false
+  xy: 90, 244
+  size: 83, 127
+  orig: 110, 150
+  offset: 13, 12
+  index: -1
+defeat_22
+  rotate: false
+  xy: 2, 236
+  size: 86, 135
+  orig: 110, 150
+  offset: 11, 5
+  index: -1

@@ -1,0 +1,97 @@
+
+shenlongshazi_0.png
+size: 204,280
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+K1
+  rotate: false
+  xy: 84, 245
+  size: 37, 32
+  orig: 49, 58
+  offset: 8, 5
+  index: -1
+K2
+  rotate: false
+  xy: 84, 245
+  size: 37, 32
+  orig: 49, 58
+  offset: 8, 5
+  index: -1
+K3
+  rotate: false
+  xy: 84, 245
+  size: 37, 32
+  orig: 49, 58
+  offset: 8, 5
+  index: -1
+N1
+  rotate: true
+  xy: 2, 193
+  size: 56, 65
+  orig: 56, 66
+  offset: 0, 1
+  index: -1
+N2
+  rotate: true
+  xy: 69, 185
+  size: 56, 64
+  orig: 56, 64
+  offset: 0, 0
+  index: -1
+N3
+  rotate: true
+  xy: 135, 185
+  size: 56, 65
+  orig: 56, 66
+  offset: 0, 1
+  index: -1
+N4
+  rotate: true
+  xy: 2, 135
+  size: 56, 65
+  orig: 56, 66
+  offset: 0, 1
+  index: -1
+N5
+  rotate: true
+  xy: 69, 127
+  size: 56, 64
+  orig: 56, 64
+  offset: 0, 0
+  index: -1
+N6
+  rotate: true
+  xy: 135, 127
+  size: 56, 65
+  orig: 56, 65
+  offset: 0, 0
+  index: -1
+ST_dang
+  rotate: true
+  xy: 2, 2
+  size: 123, 191
+  orig: 141, 258
+  offset: 18, 49
+  index: -1
+shaizishou
+  rotate: false
+  xy: 123, 243
+  size: 37, 34
+  orig: 37, 37
+  offset: 0, 2
+  index: -1
+shangbi
+  rotate: true
+  xy: 2, 251
+  size: 26, 36
+  orig: 28, 41
+  offset: 2, 0
+  index: -1
+xiaobi
+  rotate: false
+  xy: 40, 251
+  size: 42, 26
+  orig: 45, 26
+  offset: 0, 0
+  index: -1

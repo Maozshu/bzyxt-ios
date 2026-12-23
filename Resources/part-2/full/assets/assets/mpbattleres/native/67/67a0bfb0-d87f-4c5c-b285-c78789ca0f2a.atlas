@@ -1,0 +1,146 @@
+
+Qbzyl.png
+size: 1432,544
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/baimang_00
+  rotate: true
+  xy: 1183, 266
+  size: 278, 244
+  orig: 450, 340
+  offset: 112, 55
+  index: -1
+images/baimang_01
+  rotate: true
+  xy: 461, 220
+  size: 324, 205
+  orig: 450, 340
+  offset: 75, 42
+  index: -1
+images/baimang_02
+  rotate: false
+  xy: 642, 52
+  size: 228, 166
+  orig: 450, 340
+  offset: 65, 26
+  index: -1
+images/baimang_03
+  rotate: false
+  xy: 1322, 5
+  size: 86, 150
+  orig: 450, 340
+  offset: 53, 55
+  index: -1
+images/baimang_04
+  rotate: true
+  xy: 668, 234
+  size: 310, 238
+  orig: 450, 340
+  offset: 4, 62
+  index: -1
+images/baimang_05
+  rotate: true
+  xy: 281, 208
+  size: 336, 178
+  orig: 450, 340
+  offset: 14, 44
+  index: -1
+images/baimang_06
+  rotate: false
+  xy: 277, 13
+  size: 204, 185
+  orig: 450, 340
+  offset: 146, 50
+  index: -1
+images/baimang_07
+  rotate: true
+  xy: 1043, 152
+  size: 107, 132
+  orig: 450, 340
+  offset: 250, 106
+  index: -1
+images/baimang_08
+  rotate: true
+  xy: 0, 200
+  size: 344, 279
+  orig: 450, 340
+  offset: 86, 52
+  index: -1
+images/baimang_09
+  rotate: true
+  xy: 0, 6
+  size: 192, 275
+  orig: 450, 340
+  offset: 64, 24
+  index: -1
+images/baimang_10
+  rotate: true
+  xy: 483, 36
+  size: 182, 157
+  orig: 450, 340
+  offset: 35, 4
+  index: -1
+images/baimang_11
+  rotate: false
+  xy: 1043, 0
+  size: 108, 150
+  orig: 450, 340
+  offset: 110, 6
+  index: -1
+images/baimang_12
+  rotate: false
+  xy: 908, 261
+  size: 273, 283
+  orig: 450, 340
+  offset: 55, 52
+  index: -1
+images/baimang_13
+  rotate: true
+  xy: 1183, 3
+  size: 261, 137
+  orig: 450, 340
+  offset: 84, 51
+  index: -1
+images/baimang_14
+  rotate: false
+  xy: 872, 77
+  size: 148, 155
+  orig: 450, 340
+  offset: 203, 39
+  index: -1
+images/baimang_15
+  rotate: false
+  xy: 1322, 157
+  size: 110, 107
+  orig: 450, 340
+  offset: 246, 91
+  index: -1
+images/baimangsj_00
+  rotate: false
+  xy: 642, 6
+  size: 54, 44
+  orig: 64, 64
+  offset: 4, 1
+  index: -1
+images/baimangsj_01
+  rotate: true
+  xy: 988, 14
+  size: 61, 53
+  orig: 64, 64
+  offset: 2, 5
+  index: -1
+images/baimangsj_02
+  rotate: true
+  xy: 872, 12
+  size: 63, 56
+  orig: 64, 64
+  offset: 0, 6
+  index: -1
+images/baimangsj_03
+  rotate: true
+  xy: 930, 12
+  size: 63, 56
+  orig: 64, 64
+  offset: 1, 6
+  index: -1

@@ -1,0 +1,69 @@
+
+105101001atk.png
+size: 512,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+texiao/bian_beijidimian0001
+  rotate: false
+  xy: 410, 146
+  size: 71, 108
+  orig: 248, 144
+  offset: 128, 29
+  index: -1
+texiao/bian_beijidimian0002
+  rotate: true
+  xy: 277, 332
+  size: 171, 130
+  orig: 248, 144
+  offset: 43, 13
+  index: -1
+texiao/bian_beijidimian0003
+  rotate: true
+  xy: 272, 106
+  size: 217, 136
+  orig: 248, 144
+  offset: 15, 8
+  index: -1
+texiao/bian_beijidimian0004
+  rotate: false
+  xy: 2, 224
+  size: 247, 141
+  orig: 248, 144
+  offset: 1, 3
+  index: -1
+texiao/bian_beijidimian0005
+  rotate: false
+  xy: 311, 66
+  size: 171, 38
+  orig: 248, 144
+  offset: 43, 13
+  index: -1
+texiao/bian_canying
+  rotate: false
+  xy: 2, 75
+  size: 307, 29
+  orig: 320, 56
+  offset: 13, 15
+  index: -1
+texiao/bian_feng0002
+  rotate: true
+  xy: 410, 256
+  size: 247, 92
+  orig: 280, 144
+  offset: 28, 14
+  index: -1
+texiao/bian_feng0003
+  rotate: false
+  xy: 2, 367
+  size: 273, 136
+  orig: 280, 144
+  offset: 3, 8
+  index: -1
+texiao/bian_feng0004
+  rotate: false
+  xy: 2, 106
+  size: 268, 116
+  orig: 280, 144
+  offset: 9, 8
+  index: -1

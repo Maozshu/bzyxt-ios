@@ -1,0 +1,111 @@
+
+1021qg.png
+size: 660,660
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+texiao/1021/xueying_03
+  rotate: false
+  xy: 444, 10
+  size: 168, 153
+  orig: 300, 180
+  offset: 114, 5
+  index: -1
+texiao/1021/xueying_04
+  rotate: false
+  xy: 261, 10
+  size: 181, 153
+  orig: 300, 180
+  offset: 109, 6
+  index: -1
+texiao/1021/xueying_05
+  rotate: true
+  xy: 0, 116
+  size: 178, 154
+  orig: 300, 180
+  offset: 108, 8
+  index: -1
+texiao/1021/xueying_06
+  rotate: true
+  xy: 283, 309
+  size: 185, 157
+  orig: 300, 180
+  offset: 106, 13
+  index: -1
+texiao/1021/xueying_07
+  rotate: true
+  xy: 0, 296
+  size: 213, 157
+  orig: 300, 180
+  offset: 75, 11
+  index: -1
+texiao/1021/xueying_08
+  rotate: false
+  xy: 275, 165
+  size: 248, 142
+  orig: 300, 180
+  offset: 46, 13
+  index: -1
+texiao/1021/xueying_09
+  rotate: false
+  xy: 0, 511
+  size: 292, 149
+  orig: 300, 180
+  offset: 8, 6
+  index: -1
+texiao/1021/xueying_10
+  rotate: false
+  xy: 442, 347
+  size: 218, 147
+  orig: 300, 180
+  offset: 10, 4
+  index: -1
+texiao/1021/xueying_11
+  rotate: false
+  xy: 454, 507
+  size: 185, 153
+  orig: 300, 180
+  offset: 12, 3
+  index: -1
+texiao/1021/xueying_12
+  rotate: true
+  xy: 294, 496
+  size: 164, 158
+  orig: 300, 180
+  offset: 28, 6
+  index: -1
+texiao/1021/xueying_13
+  rotate: false
+  xy: 159, 350
+  size: 122, 159
+  orig: 300, 180
+  offset: 79, 11
+  index: -1
+texiao/1021/xueying_14
+  rotate: false
+  xy: 156, 38
+  size: 103, 157
+  orig: 300, 180
+  offset: 98, 13
+  index: -1
+texiao/1021/xueying_15
+  rotate: true
+  xy: 0, 15
+  size: 99, 150
+  orig: 300, 180
+  offset: 93, 14
+  index: -1
+texiao/1021/xueying_16
+  rotate: false
+  xy: 159, 197
+  size: 114, 151
+  orig: 300, 180
+  offset: 86, 10
+  index: -1
+texiao/1021/xueying_17
+  rotate: true
+  xy: 525, 229
+  size: 116, 69
+  orig: 300, 180
+  offset: 87, 12
+  index: -1

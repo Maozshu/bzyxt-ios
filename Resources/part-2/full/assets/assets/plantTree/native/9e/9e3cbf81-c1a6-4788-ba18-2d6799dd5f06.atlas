@@ -1,0 +1,104 @@
+
+chuchong.png
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+chuchong
+  rotate: false
+  xy: 1226, 508
+  size: 137, 189
+  orig: 192, 192
+  offset: 28, 1
+  index: -1
+fx/shachong/1/10001
+  rotate: false
+  xy: 2, 349
+  size: 566, 348
+  orig: 605, 395
+  offset: 39, 26
+  index: -1
+fx/shachong/1/10002
+  rotate: true
+  xy: 552, 699
+  size: 562, 338
+  orig: 605, 395
+  offset: 42, 32
+  index: -1
+fx/shachong/1/10003
+  rotate: true
+  xy: 570, 138
+  size: 559, 330
+  orig: 605, 395
+  offset: 45, 36
+  index: -1
+fx/shachong/1/10004
+  rotate: true
+  xy: 892, 1292
+  size: 556, 322
+  orig: 605, 395
+  offset: 48, 40
+  index: -1
+fx/shachong/1/10005
+  rotate: true
+  xy: 1224, 707
+  size: 554, 319
+  orig: 605, 395
+  offset: 51, 39
+  index: -1
+fx/shachong/1/10006
+  rotate: true
+  xy: 902, 141
+  size: 556, 322
+  orig: 605, 395
+  offset: 48, 40
+  index: -1
+fx/shachong/1/10007
+  rotate: true
+  xy: 892, 702
+  size: 559, 330
+  orig: 605, 395
+  offset: 45, 36
+  index: -1
+fx/shachong/1/10008
+  rotate: true
+  xy: 552, 1286
+  size: 562, 338
+  orig: 605, 395
+  offset: 42, 32
+  index: -1
+fx/shachong/1/10009
+  rotate: false
+  xy: 2, 2
+  size: 565, 345
+  orig: 605, 395
+  offset: 40, 27
+  index: -1
+fx/shachong/1/10010
+  rotate: true
+  xy: 1216, 1263
+  size: 504, 353
+  orig: 605, 395
+  offset: 26, 21
+  index: -1
+fx/shachong/1/10011
+  rotate: false
+  xy: 2, 699
+  size: 543, 372
+  orig: 605, 395
+  offset: 10, 11
+  index: -1
+fx/shachong/1/10012
+  rotate: false
+  xy: 2, 1073
+  size: 548, 378
+  orig: 605, 395
+  offset: 5, 12
+  index: -1
+fx/shachong/1/10013
+  rotate: false
+  xy: 2, 1453
+  size: 547, 395
+  orig: 605, 395
+  offset: 0, 0
+  index: -1

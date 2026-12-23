@@ -1,0 +1,13 @@
+
+Tfeizhen.png
+size: 16,32
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ffz
+  rotate: false
+  xy: 1, 1
+  size: 5, 22
+  orig: 10, 22
+  offset: 3, 0
+  index: -1

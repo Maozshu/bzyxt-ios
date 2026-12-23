@@ -1,0 +1,13 @@
+
+Tdaopiao.png
+size: 64,32
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+daop
+  rotate: true
+  xy: 1, 1
+  size: 20, 31
+  orig: 34, 34
+  offset: 7, 3
+  index: -1

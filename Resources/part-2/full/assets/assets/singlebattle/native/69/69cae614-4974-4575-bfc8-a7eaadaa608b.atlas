@@ -1,0 +1,139 @@
+
+Quanyiyangtx1.png
+size: 192,192
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+quanTX/YYzhibo_00000
+  rotate: false
+  xy: 0, 170
+  size: 133, 22
+  orig: 133, 43
+  offset: 0, 9
+  index: -1
+quanTX/YYzhibo_00001
+  rotate: false
+  xy: 0, 22
+  size: 118, 23
+  orig: 133, 43
+  offset: 9, 9
+  index: -1
+quanTX/YYzhibo_00002
+  rotate: false
+  xy: 0, 80
+  size: 123, 28
+  orig: 133, 43
+  offset: 6, 7
+  index: -1
+quanTX/YYzhibo_00003
+  rotate: false
+  xy: 0, 110
+  size: 123, 29
+  orig: 133, 43
+  offset: 4, 6
+  index: -1
+quanTX/YYzhibo_00004
+  rotate: false
+  xy: 0, 47
+  size: 120, 31
+  orig: 133, 43
+  offset: 3, 5
+  index: -1
+quanTX/YYzhibo_00005
+  rotate: false
+  xy: 0, 141
+  size: 127, 27
+  orig: 133, 43
+  offset: 1, 8
+  index: -1
+quanTX/YYzhibo_00006
+  rotate: true
+  xy: 125, 38
+  size: 101, 27
+  orig: 133, 43
+  offset: 7, 8
+  index: -1
+quanTX/YYzhibo_00007
+  rotate: false
+  xy: 0, 0
+  size: 100, 20
+  orig: 133, 43
+  offset: 7, 8
+  index: -1
+quanTX/YYzhibo_00008
+  rotate: true
+  xy: 154, 94
+  size: 98, 12
+  orig: 133, 43
+  offset: 8, 9
+  index: -1
+quanTX/gayiyangzhi_00000
+  rotate: false
+  xy: 154, 64
+  size: 26, 28
+  orig: 38, 38
+  offset: 4, 4
+  index: -1
+quanTX/gayiyangzhi_00001
+  rotate: false
+  xy: 168, 167
+  size: 24, 25
+  orig: 38, 38
+  offset: 5, 6
+  index: -1
+quanTX/gayiyangzhi_00002
+  rotate: false
+  xy: 127, 14
+  size: 19, 22
+  orig: 38, 38
+  offset: 9, 7
+  index: -1
+quanTX/gayiyangzhi_00003
+  rotate: false
+  xy: 170, 22
+  size: 18, 19
+  orig: 38, 38
+  offset: 10, 9
+  index: -1
+quanTX/gayiyangzhi_00004
+  rotate: false
+  xy: 148, 15
+  size: 20, 21
+  orig: 38, 38
+  offset: 7, 6
+  index: -1
+quanTX/gayiyangzhi_00005
+  rotate: true
+  xy: 129, 142
+  size: 26, 23
+  orig: 38, 38
+  offset: 7, 5
+  index: -1
+quanTX/gayiyangzhi_00006
+  rotate: false
+  xy: 168, 140
+  size: 24, 25
+  orig: 38, 38
+  offset: 7, 8
+  index: -1
+quanTX/gayiyangzhi_00007
+  rotate: true
+  xy: 102, 0
+  size: 20, 23
+  orig: 38, 38
+  offset: 11, 9
+  index: -1
+quanTX/gayiyangzhi_00008
+  rotate: false
+  xy: 154, 43
+  size: 28, 19
+  orig: 38, 38
+  offset: 7, 10
+  index: -1
+quanTX/gayiyangzhi_00009
+  rotate: true
+  xy: 168, 107
+  size: 31, 23
+  orig: 38, 38
+  offset: 3, 10
+  index: -1

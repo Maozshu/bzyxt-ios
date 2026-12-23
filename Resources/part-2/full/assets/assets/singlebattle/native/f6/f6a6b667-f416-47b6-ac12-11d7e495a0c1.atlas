@@ -1,0 +1,34 @@
+
+25530atk.png
+size: 976,840
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+dqd_yingzi1
+  rotate: false
+  xy: 446, 449
+  size: 360, 388
+  orig: 360, 397
+  offset: 0, 9
+  index: -1
+dqd_yingzi2
+  rotate: false
+  xy: 2, 94
+  size: 559, 322
+  orig: 562, 331
+  offset: 2, 8
+  index: -1
+dqd_yingzi3
+  rotate: false
+  xy: 2, 418
+  size: 442, 417
+  orig: 443, 422
+  offset: 0, 4
+  index: -1
+dqd_yingzi4
+  rotate: true
+  xy: 653, 3
+  size: 619, 320
+  orig: 619, 320
+  offset: 0, 0
+  index: -1

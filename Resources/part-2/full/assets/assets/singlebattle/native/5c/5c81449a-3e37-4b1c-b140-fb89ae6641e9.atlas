@@ -1,0 +1,55 @@
+
+3029tx3.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+3029jianling03
+  rotate: false
+  xy: 494, 251
+  size: 463, 351
+  orig: 463, 351
+  offset: 0, 0
+  index: -1
+manrou2sd1_00
+  rotate: true
+  xy: 2, 42
+  size: 244, 306
+  orig: 270, 320
+  offset: 20, 11
+  index: -1
+manrou2sd1_01
+  rotate: false
+  xy: 251, 288
+  size: 241, 314
+  orig: 270, 320
+  offset: 17, 0
+  index: -1
+manrou2sd1_02
+  rotate: false
+  xy: 2, 293
+  size: 247, 309
+  orig: 270, 320
+  offset: 5, 4
+  index: -1
+manrou2sd1_03
+  rotate: true
+  xy: 731, 55
+  size: 235, 291
+  orig: 270, 320
+  offset: 12, 9
+  index: -1
+manrou2sd1_04
+  rotate: true
+  xy: 310, 37
+  size: 249, 271
+  orig: 270, 320
+  offset: 2, 14
+  index: -1
+manrou2sd1_05
+  rotate: true
+  xy: 583, 2
+  size: 247, 140
+  orig: 270, 320
+  offset: 0, 20
+  index: -1

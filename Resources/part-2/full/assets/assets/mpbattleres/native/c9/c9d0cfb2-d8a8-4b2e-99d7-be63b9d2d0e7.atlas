@@ -1,0 +1,13 @@
+
+Qjianqics_1.png
+size: 64,20
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/jianhuanrao
+  rotate: false
+  xy: 2, 2
+  size: 59, 13
+  orig: 61, 13
+  offset: 0, 0
+  index: -1

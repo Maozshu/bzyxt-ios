@@ -1,0 +1,62 @@
+
+QuanTaijitx1.png
+size: 180,180
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+quanTX/guputongtongy_00011
+  rotate: false
+  xy: 69, 5
+  size: 54, 45
+  orig: 79, 76
+  offset: 19, 18
+  index: -1
+quanTX/guputongtongy_00012
+  rotate: true
+  xy: 69, 52
+  size: 60, 54
+  orig: 79, 76
+  offset: 13, 10
+  index: -1
+quanTX/guputongtongy_00013
+  rotate: true
+  xy: 0, 40
+  size: 65, 67
+  orig: 79, 76
+  offset: 10, 2
+  index: -1
+quanTX/guputongtongy_00014
+  rotate: true
+  xy: 62, 114
+  size: 63, 69
+  orig: 79, 76
+  offset: 12, 1
+  index: -1
+quanTX/guputongtongy_00015
+  rotate: false
+  xy: 0, 107
+  size: 60, 70
+  orig: 79, 76
+  offset: 14, 1
+  index: -1
+quanTX/guputongtongy_00016
+  rotate: false
+  xy: 0, 0
+  size: 56, 38
+  orig: 79, 76
+  offset: 16, 26
+  index: -1
+quanTX/guputongtongy_00017
+  rotate: true
+  xy: 125, 54
+  size: 58, 33
+  orig: 79, 76
+  offset: 14, 18
+  index: -1
+quanTX/guputongtongy_00018
+  rotate: true
+  xy: 133, 121
+  size: 56, 14
+  orig: 79, 76
+  offset: 16, 34
+  index: -1

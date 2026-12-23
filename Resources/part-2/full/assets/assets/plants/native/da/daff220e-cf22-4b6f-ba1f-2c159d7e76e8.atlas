@@ -1,0 +1,13 @@
+
+chengshu_3905.png
+size: 80,112
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ganluzi_02
+  rotate: false
+  xy: 2, 2
+  size: 73, 106
+  orig: 150, 150
+  offset: 35, 1
+  index: -1

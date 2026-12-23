@@ -1,0 +1,111 @@
+
+1271atk.png
+size: 424,424
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+texiao/1427/kol
+  rotate: false
+  xy: 107, 19
+  size: 104, 105
+  orig: 105, 105
+  offset: 0, 0
+  index: -1
+texiao/wuqingdao/qingzi_01
+  rotate: false
+  xy: 108, 235
+  size: 146, 186
+  orig: 175, 200
+  offset: 4, 3
+  index: -1
+texiao/wuqingdao/qingzi_02
+  rotate: false
+  xy: 0, 0
+  size: 105, 138
+  orig: 200, 200
+  offset: 42, 25
+  index: -1
+texiao/wuqingdao/qingzi_03
+  rotate: false
+  xy: 256, 224
+  size: 93, 197
+  orig: 200, 200
+  offset: 62, 0
+  index: -1
+texiao/wuqingdao/wuqing_127100033
+  rotate: true
+  xy: 336, 155
+  size: 67, 56
+  orig: 128, 168
+  offset: 12, 79
+  index: -1
+texiao/wuqingdao/wuqing_127100034
+  rotate: false
+  xy: 351, 231
+  size: 63, 82
+  orig: 128, 168
+  offset: 10, 64
+  index: -1
+texiao/wuqingdao/wuqing_127100035
+  rotate: true
+  xy: 213, 6
+  size: 88, 90
+  orig: 128, 168
+  offset: 8, 70
+  index: -1
+texiao/wuqingdao/wuqing_127100036
+  rotate: false
+  xy: 108, 126
+  size: 116, 107
+  orig: 128, 168
+  offset: 0, 9
+  index: -1
+texiao/wuqingdao/wuqing_127100037
+  rotate: true
+  xy: 226, 141
+  size: 81, 108
+  orig: 128, 168
+  offset: 35, 9
+  index: -1
+texiao/wuqingdao/wuqing_127100038
+  rotate: false
+  xy: 351, 315
+  size: 59, 106
+  orig: 128, 168
+  offset: 57, 9
+  index: -1
+texiao/wuqingdao/wuqing_127100039
+  rotate: true
+  xy: 226, 96
+  size: 43, 97
+  orig: 128, 168
+  offset: 73, 9
+  index: -1
+texiao/wuqingdao/wuqing_127100040
+  rotate: false
+  xy: 305, 16
+  size: 43, 78
+  orig: 128, 168
+  offset: 73, 9
+  index: -1
+texiao/wuqingdao/wuqing_127100041
+  rotate: true
+  xy: 336, 109
+  size: 44, 49
+  orig: 128, 168
+  offset: 73, 9
+  index: -1
+texiao/wuqingdao/wuqing_127100042_00035
+  rotate: false
+  xy: 0, 140
+  size: 106, 281
+  orig: 128, 288
+  offset: 11, 7
+  index: -1
+texiao/wuqingdao/wuqingtongyonghei_00000
+  rotate: false
+  xy: 350, 43
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1

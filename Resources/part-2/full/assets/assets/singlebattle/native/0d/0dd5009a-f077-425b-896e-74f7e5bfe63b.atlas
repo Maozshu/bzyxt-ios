@@ -1,0 +1,195 @@
+
+208307atk.png
+size: 820,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+14831_tx_xf_00
+  rotate: true
+  xy: 390, 239
+  size: 144, 100
+  orig: 162, 134
+  offset: 13, 15
+  index: -1
+14831_tx_xf_02
+  rotate: true
+  xy: 417, 82
+  size: 126, 113
+  orig: 162, 134
+  offset: 33, 2
+  index: -1
+14831_tx_xf_04
+  rotate: true
+  xy: 492, 272
+  size: 127, 103
+  orig: 162, 134
+  offset: 24, 11
+  index: -1
+14831_tx_xf_06
+  rotate: true
+  xy: 666, 391
+  size: 117, 90
+  orig: 162, 134
+  offset: 26, 18
+  index: -1
+14831_tx_xf_08
+  rotate: false
+  xy: 546, 211
+  size: 37, 59
+  orig: 162, 134
+  offset: 70, 22
+  index: -1
+miejue_hit1_00
+  rotate: false
+  xy: 597, 210
+  size: 103, 109
+  orig: 144, 120
+  offset: 6, 7
+  index: -1
+miejue_hit1_01
+  rotate: true
+  xy: 173, 227
+  size: 139, 113
+  orig: 144, 120
+  offset: 5, 4
+  index: -1
+miejue_hit1_02
+  rotate: true
+  xy: 173, 368
+  size: 140, 114
+  orig: 144, 120
+  offset: 4, 4
+  index: -1
+miejue_hit1_03
+  rotate: true
+  xy: 309, 70
+  size: 138, 106
+  orig: 144, 120
+  offset: 6, 9
+  index: -1
+miejue_hit1_04
+  rotate: false
+  xy: 543, 409
+  size: 121, 99
+  orig: 144, 120
+  offset: 21, 14
+  index: -1
+miejue_hit1_05
+  rotate: true
+  xy: 732, 158
+  size: 100, 84
+  orig: 144, 120
+  offset: 36, 23
+  index: -1
+miejue_hit1_06
+  rotate: false
+  xy: 597, 343
+  size: 57, 64
+  orig: 144, 120
+  offset: 57, 34
+  index: -1
+miejue_hit1_07
+  rotate: false
+  xy: 492, 214
+  size: 52, 56
+  orig: 144, 120
+  offset: 56, 38
+  index: -1
+miejue_hitdz_00
+  rotate: false
+  xy: 532, 70
+  size: 94, 138
+  orig: 107, 138
+  offset: 1, 0
+  index: -1
+miejue_hitdz_01
+  rotate: true
+  xy: 414, 401
+  size: 107, 127
+  orig: 107, 138
+  offset: 0, 1
+  index: -1
+miejue_hitdz_02
+  rotate: false
+  xy: 628, 102
+  size: 102, 106
+  orig: 107, 138
+  offset: 1, 1
+  index: -1
+miejue_hitdz_03
+  rotate: false
+  xy: 628, 2
+  size: 99, 98
+  orig: 107, 138
+  offset: 2, 4
+  index: -1
+miejue_hitdz_04
+  rotate: true
+  xy: 729, 2
+  size: 98, 80
+  orig: 107, 138
+  offset: 3, 21
+  index: -1
+miejuepg_dg2_01
+  rotate: false
+  xy: 2, 178
+  size: 169, 163
+  orig: 180, 180
+  offset: 10, 1
+  index: -1
+miejuepg_dg2_02
+  rotate: false
+  xy: 2, 343
+  size: 169, 165
+  orig: 180, 180
+  offset: 9, 0
+  index: -1
+miejuepg_dg2_03
+  rotate: false
+  xy: 2, 18
+  size: 159, 158
+  orig: 180, 180
+  offset: 7, 0
+  index: -1
+miejuepg_dg2_04
+  rotate: true
+  xy: 163, 18
+  size: 158, 144
+  orig: 180, 180
+  offset: 6, 1
+  index: -1
+miejuepg_dg2_05
+  rotate: true
+  xy: 288, 210
+  size: 156, 100
+  orig: 180, 180
+  offset: 6, 13
+  index: -1
+miejuepg_dg2_06
+  rotate: true
+  xy: 702, 260
+  size: 129, 73
+  orig: 180, 180
+  offset: 10, 15
+  index: -1
+miejuepg_dg2_07
+  rotate: false
+  xy: 309, 3
+  size: 128, 65
+  orig: 180, 180
+  offset: 17, 16
+  index: -1
+miejuepg_dggun_00
+  rotate: false
+  xy: 289, 385
+  size: 123, 123
+  orig: 125, 124
+  offset: 1, 0
+  index: -1
+miejuepg_hitl1_00
+  rotate: false
+  xy: 2, 3
+  size: 205, 13
+  orig: 205, 13
+  offset: 0, 0
+  index: -1

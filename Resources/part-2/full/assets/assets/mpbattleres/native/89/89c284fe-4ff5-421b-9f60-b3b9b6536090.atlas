@@ -1,0 +1,111 @@
+
+TZlanyao.png
+size: 416,108
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+hongping_00
+  rotate: false
+  xy: 256, 57
+  size: 49, 47
+  orig: 60, 60
+  offset: 5, 8
+  index: -1
+hongping_01
+  rotate: false
+  xy: 2, 58
+  size: 48, 46
+  orig: 60, 60
+  offset: 5, 8
+  index: -1
+hongping_02
+  rotate: false
+  xy: 52, 58
+  size: 48, 46
+  orig: 60, 60
+  offset: 6, 8
+  index: -1
+hongping_03
+  rotate: false
+  xy: 102, 58
+  size: 49, 46
+  orig: 60, 60
+  offset: 6, 8
+  index: -1
+hongping_04
+  rotate: false
+  xy: 153, 58
+  size: 50, 46
+  orig: 60, 60
+  offset: 6, 8
+  index: -1
+hongping_05
+  rotate: false
+  xy: 307, 57
+  size: 51, 47
+  orig: 60, 60
+  offset: 6, 7
+  index: -1
+hongping_06
+  rotate: false
+  xy: 2, 8
+  size: 53, 48
+  orig: 60, 60
+  offset: 5, 6
+  index: -1
+hongping_07
+  rotate: false
+  xy: 114, 7
+  size: 54, 49
+  orig: 60, 60
+  offset: 4, 5
+  index: -1
+hongping_08
+  rotate: false
+  xy: 170, 4
+  size: 55, 51
+  orig: 60, 60
+  offset: 3, 3
+  index: -1
+hongping_09
+  rotate: false
+  xy: 227, 3
+  size: 56, 52
+  orig: 60, 60
+  offset: 2, 3
+  index: -1
+hongping_10
+  rotate: false
+  xy: 285, 2
+  size: 53, 53
+  orig: 60, 60
+  offset: 1, 2
+  index: -1
+hongping_11
+  rotate: false
+  xy: 340, 2
+  size: 53, 53
+  orig: 60, 60
+  offset: 1, 2
+  index: -1
+hongping_12
+  rotate: false
+  xy: 57, 8
+  size: 55, 48
+  orig: 60, 60
+  offset: 0, 7
+  index: -1
+hongping_13
+  rotate: false
+  xy: 360, 57
+  size: 53, 47
+  orig: 60, 60
+  offset: 1, 8
+  index: -1
+hongping_14
+  rotate: false
+  xy: 205, 57
+  size: 49, 47
+  orig: 60, 60
+  offset: 5, 8
+  index: -1

@@ -1,0 +1,202 @@
+
+piantou10.png
+size: 2063,2063
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+01
+  rotate: false
+  xy: 2022, 1997
+  size: 36, 64
+  orig: 36, 64
+  offset: 0, 0
+  index: -1
+P10_01_01
+  rotate: false
+  xy: 1830, 1494
+  size: 113, 74
+  orig: 113, 74
+  offset: 0, 0
+  index: -1
+P10_01_02
+  rotate: false
+  xy: 1945, 1503
+  size: 99, 65
+  orig: 99, 65
+  offset: 0, 0
+  index: -1
+P10_01_03
+  rotate: true
+  xy: 1830, 1692
+  size: 369, 190
+  orig: 369, 190
+  offset: 0, 0
+  index: -1
+P10_02_01
+  rotate: false
+  xy: 2, 1481
+  size: 612, 580
+  orig: 612, 580
+  offset: 0, 0
+  index: -1
+P10_02_02
+  rotate: false
+  xy: 1795, 959
+  size: 242, 305
+  orig: 242, 305
+  offset: 0, 0
+  index: -1
+P10_02_03
+  rotate: false
+  xy: 616, 1487
+  size: 605, 574
+  orig: 605, 574
+  offset: 0, 0
+  index: -1
+P10_02_04
+  rotate: false
+  xy: 1223, 1487
+  size: 605, 574
+  orig: 605, 574
+  offset: 0, 0
+  index: -1
+P10_03_01
+  rotate: true
+  xy: 1189, 1220
+  size: 265, 339
+  orig: 265, 339
+  offset: 0, 0
+  index: -1
+P10_03_02
+  rotate: false
+  xy: 1530, 1150
+  size: 263, 335
+  orig: 263, 335
+  offset: 0, 0
+  index: -1
+P10_03_03
+  rotate: false
+  xy: 1830, 1570
+  size: 184, 120
+  orig: 184, 120
+  offset: 0, 0
+  index: -1
+P10_04_01
+  rotate: true
+  xy: 616, 949
+  size: 536, 571
+  orig: 536, 571
+  offset: 0, 0
+  index: -1
+P10_04_02_1
+  rotate: true
+  xy: 1915, 1277
+  size: 54, 56
+  orig: 59, 57
+  offset: 3, 0
+  index: -1
+P10_04_02_10
+  rotate: false
+  xy: 1853, 1266
+  size: 57, 53
+  orig: 57, 56
+  offset: 0, 3
+  index: -1
+P10_04_02_11
+  rotate: true
+  xy: 1855, 1321
+  size: 54, 58
+  orig: 54, 60
+  offset: 0, 2
+  index: -1
+P10_04_02_12
+  rotate: false
+  xy: 1892, 1435
+  size: 51, 57
+  orig: 54, 60
+  offset: 0, 0
+  index: -1
+P10_04_02_13
+  rotate: false
+  xy: 2027, 1938
+  size: 30, 57
+  orig: 31, 60
+  offset: 1, 1
+  index: -1
+P10_04_02_14
+  rotate: true
+  xy: 2022, 1614
+  size: 381, 3
+  orig: 381, 3
+  offset: 0, 0
+  index: -1
+P10_04_02_2
+  rotate: true
+  xy: 2005, 1390
+  size: 59, 56
+  orig: 59, 58
+  offset: 0, 1
+  index: -1
+P10_04_02_3
+  rotate: false
+  xy: 1915, 1333
+  size: 56, 56
+  orig: 56, 58
+  offset: 0, 1
+  index: -1
+P10_04_02_4
+  rotate: true
+  xy: 1795, 1319
+  size: 55, 56
+  orig: 56, 57
+  offset: 1, 0
+  index: -1
+P10_04_02_5
+  rotate: false
+  xy: 1855, 1377
+  size: 58, 56
+  orig: 59, 58
+  offset: 1, 1
+  index: -1
+P10_04_02_6
+  rotate: false
+  xy: 1973, 1333
+  size: 55, 55
+  orig: 58, 55
+  offset: 2, 0
+  index: -1
+P10_04_02_7
+  rotate: false
+  xy: 1945, 1391
+  size: 58, 58
+  orig: 58, 59
+  offset: 0, 1
+  index: -1
+P10_04_02_8
+  rotate: false
+  xy: 1830, 1435
+  size: 60, 57
+  orig: 60, 59
+  offset: 0, 1
+  index: -1
+P10_04_02_9
+  rotate: false
+  xy: 1795, 1376
+  size: 58, 57
+  orig: 59, 59
+  offset: 1, 1
+  index: -1
+P10_04_03
+  rotate: true
+  xy: 2, 946
+  size: 533, 568
+  orig: 533, 568
+  offset: 0, 0
+  index: -1
+Pheidi
+  rotate: false
+  xy: 1945, 1451
+  size: 72, 50
+  orig: 72, 50
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,139 @@
+
+Pidaitx3.png
+size: 472,472
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bian_canyin2g
+  rotate: false
+  xy: 310, 376
+  size: 160, 94
+  orig: 184, 94
+  offset: 6, 0
+  index: -1
+bian_common2_00
+  rotate: true
+  xy: 148, 9
+  size: 77, 113
+  orig: 137, 205
+  offset: 28, 46
+  index: -1
+bian_common2_01
+  rotate: true
+  xy: 310, 265
+  size: 109, 152
+  orig: 137, 205
+  offset: 18, 27
+  index: -1
+bian_common2_02
+  rotate: false
+  xy: 133, 292
+  size: 126, 178
+  orig: 137, 205
+  offset: 9, 10
+  index: -1
+bian_common2_03
+  rotate: false
+  xy: 2, 271
+  size: 129, 199
+  orig: 137, 205
+  offset: 6, 1
+  index: -1
+bian_common2_04
+  rotate: false
+  xy: 117, 88
+  size: 135, 181
+  orig: 137, 205
+  offset: 2, 1
+  index: -1
+bian_common2_05
+  rotate: false
+  xy: 310, 99
+  size: 110, 164
+  orig: 137, 205
+  offset: 2, 0
+  index: -1
+bian_pugong0101_00017
+  rotate: false
+  xy: 39, 15
+  size: 107, 61
+  orig: 108, 64
+  offset: 1, 2
+  index: -1
+bian_pugong0101_00019
+  rotate: false
+  xy: 263, 28
+  size: 102, 58
+  orig: 108, 64
+  offset: 6, 5
+  index: -1
+bian_pugong0101_00021
+  rotate: true
+  xy: 261, 368
+  size: 102, 42
+  orig: 108, 64
+  offset: 5, 20
+  index: -1
+bianfx_yan0001
+  rotate: true
+  xy: 422, 98
+  size: 57, 27
+  orig: 84, 48
+  offset: 27, 11
+  index: -1
+bianfx_yan0002
+  rotate: true
+  xy: 2, 13
+  size: 63, 35
+  orig: 84, 48
+  offset: 16, 8
+  index: -1
+bianfx_yan0003
+  rotate: false
+  xy: 254, 88
+  size: 54, 32
+  orig: 84, 48
+  offset: 18, 8
+  index: -1
+bianfx_yan0004
+  rotate: true
+  xy: 422, 157
+  size: 51, 32
+  orig: 84, 48
+  offset: 18, 8
+  index: -1
+bianfx_yan0005
+  rotate: true
+  xy: 422, 210
+  size: 53, 34
+  orig: 84, 48
+  offset: 14, 8
+  index: -1
+bianfx_yan0006
+  rotate: true
+  xy: 261, 311
+  size: 55, 34
+  orig: 84, 48
+  offset: 11, 8
+  index: -1
+bianlzzz_00009
+  rotate: true
+  xy: 254, 122
+  size: 168, 53
+  orig: 205, 91
+  offset: 25, 15
+  index: -1
+bianlzzz_00010
+  rotate: true
+  xy: 2, 78
+  size: 191, 56
+  orig: 205, 91
+  offset: 3, 10
+  index: -1
+bianlzzz_00011
+  rotate: true
+  xy: 60, 80
+  size: 189, 55
+  orig: 205, 91
+  offset: 4, 10
+  index: -1

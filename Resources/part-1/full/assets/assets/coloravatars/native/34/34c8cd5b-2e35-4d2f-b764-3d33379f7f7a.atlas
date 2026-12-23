@@ -1,0 +1,187 @@
+
+mount_1042.png
+size: 2034,1960
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1038_wq2_00
+  rotate: true
+  xy: 163, 1885
+  size: 73, 276
+  orig: 100, 300
+  offset: 15, 15
+  index: -1
+1038_wq2_01
+  rotate: true
+  xy: 836, 1880
+  size: 78, 271
+  orig: 100, 300
+  offset: 9, 19
+  index: -1
+1038_wq2_02
+  rotate: true
+  xy: 441, 1885
+  size: 73, 284
+  orig: 100, 300
+  offset: 14, 6
+  index: -1
+FC_B_bei
+  rotate: false
+  xy: 2, 606
+  size: 617, 360
+  orig: 617, 360
+  offset: 0, 0
+  index: -1
+FC_B_gai
+  rotate: false
+  xy: 1284, 457
+  size: 440, 398
+  orig: 440, 398
+  offset: 0, 0
+  index: -1
+FC_B_glowdot_00
+  rotate: true
+  xy: 2, 1900
+  size: 58, 60
+  orig: 64, 64
+  offset: 3, 2
+  index: -1
+FC_B_shen
+  rotate: false
+  xy: 454, 2
+  size: 828, 479
+  orig: 828, 480
+  offset: 0, 1
+  index: -1
+FC_B_zhuan1
+  rotate: false
+  xy: 414, 1597
+  size: 840, 255
+  orig: 840, 255
+  offset: 0, 0
+  index: -1
+FC_B_zhuan2
+  rotate: false
+  xy: 846, 857
+  size: 849, 339
+  orig: 849, 339
+  offset: 0, 0
+  index: -1
+FC_B_zhuan3
+  rotate: false
+  xy: 852, 1198
+  size: 849, 280
+  orig: 849, 280
+  offset: 0, 0
+  index: -1
+FC_F_bei
+  rotate: false
+  xy: 1256, 1480
+  size: 461, 354
+  orig: 461, 354
+  offset: 0, 0
+  index: -1
+FC_F_gai
+  rotate: false
+  xy: 2, 165
+  size: 450, 439
+  orig: 450, 439
+  offset: 0, 0
+  index: -1
+FC_F_guanghuan
+  rotate: false
+  xy: 621, 483
+  size: 661, 372
+  orig: 661, 372
+  offset: 0, 0
+  index: -1
+FC_F_jing
+  rotate: false
+  xy: 2, 1710
+  size: 410, 173
+  orig: 410, 173
+  offset: 0, 0
+  index: -1
+FC_F_lj1
+  rotate: true
+  xy: 1239, 1854
+  size: 104, 119
+  orig: 104, 119
+  offset: 0, 0
+  index: -1
+FC_F_lj2
+  rotate: true
+  xy: 64, 1892
+  size: 66, 97
+  orig: 66, 97
+  offset: 0, 0
+  index: -1
+FC_F_lj3
+  rotate: true
+  xy: 1109, 1867
+  size: 91, 128
+  orig: 91, 128
+  offset: 0, 0
+  index: -1
+FC_F_lj4
+  rotate: true
+  xy: 727, 1883
+  size: 75, 107
+  orig: 75, 107
+  offset: 0, 0
+  index: -1
+FC_F_lj5
+  rotate: true
+  xy: 1360, 1848
+  size: 110, 139
+  orig: 110, 139
+  offset: 0, 0
+  index: -1
+FC_F_zhuan1
+  rotate: true
+  xy: 1719, 978
+  size: 856, 313
+  orig: 856, 441
+  offset: 0, 0
+  index: -1
+FC_F_zhuan2
+  rotate: false
+  xy: 2, 968
+  size: 842, 350
+  orig: 842, 350
+  offset: 0, 0
+  index: -1
+FC_F_zhuan3
+  rotate: false
+  xy: 2, 1320
+  size: 848, 275
+  orig: 848, 275
+  offset: 0, 0
+  index: -1
+FC_F_zi
+  rotate: false
+  xy: 1501, 1836
+  size: 402, 122
+  orig: 402, 122
+  offset: 0, 0
+  index: -1
+
+mount_10422.png
+size: 927,1255
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+FC_F_guang
+  rotate: true
+  xy: 2, 2
+  size: 767, 923
+  orig: 767, 987
+  offset: 0, 43
+  index: -1
+FC_F_shen
+  rotate: false
+  xy: 2, 771
+  size: 829, 482
+  orig: 829, 483
+  offset: 0, 1
+  index: -1

@@ -1,0 +1,111 @@
+
+1326atk.png
+size: 492,492
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+texiao/adt7_00000
+  rotate: false
+  xy: 320, 231
+  size: 109, 97
+  orig: 128, 128
+  offset: 7, 16
+  index: -1
+texiao/adt7_00001
+  rotate: true
+  xy: 296, 111
+  size: 106, 102
+  orig: 128, 128
+  offset: 11, 20
+  index: -1
+texiao/adt7_00002
+  rotate: true
+  xy: 215, 219
+  size: 109, 103
+  orig: 128, 128
+  offset: 12, 20
+  index: -1
+texiao/adt7_00004
+  rotate: false
+  xy: 306, 8
+  size: 98, 101
+  orig: 128, 128
+  offset: 23, 22
+  index: -1
+texiao/adt7_00006
+  rotate: false
+  xy: 400, 134
+  size: 82, 95
+  orig: 128, 128
+  offset: 38, 22
+  index: -1
+texiao/anqi_canying
+  rotate: true
+  xy: 2, 17
+  size: 192, 19
+  orig: 200, 35
+  offset: 8, 9
+  index: -1
+texiao/anqitx_xian01
+  rotate: true
+  xy: 209, 75
+  size: 134, 85
+  orig: 163, 211
+  offset: 13, 112
+  index: -1
+texiao/anqitx_xian02
+  rotate: false
+  xy: 23, 30
+  size: 137, 179
+  orig: 163, 211
+  offset: 12, 32
+  index: -1
+texiao/anqitx_xian03
+  rotate: true
+  xy: 221, 330
+  size: 157, 211
+  orig: 163, 211
+  offset: 0, 0
+  index: -1
+texiao/anqitx_xian04
+  rotate: true
+  xy: 2, 211
+  size: 157, 211
+  orig: 163, 211
+  offset: 0, 0
+  index: -1
+texiao/bian_canyin2g
+  rotate: false
+  xy: 2, 370
+  size: 217, 117
+  orig: 230, 117
+  offset: 7, 0
+  index: -1
+texiao/kunbangSS
+  rotate: false
+  xy: 434, 398
+  size: 53, 89
+  orig: 56, 90
+  offset: 2, 1
+  index: -1
+texiao/zhuanDDD_01
+  rotate: true
+  xy: 162, 64
+  size: 145, 45
+  orig: 153, 58
+  offset: 3, 3
+  index: -1
+texiao/zhuanDDD_02
+  rotate: false
+  xy: 162, 12
+  size: 142, 50
+  orig: 153, 58
+  offset: 9, 6
+  index: -1
+texiao/zhuanDDD_03
+  rotate: true
+  xy: 434, 249
+  size: 147, 52
+  orig: 153, 58
+  offset: 2, 1
+  index: -1

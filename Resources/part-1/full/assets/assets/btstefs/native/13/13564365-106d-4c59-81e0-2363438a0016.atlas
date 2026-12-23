@@ -1,0 +1,97 @@
+
+hudie_eff.png
+size: 280,280
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+hd_eff_gz_00
+  rotate: false
+  xy: 122, 34
+  size: 79, 60
+  orig: 96, 75
+  offset: 4, 4
+  index: -1
+hd_eff_gz_02
+  rotate: false
+  xy: 177, 216
+  size: 81, 64
+  orig: 96, 75
+  offset: 7, 4
+  index: -1
+hd_eff_gz_04
+  rotate: false
+  xy: 0, 86
+  size: 84, 64
+  orig: 96, 75
+  offset: 7, 5
+  index: -1
+hd_eff_gz_06
+  rotate: false
+  xy: 0, 217
+  size: 87, 63
+  orig: 96, 75
+  offset: 7, 6
+  index: -1
+hd_eff_gz_08
+  rotate: false
+  xy: 0, 152
+  size: 87, 63
+  orig: 96, 75
+  offset: 7, 7
+  index: -1
+hd_eff_gz_10
+  rotate: false
+  xy: 89, 216
+  size: 86, 64
+  orig: 96, 75
+  offset: 7, 8
+  index: -1
+hd_eff_gz_12
+  rotate: false
+  xy: 89, 158
+  size: 88, 56
+  orig: 96, 75
+  offset: 5, 8
+  index: -1
+hd_eff_gz_14
+  rotate: false
+  xy: 89, 99
+  size: 87, 57
+  orig: 96, 75
+  offset: 4, 8
+  index: -1
+hd_eff_gz_16
+  rotate: false
+  xy: 178, 96
+  size: 83, 58
+  orig: 96, 75
+  offset: 5, 8
+  index: -1
+hd_eff_gz_18
+  rotate: true
+  xy: 0, 0
+  size: 84, 59
+  orig: 96, 75
+  offset: 4, 8
+  index: -1
+hd_eff_gz_20
+  rotate: true
+  xy: 61, 0
+  size: 84, 59
+  orig: 96, 75
+  offset: 3, 8
+  index: -1
+hd_eff_gz_22
+  rotate: true
+  xy: 203, 14
+  size: 80, 59
+  orig: 96, 75
+  offset: 3, 8
+  index: -1
+hd_eff_gz_24
+  rotate: false
+  xy: 179, 156
+  size: 82, 58
+  orig: 96, 75
+  offset: 4, 7
+  index: -1

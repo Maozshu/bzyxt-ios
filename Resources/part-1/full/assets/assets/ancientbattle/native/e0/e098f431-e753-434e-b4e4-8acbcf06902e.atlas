@@ -1,0 +1,76 @@
+
+1614_st.png
+size: 512,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bamen_eff_st_00
+  rotate: true
+  xy: 136, 5
+  size: 106, 130
+  orig: 128, 140
+  offset: 6, 9
+  index: -1
+bamen_eff_st_01
+  rotate: true
+  xy: 269, 115
+  size: 112, 135
+  orig: 128, 140
+  offset: 7, 4
+  index: -1
+bamen_eff_st_02
+  rotate: true
+  xy: 135, 113
+  size: 116, 132
+  orig: 128, 140
+  offset: 8, 5
+  index: -1
+bamen_eff_st_03
+  rotate: false
+  xy: 372, 229
+  size: 117, 132
+  orig: 128, 140
+  offset: 8, 5
+  index: -1
+bamen_eff_st_04
+  rotate: false
+  xy: 250, 232
+  size: 120, 129
+  orig: 128, 140
+  offset: 5, 5
+  index: -1
+bamen_eff_st_05
+  rotate: false
+  xy: 2, 232
+  size: 123, 129
+  orig: 128, 140
+  offset: 3, 4
+  index: -1
+bamen_eff_st_06
+  rotate: false
+  xy: 127, 231
+  size: 121, 130
+  orig: 128, 140
+  offset: 3, 6
+  index: -1
+bamen_eff_st_07
+  rotate: true
+  xy: 2, 112
+  size: 117, 131
+  orig: 128, 140
+  offset: 4, 6
+  index: -1
+bamen_eff_st_08
+  rotate: true
+  xy: 2, 2
+  size: 108, 132
+  orig: 128, 140
+  offset: 5, 7
+  index: -1
+bamen_eff_st_09
+  rotate: true
+  xy: 269, 5
+  size: 108, 133
+  orig: 128, 140
+  offset: 5, 7
+  index: -1

@@ -1,0 +1,118 @@
+
+1248atk.png
+size: 576,576
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+texiao/1428_she_11
+  rotate: false
+  xy: 2, 533
+  size: 82, 41
+  orig: 288, 131
+  offset: 13, 0
+  index: -1
+texiao/1428_she_13
+  rotate: true
+  xy: 86, 483
+  size: 91, 101
+  orig: 288, 131
+  offset: 13, 0
+  index: -1
+texiao/1428_she_15
+  rotate: true
+  xy: 455, 248
+  size: 117, 119
+  orig: 288, 131
+  offset: 4, 11
+  index: -1
+texiao/1428_she_37
+  rotate: false
+  xy: 2, 145
+  size: 175, 115
+  orig: 288, 131
+  offset: 40, 0
+  index: -1
+texiao/1428_she_39
+  rotate: false
+  xy: 416, 367
+  size: 128, 108
+  orig: 288, 131
+  offset: 101, 0
+  index: -1
+texiao/1428_she_41
+  rotate: false
+  xy: 2, 267
+  size: 157, 108
+  orig: 288, 131
+  offset: 102, 0
+  index: -1
+texiao/1428_she_43
+  rotate: false
+  xy: 130, 377
+  size: 151, 103
+  orig: 288, 131
+  offset: 110, 0
+  index: -1
+texiao/1428_she_45
+  rotate: false
+  xy: 179, 137
+  size: 182, 117
+  orig: 288, 131
+  offset: 106, 0
+  index: -1
+texiao/1428_she_47
+  rotate: false
+  xy: 363, 118
+  size: 182, 128
+  orig: 288, 131
+  offset: 106, 0
+  index: -1
+texiao/1428_she_49
+  rotate: false
+  xy: 161, 262
+  size: 158, 109
+  orig: 288, 131
+  offset: 129, 0
+  index: -1
+texiao/1428_she_51
+  rotate: false
+  xy: 321, 256
+  size: 132, 109
+  orig: 288, 131
+  offset: 130, 0
+  index: -1
+texiao/1428_she_53
+  rotate: false
+  xy: 283, 373
+  size: 131, 104
+  orig: 288, 131
+  offset: 130, 3
+  index: -1
+texiao/1428_she_55
+  rotate: false
+  xy: 2, 383
+  size: 126, 98
+  orig: 288, 131
+  offset: 130, 3
+  index: -1
+texiao/1428_she_57
+  rotate: false
+  xy: 440, 477
+  size: 126, 97
+  orig: 288, 131
+  offset: 130, 3
+  index: -1
+texiao/1428_she_59
+  rotate: false
+  xy: 313, 479
+  size: 125, 95
+  orig: 288, 131
+  offset: 130, 4
+  index: -1
+texiao/1428_she_61
+  rotate: false
+  xy: 189, 482
+  size: 122, 92
+  orig: 288, 131
+  offset: 132, 5
+  index: -1

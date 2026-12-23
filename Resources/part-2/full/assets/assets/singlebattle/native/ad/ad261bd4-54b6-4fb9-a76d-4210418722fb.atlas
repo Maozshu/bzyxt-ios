@@ -1,0 +1,104 @@
+
+19560atk.png
+size: 2048,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1957atk_beijing2
+  rotate: false
+  xy: 592, 54
+  size: 124, 76
+  orig: 124, 76
+  offset: 0, 0
+  index: -1
+1957atk_cloud1_00
+  rotate: false
+  xy: 356, 312
+  size: 237, 66
+  orig: 260, 68
+  offset: 0, 1
+  index: -1
+1957atk_cloud2_00
+  rotate: false
+  xy: 410, 32
+  size: 163, 39
+  orig: 164, 42
+  offset: 1, 1
+  index: -1
+1957atk_cloud3_00
+  rotate: false
+  xy: 410, 73
+  size: 180, 57
+  orig: 223, 84
+  offset: 30, 15
+  index: -1
+1957atk_mountain1
+  rotate: false
+  xy: 2, 380
+  size: 700, 606
+  orig: 734, 615
+  offset: 18, 0
+  index: -1
+1957atk_mountain2
+  rotate: false
+  xy: 737, 95
+  size: 269, 194
+  orig: 313, 211
+  offset: 19, 11
+  index: -1
+1957atk_mountain3
+  rotate: false
+  xy: 704, 593
+  size: 326, 393
+  orig: 344, 431
+  offset: 0, 28
+  index: -1
+1957atk_mountain4
+  rotate: true
+  xy: 2, 137
+  size: 241, 352
+  orig: 276, 398
+  offset: 21, 28
+  index: -1
+1957atk_mountain5
+  rotate: false
+  xy: 356, 132
+  size: 379, 157
+  orig: 386, 167
+  offset: 2, 7
+  index: -1
+1957atk_niao1
+  rotate: false
+  xy: 595, 296
+  size: 91, 82
+  orig: 91, 82
+  offset: 0, 0
+  index: -1
+1957atk_niao2
+  rotate: false
+  xy: 595, 296
+  size: 91, 82
+  orig: 91, 82
+  offset: 0, 0
+  index: -1
+1957atk_sunshine
+  rotate: false
+  xy: 2, 2
+  size: 406, 128
+  orig: 409, 131
+  offset: 2, 1
+  index: -1
+1957atk_yx_di2
+  rotate: true
+  xy: 1023, 257
+  size: 334, 154
+  orig: 348, 275
+  offset: 0, 4
+  index: -1
+1957atk_yx_tree
+  rotate: false
+  xy: 704, 291
+  size: 317, 300
+  orig: 319, 300
+  offset: 2, 0
+  index: -1

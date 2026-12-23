@@ -1,0 +1,13 @@
+
+beidou_eff.png
+size: 136,136
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+beidou_eff_st
+  rotate: false
+  xy: 1, 1
+  size: 134, 134
+  orig: 134, 134
+  offset: 0, 0
+  index: -1

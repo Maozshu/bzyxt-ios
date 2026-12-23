@@ -1,0 +1,83 @@
+
+21370atk.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+2137guang01
+  rotate: 180
+  xy: 144, 62
+  size: 208, 159
+  orig: 211, 160
+  offset: 2, 1
+  index: -1
+2137guang02
+  rotate: false
+  xy: 2, 194
+  size: 269, 174
+  orig: 272, 176
+  offset: 1, 1
+  index: -1
+2137guang03
+  rotate: false
+  xy: 329, 156
+  size: 305, 223
+  orig: 311, 224
+  offset: 2, 0
+  index: -1
+2137guangS
+  rotate: 180
+  xy: 498, 11
+  size: 471, 83
+  orig: 478, 85
+  offset: 3, 1
+  index: -1
+2137guanga01
+  rotate: false
+  xy: 2, 369
+  size: 344, 273
+  orig: 347, 274
+  offset: 1, 1
+  index: -1
+2137guanga02
+  rotate: false
+  xy: 687, 129
+  size: 315, 258
+  orig: 325, 259
+  offset: 8, 0
+  index: -1
+2137guanga03
+  rotate: false
+  xy: 348, 381
+  size: 337, 261
+  orig: 340, 262
+  offset: 1, 0
+  index: -1
+2137guanga04
+  rotate: false
+  xy: 687, 389
+  size: 333, 253
+  orig: 334, 256
+  offset: 1, 0
+  index: -1
+2137shenguang01
+  rotate: false
+  xy: 353, 3
+  size: 131, 151
+  orig: 132, 151
+  offset: 1, 0
+  index: -1
+2137shenguang02
+  rotate: true
+  xy: 519, 64
+  size: 137, 151
+  orig: 137, 151
+  offset: 0, 0
+  index: -1
+2137shenguang03
+  rotate: false
+  xy: 2, 47
+  size: 139, 145
+  orig: 139, 145
+  offset: 0, 0
+  index: -1

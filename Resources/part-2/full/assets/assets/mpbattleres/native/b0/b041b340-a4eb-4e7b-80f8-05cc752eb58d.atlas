@@ -1,0 +1,181 @@
+
+QduyanBZ.png
+size: 156,832
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+a_00
+  rotate: true
+  xy: 88, 681
+  size: 72, 66
+  orig: 78, 69
+  offset: 3, 3
+  index: -1
+a_01
+  rotate: true
+  xy: 88, 607
+  size: 72, 66
+  orig: 78, 69
+  offset: 3, 3
+  index: -1
+a_02
+  rotate: true
+  xy: 88, 533
+  size: 72, 66
+  orig: 78, 69
+  offset: 3, 3
+  index: -1
+a_03
+  rotate: true
+  xy: 87, 459
+  size: 72, 66
+  orig: 78, 69
+  offset: 3, 3
+  index: -1
+a_04
+  rotate: true
+  xy: 87, 385
+  size: 72, 66
+  orig: 78, 69
+  offset: 3, 3
+  index: -1
+a_05
+  rotate: true
+  xy: 87, 311
+  size: 72, 66
+  orig: 78, 69
+  offset: 3, 3
+  index: -1
+a_06
+  rotate: true
+  xy: 86, 237
+  size: 72, 66
+  orig: 78, 69
+  offset: 3, 3
+  index: -1
+a_07
+  rotate: true
+  xy: 89, 755
+  size: 72, 65
+  orig: 78, 69
+  offset: 3, 3
+  index: -1
+a_08
+  rotate: true
+  xy: 86, 163
+  size: 72, 66
+  orig: 78, 69
+  offset: 3, 3
+  index: -1
+a_09
+  rotate: true
+  xy: 85, 16
+  size: 72, 64
+  orig: 78, 69
+  offset: 3, 3
+  index: -1
+yanbaozha_00
+  rotate: false
+  xy: 2, 2
+  size: 26, 21
+  orig: 93, 93
+  offset: 38, 21
+  index: -1
+yanbaozha_01
+  rotate: false
+  xy: 2, 25
+  size: 70, 36
+  orig: 93, 93
+  offset: 17, 18
+  index: -1
+yanbaozha_02
+  rotate: true
+  xy: 86, 90
+  size: 71, 66
+  orig: 93, 93
+  offset: 16, 13
+  index: -1
+yanbaozha_03
+  rotate: false
+  xy: 2, 281
+  size: 82, 73
+  orig: 93, 93
+  offset: 6, 9
+  index: -1
+yanbaozha_04
+  rotate: false
+  xy: 2, 706
+  size: 84, 74
+  orig: 93, 93
+  offset: 4, 8
+  index: -1
+yanbaozha_05
+  rotate: false
+  xy: 2, 481
+  size: 83, 72
+  orig: 93, 93
+  offset: 6, 7
+  index: -1
+yanbaozha_06
+  rotate: false
+  xy: 2, 207
+  size: 82, 72
+  orig: 93, 93
+  offset: 7, 7
+  index: -1
+yanbaozha_07
+  rotate: false
+  xy: 2, 63
+  size: 81, 70
+  orig: 93, 93
+  offset: 8, 8
+  index: -1
+yanbaozha_08
+  rotate: false
+  xy: 2, 135
+  size: 82, 70
+  orig: 93, 93
+  offset: 7, 8
+  index: -1
+yanbaozha_09
+  rotate: false
+  xy: 2, 409
+  size: 83, 70
+  orig: 93, 93
+  offset: 6, 8
+  index: -1
+yanbaozha_10
+  rotate: false
+  xy: 2, 356
+  size: 83, 51
+  orig: 93, 93
+  offset: 6, 18
+  index: -1
+yanbaozha_11
+  rotate: false
+  xy: 2, 599
+  size: 84, 51
+  orig: 93, 93
+  offset: 5, 18
+  index: -1
+yanbaozha_12
+  rotate: false
+  xy: 2, 652
+  size: 84, 52
+  orig: 93, 93
+  offset: 5, 18
+  index: -1
+yanbaozha_13
+  rotate: false
+  xy: 2, 782
+  size: 85, 45
+  orig: 93, 93
+  offset: 4, 21
+  index: -1
+yanbaozha_14
+  rotate: false
+  xy: 2, 555
+  size: 84, 42
+  orig: 93, 93
+  offset: 4, 24
+  index: -1

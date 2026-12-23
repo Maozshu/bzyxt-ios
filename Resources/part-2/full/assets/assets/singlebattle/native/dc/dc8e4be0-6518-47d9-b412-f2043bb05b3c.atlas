@@ -1,0 +1,146 @@
+
+1151atk.png
+size: 316,316
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+texiao/sududao/shapin_00011
+  rotate: false
+  xy: 185, 166
+  size: 77, 65
+  orig: 154, 154
+  offset: 6, 54
+  index: -1
+texiao/sududao/shapin_00012
+  rotate: false
+  xy: 82, 155
+  size: 101, 65
+  orig: 111, 72
+  offset: 1, 6
+  index: -1
+texiao/sududao/shapin_00013
+  rotate: false
+  xy: 161, 255
+  size: 98, 58
+  orig: 111, 72
+  offset: 12, 13
+  index: -1
+texiao/sududao/shapin_00014
+  rotate: false
+  xy: 218, 70
+  size: 63, 69
+  orig: 111, 72
+  offset: 47, 2
+  index: -1
+texiao/sududao/shapin_00015
+  rotate: false
+  xy: 264, 159
+  size: 41, 67
+  orig: 111, 72
+  offset: 69, 1
+  index: -1
+texiao/sududao/shapin_00016
+  rotate: false
+  xy: 282, 228
+  size: 31, 63
+  orig: 111, 72
+  offset: 79, 1
+  index: -1
+texiao/sududao/shapin_00018
+  rotate: false
+  xy: 179, 141
+  size: 90, 12
+  orig: 111, 33
+  offset: 16, 20
+  index: -1
+texiao/sududao/shapin_00019
+  rotate: false
+  xy: 82, 130
+  size: 95, 23
+  orig: 111, 33
+  offset: 16, 9
+  index: -1
+texiao/sududao/shapin_00020
+  rotate: false
+  xy: 103, 1
+  size: 95, 31
+  orig: 111, 33
+  offset: 16, 1
+  index: -1
+texiao/sududao/shapin_00021
+  rotate: false
+  xy: 0, 1
+  size: 101, 31
+  orig: 111, 33
+  offset: 10, 0
+  index: -1
+texiao/sududao/shapin_00022
+  rotate: false
+  xy: 161, 233
+  size: 108, 20
+  orig: 111, 33
+  offset: 1, 1
+  index: -1
+texiao/sududao/shapin_00023
+  rotate: false
+  xy: 261, 293
+  size: 50, 20
+  orig: 111, 33
+  offset: 1, 1
+  index: -1
+texiao/sududao/shapin_00024
+  rotate: true
+  xy: 261, 262
+  size: 29, 19
+  orig: 111, 33
+  offset: 1, 2
+  index: -1
+texiao/xieedao/qixuedao_00026
+  rotate: true
+  xy: 200, 1
+  size: 41, 74
+  orig: 90, 108
+  offset: 18, 2
+  index: -1
+texiao/xieedao/qixuedao_00028
+  rotate: false
+  xy: 152, 44
+  size: 64, 84
+  orig: 90, 108
+  offset: 14, 11
+  index: -1
+texiao/xieedao/qixuedao_00030
+  rotate: false
+  xy: 0, 34
+  size: 74, 90
+  orig: 90, 108
+  offset: 9, 12
+  index: -1
+texiao/xieedao/qixuedao_00032
+  rotate: false
+  xy: 0, 218
+  size: 78, 95
+  orig: 90, 108
+  offset: 6, 9
+  index: -1
+texiao/xieedao/qixuedao_00034
+  rotate: false
+  xy: 0, 126
+  size: 80, 90
+  orig: 90, 108
+  offset: 4, 7
+  index: -1
+texiao/xieedao/qixuedao_00036
+  rotate: false
+  xy: 80, 222
+  size: 79, 91
+  orig: 90, 108
+  offset: 3, 7
+  index: -1
+texiao/xieedao/qixuedao_00038
+  rotate: false
+  xy: 76, 34
+  size: 74, 90
+  orig: 90, 108
+  offset: 5, 9
+  index: -1

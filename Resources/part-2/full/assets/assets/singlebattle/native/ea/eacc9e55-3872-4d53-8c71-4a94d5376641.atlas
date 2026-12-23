@@ -1,0 +1,27 @@
+
+BianMangtx2.png
+size: 236,236
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/bian_feng0002
+  rotate: true
+  xy: 175, 78
+  size: 154, 57
+  orig: 175, 90
+  offset: 18, 9
+  index: -1
+images/bian_feng0003
+  rotate: false
+  xy: 2, 147
+  size: 171, 85
+  orig: 175, 90
+  offset: 2, 5
+  index: -1
+images/bian_feng0004
+  rotate: false
+  xy: 2, 73
+  size: 168, 72
+  orig: 175, 90
+  offset: 5, 5
+  index: -1

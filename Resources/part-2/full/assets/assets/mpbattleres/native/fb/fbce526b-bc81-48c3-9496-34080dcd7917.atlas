@@ -1,0 +1,83 @@
+
+Shunxi.png
+size: 80,124
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+shouji_00
+  rotate: true
+  xy: 2, 54
+  size: 21, 38
+  orig: 47, 47
+  offset: 12, 4
+  index: -1
+shouji_01
+  rotate: true
+  xy: 60, 3
+  size: 21, 18
+  orig: 47, 47
+  offset: 12, 4
+  index: -1
+shouji_02
+  rotate: false
+  xy: 36, 2
+  size: 22, 22
+  orig: 47, 47
+  offset: 12, 7
+  index: -1
+shouji_03
+  rotate: true
+  xy: 41, 26
+  size: 14, 33
+  orig: 47, 47
+  offset: 13, 3
+  index: -1
+shouji_04
+  rotate: true
+  xy: 2, 38
+  size: 14, 37
+  orig: 47, 47
+  offset: 16, 2
+  index: -1
+shouji_05
+  rotate: true
+  xy: 2, 77
+  size: 18, 39
+  orig: 47, 47
+  offset: 15, 2
+  index: -1
+shouji_06
+  rotate: true
+  xy: 2, 97
+  size: 24, 39
+  orig: 47, 47
+  offset: 13, 2
+  index: -1
+shouji_07
+  rotate: true
+  xy: 43, 93
+  size: 28, 34
+  orig: 47, 47
+  offset: 9, 4
+  index: -1
+shouji_08
+  rotate: true
+  xy: 42, 42
+  size: 23, 33
+  orig: 47, 47
+  offset: 9, 4
+  index: -1
+shouji_09
+  rotate: true
+  xy: 2, 14
+  size: 22, 32
+  orig: 47, 47
+  offset: 11, 4
+  index: -1
+shouji_10
+  rotate: true
+  xy: 43, 67
+  size: 24, 34
+  orig: 47, 47
+  offset: 11, 2
+  index: -1

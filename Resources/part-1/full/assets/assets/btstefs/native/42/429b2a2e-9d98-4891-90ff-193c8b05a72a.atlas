@@ -1,0 +1,13 @@
+
+du_eff.png
+size: 49,47
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+heiyan6
+  rotate: false
+  xy: 1, 1
+  size: 47, 45
+  orig: 48, 46
+  offset: 0, 0
+  index: -1

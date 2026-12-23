@@ -1,0 +1,13 @@
+
+Qquanfeng.png
+size: 68,20
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+jichuquan
+  rotate: false
+  xy: 2, 2
+  size: 63, 14
+  orig: 65, 31
+  offset: 0, 9
+  index: -1

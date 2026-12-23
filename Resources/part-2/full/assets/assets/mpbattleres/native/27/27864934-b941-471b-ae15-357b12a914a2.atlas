@@ -1,0 +1,139 @@
+
+Qyichu.png
+size: 340,504
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+db/glow_add/glow_01
+  rotate: false
+  xy: 2, 388
+  size: 112, 112
+  orig: 112, 112
+  offset: 0, 0
+  index: -1
+db/jj_add/jj_05
+  rotate: false
+  xy: 201, 34
+  size: 91, 91
+  orig: 91, 91
+  offset: 0, 0
+  index: -1
+db/kk_add/kk_03
+  rotate: false
+  xy: 275, 431
+  size: 63, 69
+  orig: 63, 69
+  offset: 0, 0
+  index: -1
+db/kk_add/kk_05
+  rotate: false
+  xy: 275, 360
+  size: 63, 69
+  orig: 63, 69
+  offset: 0, 0
+  index: -1
+db/kk_add/kk_07
+  rotate: false
+  xy: 275, 289
+  size: 63, 69
+  orig: 63, 69
+  offset: 0, 0
+  index: -1
+db/kk_add/kk_09
+  rotate: false
+  xy: 275, 218
+  size: 63, 69
+  orig: 63, 69
+  offset: 0, 0
+  index: -1
+db/kk_add/kk_11
+  rotate: false
+  xy: 275, 147
+  size: 63, 69
+  orig: 63, 69
+  offset: 0, 0
+  index: -1
+db/xlt_add/xlt_01
+  rotate: false
+  xy: 2, 314
+  size: 123, 72
+  orig: 123, 72
+  offset: 0, 0
+  index: -1
+db/xlt_add/xlt_02
+  rotate: false
+  xy: 2, 240
+  size: 123, 72
+  orig: 123, 72
+  offset: 0, 0
+  index: -1
+db/xlt_add/xlt_03
+  rotate: false
+  xy: 2, 166
+  size: 123, 72
+  orig: 123, 72
+  offset: 0, 0
+  index: -1
+db/xlt_add/xlt_04
+  rotate: false
+  xy: 2, 92
+  size: 123, 72
+  orig: 123, 72
+  offset: 0, 0
+  index: -1
+db/xlt_add/xlt_05
+  rotate: false
+  xy: 2, 18
+  size: 123, 72
+  orig: 123, 72
+  offset: 0, 0
+  index: -1
+db/xlt_add/xlt_06
+  rotate: true
+  xy: 127, 377
+  size: 123, 72
+  orig: 123, 72
+  offset: 0, 0
+  index: -1
+db/xlt_add/xlt_07
+  rotate: true
+  xy: 127, 252
+  size: 123, 72
+  orig: 123, 72
+  offset: 0, 0
+  index: -1
+db/xlt_add/xlt_08
+  rotate: true
+  xy: 127, 127
+  size: 123, 72
+  orig: 123, 72
+  offset: 0, 0
+  index: -1
+db/xlt_add/xlt_09
+  rotate: true
+  xy: 127, 2
+  size: 123, 72
+  orig: 123, 72
+  offset: 0, 0
+  index: -1
+db/xlt_add/xlt_10
+  rotate: true
+  xy: 201, 377
+  size: 123, 72
+  orig: 123, 72
+  offset: 0, 0
+  index: -1
+db/xlt_add/xlt_11
+  rotate: true
+  xy: 201, 252
+  size: 123, 72
+  orig: 123, 72
+  offset: 0, 0
+  index: -1
+db/xlt_add/xlt_12
+  rotate: true
+  xy: 201, 127
+  size: 123, 72
+  orig: 123, 72
+  offset: 0, 0
+  index: -1

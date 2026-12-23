@@ -1,0 +1,111 @@
+
+xiangzi_mid.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+image/koujue_A1
+  rotate: false
+  xy: 164, 12
+  size: 113, 84
+  orig: 113, 84
+  offset: 0, 0
+  index: -1
+image/koujue_A2
+  rotate: false
+  xy: 668, 93
+  size: 142, 111
+  orig: 142, 111
+  offset: 0, 0
+  index: -1
+image/koujue_A3
+  rotate: false
+  xy: 818, 216
+  size: 154, 120
+  orig: 154, 120
+  offset: 0, 0
+  index: -1
+image/koujue_A4
+  rotate: false
+  xy: 506, 206
+  size: 154, 130
+  orig: 154, 130
+  offset: 0, 0
+  index: -1
+image/koujue_A5
+  rotate: false
+  xy: 662, 206
+  size: 154, 130
+  orig: 154, 130
+  offset: 0, 0
+  index: -1
+image/koujue_B1
+  rotate: false
+  xy: 322, 2
+  size: 123, 98
+  orig: 123, 98
+  offset: 0, 0
+  index: -1
+image/koujue_B2
+  rotate: false
+  xy: 818, 94
+  size: 147, 120
+  orig: 147, 120
+  offset: 0, 0
+  index: -1
+image/koujue_B3
+  rotate: false
+  xy: 2, 200
+  size: 166, 136
+  orig: 166, 136
+  offset: 0, 0
+  index: -1
+image/koujue_B4
+  rotate: false
+  xy: 170, 200
+  size: 166, 136
+  orig: 166, 136
+  offset: 0, 0
+  index: -1
+image/koujue_B5
+  rotate: false
+  xy: 338, 200
+  size: 166, 136
+  orig: 166, 136
+  offset: 0, 0
+  index: -1
+image/koujue_C1
+  rotate: false
+  xy: 447, 18
+  size: 129, 80
+  orig: 129, 80
+  offset: 0, 0
+  index: -1
+image/koujue_C2
+  rotate: false
+  xy: 322, 102
+  size: 148, 96
+  orig: 148, 96
+  offset: 0, 0
+  index: -1
+image/koujue_C3
+  rotate: false
+  xy: 164, 98
+  size: 156, 100
+  orig: 156, 101
+  offset: 0, 0
+  index: -1
+image/koujue_C4
+  rotate: false
+  xy: 506, 100
+  size: 160, 104
+  orig: 160, 104
+  offset: 0, 0
+  index: -1
+image/koujue_C5
+  rotate: false
+  xy: 2, 94
+  size: 160, 104
+  orig: 160, 104
+  offset: 0, 0
+  index: -1

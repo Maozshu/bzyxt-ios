@@ -1,0 +1,132 @@
+
+QdahaoSZH.png
+size: 552,272
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+dahaoshizihou_00
+  rotate: true
+  xy: 440, 90
+  size: 84, 110
+  orig: 124, 124
+  offset: 23, 4
+  index: -1
+dahaoshizihou_01
+  rotate: false
+  xy: 127, 148
+  size: 106, 122
+  orig: 124, 124
+  offset: 11, 0
+  index: -1
+dahaoshizihou_02
+  rotate: false
+  xy: 2, 146
+  size: 123, 124
+  orig: 124, 124
+  offset: 1, 0
+  index: -1
+dahaoshizihou_03
+  rotate: false
+  xy: 2, 20
+  size: 117, 124
+  orig: 124, 124
+  offset: 6, 0
+  index: -1
+dahaoshizihou_04
+  rotate: false
+  xy: 121, 27
+  size: 112, 117
+  orig: 124, 124
+  offset: 6, 0
+  index: -1
+dahaoshizihou_05
+  rotate: true
+  xy: 235, 38
+  size: 113, 103
+  orig: 124, 124
+  offset: 6, 7
+  index: -1
+dahaoshizihou_06
+  rotate: true
+  xy: 338, 156
+  size: 114, 100
+  orig: 124, 124
+  offset: 5, 8
+  index: -1
+dahaoshizihou_07
+  rotate: true
+  xy: 235, 153
+  size: 117, 101
+  orig: 124, 124
+  offset: 4, 8
+  index: -1
+dahaoshizihou_08
+  rotate: true
+  xy: 340, 53
+  size: 101, 88
+  orig: 124, 124
+  offset: 12, 15
+  index: -1
+dahaoshizihou_09
+  rotate: false
+  xy: 440, 176
+  size: 109, 94
+  orig: 124, 124
+  offset: 8, 12
+  index: -1
+tx_zhongzhuangjia
+  rotate: false
+  xy: 235, 5
+  size: 79, 31
+  orig: 79, 79
+  offset: 0, 24
+  index: -1
+zishen_00
+  rotate: true
+  xy: 2, 2
+  size: 16, 18
+  orig: 56, 56
+  offset: 20, 19
+  index: -1
+zishen_01
+  rotate: true
+  xy: 432, 4
+  size: 36, 40
+  orig: 56, 56
+  offset: 10, 8
+  index: -1
+zishen_02
+  rotate: true
+  xy: 476, 4
+  size: 40, 44
+  orig: 56, 56
+  offset: 8, 6
+  index: -1
+zishen_03
+  rotate: false
+  xy: 432, 42
+  size: 42, 46
+  orig: 56, 56
+  offset: 7, 5
+  index: -1
+zishen_04
+  rotate: true
+  xy: 476, 46
+  size: 42, 46
+  orig: 56, 56
+  offset: 7, 5
+  index: -1
+zishen_05
+  rotate: false
+  xy: 340, 3
+  size: 44, 48
+  orig: 56, 56
+  offset: 6, 4
+  index: -1
+zishen_06
+  rotate: false
+  xy: 386, 3
+  size: 44, 48
+  orig: 56, 56
+  offset: 6, 4
+  index: -1

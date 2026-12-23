@@ -1,0 +1,13 @@
+
+chengshu_3909.png
+size: 100,120
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+duyingsan_02
+  rotate: false
+  xy: 2, 2
+  size: 95, 113
+  orig: 150, 150
+  offset: 28, 3
+  index: -1

@@ -1,0 +1,27 @@
+
+Ttouzhijianqi.png
+size: 120,40
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+touzhijianqi_02
+  rotate: false
+  xy: 98, 8
+  size: 19, 27
+  orig: 62, 62
+  offset: 17, 10
+  index: -1
+touzhijianqi_03
+  rotate: true
+  xy: 2, 2
+  size: 33, 49
+  orig: 62, 62
+  offset: 17, 10
+  index: -1
+touzhijianqi_04
+  rotate: true
+  xy: 53, 6
+  size: 29, 43
+  orig: 62, 62
+  offset: 17, 10
+  index: -1

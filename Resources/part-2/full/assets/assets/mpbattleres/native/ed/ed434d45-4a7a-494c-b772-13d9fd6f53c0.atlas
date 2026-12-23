@@ -1,0 +1,125 @@
+
+Qpidby.png
+size: 324,276
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+10001
+  rotate: false
+  xy: 230, 96
+  size: 89, 43
+  orig: 103, 55
+  offset: 7, 9
+  index: -1
+10002
+  rotate: false
+  xy: 109, 14
+  size: 96, 43
+  orig: 103, 55
+  offset: 3, 5
+  index: -1
+10003
+  rotate: false
+  xy: 130, 115
+  size: 98, 44
+  orig: 103, 55
+  offset: 2, 3
+  index: -1
+10004
+  rotate: false
+  xy: 220, 54
+  size: 98, 40
+  orig: 103, 55
+  offset: 2, 2
+  index: -1
+20001
+  rotate: false
+  xy: 2, 222
+  size: 137, 49
+  orig: 148, 63
+  offset: 7, 7
+  index: -1
+20002
+  rotate: false
+  xy: 2, 169
+  size: 134, 51
+  orig: 148, 63
+  offset: 3, 7
+  index: -1
+20003
+  rotate: false
+  xy: 2, 115
+  size: 126, 52
+  orig: 148, 63
+  offset: 6, 7
+  index: -1
+20004
+  rotate: false
+  xy: 2, 61
+  size: 124, 52
+  orig: 148, 63
+  offset: 5, 7
+  index: -1
+20005
+  rotate: false
+  xy: 141, 227
+  size: 116, 44
+  orig: 148, 63
+  offset: 8, 8
+  index: -1
+30001
+  rotate: false
+  xy: 243, 141
+  size: 56, 51
+  orig: 62, 55
+  offset: 2, 2
+  index: -1
+30002
+  rotate: true
+  xy: 259, 194
+  size: 77, 63
+  orig: 81, 71
+  offset: 2, 4
+  index: -1
+30003
+  rotate: false
+  xy: 141, 161
+  size: 100, 64
+  orig: 107, 71
+  offset: 3, 3
+  index: -1
+30004
+  rotate: false
+  xy: 2, 11
+  size: 105, 48
+  orig: 109, 55
+  offset: 2, 4
+  index: -1
+30005
+  rotate: false
+  xy: 128, 59
+  size: 90, 54
+  orig: 95, 61
+  offset: 2, 4
+  index: -1
+30006
+  rotate: false
+  xy: 207, 2
+  size: 51, 50
+  orig: 58, 56
+  offset: 3, 4
+  index: -1
+30007
+  rotate: false
+  xy: 260, 9
+  size: 24, 43
+  orig: 33, 47
+  offset: 5, 2
+  index: -1
+30008
+  rotate: false
+  xy: 286, 29
+  size: 25, 23
+  orig: 29, 32
+  offset: 2, 5
+  index: -1

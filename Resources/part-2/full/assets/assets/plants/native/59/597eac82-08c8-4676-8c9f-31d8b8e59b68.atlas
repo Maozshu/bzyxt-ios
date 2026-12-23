@@ -1,0 +1,13 @@
+
+plant031.png
+size: 152,156
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+plant031
+  rotate: false
+  xy: 2, 2
+  size: 148, 149
+  orig: 150, 150
+  offset: 1, 0
+  index: -1

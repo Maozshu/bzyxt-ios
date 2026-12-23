@@ -1,0 +1,97 @@
+
+JianTaijitx1.png
+size: 228,228
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+manroujty
+  rotate: false
+  xy: 140, 21
+  size: 21, 122
+  orig: 21, 123
+  offset: 0, 0
+  index: -1
+taijij1_00
+  rotate: true
+  xy: 163, 71
+  size: 72, 59
+  orig: 90, 72
+  offset: 16, 11
+  index: -1
+taijij1_01
+  rotate: false
+  xy: 2, 51
+  size: 85, 59
+  orig: 90, 72
+  offset: 3, 11
+  index: -1
+taijij1_02
+  rotate: true
+  xy: 154, 145
+  size: 80, 64
+  orig: 90, 72
+  offset: 3, 1
+  index: -1
+taijij1_03
+  rotate: false
+  xy: 163, 5
+  size: 54, 64
+  orig: 90, 72
+  offset: 3, 1
+  index: -1
+taijij1_04
+  rotate: false
+  xy: 89, 46
+  size: 49, 64
+  orig: 90, 72
+  offset: 3, 1
+  index: -1
+taijij1_05
+  rotate: true
+  xy: 2, 2
+  size: 47, 64
+  orig: 90, 72
+  offset: 3, 1
+  index: -1
+taijijg1_00
+  rotate: false
+  xy: 2, 193
+  size: 150, 32
+  orig: 154, 45
+  offset: 3, 6
+  index: -1
+taijijg1_01
+  rotate: false
+  xy: 2, 112
+  size: 136, 31
+  orig: 154, 45
+  offset: 17, 7
+  index: -1
+taijijg1_02
+  rotate: false
+  xy: 2, 160
+  size: 115, 31
+  orig: 154, 45
+  offset: 38, 7
+  index: -1
+taijijg1_03
+  rotate: false
+  xy: 2, 146
+  size: 103, 12
+  orig: 154, 45
+  offset: 48, 18
+  index: -1
+taijijg1_04
+  rotate: false
+  xy: 68, 10
+  size: 64, 9
+  orig: 154, 45
+  offset: 89, 19
+  index: -1
+taijijg1_05
+  rotate: false
+  xy: 68, 36
+  size: 50, 8
+  orig: 154, 45
+  offset: 104, 19
+  index: -1

@@ -1,0 +1,146 @@
+
+1137atk.png
+size: 896,896
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+texiao/bian_fucheng_hit0001
+  rotate: false
+  xy: 680, 163
+  size: 79, 87
+  orig: 120, 120
+  offset: 15, 19
+  index: -1
+texiao/bian_fucheng_hit0002
+  rotate: true
+  xy: 602, 53
+  size: 104, 93
+  orig: 120, 120
+  offset: 0, 16
+  index: -1
+texiao/bian_fucheng_hit0003
+  rotate: false
+  xy: 697, 53
+  size: 96, 97
+  orig: 120, 120
+  offset: 14, 14
+  index: -1
+texiao/bian_fucheng_hit0004
+  rotate: true
+  xy: 497, 34
+  size: 120, 103
+  orig: 120, 120
+  offset: 0, 11
+  index: -1
+texiao/bian_fucheng_hit0005
+  rotate: true
+  xy: 761, 152
+  size: 98, 99
+  orig: 120, 120
+  offset: 16, 16
+  index: -1
+texiao/liumanggun_pugong0112_00013
+  rotate: false
+  xy: 497, 339
+  size: 184, 92
+  orig: 199, 112
+  offset: 12, 3
+  index: -1
+texiao/liumanggun_pugong0112_00014
+  rotate: false
+  xy: 683, 339
+  size: 183, 92
+  orig: 199, 112
+  offset: 13, 3
+  index: -1
+texiao/liumanggun_pugong0112_00015
+  rotate: true
+  xy: 497, 156
+  size: 181, 92
+  orig: 199, 112
+  offset: 15, 3
+  index: -1
+texiao/liumanggun_pugong0112_00016
+  rotate: true
+  xy: 591, 159
+  size: 178, 87
+  orig: 199, 112
+  offset: 18, 4
+  index: -1
+texiao/liumanggun_pugong0112_00017
+  rotate: false
+  xy: 680, 252
+  size: 175, 85
+  orig: 199, 112
+  offset: 21, 5
+  index: -1
+texiao/wdtg_26_00000
+  rotate: false
+  xy: 497, 433
+  size: 396, 126
+  orig: 510, 217
+  offset: 51, 30
+  index: -1
+texiao/wdtg_26_00001
+  rotate: true
+  xy: 2, 9
+  size: 423, 134
+  orig: 510, 217
+  offset: 44, 25
+  index: -1
+texiao/wdtg_26_00002
+  rotate: false
+  xy: 2, 713
+  size: 435, 180
+  orig: 510, 217
+  offset: 39, 21
+  index: -1
+texiao/wdtg_26_00003
+  rotate: false
+  xy: 439, 739
+  size: 434, 154
+  orig: 510, 217
+  offset: 33, 24
+  index: -1
+texiao/wdtg_26_00004
+  rotate: true
+  xy: 138, 11
+  size: 421, 186
+  orig: 510, 217
+  offset: 53, 21
+  index: -1
+texiao/wdtg_26_00005
+  rotate: false
+  xy: 2, 578
+  size: 424, 133
+  orig: 510, 217
+  offset: 43, 25
+  index: -1
+texiao/wdtg_26_00006
+  rotate: false
+  xy: 439, 561
+  size: 425, 176
+  orig: 510, 217
+  offset: 49, 21
+  index: -1
+texiao/wdtg_26_00007
+  rotate: true
+  xy: 326, 31
+  size: 401, 169
+  orig: 510, 217
+  offset: 42, 24
+  index: -1
+texiao/wdtg_26_00008
+  rotate: false
+  xy: 2, 434
+  size: 423, 142
+  orig: 510, 217
+  offset: 49, 25
+  index: -1
+texiao/wdtg_27_00000
+  rotate: true
+  xy: 427, 458
+  size: 101, 37
+  orig: 102, 51
+  offset: 0, 6
+  index: -1

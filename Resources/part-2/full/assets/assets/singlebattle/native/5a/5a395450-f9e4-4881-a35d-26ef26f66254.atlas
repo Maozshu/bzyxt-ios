@@ -1,0 +1,76 @@
+
+AnqiBasetx1.png
+size: 460,460
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+texiao/anqiquan_00
+  rotate: false
+  xy: 2, 262
+  size: 141, 196
+  orig: 150, 200
+  offset: 9, 4
+  index: -1
+texiao/anqiquan_01
+  rotate: false
+  xy: 2, 65
+  size: 125, 195
+  orig: 150, 200
+  offset: 25, 5
+  index: -1
+texiao/anqiquan_02
+  rotate: true
+  xy: 129, 108
+  size: 128, 185
+  orig: 150, 200
+  offset: 4, 15
+  index: -1
+texiao/commonline1_14
+  rotate: false
+  xy: 129, 51
+  size: 186, 55
+  orig: 265, 64
+  offset: 48, 5
+  index: -1
+texiao/commonline1_15
+  rotate: false
+  xy: 145, 334
+  size: 265, 51
+  orig: 265, 64
+  offset: 0, 7
+  index: -1
+texiao/commonline1_16
+  rotate: false
+  xy: 145, 285
+  size: 265, 47
+  orig: 265, 64
+  offset: 0, 9
+  index: -1
+texiao/commonline1_17
+  rotate: true
+  xy: 412, 193
+  size: 265, 46
+  orig: 265, 64
+  offset: 0, 9
+  index: -1
+texiao/commonline1_18
+  rotate: false
+  xy: 145, 238
+  size: 265, 45
+  orig: 265, 64
+  offset: 0, 10
+  index: -1
+texiao/dawqwangza_00068_00027
+  rotate: true
+  xy: 317, 69
+  size: 167, 54
+  orig: 176, 64
+  offset: 5, 5
+  index: -1
+texiao/dgq_00041
+  rotate: false
+  xy: 145, 387
+  size: 259, 71
+  orig: 352, 141
+  offset: 88, 28
+  index: -1

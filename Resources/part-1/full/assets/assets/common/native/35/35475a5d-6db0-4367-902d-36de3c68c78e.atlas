@@ -1,0 +1,20 @@
+
+event_active.png
+size: 204,120
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+event_active
+  rotate: true
+  xy: 2, 2
+  size: 116, 119
+  orig: 120, 120
+  offset: 2, 0
+  index: -1
+event_active1
+  rotate: true
+  xy: 123, 38
+  size: 80, 78
+  orig: 81, 80
+  offset: 1, 0
+  index: -1

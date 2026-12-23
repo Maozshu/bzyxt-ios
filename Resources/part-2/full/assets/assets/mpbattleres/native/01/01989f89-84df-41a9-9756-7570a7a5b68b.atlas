@@ -1,0 +1,69 @@
+
+Q104101001.png
+size: 492,88
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+sanhty_jg0001
+  rotate: false
+  xy: 225, 25
+  size: 134, 60
+  orig: 300, 75
+  offset: 153, 15
+  index: -1
+sanhty_jg0002
+  rotate: false
+  xy: 2, 42
+  size: 221, 43
+  orig: 300, 75
+  offset: 4, 6
+  index: -1
+sanhty_jg0003
+  rotate: false
+  xy: 2, 3
+  size: 129, 37
+  orig: 300, 75
+  offset: 5, 13
+  index: -1
+sanhty_jg0004
+  rotate: false
+  xy: 133, 21
+  size: 62, 19
+  orig: 300, 75
+  offset: 5, 32
+  index: -1
+sanhty_jg0005
+  rotate: false
+  xy: 226, 2
+  size: 49, 21
+  orig: 300, 75
+  offset: 5, 32
+  index: -1
+sanhty_jq1
+  rotate: false
+  xy: 361, 41
+  size: 124, 44
+  orig: 135, 46
+  offset: 10, 1
+  index: -1
+sanhty_jq2
+  rotate: false
+  xy: 361, 7
+  size: 129, 32
+  orig: 135, 46
+  offset: 6, 7
+  index: -1
+sanhty_jq3
+  rotate: false
+  xy: 133, 7
+  size: 91, 12
+  orig: 135, 46
+  offset: 26, 17
+  index: -1
+sanhty_jq4
+  rotate: false
+  xy: 277, 19
+  size: 76, 4
+  orig: 135, 46
+  offset: 33, 21
+  index: -1

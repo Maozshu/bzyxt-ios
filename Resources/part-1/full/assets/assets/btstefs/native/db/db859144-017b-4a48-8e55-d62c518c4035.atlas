@@ -1,0 +1,48 @@
+
+blood_eff.png
+size: 290,127
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+blood03_00
+  rotate: false
+  xy: 149, 91
+  size: 102, 30
+  orig: 150, 60
+  offset: 0, 30
+  index: -1
+blood03_01
+  rotate: false
+  xy: 1, 91
+  size: 146, 35
+  orig: 150, 60
+  offset: 0, 24
+  index: -1
+blood03_02
+  rotate: false
+  xy: 150, 1
+  size: 139, 42
+  orig: 150, 60
+  offset: 1, 13
+  index: -1
+blood03_03
+  rotate: false
+  xy: 1, 1
+  size: 147, 45
+  orig: 150, 60
+  offset: 0, 3
+  index: -1
+blood03_04
+  rotate: false
+  xy: 1, 48
+  size: 147, 41
+  orig: 150, 60
+  offset: 3, 2
+  index: -1
+blood03_05
+  rotate: false
+  xy: 150, 45
+  size: 99, 26
+  orig: 150, 60
+  offset: 12, 6
+  index: -1

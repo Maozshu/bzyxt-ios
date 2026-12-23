@@ -1,0 +1,167 @@
+
+mount_1024.png
+size: 1209,1209
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1024_B_01
+  rotate: true
+  xy: 502, 105
+  size: 239, 193
+  orig: 239, 193
+  offset: 0, 0
+  index: -1
+1024_B_02
+  rotate: false
+  xy: 149, 2
+  size: 130, 45
+  orig: 130, 45
+  offset: 0, 0
+  index: -1
+1024_B_03
+  rotate: true
+  xy: 839, 569
+  size: 195, 41
+  orig: 195, 41
+  offset: 0, 0
+  index: -1
+1024_B_031
+  rotate: false
+  xy: 961, 1
+  size: 148, 135
+  orig: 148, 135
+  offset: 0, 0
+  index: -1
+1024_B_04
+  rotate: true
+  xy: 839, 426
+  size: 113, 63
+  orig: 113, 69
+  offset: 0, 6
+  index: -1
+1024_B_05
+  rotate: true
+  xy: 394, 73
+  size: 271, 106
+  orig: 275, 106
+  offset: 0, 0
+  index: -1
+1024_B_06
+  rotate: true
+  xy: 0, 46
+  size: 298, 147
+  orig: 298, 147
+  offset: 0, 0
+  index: -1
+1024_B_07
+  rotate: true
+  xy: 839, 364
+  size: 60, 52
+  orig: 60, 52
+  offset: 0, 0
+  index: -1
+1024_B_08
+  rotate: false
+  xy: 323, 2
+  size: 104, 68
+  orig: 104, 68
+  offset: 0, 0
+  index: -1
+1024_B_09
+  rotate: false
+  xy: 697, 138
+  size: 382, 206
+  orig: 382, 206
+  offset: 0, 0
+  index: -1
+1024_B_12
+  rotate: false
+  xy: 0, 766
+  size: 883, 443
+  orig: 883, 443
+  offset: 0, 0
+  index: -1
+1024_F_01
+  rotate: true
+  xy: 323, 72
+  size: 272, 69
+  orig: 272, 69
+  offset: 0, 0
+  index: -1
+1024_F_02
+  rotate: false
+  xy: 885, 541
+  size: 314, 230
+  orig: 314, 230
+  offset: 0, 0
+  index: -1
+1024_F_03
+  rotate: true
+  xy: 1111, 342
+  size: 197, 92
+  orig: 197, 92
+  offset: 0, 0
+  index: -1
+1024_F_04
+  rotate: true
+  xy: 1081, 146
+  size: 130, 81
+  orig: 130, 81
+  offset: 0, 0
+  index: -1
+1024_F_05
+  rotate: false
+  xy: 429, 0
+  size: 157, 71
+  orig: 157, 71
+  offset: 0, 0
+  index: -1
+1024_F_06
+  rotate: false
+  xy: 588, 1
+  size: 186, 102
+  orig: 186, 102
+  offset: 0, 0
+  index: -1
+1024_F_07
+  rotate: false
+  xy: 776, 0
+  size: 183, 136
+  orig: 183, 136
+  offset: 0, 0
+  index: -1
+1024_F_08
+  rotate: true
+  xy: 1111, 278
+  size: 62, 85
+  orig: 62, 85
+  offset: 0, 0
+  index: -1
+1024_F_09
+  rotate: false
+  xy: 1111, 42
+  size: 80, 102
+  orig: 80, 102
+  offset: 0, 0
+  index: -1
+1024_F_10
+  rotate: true
+  xy: 885, 773
+  size: 436, 319
+  orig: 436, 319
+  offset: 0, 0
+  index: -1
+1024_F_12
+  rotate: false
+  xy: 0, 346
+  size: 837, 418
+  orig: 839, 424
+  offset: 2, 6
+  index: -1
+1024_G_01
+  rotate: false
+  xy: 149, 49
+  size: 172, 295
+  orig: 172, 295
+  offset: 0, 0
+  index: -1

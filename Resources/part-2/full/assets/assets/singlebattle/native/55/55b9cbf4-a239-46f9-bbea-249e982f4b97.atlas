@@ -1,0 +1,104 @@
+
+DaoSuduPigtx3.png
+size: 812,812
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+texiao/quangedang_sj_00
+  rotate: false
+  xy: 223, 97
+  size: 150, 127
+  orig: 320, 280
+  offset: 61, 67
+  index: -1
+texiao/quangedang_sj_02
+  rotate: true
+  xy: 2, 42
+  size: 286, 219
+  orig: 320, 280
+  offset: 16, 39
+  index: -1
+texiao/quangedang_sj_04
+  rotate: true
+  xy: 362, 495
+  size: 314, 263
+  orig: 320, 280
+  offset: 6, 8
+  index: -1
+texiao/quangedang_sj_06
+  rotate: true
+  xy: 2, 330
+  size: 305, 263
+  orig: 320, 280
+  offset: 9, 3
+  index: -1
+texiao/shazhudao_daofeng0001
+  rotate: false
+  xy: 2, 637
+  size: 358, 172
+  orig: 400, 200
+  offset: 6, 14
+  index: -1
+texiao/shazhudao_daofeng0002
+  rotate: false
+  xy: 267, 226
+  size: 348, 173
+  orig: 400, 200
+  offset: 41, 8
+  index: -1
+texiao/shazhudao_daofeng0003
+  rotate: true
+  xy: 617, 132
+  size: 272, 192
+  orig: 400, 200
+  offset: 128, 5
+  index: -1
+texiao/shazhudao_daofeng0004
+  rotate: true
+  xy: 627, 528
+  size: 281, 173
+  orig: 400, 200
+  offset: 119, 26
+  index: -1
+texiao/xuejian_00
+  rotate: false
+  xy: 223, 51
+  size: 122, 44
+  orig: 256, 102
+  offset: 8, 9
+  index: -1
+texiao/xuejian_01
+  rotate: false
+  xy: 375, 58
+  size: 197, 77
+  orig: 256, 102
+  offset: 9, 8
+  index: -1
+texiao/xuejian_02
+  rotate: false
+  xy: 582, 406
+  size: 206, 87
+  orig: 256, 102
+  offset: 12, 5
+  index: -1
+texiao/xuejian_03
+  rotate: false
+  xy: 357, 404
+  size: 223, 89
+  orig: 256, 102
+  offset: 16, 5
+  index: -1
+texiao/xuejian_04
+  rotate: true
+  xy: 267, 401
+  size: 234, 88
+  orig: 256, 102
+  offset: 15, 6
+  index: -1
+texiao/xuejian_05
+  rotate: false
+  xy: 375, 137
+  size: 235, 87
+  orig: 256, 102
+  offset: 16, 8
+  index: -1

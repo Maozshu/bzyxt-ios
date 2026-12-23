@@ -1,0 +1,69 @@
+
+Qxuejiaoyin.png
+size: 448,300
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+xueying_13
+  rotate: true
+  xy: 2, 2
+  size: 122, 159
+  orig: 300, 180
+  offset: 79, 11
+  index: -1
+xueying_14
+  rotate: false
+  xy: 152, 140
+  size: 103, 157
+  orig: 300, 180
+  offset: 98, 13
+  index: -1
+xueying_15
+  rotate: true
+  xy: 289, 45
+  size: 99, 150
+  orig: 300, 180
+  offset: 93, 14
+  index: -1
+xueying_16
+  rotate: false
+  xy: 257, 146
+  size: 114, 151
+  orig: 300, 180
+  offset: 86, 10
+  index: -1
+xueying_17
+  rotate: true
+  xy: 218, 22
+  size: 116, 69
+  orig: 300, 180
+  offset: 87, 12
+  index: -1
+xueyingcy_14
+  rotate: true
+  xy: 2, 126
+  size: 171, 71
+  orig: 180, 90
+  offset: 0, 8
+  index: -1
+xueyingcy_15
+  rotate: true
+  xy: 75, 129
+  size: 168, 75
+  orig: 180, 90
+  offset: 12, 8
+  index: -1
+xueyingcy_16
+  rotate: true
+  xy: 373, 149
+  size: 148, 71
+  orig: 180, 90
+  offset: 32, 8
+  index: -1
+xueyingcy_17
+  rotate: true
+  xy: 163, 21
+  size: 117, 53
+  orig: 180, 90
+  offset: 44, 19
+  index: -1

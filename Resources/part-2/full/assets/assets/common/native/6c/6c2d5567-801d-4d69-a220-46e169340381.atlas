@@ -1,0 +1,13 @@
+
+red_rectangle_h.png
+size: 128,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ju_red
+  rotate: false
+  xy: 0, 0
+  size: 116, 262
+  orig: 116, 262
+  offset: 0, 0
+  index: -1

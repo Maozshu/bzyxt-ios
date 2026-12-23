@@ -1,0 +1,139 @@
+
+friend_partner5.png
+size: 152,484
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+partner35glowquan2_00
+  rotate: false
+  xy: 2, 347
+  size: 134, 134
+  orig: 137, 137
+  offset: 2, 0
+  index: -1
+partner35glowquan_00
+  rotate: false
+  xy: 95, 134
+  size: 54, 54
+  orig: 64, 64
+  offset: 5, 5
+  index: -1
+partner5_baijian01
+  rotate: 270
+  xy: 6, 30
+  size: 26, 56
+  orig: 26, 56
+  offset: 0, 0
+  index: -1
+partner5_baijian02
+  rotate: 180
+  xy: 96, 78
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+partner5_fa01
+  rotate: true
+  xy: 86, 4
+  size: 16, 29
+  orig: 16, 29
+  offset: 0, 0
+  index: -1
+partner5_fa02
+  rotate: true
+  xy: 19, 52
+  size: 42, 75
+  orig: 42, 75
+  offset: 0, 0
+  index: -1
+partner5_pifenhou
+  rotate: false
+  xy: 2, 116
+  size: 58, 50
+  orig: 58, 50
+  offset: 0, 0
+  index: -1
+partner5_qing
+  rotate: true
+  xy: 2, 168
+  size: 86, 91
+  orig: 86, 91
+  offset: 0, 0
+  index: -1
+partner5_qunzi
+  rotate: false
+  xy: 96, 23
+  size: 36, 26
+  orig: 36, 26
+  offset: 0, 0
+  index: -1
+partner5_shenti
+  rotate: 270
+  xy: 55, 92
+  size: 41, 49
+  orig: 41, 49
+  offset: 0, 0
+  index: -1
+partner5_tou
+  rotate: false
+  xy: 2, 256
+  size: 99, 89
+  orig: 99, 89
+  offset: 0, 0
+  index: -1
+partner5_youdabi
+  rotate: true
+  xy: 64, 33
+  size: 28, 30
+  orig: 29, 31
+  offset: 0, 0
+  index: -1
+partner5_youdatui
+  rotate: false
+  xy: 63, 5
+  size: 30, 26
+  orig: 31, 26
+  offset: 0, 0
+  index: -1
+partner5_youtui
+  rotate: true
+  xy: 93, 51
+  size: 31, 49
+  orig: 31, 49
+  offset: 0, 0
+  index: -1
+partner5_zuotui
+  rotate: true
+  xy: 93, 51
+  size: 31, 49
+  orig: 31, 49
+  offset: 0, 0
+  index: -1
+partner5_youxiaobi
+  rotate: false
+  xy: 2, 85
+  size: 44, 29
+  orig: 44, 30
+  offset: 0, 0
+  index: -1
+partner5_youxiaotui
+  rotate: false
+  xy: 2, 3
+  size: 24, 26
+  orig: 36, 30
+  offset: 0, 0
+  index: -1
+partner5_zuoxiaobi
+  rotate: true
+  xy: 25, 17
+  size: 18, 40
+  orig: 18, 40
+  offset: 0, 0
+  index: -1
+yingzi
+  rotate: true
+  xy: 103, 190
+  size: 155, 46
+  orig: 155, 46
+  offset: 0, 0
+  index: -1

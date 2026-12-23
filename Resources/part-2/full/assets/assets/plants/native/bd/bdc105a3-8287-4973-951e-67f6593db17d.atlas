@@ -1,0 +1,13 @@
+
+plant030.png
+size: 140,120
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+plant030
+  rotate: false
+  xy: 2, 2
+  size: 136, 116
+  orig: 150, 150
+  offset: 6, 16
+  index: -1

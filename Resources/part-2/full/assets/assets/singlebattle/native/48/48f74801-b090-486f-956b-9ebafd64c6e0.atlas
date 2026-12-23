@@ -1,0 +1,83 @@
+
+JianXiuqi2tx1.png
+size: 316,316
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+xiuqi2j1_00
+  rotate: false
+  xy: 155, 204
+  size: 107, 108
+  orig: 114, 114
+  offset: 1, 1
+  index: -1
+xiuqi2j1_01
+  rotate: true
+  xy: 2, 156
+  size: 110, 97
+  orig: 114, 114
+  offset: 0, 14
+  index: -1
+xiuqi2j1_02
+  rotate: true
+  xy: 150, 96
+  size: 106, 84
+  orig: 114, 114
+  offset: 5, 28
+  index: -1
+xiuqi2j1_03
+  rotate: true
+  xy: 236, 98
+  size: 104, 35
+  orig: 114, 114
+  offset: 5, 76
+  index: -1
+xiuqi2jc1_00
+  rotate: true
+  xy: 93, 2
+  size: 126, 38
+  orig: 162, 48
+  offset: 36, 4
+  index: -1
+xiuqi2jc1_01
+  rotate: false
+  xy: 133, 53
+  size: 140, 41
+  orig: 162, 48
+  offset: 20, 3
+  index: -1
+xiuqi2jc1_02
+  rotate: true
+  xy: 2, 3
+  size: 151, 41
+  orig: 162, 48
+  offset: 7, 3
+  index: -1
+xiuqi2jc1_03
+  rotate: false
+  xy: 2, 268
+  size: 151, 44
+  orig: 162, 48
+  offset: 0, 1
+  index: -1
+xiuqi2jc1_04
+  rotate: false
+  xy: 133, 6
+  size: 136, 45
+  orig: 162, 48
+  offset: 0, 1
+  index: -1
+xiuqi2jc1_05
+  rotate: true
+  xy: 101, 130
+  size: 136, 47
+  orig: 162, 48
+  offset: 0, 0
+  index: -1
+xiuqi2jc1_06
+  rotate: true
+  xy: 45, 35
+  size: 119, 46
+  orig: 162, 48
+  offset: 0, 0
+  index: -1

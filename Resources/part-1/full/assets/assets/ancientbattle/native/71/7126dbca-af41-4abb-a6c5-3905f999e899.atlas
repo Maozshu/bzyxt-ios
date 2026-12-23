@@ -1,0 +1,20 @@
+
+2025_st.png
+size: 216,116
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+2025_starglow_00
+  rotate: false
+  xy: 2, 2
+  size: 112, 112
+  orig: 128, 128
+  offset: 8, 8
+  index: -1
+2025_zuistar_00
+  rotate: false
+  xy: 116, 15
+  size: 98, 99
+  orig: 128, 128
+  offset: 15, 15
+  index: -1

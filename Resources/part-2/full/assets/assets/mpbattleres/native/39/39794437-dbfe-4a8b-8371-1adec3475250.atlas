@@ -1,0 +1,48 @@
+
+Qtiangang.png
+size: 188,204
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+d_00000
+  rotate: false
+  xy: 2, 117
+  size: 90, 83
+  orig: 93, 93
+  offset: 2, 5
+  index: -1
+d_00001
+  rotate: false
+  xy: 94, 121
+  size: 89, 79
+  orig: 93, 93
+  offset: 2, 8
+  index: -1
+d_00002
+  rotate: false
+  xy: 94, 37
+  size: 82, 82
+  orig: 93, 93
+  offset: 4, 5
+  index: -1
+e_00000
+  rotate: true
+  xy: 40, 15
+  size: 100, 34
+  orig: 105, 47
+  offset: 2, 5
+  index: -1
+e_00001
+  rotate: false
+  xy: 76, 2
+  size: 100, 33
+  orig: 105, 47
+  offset: 2, 6
+  index: -1
+e_00002
+  rotate: true
+  xy: 2, 15
+  size: 100, 36
+  orig: 105, 47
+  offset: 2, 4
+  index: -1

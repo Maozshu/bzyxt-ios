@@ -1,0 +1,62 @@
+
+guntyhit.png
+size: 1024,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+guntysj_00
+  rotate: false
+  xy: 2, 48
+  size: 34, 27
+  orig: 100, 110
+  offset: 38, 46
+  index: -1
+guntysj_01
+  rotate: false
+  xy: 229, 15
+  size: 65, 60
+  orig: 100, 110
+  offset: 18, 28
+  index: -1
+guntysj_02
+  rotate: true
+  xy: 399, 6
+  size: 69, 88
+  orig: 100, 110
+  offset: 13, 9
+  index: -1
+guntysj_03
+  rotate: true
+  xy: 489, 3
+  size: 72, 100
+  orig: 100, 110
+  offset: 12, 5
+  index: -1
+guntysj_04
+  rotate: true
+  xy: 591, 2
+  size: 73, 106
+  orig: 100, 110
+  offset: 11, 3
+  index: -1
+guntysj_05
+  rotate: true
+  xy: 296, 8
+  size: 67, 101
+  orig: 100, 110
+  offset: 15, 3
+  index: -1
+guntysj_06
+  rotate: true
+  xy: 131, 16
+  size: 59, 96
+  orig: 100, 110
+  offset: 16, 2
+  index: -1
+guntysj_07
+  rotate: true
+  xy: 38, 33
+  size: 42, 91
+  orig: 100, 110
+  offset: 18, 1
+  index: -1

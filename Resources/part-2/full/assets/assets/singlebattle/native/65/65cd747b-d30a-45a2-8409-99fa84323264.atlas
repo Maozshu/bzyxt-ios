@@ -1,0 +1,97 @@
+
+QuanYongchuntx3.png
+size: 228,228
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+quanTX/jiuyinbaiguzhua_002_00023
+  rotate: false
+  xy: 79, 191
+  size: 81, 37
+  orig: 90, 49
+  offset: 2, 7
+  index: -1
+quanTX/jiuyinbaiguzhua_002_00024
+  rotate: false
+  xy: 79, 152
+  size: 80, 37
+  orig: 90, 49
+  offset: 2, 7
+  index: -1
+quanTX/jiuyinbaiguzhua_002_00025
+  rotate: false
+  xy: 0, 36
+  size: 79, 37
+  orig: 90, 49
+  offset: 4, 7
+  index: -1
+quanTX/jiuyinbaiguzhua_002_00026
+  rotate: false
+  xy: 79, 118
+  size: 83, 32
+  orig: 90, 49
+  offset: 1, 8
+  index: -1
+quanTX/jiuyinbaiguzhua_002_00027
+  rotate: false
+  xy: 0, 0
+  size: 82, 34
+  orig: 90, 49
+  offset: 2, 8
+  index: -1
+quanTX/jiuyinbaiguzhua_002_00028
+  rotate: false
+  xy: 81, 44
+  size: 80, 35
+  orig: 90, 49
+  offset: 7, 8
+  index: -1
+quanTX/jiuyinbaiguzhua_002_00029
+  rotate: false
+  xy: 84, 7
+  size: 80, 35
+  orig: 90, 49
+  offset: 8, 8
+  index: -1
+quanTX/jiuyinbaiguzhua_002_00030
+  rotate: false
+  xy: 76, 81
+  size: 81, 35
+  orig: 90, 49
+  offset: 9, 8
+  index: -1
+quanTX/jiuyinbaiguzhua_002_00031
+  rotate: true
+  xy: 164, 145
+  size: 83, 33
+  orig: 90, 49
+  offset: 7, 9
+  index: -1
+quanTX/jiuyinbaiguzhua_002_00032
+  rotate: true
+  xy: 164, 62
+  size: 81, 32
+  orig: 90, 49
+  offset: 9, 9
+  index: -1
+quanTX/yongchun26_00000
+  rotate: true
+  xy: 199, 130
+  size: 98, 18
+  orig: 101, 33
+  offset: 3, 9
+  index: -1
+quanTX/yongchun26_00003
+  rotate: false
+  xy: 0, 75
+  size: 74, 74
+  orig: 77, 77
+  offset: 3, 2
+  index: -1
+quanTX/yongchun26_00004_00000
+  rotate: false
+  xy: 0, 151
+  size: 77, 77
+  orig: 77, 77
+  offset: 0, 0
+  index: -1

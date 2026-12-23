@@ -1,0 +1,83 @@
+
+1019qg.png
+size: 596,596
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+texiao/1019/taxue1_00
+  rotate: true
+  xy: 461, 372
+  size: 112, 108
+  orig: 215, 230
+  offset: 79, 17
+  index: -1
+texiao/1019/taxue1_04
+  rotate: true
+  xy: 0, 0
+  size: 136, 134
+  orig: 215, 230
+  offset: 65, 0
+  index: -1
+texiao/1019/taxue1_08
+  rotate: true
+  xy: 363, 9
+  size: 140, 192
+  orig: 215, 230
+  offset: 62, 0
+  index: -1
+texiao/1019/taxue1_12
+  rotate: false
+  xy: 0, 138
+  size: 209, 226
+  orig: 215, 230
+  offset: 0, 0
+  index: -1
+texiao/1019/taxue1_14
+  rotate: false
+  xy: 0, 366
+  size: 198, 230
+  orig: 215, 230
+  offset: 1, 0
+  index: -1
+texiao/1019/taxue1_16
+  rotate: false
+  xy: 327, 151
+  size: 187, 218
+  orig: 215, 230
+  offset: 4, 0
+  index: -1
+texiao/1019/taxue2_35
+  rotate: false
+  xy: 461, 486
+  size: 112, 110
+  orig: 225, 150
+  offset: 61, 17
+  index: -1
+texiao/1019/taxue2_39
+  rotate: true
+  xy: 200, 371
+  size: 225, 129
+  orig: 225, 150
+  offset: 0, 5
+  index: -1
+texiao/1019/taxue2_43
+  rotate: false
+  xy: 136, 8
+  size: 225, 128
+  orig: 225, 150
+  offset: 0, 6
+  index: -1
+texiao/1019/taxue2_47
+  rotate: true
+  xy: 211, 144
+  size: 225, 114
+  orig: 225, 150
+  offset: 0, 12
+  index: -1
+texiao/1019/xuehua_1019
+  rotate: false
+  xy: 331, 468
+  size: 128, 128
+  orig: 130, 130
+  offset: 1, 1
+  index: -1

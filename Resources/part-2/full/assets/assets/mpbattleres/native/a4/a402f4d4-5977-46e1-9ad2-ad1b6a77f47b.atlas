@@ -1,0 +1,20 @@
+
+QnianHZ.png
+size: 236,120
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+jingangshou_02
+  rotate: false
+  xy: 214, 91
+  size: 17, 25
+  orig: 17, 25
+  offset: 0, 0
+  index: -1
+lianhua2
+  rotate: true
+  xy: 2, 2
+  size: 114, 210
+  orig: 139, 252
+  offset: 10, 17
+  index: -1

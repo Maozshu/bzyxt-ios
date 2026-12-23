@@ -1,0 +1,223 @@
+
+mount_1016.png
+size: 460,271
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+JZN_B_shier1
+  rotate: false
+  xy: 272, 46
+  size: 23, 24
+  orig: 23, 24
+  offset: 0, 0
+  index: -1
+JZN_B_shier2
+  rotate: false
+  xy: 82, 5
+  size: 17, 18
+  orig: 17, 18
+  offset: 0, 0
+  index: -1
+JZN_B_shishen
+  rotate: false
+  xy: 2, 168
+  size: 186, 101
+  orig: 186, 101
+  offset: 0, 0
+  index: -1
+JZN_B_shitou
+  rotate: true
+  xy: 179, 72
+  size: 88, 132
+  orig: 99, 132
+  offset: 11, 0
+  index: -1
+JZN_B_shitui1_1
+  rotate: false
+  xy: 368, 149
+  size: 56, 57
+  orig: 56, 57
+  offset: 0, 0
+  index: -1
+JZN_B_shitui1_2
+  rotate: true
+  xy: 415, 93
+  size: 37, 42
+  orig: 37, 42
+  offset: 0, 0
+  index: -1
+JZN_B_shitui2_1
+  rotate: true
+  xy: 177, 2
+  size: 35, 53
+  orig: 35, 53
+  offset: 0, 0
+  index: -1
+JZN_B_shitui2_2
+  rotate: true
+  xy: 371, 52
+  size: 41, 42
+  orig: 41, 42
+  offset: 0, 0
+  index: -1
+JZN_B_shitui3_1
+  rotate: false
+  xy: 368, 208
+  size: 54, 61
+  orig: 54, 61
+  offset: 0, 0
+  index: -1
+JZN_B_shitui3_2
+  rotate: true
+  xy: 371, 10
+  size: 40, 41
+  orig: 40, 41
+  offset: 0, 0
+  index: -1
+JZN_B_shitui4_1
+  rotate: true
+  xy: 232, 2
+  size: 35, 52
+  orig: 35, 52
+  offset: 0, 0
+  index: -1
+JZN_B_shitui4_2
+  rotate: false
+  xy: 325, 33
+  size: 44, 41
+  orig: 44, 41
+  offset: 0, 0
+  index: -1
+JZN_F_shitui3_2
+  rotate: false
+  xy: 325, 33
+  size: 44, 41
+  orig: 44, 41
+  offset: 0, 0
+  index: -1
+JZN_B_shiwei
+  rotate: true
+  xy: 58, 25
+  size: 36, 89
+  orig: 36, 89
+  offset: 0, 0
+  index: -1
+JZN_F_hua
+  rotate: false
+  xy: 241, 42
+  size: 29, 28
+  orig: 29, 28
+  offset: 0, 0
+  index: -1
+JZN_F_huqi
+  rotate: true
+  xy: 328, 136
+  size: 42, 38
+  orig: 42, 38
+  offset: 0, 0
+  index: -1
+JZN_F_shier1
+  rotate: false
+  xy: 58, 2
+  size: 22, 21
+  orig: 22, 21
+  offset: 0, 0
+  index: -1
+JZN_F_shier2
+  rotate: false
+  xy: 426, 132
+  size: 32, 23
+  orig: 34, 24
+  offset: 0, 1
+  index: -1
+JZN_F_shishenti
+  rotate: false
+  xy: 2, 63
+  size: 175, 103
+  orig: 175, 103
+  offset: 0, 0
+  index: -1
+JZN_F_shitou1
+  rotate: true
+  xy: 190, 162
+  size: 107, 136
+  orig: 107, 136
+  offset: 0, 0
+  index: -1
+JZN_F_shitui1_1
+  rotate: false
+  xy: 371, 95
+  size: 42, 52
+  orig: 42, 52
+  offset: 0, 0
+  index: -1
+JZN_F_shitui1_2
+  rotate: true
+  xy: 415, 50
+  size: 41, 42
+  orig: 41, 42
+  offset: 0, 0
+  index: -1
+JZN_F_shitui2_1
+  rotate: false
+  xy: 313, 76
+  size: 56, 58
+  orig: 56, 58
+  offset: 0, 0
+  index: -1
+JZN_F_shitui2_2
+  rotate: false
+  xy: 286, 2
+  size: 37, 42
+  orig: 37, 42
+  offset: 0, 0
+  index: -1
+JZN_F_shitui3_1
+  rotate: false
+  xy: 424, 220
+  size: 34, 49
+  orig: 34, 49
+  offset: 0, 0
+  index: -1
+JZN_F_shitui4_1
+  rotate: false
+  xy: 2, 2
+  size: 54, 59
+  orig: 54, 59
+  offset: 0, 0
+  index: -1
+JZN_F_shitui4_2
+  rotate: true
+  xy: 414, 8
+  size: 40, 41
+  orig: 40, 41
+  offset: 0, 0
+  index: -1
+JZN_F_shiwei
+  rotate: false
+  xy: 328, 180
+  size: 38, 89
+  orig: 38, 89
+  offset: 0, 0
+  index: -1
+JZN_F_shiyan1
+  rotate: true
+  xy: 426, 157
+  size: 61, 31
+  orig: 61, 31
+  offset: 0, 0
+  index: -1
+JZN_F_shiyan2
+  rotate: false
+  xy: 179, 39
+  size: 60, 31
+  orig: 60, 31
+  offset: 0, 0
+  index: -1
+JZN_F_shiyan3
+  rotate: true
+  xy: 149, 2
+  size: 59, 26
+  orig: 59, 26
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,76 @@
+
+T140801001.png
+size: 308,204
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1058-1
+  rotate: false
+  xy: 17, 136
+  size: 92, 64
+  orig: 104, 67
+  offset: 11, 1
+  index: -1
+1058-2
+  rotate: false
+  xy: 111, 136
+  size: 94, 64
+  orig: 104, 67
+  offset: 9, 2
+  index: -1
+1058-3
+  rotate: false
+  xy: 2, 69
+  size: 96, 65
+  orig: 104, 67
+  offset: 7, 1
+  index: -1
+1058-4
+  rotate: false
+  xy: 100, 69
+  size: 98, 65
+  orig: 104, 67
+  offset: 6, 1
+  index: -1
+1058-5
+  rotate: false
+  xy: 200, 69
+  size: 97, 65
+  orig: 104, 67
+  offset: 6, 1
+  index: -1
+1058-6
+  rotate: false
+  xy: 207, 136
+  size: 98, 64
+  orig: 104, 67
+  offset: 5, 1
+  index: -1
+1058-7
+  rotate: false
+  xy: 2, 2
+  size: 99, 65
+  orig: 104, 67
+  offset: 5, 1
+  index: -1
+1058-8
+  rotate: false
+  xy: 103, 2
+  size: 97, 65
+  orig: 104, 67
+  offset: 6, 1
+  index: -1
+1058-9
+  rotate: false
+  xy: 202, 2
+  size: 97, 65
+  orig: 104, 67
+  offset: 6, 1
+  index: -1
+1137-1
+  rotate: false
+  xy: 2, 188
+  size: 13, 12
+  orig: 13, 12
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,69 @@
+
+5152_eff.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+5152_syren_01
+  rotate: false
+  xy: 493, 617
+  size: 246, 398
+  orig: 256, 450
+  offset: 5, 12
+  index: -1
+5152_syren_02
+  rotate: true
+  xy: 2, 131
+  size: 238, 370
+  orig: 256, 450
+  offset: 6, 15
+  index: -1
+5152_syren_03
+  rotate: false
+  xy: 786, 2
+  size: 234, 373
+  orig: 256, 450
+  offset: 13, 17
+  index: -1
+5152_syren_04
+  rotate: true
+  xy: 402, 140
+  size: 235, 382
+  orig: 256, 450
+  offset: 12, 16
+  index: -1
+5152_syren_05
+  rotate: false
+  xy: 250, 607
+  size: 241, 408
+  orig: 256, 450
+  offset: 9, 10
+  index: -1
+5152_syren_06
+  rotate: false
+  xy: 2, 612
+  size: 246, 403
+  orig: 256, 450
+  offset: 6, 10
+  index: -1
+5152_syren_07
+  rotate: false
+  xy: 741, 614
+  size: 238, 401
+  orig: 256, 450
+  offset: 13, 11
+  index: -1
+5152_syren_08
+  rotate: true
+  xy: 2, 371
+  size: 234, 398
+  orig: 256, 450
+  offset: 10, 14
+  index: -1
+5152_syren_09
+  rotate: true
+  xy: 493, 377
+  size: 235, 400
+  orig: 256, 450
+  offset: 10, 16
+  index: -1

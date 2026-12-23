@@ -1,0 +1,62 @@
+
+long.png
+size: 1024,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+hlong_jiao1
+  rotate: false
+  xy: 599, 7
+  size: 187, 250
+  orig: 187, 250
+  offset: 0, 0
+  index: -1
+hlong_shen
+  rotate: true
+  xy: 346, 47
+  size: 1888, 269
+  orig: 1888, 269
+  offset: 0, 0
+  index: -1
+hlong_tou
+  rotate: true
+  xy: 550, 917
+  size: 475, 335
+  orig: 475, 335
+  offset: 0, 0
+  index: -1
+hlong_tx0
+  rotate: false
+  xy: 2, 1959
+  size: 14, 14
+  orig: 14, 14
+  offset: 0, 0
+  index: -1
+hlong_tx1
+  rotate: false
+  xy: 2, 1943
+  size: 14, 14
+  orig: 14, 14
+  offset: 0, 0
+  index: -1
+hlong_xuxu
+  rotate: false
+  xy: 420, 1754
+  size: 379, 215
+  orig: 379, 215
+  offset: 0, 0
+  index: -1
+long_shen1
+  rotate: true
+  xy: 2, 3
+  size: 1971, 389
+  orig: 2000, 450
+  offset: 13, 34
+  index: -1
+long_tou2
+  rotate: 270
+  xy: 538, 392
+  size: 557, 403
+  orig: 600, 500
+  offset: 19, 44
+  index: -1

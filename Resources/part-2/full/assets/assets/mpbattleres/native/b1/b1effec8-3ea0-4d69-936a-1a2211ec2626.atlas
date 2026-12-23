@@ -1,0 +1,83 @@
+
+daobiaorenpg02.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+br_2594atk_dg1_00
+  rotate: false
+  xy: 2, 268
+  size: 274, 280
+  orig: 280, 280
+  offset: 1, 0
+  index: -1
+br_2594atk_dg1_01
+  rotate: false
+  xy: 278, 270
+  size: 271, 278
+  orig: 280, 280
+  offset: 2, 2
+  index: -1
+br_2594atk_dg1_02
+  rotate: false
+  xy: 551, 271
+  size: 266, 277
+  orig: 280, 280
+  offset: 1, 3
+  index: -1
+br_2594atk_dg1_03
+  rotate: true
+  xy: 551, 9
+  size: 260, 269
+  orig: 280, 280
+  offset: 6, 9
+  index: -1
+br_2594atk_dg1_04
+  rotate: false
+  xy: 278, 31
+  size: 242, 237
+  orig: 280, 280
+  offset: 17, 35
+  index: -1
+br_hit1_00
+  rotate: true
+  xy: 2, 2
+  size: 130, 136
+  orig: 180, 150
+  offset: 7, 9
+  index: -1
+br_hit1_01
+  rotate: true
+  xy: 822, 197
+  size: 174, 142
+  orig: 180, 150
+  offset: 6, 5
+  index: -1
+br_hit1_02
+  rotate: true
+  xy: 819, 373
+  size: 175, 143
+  orig: 180, 150
+  offset: 5, 4
+  index: -1
+br_hit1_03
+  rotate: false
+  xy: 2, 134
+  size: 175, 132
+  orig: 180, 150
+  offset: 5, 12
+  index: -1
+br_hit1_04
+  rotate: true
+  xy: 822, 44
+  size: 151, 123
+  orig: 180, 150
+  offset: 27, 18
+  index: -1
+br_hit1_06
+  rotate: false
+  xy: 179, 186
+  size: 72, 80
+  orig: 180, 150
+  offset: 71, 43
+  index: -1

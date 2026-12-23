@@ -1,0 +1,13 @@
+
+Qshet.png
+size: 40,60
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+shet
+  rotate: false
+  xy: 2, 2
+  size: 36, 56
+  orig: 47, 65
+  offset: 7, 2
+  index: -1

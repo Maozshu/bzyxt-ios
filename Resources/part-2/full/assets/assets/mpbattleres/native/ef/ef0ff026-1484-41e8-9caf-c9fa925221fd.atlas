@@ -1,0 +1,62 @@
+
+Qshejianguang.png
+size: 192,72
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/256-2
+  rotate: false
+  xy: 92, 36
+  size: 6, 6
+  orig: 31, 62
+  offset: 6, 50
+  index: -1
+images/256-3
+  rotate: false
+  xy: 140, 3
+  size: 18, 18
+  orig: 31, 62
+  offset: 5, 37
+  index: -1
+images/256-4
+  rotate: true
+  xy: 110, 2
+  size: 19, 28
+  orig: 31, 62
+  offset: 5, 27
+  index: -1
+images/256-5
+  rotate: false
+  xy: 164, 3
+  size: 19, 39
+  orig: 31, 62
+  offset: 5, 15
+  index: -1
+images/256-6
+  rotate: true
+  xy: 110, 23
+  size: 19, 52
+  orig: 31, 62
+  offset: 5, 2
+  index: -1
+images/999-1
+  rotate: false
+  xy: 2, 28
+  size: 88, 40
+  orig: 94, 52
+  offset: 6, 8
+  index: -1
+images/999-2
+  rotate: false
+  xy: 92, 44
+  size: 97, 24
+  orig: 99, 30
+  offset: 2, 3
+  index: -1
+images/999-3
+  rotate: false
+  xy: 2, 6
+  size: 106, 20
+  orig: 106, 24
+  offset: 0, 3
+  index: -1

@@ -1,0 +1,33 @@
+simfishing.png
+size: 220,32
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fuzi
+  rotate: true
+  xy: 90, 4
+  size: 23, 70
+  orig: 25, 71
+  offset: 1, 1
+  index: -1
+shuibo01
+  rotate: false
+  xy: 162, 2
+  size: 34, 11
+  orig: 50, 19
+  offset: 9, 4
+  index: -1
+shuibo03
+  rotate: false
+  xy: 2, 4
+  size: 86, 23
+  orig: 87, 23
+  offset: 1, 0
+  index: -1
+shuobo02
+  rotate: false
+  xy: 162, 15
+  size: 56, 12
+  orig: 71, 23
+  offset: 8, 5
+  index: -1

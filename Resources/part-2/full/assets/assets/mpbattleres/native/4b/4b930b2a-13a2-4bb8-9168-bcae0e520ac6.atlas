@@ -1,0 +1,174 @@
+
+QpotianzhanS.png
+size: 2048,1600
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1_00033
+  rotate: false
+  xy: 2, 289
+  size: 190, 156
+  orig: 288, 218
+  offset: 60, 40
+  index: -1
+1_00034
+  rotate: true
+  xy: 1823, 258
+  size: 271, 198
+  orig: 288, 218
+  offset: 6, 10
+  index: -1
+1_00036
+  rotate: true
+  xy: 1248, 2
+  size: 260, 175
+  orig: 288, 218
+  offset: 3, 28
+  index: -1
+1_00038
+  rotate: false
+  xy: 194, 281
+  size: 158, 164
+  orig: 288, 218
+  offset: 87, 34
+  index: -1
+1_00039
+  rotate: false
+  xy: 828, 351
+  size: 153, 163
+  orig: 288, 218
+  offset: 92, 35
+  index: -1
+acg_00050
+  rotate: true
+  xy: 1766, 1285
+  size: 311, 277
+  orig: 512, 512
+  offset: 101, 98
+  index: -1
+acg_00051
+  rotate: false
+  xy: 930, 1187
+  size: 426, 409
+  orig: 512, 512
+  offset: 51, 42
+  index: -1
+acg_00052
+  rotate: false
+  xy: 2, 1178
+  size: 472, 418
+  orig: 512, 512
+  offset: 28, 33
+  index: -1
+acg_00053
+  rotate: false
+  xy: 476, 1178
+  size: 452, 418
+  orig: 512, 512
+  offset: 46, 33
+  index: -1
+acg_00054
+  rotate: true
+  xy: 1358, 1175
+  size: 421, 406
+  orig: 512, 512
+  offset: 54, 45
+  index: -1
+acg_00055
+  rotate: false
+  xy: 1463, 174
+  size: 358, 355
+  orig: 512, 512
+  offset: 87, 60
+  index: -1
+acg_00056
+  rotate: false
+  xy: 2, 447
+  size: 391, 390
+  orig: 512, 512
+  offset: 86, 35
+  index: -1
+potianz_dg2_01
+  rotate: false
+  xy: 998, 837
+  size: 495, 336
+  orig: 512, 350
+  offset: 12, 8
+  index: -1
+potianz_dg2_03
+  rotate: false
+  xy: 2, 839
+  size: 496, 337
+  orig: 512, 350
+  offset: 12, 7
+  index: -1
+potianz_dg2_05
+  rotate: false
+  xy: 500, 840
+  size: 496, 336
+  orig: 512, 350
+  offset: 12, 9
+  index: -1
+potianz_dg2_07
+  rotate: false
+  xy: 1495, 839
+  size: 494, 334
+  orig: 512, 350
+  offset: 13, 10
+  index: -1
+potianz_dg2_09
+  rotate: false
+  xy: 500, 516
+  size: 483, 322
+  orig: 512, 350
+  offset: 17, 10
+  index: -1
+potianz_dg2_11
+  rotate: false
+  xy: 1495, 531
+  size: 476, 306
+  orig: 512, 350
+  offset: 21, 21
+  index: -1
+potianz_dg2_13
+  rotate: false
+  xy: 985, 545
+  size: 477, 290
+  orig: 512, 350
+  offset: 21, 21
+  index: -1
+potianz_dg2_15
+  rotate: false
+  xy: 985, 264
+  size: 476, 279
+  orig: 512, 350
+  offset: 20, 23
+  index: -1
+potianz_dg2_17
+  rotate: false
+  xy: 395, 274
+  size: 431, 240
+  orig: 512, 350
+  offset: 19, 25
+  index: -1
+potianz_dg2_19
+  rotate: false
+  xy: 2, 31
+  size: 425, 241
+  orig: 512, 350
+  offset: 24, 25
+  index: -1
+potianz_dg2_21
+  rotate: false
+  xy: 429, 44
+  size: 408, 228
+  orig: 512, 350
+  offset: 39, 25
+  index: -1
+potianz_dg2_23
+  rotate: false
+  xy: 839, 34
+  size: 407, 228
+  orig: 512, 350
+  offset: 39, 25
+  index: -1

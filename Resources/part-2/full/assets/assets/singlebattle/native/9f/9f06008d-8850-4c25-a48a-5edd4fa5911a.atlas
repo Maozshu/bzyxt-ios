@@ -1,0 +1,258 @@
+
+179201001atk.png
+size: 1112,2000
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+111
+  rotate: true
+  xy: 634, 50
+  size: 241, 240
+  orig: 256, 256
+  offset: 8, 8
+  index: -1
+112801001tiankong1
+  rotate: false
+  xy: 2, 673
+  size: 443, 398
+  orig: 443, 398
+  offset: 0, 0
+  index: -1
+179201001_lizi_00
+  rotate: false
+  xy: 583, 134
+  size: 14, 13
+  orig: 32, 32
+  offset: 9, 9
+  index: -1
+179201001beiguang
+  rotate: false
+  xy: 422, 293
+  size: 270, 378
+  orig: 272, 379
+  offset: 1, 1
+  index: -1
+179201001beilunguang
+  rotate: true
+  xy: 2, 302
+  size: 369, 418
+  orig: 376, 418
+  offset: 0, 0
+  index: -1
+179201001fo01
+  rotate: false
+  xy: 2, 1073
+  size: 636, 924
+  orig: 660, 924
+  offset: 13, 0
+  index: -1
+179201001fojing01
+  rotate: false
+  xy: 640, 1459
+  size: 141, 538
+  orig: 148, 546
+  offset: 5, 4
+  index: -1
+179201001fojing02
+  rotate: true
+  xy: 2, 2
+  size: 145, 579
+  orig: 152, 583
+  offset: 3, 4
+  index: -1
+179201001fojing03
+  rotate: true
+  xy: 2, 149
+  size: 142, 630
+  orig: 149, 637
+  offset: 4, 4
+  index: -1
+179201001fojing04
+  rotate: false
+  xy: 640, 959
+  size: 145, 498
+  orig: 151, 505
+  offset: 3, 4
+  index: -1
+179201001fojing05
+  rotate: false
+  xy: 787, 1098
+  size: 142, 361
+  orig: 149, 368
+  offset: 4, 3
+  index: -1
+179201001foyoushou
+  rotate: true
+  xy: 783, 1730
+  size: 267, 203
+  orig: 271, 215
+  offset: 4, 5
+  index: -1
+179201001fozuoshou
+  rotate: true
+  xy: 783, 1461
+  size: 267, 203
+  orig: 271, 215
+  offset: 0, 5
+  index: -1
+179201001rabglow_00
+  rotate: false
+  xy: 447, 716
+  size: 293, 241
+  orig: 330, 330
+  offset: 22, 60
+  index: -1
+179201001sj_01
+  rotate: false
+  xy: 866, 336
+  size: 150, 135
+  orig: 200, 200
+  offset: 29, 36
+  index: -1
+179201001sj_03
+  rotate: false
+  xy: 931, 1276
+  size: 166, 183
+  orig: 200, 200
+  offset: 21, 12
+  index: -1
+179201001sj_05
+  rotate: true
+  xy: 931, 959
+  size: 190, 179
+  orig: 200, 200
+  offset: 9, 14
+  index: -1
+179201001sj_07
+  rotate: true
+  xy: 876, 98
+  size: 193, 185
+  orig: 200, 200
+  offset: 7, 11
+  index: -1
+179201001sj_09
+  rotate: false
+  xy: 694, 310
+  size: 170, 161
+  orig: 200, 200
+  offset: 19, 23
+  index: -1
+943102c8812d3d76cba792aa6bf12c50-29120_001
+  rotate: false
+  xy: 876, 7
+  size: 108, 89
+  orig: 128, 128
+  offset: 8, 2
+  index: -1
+943102c8812d3d76cba792aa6bf12c50-29120_002
+  rotate: false
+  xy: 977, 701
+  size: 122, 106
+  orig: 128, 128
+  offset: 4, 10
+  index: -1
+943102c8812d3d76cba792aa6bf12c50-29120_003
+  rotate: false
+  xy: 933, 588
+  size: 125, 111
+  orig: 128, 128
+  offset: 1, 12
+  index: -1
+943102c8812d3d76cba792aa6bf12c50-29120_004
+  rotate: false
+  xy: 933, 473
+  size: 127, 113
+  orig: 128, 128
+  offset: 1, 10
+  index: -1
+ssss
+  rotate: false
+  xy: 694, 473
+  size: 237, 241
+  orig: 256, 256
+  offset: 7, 6
+  index: -1
+ssss1
+  rotate: false
+  xy: 742, 717
+  size: 233, 240
+  orig: 256, 256
+  offset: 5, 8
+  index: -1
+xiansglow_00
+  rotate: false
+  xy: 1018, 417
+  size: 70, 47
+  orig: 128, 90
+  offset: 26, 5
+  index: -1
+xiansglow_01
+  rotate: false
+  xy: 1018, 293
+  size: 90, 60
+  orig: 128, 90
+  offset: 20, 4
+  index: -1
+xiansglow_02
+  rotate: false
+  xy: 986, 26
+  size: 99, 70
+  orig: 128, 90
+  offset: 17, 5
+  index: -1
+xiansglow_03
+  rotate: false
+  xy: 931, 1199
+  size: 104, 75
+  orig: 128, 90
+  offset: 15, 4
+  index: -1
+xiansglow_04
+  rotate: false
+  xy: 977, 881
+  size: 99, 76
+  orig: 128, 90
+  offset: 20, 5
+  index: -1
+xiansglow_05
+  rotate: false
+  xy: 988, 1730
+  size: 91, 73
+  orig: 128, 90
+  offset: 26, 7
+  index: -1
+xiansglow_06
+  rotate: false
+  xy: 977, 811
+  size: 92, 68
+  orig: 128, 90
+  offset: 27, 11
+  index: -1
+xiansglow_07
+  rotate: false
+  xy: 988, 1461
+  size: 94, 62
+  orig: 128, 90
+  offset: 26, 15
+  index: -1
+xiansglow_08
+  rotate: false
+  xy: 1018, 355
+  size: 90, 60
+  orig: 128, 90
+  offset: 32, 18
+  index: -1
+xiansglow_09
+  rotate: false
+  xy: 1037, 1151
+  size: 67, 58
+  orig: 128, 90
+  offset: 40, 22
+  index: -1
+xiansglow_10
+  rotate: false
+  xy: 583, 127
+  size: 3, 5
+  orig: 128, 90
+  offset: 51, 61
+  index: -1

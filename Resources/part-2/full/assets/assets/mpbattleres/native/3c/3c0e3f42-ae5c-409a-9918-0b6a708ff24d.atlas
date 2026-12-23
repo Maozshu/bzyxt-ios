@@ -1,0 +1,13 @@
+
+Qciqg.png
+size: 64,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/hmq_00000
+  rotate: false
+  xy: 1, 1
+  size: 46, 183
+  orig: 65, 233
+  offset: 8, 8
+  index: -1

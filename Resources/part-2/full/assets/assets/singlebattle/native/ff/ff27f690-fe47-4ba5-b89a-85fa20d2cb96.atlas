@@ -1,0 +1,146 @@
+
+Handhuanyutx2.png
+size: 508,228
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+huanyu_hit1_00
+  rotate: true
+  xy: 205, 123
+  size: 101, 76
+  orig: 145, 120
+  offset: 21, 21
+  index: -1
+huanyu_hit1_01
+  rotate: false
+  xy: 2, 114
+  size: 109, 110
+  orig: 145, 120
+  offset: 18, 0
+  index: -1
+huanyu_hit1_02
+  rotate: false
+  xy: 113, 134
+  size: 90, 90
+  orig: 145, 120
+  offset: 28, 10
+  index: -1
+huanyu_hit1_03
+  rotate: true
+  xy: 283, 138
+  size: 86, 75
+  orig: 145, 120
+  offset: 34, 20
+  index: -1
+huanyu_hit1_04
+  rotate: true
+  xy: 360, 140
+  size: 84, 72
+  orig: 145, 120
+  offset: 36, 21
+  index: -1
+huanyu_hit1_05
+  rotate: true
+  xy: 434, 143
+  size: 81, 69
+  orig: 145, 120
+  offset: 38, 21
+  index: -1
+huanyu_hit1_06
+  rotate: false
+  xy: 434, 78
+  size: 66, 63
+  orig: 145, 120
+  offset: 43, 24
+  index: -1
+huanyu_hit1_07
+  rotate: false
+  xy: 273, 36
+  size: 64, 52
+  orig: 145, 120
+  offset: 45, 28
+  index: -1
+huanyu_jida2_02
+  rotate: false
+  xy: 113, 86
+  size: 77, 46
+  orig: 101, 68
+  offset: 16, 10
+  index: -1
+huanyu_jida2_03
+  rotate: false
+  xy: 283, 90
+  size: 85, 46
+  orig: 101, 68
+  offset: 5, 12
+  index: -1
+huanyu_jida2_04
+  rotate: false
+  xy: 192, 77
+  size: 79, 44
+  orig: 101, 68
+  offset: 5, 12
+  index: -1
+huanyu_jida2_05
+  rotate: false
+  xy: 425, 35
+  size: 75, 41
+  orig: 101, 68
+  offset: 6, 13
+  index: -1
+huanyu_jida2_06
+  rotate: false
+  xy: 124, 38
+  size: 71, 37
+  orig: 101, 68
+  offset: 7, 15
+  index: -1
+huanyu_jida2_07
+  rotate: false
+  xy: 124, 2
+  size: 65, 34
+  orig: 101, 68
+  offset: 7, 16
+  index: -1
+huanyu_jida_01
+  rotate: true
+  xy: 370, 73
+  size: 65, 53
+  orig: 68, 62
+  offset: 2, 9
+  index: -1
+huanyu_jida_02
+  rotate: false
+  xy: 2, 57
+  size: 62, 55
+  orig: 68, 62
+  offset: 6, 7
+  index: -1
+huanyu_jida_03
+  rotate: false
+  xy: 66, 28
+  size: 56, 56
+  orig: 68, 62
+  offset: 12, 5
+  index: -1
+huanyu_jida_04
+  rotate: false
+  xy: 197, 25
+  size: 51, 50
+  orig: 68, 62
+  offset: 17, 6
+  index: -1
+huanyu_jida_05
+  rotate: false
+  xy: 339, 23
+  size: 48, 48
+  orig: 68, 62
+  offset: 20, 7
+  index: -1
+huanyu_jida_06
+  rotate: false
+  xy: 66, 91
+  size: 12, 21
+  orig: 68, 62
+  offset: 53, 9
+  index: -1

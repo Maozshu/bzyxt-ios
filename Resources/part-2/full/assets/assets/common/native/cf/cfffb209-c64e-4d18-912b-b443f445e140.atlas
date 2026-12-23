@@ -1,0 +1,97 @@
+
+shaizi_0.png
+size: 392,148
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+K1
+  rotate: true
+  xy: 345, 40
+  size: 37, 32
+  orig: 49, 58
+  offset: 8, 5
+  index: -1
+K2
+  rotate: true
+  xy: 345, 40
+  size: 37, 32
+  orig: 49, 58
+  offset: 8, 5
+  index: -1
+K3
+  rotate: true
+  xy: 345, 40
+  size: 37, 32
+  orig: 49, 58
+  offset: 8, 5
+  index: -1
+N1
+  rotate: false
+  xy: 171, 78
+  size: 56, 65
+  orig: 56, 66
+  offset: 0, 1
+  index: -1
+N2
+  rotate: false
+  xy: 287, 79
+  size: 56, 64
+  orig: 56, 64
+  offset: 0, 0
+  index: -1
+N3
+  rotate: false
+  xy: 171, 11
+  size: 56, 65
+  orig: 56, 66
+  offset: 0, 1
+  index: -1
+N4
+  rotate: false
+  xy: 229, 78
+  size: 56, 65
+  orig: 56, 66
+  offset: 0, 1
+  index: -1
+N5
+  rotate: false
+  xy: 287, 13
+  size: 56, 64
+  orig: 56, 64
+  offset: 0, 0
+  index: -1
+N6
+  rotate: false
+  xy: 229, 11
+  size: 56, 65
+  orig: 56, 65
+  offset: 0, 0
+  index: -1
+ST_dang
+  rotate: true
+  xy: 2, 2
+  size: 141, 167
+  orig: 141, 258
+  offset: 0, 91
+  index: -1
+shaizishou
+  rotate: false
+  xy: 345, 79
+  size: 36, 36
+  orig: 37, 37
+  offset: 0, 1
+  index: -1
+shangbi
+  rotate: true
+  xy: 345, 11
+  size: 27, 40
+  orig: 28, 41
+  offset: 1, 1
+  index: -1
+xiaobi
+  rotate: false
+  xy: 345, 117
+  size: 45, 26
+  orig: 45, 26
+  offset: 0, 0
+  index: -1

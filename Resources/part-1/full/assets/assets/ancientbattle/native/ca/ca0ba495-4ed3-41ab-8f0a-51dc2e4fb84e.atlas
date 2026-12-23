@@ -1,0 +1,13 @@
+
+1021_st.png
+size: 32, 128
+format: RGBA8888
+filter: Linear, Linear
+repeat: none
+qiquan
+  rotate: true
+  xy:  2, 2
+  size: 79, 24
+  orig: 79, 24
+  offset: 0, 0
+  index: -1

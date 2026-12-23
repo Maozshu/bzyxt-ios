@@ -1,0 +1,76 @@
+
+1055_st.png
+size: 512, 512
+format: RGBA8888
+filter: Linear, Linear
+repeat: none
+huo_00
+  rotate: true
+  xy:  2, 385
+  size: 109, 99
+  orig: 141, 141
+  offset: 17, 42
+  index: -1
+huo_01
+  rotate: true
+  xy:  2, 266
+  size: 117, 123
+  orig: 141, 141
+  offset: 21, 18
+  index: -1
+huo_02
+  rotate: true
+  xy:  2, 129
+  size: 135, 137
+  orig: 141, 141
+  offset: 6, 4
+  index: -1
+huo_03
+  rotate: false
+  xy:  2, 2
+  size: 141, 125
+  orig: 141, 141
+  offset: 0, 16
+  index: -1
+huo_04
+  rotate: false
+  xy:  145, 2
+  size: 141, 113
+  orig: 141, 141
+  offset: 0, 28
+  index: -1
+huo_05
+  rotate: false
+  xy:  288, 2
+  size: 141, 111
+  orig: 141, 141
+  offset: 0, 30
+  index: -1
+huo_06
+  rotate: false
+  xy:  288, 115
+  size: 141, 107
+  orig: 141, 141
+  offset: 0, 34
+  index: -1
+huo_07
+  rotate: false
+  xy:  145, 117
+  size: 141, 95
+  orig: 141, 141
+  offset: 0, 46
+  index: -1
+huo_08
+  rotate: false
+  xy:  141, 214
+  size: 137, 83
+  orig: 141, 141
+  offset: 4, 58
+  index: -1
+huo_09
+  rotate: true
+  xy:  431, 2
+  size: 83, 77
+  orig: 141, 141
+  offset: 36, 64
+  index: -1

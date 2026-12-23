@@ -1,0 +1,139 @@
+
+Anqijinghongtx2.png
+size: 956,820
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+jinghong_hit_00
+  rotate: true
+  xy: 564, 147
+  size: 199, 150
+  orig: 256, 258
+  offset: 29, 59
+  index: -1
+jinghong_hit_01
+  rotate: true
+  xy: 384, 2
+  size: 162, 163
+  orig: 256, 258
+  offset: 45, 52
+  index: -1
+jinghong_hit_02
+  rotate: true
+  xy: 716, 98
+  size: 170, 174
+  orig: 256, 258
+  offset: 40, 46
+  index: -1
+jinghong_hit_03
+  rotate: false
+  xy: 384, 166
+  size: 178, 180
+  orig: 256, 258
+  offset: 35, 43
+  index: -1
+jinghong_hit_04
+  rotate: false
+  xy: 195, 159
+  size: 187, 187
+  orig: 256, 258
+  offset: 31, 39
+  index: -1
+jinghong_hit_05
+  rotate: false
+  xy: 2, 161
+  size: 191, 186
+  orig: 256, 258
+  offset: 31, 40
+  index: -1
+jinghong_hit_06
+  rotate: true
+  xy: 720, 270
+  size: 187, 190
+  orig: 256, 258
+  offset: 37, 37
+  index: -1
+jinghong_hit_07
+  rotate: false
+  xy: 134, 55
+  size: 128, 102
+  orig: 256, 258
+  offset: 65, 76
+  index: -1
+jinghong_hit_08
+  rotate: false
+  xy: 2, 56
+  size: 130, 103
+  orig: 256, 258
+  offset: 64, 75
+  index: -1
+jinghong_line_00
+  rotate: false
+  xy: 2, 349
+  size: 359, 232
+  orig: 373, 244
+  offset: 9, 7
+  index: -1
+jinghong_line_01
+  rotate: true
+  xy: 722, 459
+  size: 358, 231
+  orig: 373, 244
+  offset: 9, 8
+  index: -1
+jinghong_line_02
+  rotate: false
+  xy: 2, 584
+  size: 359, 233
+  orig: 373, 244
+  offset: 9, 8
+  index: -1
+jinghong_line_03
+  rotate: false
+  xy: 363, 583
+  size: 357, 234
+  orig: 373, 244
+  offset: 9, 7
+  index: -1
+jinghong_line_04
+  rotate: false
+  xy: 363, 348
+  size: 355, 233
+  orig: 373, 244
+  offset: 9, 7
+  index: -1
+jinghong_qs_00
+  rotate: false
+  xy: 264, 87
+  size: 55, 70
+  orig: 68, 79
+  offset: 9, 6
+  index: -1
+jinghong_qs_01
+  rotate: false
+  xy: 264, 31
+  size: 46, 54
+  orig: 68, 79
+  offset: 9, 5
+  index: -1
+jinghong_qs_02
+  rotate: false
+  xy: 2, 14
+  size: 41, 40
+  orig: 68, 79
+  offset: 13, 13
+  index: -1
+jinghong_qs_03
+  rotate: false
+  xy: 45, 25
+  size: 23, 29
+  orig: 68, 79
+  offset: 13, 13
+  index: -1
+jinghong_qs_04
+  rotate: false
+  xy: 70, 30
+  size: 18, 24
+  orig: 68, 79
+  offset: 14, 14
+  index: -1

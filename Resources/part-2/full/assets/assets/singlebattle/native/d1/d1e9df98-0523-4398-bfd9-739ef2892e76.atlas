@@ -1,0 +1,125 @@
+
+1179atk.png
+size: 536,536
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/1179_bc_00
+  rotate: false
+  xy: 340, 393
+  size: 153, 10
+  orig: 220, 26
+  offset: 38, 10
+  index: -1
+images/1179_bc_01
+  rotate: true
+  xy: 313, 84
+  size: 201, 18
+  orig: 220, 26
+  offset: 9, 6
+  index: -1
+images/1179_bc_02
+  rotate: false
+  xy: 289, 48
+  size: 208, 21
+  orig: 220, 26
+  offset: 8, 3
+  index: -1
+images/1179_bc_03
+  rotate: true
+  xy: 477, 178
+  size: 213, 25
+  orig: 220, 26
+  offset: 6, 0
+  index: -1
+images/1179_bc_04
+  rotate: true
+  xy: 504, 190
+  size: 213, 22
+  orig: 220, 26
+  offset: 5, 3
+  index: -1
+images/1179_bc_05
+  rotate: false
+  xy: 289, 42
+  size: 202, 4
+  orig: 220, 26
+  offset: 17, 13
+  index: -1
+images/1179_bingsj_00
+  rotate: true
+  xy: 333, 71
+  size: 88, 93
+  orig: 160, 180
+  offset: 30, 36
+  index: -1
+images/1179_bingsj_01
+  rotate: true
+  xy: 154, 2
+  size: 131, 133
+  orig: 160, 180
+  offset: 14, 20
+  index: -1
+images/1179_bingsj_02
+  rotate: true
+  xy: 333, 161
+  size: 152, 142
+  orig: 160, 180
+  offset: 8, 17
+  index: -1
+images/1179_bingsj_03
+  rotate: true
+  xy: 157, 135
+  size: 150, 154
+  orig: 160, 180
+  offset: 1, 10
+  index: -1
+images/1179_bingsj_04
+  rotate: false
+  xy: 2, 11
+  size: 150, 165
+  orig: 160, 180
+  offset: 0, 4
+  index: -1
+images/1179_bingsj_05
+  rotate: false
+  xy: 2, 178
+  size: 153, 175
+  orig: 160, 180
+  offset: 0, 0
+  index: -1
+images/1179_bingsj_06
+  rotate: false
+  xy: 2, 355
+  size: 154, 179
+  orig: 160, 180
+  offset: 0, 0
+  index: -1
+images/1179_bingsj_07
+  rotate: true
+  xy: 158, 397
+  size: 137, 180
+  orig: 160, 180
+  offset: 0, 0
+  index: -1
+images/1179_bingsj_08
+  rotate: true
+  xy: 340, 405
+  size: 129, 180
+  orig: 160, 180
+  offset: 4, 0
+  index: -1
+images/1179_bingsj_09
+  rotate: true
+  xy: 158, 287
+  size: 108, 166
+  orig: 160, 180
+  offset: 25, 14
+  index: -1
+images/1179_bingsj_10
+  rotate: true
+  xy: 326, 315
+  size: 76, 149
+  orig: 160, 180
+  offset: 41, 28
+  index: -1

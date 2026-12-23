@@ -1,0 +1,13 @@
+
+toucai_cao.png
+size: 164,104
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+toucaicao
+  rotate: false
+  xy: 2, 2
+  size: 157, 99
+  orig: 165, 122
+  offset: 2, 9
+  index: -1

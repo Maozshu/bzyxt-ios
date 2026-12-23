@@ -1,0 +1,13 @@
+
+shengzhang_3917.png
+size: 84,96
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+longcao_01
+  rotate: false
+  xy: 2, 2
+  size: 78, 90
+  orig: 150, 150
+  offset: 39, 3
+  index: -1

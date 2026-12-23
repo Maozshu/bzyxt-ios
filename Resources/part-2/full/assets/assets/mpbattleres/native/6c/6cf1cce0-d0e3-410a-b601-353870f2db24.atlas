@@ -1,0 +1,181 @@
+
+Qdayuwan.png
+size: 532,244
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/372-1
+  rotate: false
+  xy: 489, 8
+  size: 36, 36
+  orig: 40, 40
+  offset: 2, 2
+  index: -1
+images/852-1
+  rotate: false
+  xy: 449, 8
+  size: 38, 36
+  orig: 38, 36
+  offset: 0, 0
+  index: -1
+images/852-2
+  rotate: false
+  xy: 192, 14
+  size: 63, 50
+  orig: 63, 50
+  offset: 0, 0
+  index: -1
+images/852-3
+  rotate: false
+  xy: 449, 46
+  size: 71, 58
+  orig: 71, 58
+  offset: 0, 0
+  index: -1
+images/852-4
+  rotate: false
+  xy: 346, 68
+  size: 72, 59
+  orig: 72, 59
+  offset: 0, 0
+  index: -1
+images/852-5
+  rotate: false
+  xy: 270, 67
+  size: 74, 60
+  orig: 74, 60
+  offset: 0, 0
+  index: -1
+images/852-6
+  rotate: false
+  xy: 192, 66
+  size: 76, 61
+  orig: 76, 61
+  offset: 0, 0
+  index: -1
+images/852-7
+  rotate: false
+  xy: 450, 178
+  size: 77, 61
+  orig: 78, 61
+  offset: 0, 0
+  index: -1
+images/853-1
+  rotate: false
+  xy: 114, 2
+  size: 58, 53
+  orig: 64, 57
+  offset: 3, 2
+  index: -1
+images/853-2
+  rotate: false
+  xy: 346, 3
+  size: 67, 63
+  orig: 69, 65
+  offset: 1, 2
+  index: -1
+images/853-3
+  rotate: false
+  xy: 114, 57
+  size: 76, 70
+  orig: 82, 74
+  offset: 3, 2
+  index: -1
+images/853-4
+  rotate: false
+  xy: 450, 106
+  size: 76, 70
+  orig: 82, 74
+  offset: 3, 2
+  index: -1
+images/Bluoxuan_01
+  rotate: true
+  xy: 420, 88
+  size: 39, 27
+  orig: 42, 30
+  offset: 1, 2
+  index: -1
+images/Bluoxuan_02
+  rotate: true
+  xy: 420, 49
+  size: 37, 26
+  orig: 42, 30
+  offset: 3, 2
+  index: -1
+images/Bluoxuan_03
+  rotate: false
+  xy: 415, 24
+  size: 32, 23
+  orig: 42, 30
+  offset: 5, 4
+  index: -1
+images/Bluoxuan_04
+  rotate: false
+  xy: 415, 5
+  size: 23, 17
+  orig: 42, 30
+  offset: 9, 8
+  index: -1
+images/Bluoxuan_05
+  rotate: true
+  xy: 174, 33
+  size: 22, 15
+  orig: 42, 30
+  offset: 10, 8
+  index: -1
+images/heirenwan_01
+  rotate: true
+  xy: 270, 27
+  size: 38, 65
+  orig: 38, 65
+  offset: 0, 0
+  index: -1
+images/heirenwan_02
+  rotate: true
+  xy: 174, 9
+  size: 22, 15
+  orig: 22, 15
+  offset: 0, 0
+  index: -1
+images/heirenwan_03
+  rotate: false
+  xy: 257, 13
+  size: 23, 12
+  orig: 23, 12
+  offset: 0, 0
+  index: -1
+images/luoxuanwan_00
+  rotate: false
+  xy: 2, 129
+  size: 110, 110
+  orig: 124, 124
+  offset: 7, 7
+  index: -1
+images/luoxuanwan_01
+  rotate: false
+  xy: 114, 129
+  size: 110, 110
+  orig: 124, 124
+  offset: 7, 7
+  index: -1
+images/luoxuanwan_02
+  rotate: false
+  xy: 226, 129
+  size: 110, 110
+  orig: 124, 124
+  offset: 7, 7
+  index: -1
+images/luoxuanwan_03
+  rotate: false
+  xy: 338, 129
+  size: 110, 110
+  orig: 124, 124
+  offset: 7, 7
+  index: -1
+images/luoxuanwan_04
+  rotate: false
+  xy: 2, 17
+  size: 110, 110
+  orig: 124, 124
+  offset: 7, 7
+  index: -1

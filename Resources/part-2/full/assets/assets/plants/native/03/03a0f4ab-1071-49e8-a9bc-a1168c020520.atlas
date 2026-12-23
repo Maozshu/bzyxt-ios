@@ -1,0 +1,167 @@
+
+plantaction_1119.png
+size: 96,484
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+WDliuzhi
+  rotate: false
+  xy: 2, 220
+  size: 33, 261
+  orig: 39, 275
+  offset: 6, 14
+  index: -1
+WDliuzhiA
+  rotate: false
+  xy: 67, 142
+  size: 9, 77
+  orig: 9, 77
+  offset: 0, 0
+  index: -1
+WDliuzhiB
+  rotate: false
+  xy: 86, 172
+  size: 8, 105
+  orig: 8, 105
+  offset: 0, 0
+  index: -1
+WDliuzhi_01
+  rotate: false
+  xy: 78, 122
+  size: 14, 48
+  orig: 14, 49
+  offset: 0, 0
+  index: -1
+WDliuzhi_02
+  rotate: false
+  xy: 63, 85
+  size: 12, 55
+  orig: 12, 55
+  offset: 0, 0
+  index: -1
+WDliuzhi_03
+  rotate: true
+  xy: 37, 221
+  size: 10, 38
+  orig: 10, 38
+  offset: 0, 0
+  index: -1
+WDliuzhi_04
+  rotate: false
+  xy: 77, 52
+  size: 10, 33
+  orig: 10, 33
+  offset: 0, 0
+  index: -1
+WDliuzhi_05
+  rotate: false
+  xy: 58, 31
+  size: 9, 26
+  orig: 9, 26
+  offset: 0, 0
+  index: -1
+WDliuzhi_06
+  rotate: false
+  xy: 58, 59
+  size: 11, 24
+  orig: 11, 24
+  offset: 0, 0
+  index: -1
+WDliuzhi_07
+  rotate: false
+  xy: 36, 50
+  size: 20, 39
+  orig: 21, 39
+  offset: 0, 0
+  index: -1
+wudupao_01
+  rotate: false
+  xy: 36, 35
+  size: 18, 13
+  orig: 41, 24
+  offset: 23, 11
+  index: -1
+wudupao_02
+  rotate: false
+  xy: 2, 91
+  size: 59, 64
+  orig: 60, 64
+  offset: 0, 0
+  index: -1
+wudupao_03
+  rotate: true
+  xy: 37, 415
+  size: 66, 53
+  orig: 74, 57
+  offset: 4, 1
+  index: -1
+wudupao_04
+  rotate: true
+  xy: 37, 347
+  size: 66, 53
+  orig: 74, 57
+  offset: 4, 1
+  index: -1
+wudupao_05
+  rotate: true
+  xy: 37, 279
+  size: 66, 53
+  orig: 74, 57
+  offset: 4, 1
+  index: -1
+wudupao_06
+  rotate: false
+  xy: 36, 2
+  size: 29, 27
+  orig: 30, 27
+  offset: 1, 0
+  index: -1
+wudupao_07
+  rotate: false
+  xy: 2, 157
+  size: 63, 61
+  orig: 63, 61
+  offset: 0, 0
+  index: -1
+wudupao_08
+  rotate: true
+  xy: 69, 28
+  size: 22, 24
+  orig: 22, 24
+  offset: 0, 0
+  index: -1
+wudupao_09
+  rotate: true
+  xy: 77, 87
+  size: 33, 17
+  orig: 33, 17
+  offset: 0, 0
+  index: -1
+wudupao_10
+  rotate: false
+  xy: 37, 256
+  size: 47, 21
+  orig: 49, 23
+  offset: 1, 1
+  index: -1
+wudupao_11
+  rotate: false
+  xy: 37, 233
+  size: 47, 21
+  orig: 49, 23
+  offset: 1, 1
+  index: -1
+wudupao_12
+  rotate: true
+  xy: 2, 58
+  size: 31, 32
+  orig: 33, 33
+  offset: 1, 1
+  index: -1
+wudupao_13
+  rotate: true
+  xy: 2, 25
+  size: 31, 32
+  orig: 33, 33
+  offset: 1, 1
+  index: -1

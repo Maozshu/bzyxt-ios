@@ -1,0 +1,83 @@
+
+rich_multi.png
+size: 512,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+rich_sg_02
+  rotate: false
+  xy: 224, 215
+  size: 108, 108
+  orig: 128, 128
+  offset: 13, 11
+  index: -1
+rich_sg_04
+  rotate: false
+  xy: 2, 212
+  size: 109, 111
+  orig: 128, 128
+  offset: 12, 10
+  index: -1
+rich_sg_06
+  rotate: false
+  xy: 113, 213
+  size: 109, 110
+  orig: 128, 128
+  offset: 12, 10
+  index: -1
+rich_sg_08
+  rotate: true
+  xy: 114, 102
+  size: 109, 103
+  orig: 128, 128
+  offset: 12, 10
+  index: -1
+rich_sg_10
+  rotate: false
+  xy: 2, 107
+  size: 110, 103
+  orig: 128, 128
+  offset: 12, 11
+  index: -1
+rich_sg_12
+  rotate: false
+  xy: 2, 2
+  size: 109, 103
+  orig: 128, 128
+  offset: 13, 12
+  index: -1
+rich_sg_14
+  rotate: false
+  xy: 334, 107
+  size: 109, 106
+  orig: 128, 128
+  offset: 13, 12
+  index: -1
+rich_sg_16
+  rotate: true
+  xy: 334, 215
+  size: 108, 107
+  orig: 128, 128
+  offset: 13, 13
+  index: -1
+rich_sg_18
+  rotate: false
+  xy: 224, 106
+  size: 108, 107
+  orig: 128, 128
+  offset: 13, 13
+  index: -1
+rich_sg_20
+  rotate: false
+  xy: 334, 2
+  size: 108, 103
+  orig: 128, 128
+  offset: 13, 13
+  index: -1
+saoguang
+  rotate: false
+  xy: 219, 3
+  size: 99, 101
+  orig: 103, 102
+  offset: 2, 1
+  index: -1

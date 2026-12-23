@@ -1,0 +1,41 @@
+
+QyoumingGZ.png
+size: 160,120
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+youmingguzhua_00
+  rotate: false
+  xy: 116, 8
+  size: 35, 46
+  orig: 78, 109
+  offset: 10, 56
+  index: -1
+youmingguzhua_01
+  rotate: true
+  xy: 2, 74
+  size: 41, 80
+  orig: 78, 109
+  offset: 10, 25
+  index: -1
+youmingguzhua_02
+  rotate: true
+  xy: 84, 56
+  size: 59, 74
+  orig: 78, 109
+  offset: 8, 6
+  index: -1
+youmingguzhua_03
+  rotate: true
+  xy: 59, 2
+  size: 52, 55
+  orig: 78, 109
+  offset: 15, 7
+  index: -1
+youmingguzhua_04
+  rotate: true
+  xy: 2, 20
+  size: 52, 55
+  orig: 78, 109
+  offset: 15, 7
+  index: -1

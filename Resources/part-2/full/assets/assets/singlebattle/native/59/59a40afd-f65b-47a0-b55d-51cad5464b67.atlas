@@ -1,0 +1,118 @@
+
+Quannailongtx1.png
+size: 1020,720
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+2837atk_bz_00
+  rotate: false
+  xy: 816, 313
+  size: 145, 147
+  orig: 275, 325
+  offset: 130, 87
+  index: -1
+2837atk_bz_01
+  rotate: false
+  xy: 795, 462
+  size: 220, 253
+  orig: 275, 325
+  offset: 47, 35
+  index: -1
+2837atk_bz_02
+  rotate: false
+  xy: 571, 131
+  size: 243, 278
+  orig: 275, 325
+  offset: 26, 23
+  index: -1
+2837atk_bz_03
+  rotate: true
+  xy: 273, 148
+  size: 261, 296
+  orig: 275, 325
+  offset: 10, 14
+  index: -1
+2837atk_bz_04
+  rotate: false
+  xy: 2, 411
+  size: 269, 304
+  orig: 275, 325
+  offset: 4, 10
+  index: -1
+2837atk_bz_05
+  rotate: false
+  xy: 273, 413
+  size: 262, 302
+  orig: 275, 325
+  offset: 10, 8
+  index: -1
+2837atk_bz_06
+  rotate: false
+  xy: 537, 411
+  size: 256, 304
+  orig: 275, 325
+  offset: 13, 5
+  index: -1
+2837atk_bz_07
+  rotate: false
+  xy: 2, 103
+  size: 240, 306
+  orig: 275, 325
+  offset: 15, 2
+  index: -1
+bro19_atk1_00
+  rotate: false
+  xy: 244, 40
+  size: 163, 106
+  orig: 181, 143
+  offset: 1, 5
+  index: -1
+bro19_atk1_01
+  rotate: false
+  xy: 816, 185
+  size: 167, 126
+  orig: 181, 143
+  offset: 8, 13
+  index: -1
+bro19_atk1_02
+  rotate: false
+  xy: 816, 60
+  size: 148, 123
+  orig: 181, 143
+  offset: 22, 17
+  index: -1
+bro19_atk1_03
+  rotate: false
+  xy: 537, 12
+  size: 130, 117
+  orig: 181, 143
+  offset: 33, 22
+  index: -1
+bro19_atk1_04
+  rotate: false
+  xy: 669, 21
+  size: 129, 108
+  orig: 181, 143
+  offset: 33, 31
+  index: -1
+bro19_atk1_05
+  rotate: false
+  xy: 2, 2
+  size: 111, 99
+  orig: 181, 143
+  offset: 45, 36
+  index: -1
+bro19_atk1_06
+  rotate: false
+  xy: 115, 12
+  size: 109, 89
+  orig: 181, 143
+  offset: 45, 39
+  index: -1
+bro19_yuan_00
+  rotate: false
+  xy: 409, 21
+  size: 126, 125
+  orig: 128, 128
+  offset: 0, 0
+  index: -1

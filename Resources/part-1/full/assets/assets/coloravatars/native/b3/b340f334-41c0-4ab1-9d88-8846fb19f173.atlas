@@ -1,0 +1,181 @@
+
+friend_partner19.png
+size: 256,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+partner19bingjiao01
+  rotate: false
+  xy: 220, 148
+  size: 14, 51
+  orig: 14, 51
+  offset: 0, 0
+  index: -1
+partner19bingjiao02
+  rotate: false
+  xy: 2, 187
+  size: 11, 56
+  orig: 11, 56
+  offset: 0, 0
+  index: -1
+partner19erhuan01
+  rotate: false
+  xy: 104, 15
+  size: 16, 23
+  orig: 16, 23
+  offset: 0, 0
+  index: -1
+partner19erhuan02
+  rotate: true
+  xy: 2, 13
+  size: 16, 23
+  orig: 16, 23
+  offset: 0, 0
+  index: -1
+partner19houfa
+  rotate: false
+  xy: 2, 183
+  size: 175, 195
+  orig: 175, 195
+  offset: 0, 0
+  index: -1
+partner19jianf_00
+  rotate: false
+  xy: 2, 102
+  size: 112, 79
+  orig: 128, 128
+  offset: 3, 1
+  index: -1
+partner19jiao01
+  rotate: false
+  xy: 215, 3
+  size: 21, 17
+  orig: 21, 20
+  offset: 0, 0
+  index: -1
+partner19qianfa
+  rotate: 270
+  xy: 159, 247
+  size: 91, 55
+  orig: 91, 55
+  offset: 0, 0
+  index: -1
+partner19qunzi01
+  rotate: true
+  xy: 116, 87
+  size: 84, 68
+  orig: 84, 70
+  offset: 0, 2
+  index: -1
+partner19qunzi02
+  rotate: 180
+  xy: 192, 104
+  size: 45, 60
+  orig: 45, 60
+  offset: 0, 0
+  index: -1
+partner19shenti
+  rotate: 270
+  xy: 66, 52
+  size: 53, 77
+  orig: 53, 77
+  offset: 0, 0
+  index: -1
+partner19shiping
+  rotate: true
+  xy: 202, 246
+  size: 77, 34
+  orig: 77, 34
+  offset: 0, 0
+  index: -1
+partner19tou
+  rotate: 180
+  xy: 109, 163
+  size: 65, 77
+  orig: 65, 77
+  offset: 0, 0
+  index: -1
+partner19wuqi
+  rotate: 270
+  xy: 118, 40
+  size: 160, 98
+  orig: 160, 98
+  offset: 0, 0
+  index: -1
+partner19youdabi
+  rotate: true
+  xy: 134, 8
+  size: 31, 45
+  orig: 60, 56
+  offset: 0, 10
+  index: -1
+partner19youdatui
+  rotate: true
+  xy: 157, 340
+  size: 36, 55
+  orig: 37, 55
+  offset: 0, 0
+  index: -1
+partner19youxaiotui
+  rotate: 180
+  xy: 184, 34
+  size: 39, 68
+  orig: 39, 68
+  offset: 0, 0
+  index: -1
+partner19youxaiotui02
+  rotate: false
+  xy: 2, 31
+  size: 41, 69
+  orig: 42, 70
+  offset: 1, 0
+  index: -1
+partner19youxiaobi
+  rotate: false
+  xy: 190, 13
+  size: 41, 27
+  orig: 41, 27
+  offset: 0, 0
+  index: -1
+partner19youxiaobi02
+  rotate: false
+  xy: 216, 325
+  size: 16, 48
+  orig: 17, 50
+  offset: 0, 0
+  index: -1
+partner19zuodabi
+  rotate: true
+  xy: 45, 16
+  size: 34, 57
+  orig: 34, 58
+  offset: 0, 0
+  index: -1
+partner19zuodatui
+  rotate: true
+  xy: 176, 202
+  size: 37, 47
+  orig: 37, 47
+  offset: 0, 0
+  index: -1
+partner19zuoshouzhang
+  rotate: false
+  xy: 2, 305
+  size: 13, 18
+  orig: 13, 19
+  offset: 0, 0
+  index: -1
+partner19zuoxiaobi
+  rotate: false
+  xy: 53, 357
+  size: 22, 21
+  orig: 23, 21
+  offset: 1, 0
+  index: -1
+partner19zuoxiaotui
+  rotate: 180
+  xy: 2, 325
+  size: 42, 54
+  orig: 42, 54
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,27 @@
+
+1006_st.png
+size: 256, 256
+format: RGBA8888
+filter: Linear, Linear
+repeat: none
+CZ_01
+  rotate: false
+  xy:  117, 2
+  size: 111, 110
+  orig: 115, 110
+  offset: 4, 0
+  index: -1
+CZ_02
+  rotate: false
+  xy:  2, 2
+  size: 113, 110
+  orig: 115, 110
+  offset: 1, 0
+  index: -1
+CZ_03
+  rotate: false
+  xy:  2, 114
+  size: 109, 110
+  orig: 115, 110
+  offset: 4, 0
+  index: -1

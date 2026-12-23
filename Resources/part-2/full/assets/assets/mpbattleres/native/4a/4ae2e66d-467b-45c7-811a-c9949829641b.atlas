@@ -1,0 +1,13 @@
+
+Qdtcr.png
+size: 2048,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/jumanzhongjizhi01
+  rotate: false
+  xy: 0, 1
+  size: 1124, 89
+  orig: 1124, 89
+  offset: 0, 0
+  index: -1

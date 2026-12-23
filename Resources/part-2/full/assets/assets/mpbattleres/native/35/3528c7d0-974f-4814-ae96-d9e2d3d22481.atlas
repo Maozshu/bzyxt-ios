@@ -1,0 +1,83 @@
+
+Qbangdyy.png
+size: 180,88
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bdyyang0001
+  rotate: true
+  xy: 41, 2
+  size: 28, 45
+  orig: 56, 64
+  offset: 13, 3
+  index: -1
+bdyyang0002
+  rotate: false
+  xy: 41, 32
+  size: 28, 54
+  orig: 56, 64
+  offset: 8, 0
+  index: -1
+bdyyang0003
+  rotate: false
+  xy: 2, 31
+  size: 37, 55
+  orig: 56, 64
+  offset: 7, 9
+  index: -1
+bdyyang0004
+  rotate: false
+  xy: 71, 40
+  size: 35, 46
+  orig: 56, 64
+  offset: 10, 17
+  index: -1
+bdyyang0005
+  rotate: false
+  xy: 108, 45
+  size: 32, 41
+  orig: 56, 64
+  offset: 11, 17
+  index: -1
+bdyyang0006
+  rotate: false
+  xy: 88, 2
+  size: 30, 36
+  orig: 56, 64
+  offset: 12, 22
+  index: -1
+bdyyang0007
+  rotate: true
+  xy: 120, 13
+  size: 30, 28
+  orig: 56, 64
+  offset: 12, 31
+  index: -1
+bdyyang0008
+  rotate: false
+  xy: 142, 58
+  size: 32, 28
+  orig: 56, 64
+  offset: 11, 32
+  index: -1
+bdyyang0009
+  rotate: false
+  xy: 2, 2
+  size: 30, 27
+  orig: 56, 64
+  offset: 12, 32
+  index: -1
+bdyyang0010
+  rotate: true
+  xy: 150, 27
+  size: 29, 26
+  orig: 56, 64
+  offset: 13, 33
+  index: -1
+bdyyang0011
+  rotate: false
+  xy: 150, 2
+  size: 25, 23
+  orig: 56, 64
+  offset: 17, 34
+  index: -1

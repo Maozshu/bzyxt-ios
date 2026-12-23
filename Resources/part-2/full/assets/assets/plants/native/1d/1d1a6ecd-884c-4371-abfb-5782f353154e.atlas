@@ -1,0 +1,13 @@
+
+shengzhang_3908.png
+size: 108,108
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+wuweizi_01
+  rotate: false
+  xy: 2, 2
+  size: 101, 104
+  orig: 150, 150
+  offset: 24, 4
+  index: -1

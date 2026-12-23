@@ -1,0 +1,125 @@
+
+piantou3.png
+size: 1306,1306
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+01
+  rotate: false
+  xy: 668, 586
+  size: 36, 64
+  orig: 36, 64
+  offset: 0, 0
+  index: -1
+P03_01_01
+  rotate: true
+  xy: 660, 4
+  size: 720, 6
+  orig: 720, 6
+  offset: 0, 0
+  index: -1
+P03_01_02
+  rotate: false
+  xy: 1158, 199
+  size: 138, 157
+  orig: 138, 157
+  offset: 0, 0
+  index: -1
+P03_01_03
+  rotate: true
+  xy: 330, 4
+  size: 720, 318
+  orig: 720, 318
+  offset: 0, 0
+  index: -1
+P03_01_04
+  rotate: true
+  xy: 1158, 51
+  size: 146, 81
+  orig: 146, 81
+  offset: 0, 0
+  index: -1
+P03_02_01
+  rotate: true
+  xy: 724, 584
+  size: 720, 332
+  orig: 720, 332
+  offset: 0, 0
+  index: -1
+P03_02_02
+  rotate: true
+  xy: 1081, 53
+  size: 303, 75
+  orig: 303, 75
+  offset: 0, 0
+  index: -1
+P03_02_03
+  rotate: false
+  xy: 668, 30
+  size: 411, 326
+  orig: 411, 326
+  offset: 0, 0
+  index: -1
+P03_02_04
+  rotate: false
+  xy: 668, 358
+  size: 578, 224
+  orig: 578, 224
+  offset: 0, 0
+  index: -1
+P03_02_05
+  rotate: true
+  xy: 2, 4
+  size: 720, 326
+  orig: 720, 326
+  offset: 0, 0
+  index: -1
+P03_02_06
+  rotate: false
+  xy: 1058, 595
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+P03_02_07
+  rotate: true
+  xy: 1110, 613
+  size: 32, 62
+  orig: 32, 62
+  offset: 0, 0
+  index: -1
+P03_03_01
+  rotate: true
+  xy: 650, 4
+  size: 720, 8
+  orig: 720, 8
+  offset: 0, 0
+  index: -1
+P03_03_02
+  rotate: false
+  xy: 1058, 807
+  size: 236, 497
+  orig: 237, 498
+  offset: 0, 0
+  index: -1
+P03_03_03
+  rotate: false
+  xy: 2, 726
+  size: 720, 578
+  orig: 720, 578
+  offset: 0, 0
+  index: -1
+P03_03_04
+  rotate: false
+  xy: 1058, 647
+  size: 246, 158
+  orig: 246, 158
+  offset: 0, 0
+  index: -1
+Pheidi
+  rotate: true
+  xy: 668, 652
+  size: 72, 50
+  orig: 72, 50
+  offset: 0, 0
+  index: -1

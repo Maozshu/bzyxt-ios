@@ -1,0 +1,167 @@
+
+115901001atk.png
+size: 1008,576
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+texiao/1159/1159xi_00
+  rotate: false
+  xy: 275, 129
+  size: 275, 142
+  orig: 275, 150
+  offset: 0, 0
+  index: -1
+texiao/1159/1159xi_02
+  rotate: false
+  xy: 250, 425
+  size: 275, 150
+  orig: 275, 150
+  offset: 0, 0
+  index: -1
+texiao/1159/1159xi_04
+  rotate: false
+  xy: 527, 425
+  size: 275, 150
+  orig: 275, 150
+  offset: 0, 0
+  index: -1
+texiao/1159/1159xi_06
+  rotate: false
+  xy: 527, 273
+  size: 273, 150
+  orig: 275, 150
+  offset: 0, 0
+  index: -1
+texiao/1159/1159xi_08
+  rotate: false
+  xy: 250, 273
+  size: 275, 150
+  orig: 275, 150
+  offset: 0, 0
+  index: -1
+texiao/1159/1159xi_10
+  rotate: true
+  xy: 804, 300
+  size: 275, 144
+  orig: 275, 150
+  offset: 0, 4
+  index: -1
+texiao/1159/1159xi_12
+  rotate: false
+  xy: 0, 127
+  size: 273, 144
+  orig: 275, 150
+  offset: 0, 0
+  index: -1
+texiao/1159/shou_00
+  rotate: false
+  xy: 552, 0
+  size: 158, 132
+  orig: 256, 225
+  offset: 47, 23
+  index: -1
+texiao/1159/shou_01
+  rotate: false
+  xy: 0, 386
+  size: 248, 189
+  orig: 256, 225
+  offset: 6, 20
+  index: -1
+texiao/1159/shou_02
+  rotate: false
+  xy: 802, 127
+  size: 206, 171
+  orig: 256, 225
+  offset: 19, 22
+  index: -1
+texiao/1159/shou_03
+  rotate: false
+  xy: 275, 0
+  size: 147, 127
+  orig: 256, 225
+  offset: 49, 23
+  index: -1
+texiao/1159/shou_04
+  rotate: false
+  xy: 552, 134
+  size: 160, 137
+  orig: 256, 225
+  offset: 37, 13
+  index: -1
+texiao/1159/yuanying2_00
+  rotate: false
+  xy: 0, 286
+  size: 110, 98
+  orig: 128, 100
+  offset: 0, 0
+  index: -1
+texiao/1159/yuanying2_02
+  rotate: false
+  xy: 0, 27
+  size: 101, 98
+  orig: 128, 100
+  offset: 11, 1
+  index: -1
+texiao/1159/yuanying2_04
+  rotate: false
+  xy: 424, 30
+  size: 105, 97
+  orig: 128, 100
+  offset: 16, 2
+  index: -1
+texiao/1159/yuanying2_06
+  rotate: false
+  xy: 112, 286
+  size: 104, 98
+  orig: 128, 100
+  offset: 18, 2
+  index: -1
+texiao/1159/yuanying2_08
+  rotate: false
+  xy: 798, 38
+  size: 87, 87
+  orig: 128, 100
+  offset: 32, 12
+  index: -1
+texiao/1159/yuanying2_10
+  rotate: false
+  xy: 103, 42
+  size: 96, 83
+  orig: 128, 100
+  offset: 22, 15
+  index: -1
+texiao/1159/yuanying_00
+  rotate: false
+  xy: 950, 521
+  size: 57, 54
+  orig: 58, 54
+  offset: 1, 0
+  index: -1
+texiao/1159/yuanyingyeti_01
+  rotate: true
+  xy: 712, 4
+  size: 72, 74
+  orig: 87, 98
+  offset: 10, 11
+  index: -1
+texiao/1159/yuanyingyeti_02
+  rotate: false
+  xy: 887, 36
+  size: 81, 89
+  orig: 87, 98
+  offset: 5, 4
+  index: -1
+texiao/1159/yuanyingyeti_03
+  rotate: false
+  xy: 714, 78
+  size: 82, 94
+  orig: 87, 98
+  offset: 2, 3
+  index: -1
+texiao/1159/yuanyingyeti_04
+  rotate: false
+  xy: 714, 174
+  size: 85, 97
+  orig: 87, 98
+  offset: 0, 1
+  index: -1

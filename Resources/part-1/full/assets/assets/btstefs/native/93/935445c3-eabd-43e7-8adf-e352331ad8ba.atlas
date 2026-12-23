@@ -1,0 +1,13 @@
+
+xuehua.png
+size: 128,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+xuehua2_00
+  rotate: false
+  xy: 2, 2
+  size: 114, 124
+  orig: 128, 128
+  offset: 7, 2
+  index: -1

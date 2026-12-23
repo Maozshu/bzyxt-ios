@@ -1,0 +1,83 @@
+
+GunStrongtx1.png
+size: 444,444
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+texiao/jianbasejg2_00
+  rotate: false
+  xy: 2, 162
+  size: 143, 144
+  orig: 154, 154
+  offset: 2, 2
+  index: -1
+texiao/jianbasejg2_01
+  rotate: true
+  xy: 315, 297
+  size: 142, 124
+  orig: 154, 154
+  offset: 3, 22
+  index: -1
+texiao/jianbasejg2_02
+  rotate: false
+  xy: 303, 190
+  size: 132, 105
+  orig: 154, 154
+  offset: 12, 41
+  index: -1
+texiao/jianbasejg2_03
+  rotate: false
+  xy: 133, 30
+  size: 125, 41
+  orig: 154, 154
+  offset: 14, 101
+  index: -1
+texiao/quangedang_sj_00
+  rotate: false
+  xy: 292, 25
+  size: 75, 63
+  orig: 160, 140
+  offset: 30, 34
+  index: -1
+texiao/quangedang_sj_01
+  rotate: false
+  xy: 303, 90
+  size: 130, 98
+  orig: 160, 140
+  offset: 12, 25
+  index: -1
+texiao/quangedang_sj_02
+  rotate: false
+  xy: 147, 73
+  size: 143, 109
+  orig: 160, 140
+  offset: 8, 20
+  index: -1
+texiao/quangedang_sj_03
+  rotate: false
+  xy: 147, 184
+  size: 154, 122
+  orig: 160, 140
+  offset: 4, 11
+  index: -1
+texiao/quangedang_sj_04
+  rotate: false
+  xy: 2, 308
+  size: 157, 131
+  orig: 160, 140
+  offset: 3, 4
+  index: -1
+texiao/quangedang_sj_05
+  rotate: true
+  xy: 2, 7
+  size: 153, 129
+  orig: 160, 140
+  offset: 4, 4
+  index: -1
+texiao/quangedang_sj_06
+  rotate: false
+  xy: 161, 308
+  size: 152, 131
+  orig: 160, 140
+  offset: 5, 2
+  index: -1

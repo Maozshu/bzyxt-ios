@@ -1,0 +1,13 @@
+
+chengshu_3912.png
+size: 108,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+danggui_02
+  rotate: false
+  xy: 2, 2
+  size: 101, 121
+  orig: 150, 150
+  offset: 24, 3
+  index: -1

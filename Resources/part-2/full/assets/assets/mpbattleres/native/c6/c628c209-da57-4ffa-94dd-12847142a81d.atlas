@@ -1,0 +1,41 @@
+
+Tquanying.png
+size: 48,200
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+qishangzongjue_00
+  rotate: true
+  xy: 2, 165
+  size: 31, 35
+  orig: 56, 56
+  offset: 22, 19
+  index: -1
+qishangzongjue_01
+  rotate: true
+  xy: 2, 131
+  size: 32, 35
+  orig: 56, 56
+  offset: 18, 14
+  index: -1
+qishangzongjue_02
+  rotate: true
+  xy: 2, 92
+  size: 37, 41
+  orig: 56, 56
+  offset: 12, 7
+  index: -1
+qishangzongjue_03
+  rotate: false
+  xy: 2, 2
+  size: 43, 45
+  orig: 56, 56
+  offset: 5, 1
+  index: -1
+qishangzongjue_04
+  rotate: true
+  xy: 2, 49
+  size: 41, 44
+  orig: 56, 56
+  offset: 6, 1
+  index: -1

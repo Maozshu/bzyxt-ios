@@ -1,0 +1,139 @@
+
+Q133501001.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+133501001atk_ldyan_00
+  rotate: false
+  xy: 2, 35
+  size: 214, 75
+  orig: 280, 102
+  offset: 36, 3
+  index: -1
+133501001atk_ldyan_01
+  rotate: false
+  xy: 2, 112
+  size: 245, 85
+  orig: 280, 102
+  offset: 20, 0
+  index: -1
+133501001atk_ldyan_02
+  rotate: true
+  xy: 900, 139
+  size: 248, 85
+  orig: 280, 102
+  offset: 19, 0
+  index: -1
+133501001atk_ldyan_03
+  rotate: false
+  xy: 603, 184
+  size: 252, 85
+  orig: 280, 102
+  offset: 17, 0
+  index: -1
+133501001atk_ldyan_04
+  rotate: false
+  xy: 251, 127
+  size: 255, 82
+  orig: 280, 102
+  offset: 17, 0
+  index: -1
+133501001atk_ldyan_05
+  rotate: false
+  xy: 508, 103
+  size: 256, 79
+  orig: 280, 102
+  offset: 18, 0
+  index: -1
+133501001atk_ldyan_06
+  rotate: false
+  xy: 249, 59
+  size: 248, 66
+  orig: 280, 102
+  offset: 26, 2
+  index: -1
+133501001atk_ldyan_07
+  rotate: false
+  xy: 499, 41
+  size: 246, 60
+  orig: 280, 102
+  offset: 28, 2
+  index: -1
+133501001atk_ldyan_08
+  rotate: false
+  xy: 218, 3
+  size: 239, 54
+  orig: 280, 102
+  offset: 29, 8
+  index: -1
+133501001hama01
+  rotate: false
+  xy: 2, 479
+  size: 656, 382
+  orig: 656, 382
+  offset: 0, 0
+  index: -1
+133501001hama02
+  rotate: false
+  xy: 308, 315
+  size: 345, 163
+  orig: 397, 173
+  offset: 0, 10
+  index: -1
+133501001hama03
+  rotate: false
+  xy: 2, 200
+  size: 337, 142
+  orig: 337, 142
+  offset: 0, 0
+  index: -1
+133501001hama04
+  rotate: true
+  xy: 660, 517
+  size: 344, 214
+  orig: 344, 214
+  offset: 0, 0
+  index: -1
+133501001yanc_01
+  rotate: false
+  xy: 660, 389
+  size: 341, 126
+  orig: 400, 148
+  offset: 19, 14
+  index: -1
+133501001yanc_02
+  rotate: true
+  xy: 876, 535
+  size: 326, 134
+  orig: 400, 148
+  offset: 5, 14
+  index: -1
+133501001yanc_03
+  rotate: false
+  xy: 2, 343
+  size: 304, 134
+  orig: 400, 148
+  offset: 0, 14
+  index: -1
+133501001yanc_04
+  rotate: false
+  xy: 629, 271
+  size: 269, 116
+  orig: 400, 148
+  offset: 0, 15
+  index: -1
+133501001yanc_05
+  rotate: false
+  xy: 766, 26
+  size: 179, 111
+  orig: 400, 148
+  offset: 59, 15
+  index: -1
+hamayingzi_00001
+  rotate: false
+  xy: 340, 211
+  size: 261, 101
+  orig: 261, 104
+  offset: 0, 0
+  index: -1

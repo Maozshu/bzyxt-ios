@@ -1,0 +1,153 @@
+
+1413atk.png
+size: 488,488
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+texiao/huoyan/ffaq_z6_00000
+  rotate: false
+  xy: 242, 198
+  size: 129, 79
+  orig: 150, 150
+  offset: 11, 52
+  index: -1
+texiao/huoyan/ffaq_z6_00001
+  rotate: false
+  xy: 92, 15
+  size: 118, 92
+  orig: 150, 150
+  offset: 1, 45
+  index: -1
+texiao/huoyan/ffaq_z6_00002
+  rotate: false
+  xy: 250, 279
+  size: 127, 100
+  orig: 150, 150
+  offset: 1, 41
+  index: -1
+texiao/huoyan/ffaq_z6_00003
+  rotate: false
+  xy: 250, 381
+  size: 128, 107
+  orig: 150, 150
+  offset: 4, 37
+  index: -1
+texiao/huoyan/ffaq_z6_00004
+  rotate: false
+  xy: 0, 237
+  size: 130, 123
+  orig: 150, 150
+  offset: 4, 21
+  index: -1
+texiao/huoyan/ffaq_z6_00005
+  rotate: false
+  xy: 0, 362
+  size: 130, 126
+  orig: 150, 150
+  offset: 7, 17
+  index: -1
+texiao/huoyan/ffaq_z6_00006
+  rotate: false
+  xy: 132, 239
+  size: 108, 124
+  orig: 150, 150
+  offset: 6, 14
+  index: -1
+texiao/huoyan/ffaq_z6_00007
+  rotate: false
+  xy: 116, 109
+  size: 94, 126
+  orig: 150, 150
+  offset: 20, 12
+  index: -1
+texiao/huoyan/ffaq_z6_00008
+  rotate: false
+  xy: 380, 361
+  size: 108, 127
+  orig: 150, 150
+  offset: 14, 11
+  index: -1
+texiao/huoyan/ffaq_z6_00009
+  rotate: false
+  xy: 379, 247
+  size: 101, 112
+  orig: 150, 150
+  offset: 0, 11
+  index: -1
+texiao/huoyan/ffaq_z6_00010
+  rotate: false
+  xy: 373, 126
+  size: 110, 119
+  orig: 150, 150
+  offset: 0, 11
+  index: -1
+texiao/huoyan/ffaq_z6_00011
+  rotate: false
+  xy: 0, 111
+  size: 114, 124
+  orig: 150, 150
+  offset: 0, 11
+  index: -1
+texiao/huoyan/ffaq_z6_00012
+  rotate: false
+  xy: 132, 365
+  size: 116, 123
+  orig: 150, 150
+  offset: 0, 12
+  index: -1
+texiao/huoyan/ffaq_z6_00013
+  rotate: true
+  xy: 0, 0
+  size: 109, 90
+  orig: 150, 150
+  offset: 10, 43
+  index: -1
+texiao/huoyan/ffaq_z6_00014
+  rotate: false
+  xy: 255, 115
+  size: 100, 81
+  orig: 150, 150
+  offset: 9, 43
+  index: -1
+texiao/huoyan/ffaq_z6_00015
+  rotate: false
+  xy: 255, 33
+  size: 63, 80
+  orig: 150, 150
+  offset: 46, 43
+  index: -1
+texiao/huoyan/ffaq_z6_00016
+  rotate: false
+  xy: 212, 0
+  size: 52, 29
+  orig: 150, 150
+  offset: 27, 21
+  index: -1
+texiao/huoyan/ffaq_z6_00017
+  rotate: false
+  xy: 431, 85
+  size: 57, 39
+  orig: 150, 150
+  offset: 17, 17
+  index: -1
+texiao/huoyan/ffaq_z6_00018
+  rotate: true
+  xy: 320, 51
+  size: 62, 46
+  orig: 150, 150
+  offset: 17, 14
+  index: -1
+texiao/huoyan/ffaq_z6_00019
+  rotate: false
+  xy: 368, 73
+  size: 61, 51
+  orig: 150, 150
+  offset: 20, 12
+  index: -1
+texiao/huoyan/huoyanjuezao01_00000
+  rotate: true
+  xy: 212, 31
+  size: 165, 41
+  orig: 167, 71
+  offset: 2, 15
+  index: -1

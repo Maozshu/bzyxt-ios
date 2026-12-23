@@ -1,0 +1,13 @@
+
+chengshu_3908.png
+size: 116,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+wuweizi_02
+  rotate: false
+  xy: 2, 2
+  size: 110, 124
+  orig: 150, 150
+  offset: 11, 4
+  index: -1

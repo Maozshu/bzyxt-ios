@@ -1,0 +1,293 @@
+
+Qhgfz.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+2421atk_glowline_00
+  rotate: false
+  xy: 296, 526
+  size: 77, 474
+  orig: 128, 512
+  offset: 24, 38
+  index: -1
+2421atk_gz
+  rotate: false
+  xy: 273, 117
+  size: 135, 139
+  orig: 145, 154
+  offset: 5, 0
+  index: -1
+Eui_Refine_glow_00
+  rotate: true
+  xy: 251, 258
+  size: 227, 148
+  orig: 256, 200
+  offset: 15, 21
+  index: -1
+Eui_Refine_saog_00
+  rotate: true
+  xy: 375, 798
+  size: 202, 78
+  orig: 256, 128
+  offset: 25, 10
+  index: -1
+R_S_08_lineglow_00
+  rotate: false
+  xy: 696, 193
+  size: 24, 204
+  orig: 64, 256
+  offset: 21, 25
+  index: -1
+bx_lizi2_00
+  rotate: true
+  xy: 567, 40
+  size: 106, 92
+  orig: 128, 128
+  offset: 10, 20
+  index: -1
+bx_lizi2_01
+  rotate: true
+  xy: 469, 39
+  size: 107, 96
+  orig: 128, 128
+  offset: 9, 21
+  index: -1
+bx_lizi2_02
+  rotate: true
+  xy: 410, 148
+  size: 108, 98
+  orig: 128, 128
+  offset: 9, 22
+  index: -1
+bx_lizi2_03
+  rotate: true
+  xy: 500, 554
+  size: 109, 92
+  orig: 128, 128
+  offset: 10, 23
+  index: -1
+bx_lizi2_04
+  rotate: true
+  xy: 401, 459
+  size: 110, 97
+  orig: 128, 128
+  offset: 10, 23
+  index: -1
+bx_lizi2_05
+  rotate: true
+  xy: 482, 777
+  size: 110, 93
+  orig: 128, 128
+  offset: 10, 23
+  index: -1
+bx_lizi2_06
+  rotate: true
+  xy: 455, 889
+  size: 111, 94
+  orig: 128, 128
+  offset: 10, 23
+  index: -1
+bx_lizi2_07
+  rotate: true
+  xy: 484, 665
+  size: 110, 93
+  orig: 128, 128
+  offset: 11, 24
+  index: -1
+bx_lizi2_08
+  rotate: true
+  xy: 500, 372
+  size: 110, 93
+  orig: 128, 128
+  offset: 11, 25
+  index: -1
+bx_lizi2_09
+  rotate: true
+  xy: 508, 260
+  size: 110, 91
+  orig: 128, 128
+  offset: 11, 27
+  index: -1
+bx_lizi2_10
+  rotate: true
+  xy: 510, 149
+  size: 109, 91
+  orig: 128, 128
+  offset: 12, 28
+  index: -1
+bx_lizi2_11
+  rotate: true
+  xy: 551, 891
+  size: 109, 90
+  orig: 128, 128
+  offset: 12, 29
+  index: -1
+bx_lizi2_12
+  rotate: true
+  xy: 579, 672
+  size: 108, 90
+  orig: 128, 128
+  offset: 13, 30
+  index: -1
+bx_lizi2_13
+  rotate: true
+  xy: 249, 8
+  size: 107, 111
+  orig: 128, 128
+  offset: 14, 9
+  index: -1
+bx_lizi2_14
+  rotate: false
+  xy: 375, 571
+  size: 107, 110
+  orig: 128, 128
+  offset: 14, 10
+  index: -1
+bx_lizi2_15
+  rotate: false
+  xy: 401, 258
+  size: 105, 112
+  orig: 128, 128
+  offset: 15, 9
+  index: -1
+bx_lizi2_16
+  rotate: false
+  xy: 362, 2
+  size: 105, 113
+  orig: 128, 128
+  offset: 15, 9
+  index: -1
+bx_lizi2_17
+  rotate: false
+  xy: 375, 683
+  size: 105, 113
+  orig: 128, 128
+  offset: 15, 9
+  index: -1
+bx_lizi2_18
+  rotate: true
+  xy: 670, 805
+  size: 97, 92
+  orig: 128, 128
+  offset: 23, 10
+  index: -1
+bx_lizi2_19
+  rotate: true
+  xy: 643, 904
+  size: 96, 93
+  orig: 128, 128
+  offset: 23, 10
+  index: -1
+bx_lizi2_20
+  rotate: true
+  xy: 671, 707
+  size: 96, 92
+  orig: 128, 128
+  offset: 23, 11
+  index: -1
+bx_lizi2_21
+  rotate: true
+  xy: 661, 50
+  size: 96, 93
+  orig: 128, 128
+  offset: 23, 11
+  index: -1
+bx_lizi2_22
+  rotate: true
+  xy: 671, 592
+  size: 95, 93
+  orig: 128, 128
+  offset: 24, 12
+  index: -1
+bx_lizi2_23
+  rotate: true
+  xy: 687, 495
+  size: 95, 92
+  orig: 128, 128
+  offset: 24, 13
+  index: -1
+bx_lizi2_24
+  rotate: true
+  xy: 688, 399
+  size: 94, 92
+  orig: 128, 128
+  offset: 24, 14
+  index: -1
+bx_lizi2_25
+  rotate: true
+  xy: 603, 161
+  size: 104, 91
+  orig: 128, 128
+  offset: 14, 15
+  index: -1
+bx_lizi2_26
+  rotate: true
+  xy: 594, 484
+  size: 106, 91
+  orig: 128, 128
+  offset: 12, 16
+  index: -1
+bx_lizi2_27
+  rotate: true
+  xy: 601, 267
+  size: 107, 90
+  orig: 128, 128
+  offset: 11, 17
+  index: -1
+bx_lizi2_28
+  rotate: true
+  xy: 595, 376
+  size: 106, 91
+  orig: 128, 128
+  offset: 11, 18
+  index: -1
+bx_lizi2_29
+  rotate: true
+  xy: 577, 782
+  size: 107, 91
+  orig: 128, 128
+  offset: 10, 19
+  index: -1
+giangci_8
+  rotate: true
+  xy: 2, 241
+  size: 244, 247
+  orig: 256, 256
+  offset: 5, 5
+  index: -1
+tech_lmx_chglow_00
+  rotate: false
+  xy: 2, 487
+  size: 292, 241
+  orig: 329, 329
+  offset: 22, 60
+  index: -1
+ui_unlock_lightglow_1
+  rotate: false
+  xy: 2, 730
+  size: 270, 270
+  orig: 378, 378
+  offset: 54, 54
+  index: -1
+zhu5_00003
+  rotate: true
+  xy: 2, 60
+  size: 91, 245
+  orig: 108, 320
+  offset: 5, 12
+  index: -1
+zhu5_00005
+  rotate: true
+  xy: 2, 153
+  size: 86, 269
+  orig: 108, 320
+  offset: 7, 16
+  index: -1
+zhu5_00007
+  rotate: false
+  xy: 722, 295
+  size: 49, 102
+  orig: 108, 220
+  offset: 33, 5
+  index: -1

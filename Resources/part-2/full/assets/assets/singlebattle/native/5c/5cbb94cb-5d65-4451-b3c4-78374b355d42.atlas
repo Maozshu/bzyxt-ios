@@ -1,0 +1,104 @@
+
+1279atk.png
+size: 396,396
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+texiao/anqi_meiguihuabuff0001
+  rotate: false
+  xy: 2, 305
+  size: 74, 59
+  orig: 120, 120
+  offset: 10, 42
+  index: -1
+texiao/anqi_meiguihuabuff0002
+  rotate: false
+  xy: 78, 303
+  size: 94, 59
+  orig: 120, 120
+  offset: 10, 37
+  index: -1
+texiao/anqi_meiguihuabuff0004
+  rotate: false
+  xy: 174, 289
+  size: 96, 68
+  orig: 120, 120
+  offset: 9, 27
+  index: -1
+texiao/anqi_meiguihuabuff0006
+  rotate: false
+  xy: 84, 223
+  size: 78, 78
+  orig: 120, 120
+  offset: 30, 37
+  index: -1
+texiao/anqi_meiguihuabuff0008
+  rotate: false
+  xy: 2, 226
+  size: 80, 75
+  orig: 120, 120
+  offset: 28, 27
+  index: -1
+texiao/anqi_meiguihuatexiao0001
+  rotate: false
+  xy: 263, 359
+  size: 131, 35
+  orig: 135, 45
+  offset: 2, 4
+  index: -1
+texiao/anqi_meiguihuatexiao0002
+  rotate: false
+  xy: 2, 366
+  size: 124, 28
+  orig: 135, 45
+  offset: 9, 8
+  index: -1
+texiao/anqi_meiguihuatexiao0003
+  rotate: false
+  xy: 128, 364
+  size: 133, 30
+  orig: 135, 45
+  offset: 0, 8
+  index: -1
+texiao/liumanggun_pugong0112_00013
+  rotate: false
+  xy: 182, 102
+  size: 184, 92
+  orig: 199, 112
+  offset: 12, 3
+  index: -1
+texiao/liumanggun_pugong0112_00014
+  rotate: false
+  xy: 2, 8
+  size: 183, 92
+  orig: 199, 112
+  offset: 13, 3
+  index: -1
+texiao/liumanggun_pugong0112_00015
+  rotate: false
+  xy: 187, 8
+  size: 181, 92
+  orig: 199, 112
+  offset: 15, 3
+  index: -1
+texiao/liumanggun_pugong0112_00016
+  rotate: false
+  xy: 2, 107
+  size: 178, 87
+  orig: 199, 112
+  offset: 18, 4
+  index: -1
+texiao/liumanggun_pugong0112_00017
+  rotate: false
+  xy: 164, 196
+  size: 175, 85
+  orig: 199, 112
+  offset: 21, 5
+  index: -1
+texiao/yongchun26_00003
+  rotate: false
+  xy: 272, 283
+  size: 74, 74
+  orig: 77, 77
+  offset: 3, 2
+  index: -1

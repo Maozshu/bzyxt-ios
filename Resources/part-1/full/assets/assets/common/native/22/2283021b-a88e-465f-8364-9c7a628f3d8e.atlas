@@ -1,0 +1,104 @@
+
+shuangxiu2_cao.png
+size: 1948,1072
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+cao1
+  rotate: false
+  xy: 1819, 127
+  size: 118, 121
+  orig: 118, 121
+  offset: 0, 0
+  index: -1
+cao2
+  rotate: false
+  xy: 371, 3
+  size: 413, 204
+  orig: 413, 204
+  offset: 0, 0
+  index: -1
+cao3
+  rotate: false
+  xy: 903, 170
+  size: 348, 328
+  orig: 348, 328
+  offset: 0, 0
+  index: -1
+cao4
+  rotate: false
+  xy: 1525, 250
+  size: 371, 195
+  orig: 371, 195
+  offset: 0, 0
+  index: -1
+cao5
+  rotate: false
+  xy: 1546, 447
+  size: 394, 381
+  orig: 394, 381
+  offset: 0, 0
+  index: -1
+cao6
+  rotate: false
+  xy: 1064, 500
+  size: 480, 328
+  orig: 480, 328
+  offset: 0, 0
+  index: -1
+cao7
+  rotate: false
+  xy: 1253, 191
+  size: 270, 307
+  orig: 270, 307
+  offset: 0, 0
+  index: -1
+cao8
+  rotate: false
+  xy: 1064, 830
+  size: 881, 239
+  orig: 882, 239
+  offset: 1, 0
+  index: -1
+guang4
+  rotate: false
+  xy: 1525, 10
+  size: 292, 238
+  orig: 329, 329
+  offset: 22, 61
+  index: -1
+houcao
+  rotate: false
+  xy: 2, 657
+  size: 1060, 412
+  orig: 1075, 412
+  offset: 12, 0
+  index: -1
+hua
+  rotate: true
+  xy: 1253, 49
+  size: 140, 270
+  orig: 140, 270
+  offset: 0, 0
+  index: -1
+nan
+  rotate: true
+  xy: 371, 209
+  size: 318, 530
+  orig: 323, 530
+  offset: 1, 0
+  index: -1
+nv
+  rotate: false
+  xy: 2, 2
+  size: 367, 525
+  orig: 368, 525
+  offset: 1, 0
+  index: -1
+qiancao
+  rotate: false
+  xy: 2, 529
+  size: 1019, 126
+  orig: 1025, 126
+  offset: 6, 0
+  index: -1

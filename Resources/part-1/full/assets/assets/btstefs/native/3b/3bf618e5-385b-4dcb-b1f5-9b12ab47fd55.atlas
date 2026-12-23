@@ -1,0 +1,76 @@
+
+hanqi_eff.png
+size: 256,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+hanqi_ef_st_00
+  rotate: false
+  xy: 1, 1
+  size: 73, 63
+  orig: 74, 63
+  offset: 1, 0
+  index: -1
+hanqi_ef_st_01
+  rotate: false
+  xy: 66, 66
+  size: 73, 62
+  orig: 74, 63
+  offset: 1, 1
+  index: -1
+hanqi_ef_st_02
+  rotate: false
+  xy: 141, 126
+  size: 72, 62
+  orig: 74, 63
+  offset: 1, 1
+  index: -1
+hanqi_ef_st_03
+  rotate: false
+  xy: 66, 130
+  size: 72, 61
+  orig: 74, 63
+  offset: 1, 1
+  index: -1
+hanqi_ef_st_04
+  rotate: false
+  xy: 66, 193
+  size: 72, 60
+  orig: 74, 63
+  offset: 1, 1
+  index: -1
+hanqi_ef_st_05
+  rotate: false
+  xy: 141, 66
+  size: 73, 58
+  orig: 74, 63
+  offset: 1, 0
+  index: -1
+hanqi_ef_st_06
+  rotate: false
+  xy: 76, 1
+  size: 73, 63
+  orig: 74, 63
+  offset: 1, 0
+  index: -1
+hanqi_ef_st_07
+  rotate: false
+  xy: 151, 1
+  size: 73, 63
+  orig: 74, 63
+  offset: 1, 0
+  index: -1
+hanqi_ef_st_08
+  rotate: true
+  xy: 1, 66
+  size: 73, 63
+  orig: 74, 63
+  offset: 1, 0
+  index: -1
+hanqi_ef_st_09
+  rotate: true
+  xy: 1, 141
+  size: 73, 63
+  orig: 74, 63
+  offset: 1, 0
+  index: -1

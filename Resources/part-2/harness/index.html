@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+  <title>暴走英雄坛</title>
+  <style>
+    html, body { margin: 0; padding: 0; width: 100%; height: 100%; background: #2b1f14; overflow: hidden; }
+    #GameDiv { position: fixed; left: 50%; top: 50%; transform: translate(-50%, -50%);
+               display: block; background: #2b1f14; overflow: hidden; border: 0; outline: none; }
+    #GameCanvas { display: block; background: #2b1f14; border: 0; outline: none;
+                  -webkit-tap-highlight-color: transparent; }
+    #GameCanvas:focus, #GameDiv:focus { outline: none; }
+    #splash { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center;
+              color: #d9c08a; font: 16px/1.4 monospace; background: #111; z-index: 10; }
+    #splash .progress-bar { width: 240px; height: 6px; border: 1px solid #6b5a32; margin-top: 12px; }
+    #splash .progress-bar span { display: block; height: 100%; width: 0%; background: #d9c08a; }
+    #disclaimer { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center;
+                  background: rgba(0,0,0,.72); z-index: 9999; padding: 18px; box-sizing: border-box; }
+    #disclaimer .disc-box { width: min(92vw, 520px); padding: 22px 22px 18px; border-radius: 12px;
+                            background: #1e1b16; border: 1px solid #7a6538; color: #f3e6c4;
+                            box-shadow: 0 12px 40px #000b; font: 15px/1.7 system-ui, sans-serif; }
+    #disclaimer h2 { margin: 0 0 12px; font-size: 20px; color: #ffd47a; text-align: center; }
+    #disclaimer p { margin: 8px 0; }
+    #disclaimer .warn { color: #ff9b7a; font-weight: 700; }
+    #disclaimer button { display: block; width: 100%; margin-top: 18px; padding: 11px 12px;
+                         border: 1px solid #9b7d42; border-radius: 8px; background: #3a3020;
+                         color: #ffe7b0; font: 16px system-ui, sans-serif; cursor: pointer;
+                         pointer-events: auto; }
+    #disclaimer button:active { background: #4b3d27; }
+    @media (max-width: 640px) {
+    }
+  </style>
+</head>
+<body>
+  <div id="GameDiv"><canvas id="GameCanvas"></canvas></div>
+  <div id="splash">
+    <div>
+      <div>暴走英雄坛</div>
+      <div id="splash-msg">loading engine...</div>
+      <div class="progress-bar"><span></span></div>
+    </div>
+  </div>
+  <div id="disclaimer" role="dialog" aria-modal="true">
+    <div class="disc-box">
+      <h2>温馨提示</h2>
+      <p>本游戏仅供学习交流，不用于商业用途，不会进行售卖。</p>
+      <p class="warn">如果您通过购买等商业渠道获取到本游戏，请立刻联系卖家退款！</p>
+      <button id="disclaimer-ok" type="button">我已了解，开始游戏</button>
+    </div>
+  </div>
+  <script>
+    (function () {
+      var box = document.getElementById("disclaimer");
+      var ok = document.getElementById("disclaimer-ok");
+      function closeDisclaimer(e) {
+        if (e && e.preventDefault) e.preventDefault();
+        if (e && e.stopPropagation) e.stopPropagation();
+        if (box) box.style.display = "none";
+      }
+      // 整个遮罩都可以点掉，避免按钮事件被 WebView/引擎吞掉后关不掉。
+      if (box) {
+        box.addEventListener("pointerdown", closeDisclaimer, { passive: false });
+        box.addEventListener("touchend", closeDisclaimer, { passive: false });
+        box.addEventListener("mouseup", closeDisclaimer);
+        box.addEventListener("click", closeDisclaimer);
+      }
+      if (ok) {
+        ok.addEventListener("click", closeDisclaimer);
+        ok.addEventListener("touchend", closeDisclaimer, { passive: false });
+      }
+      // 兜底：如果脚本执行时按钮还没解析出来，延迟再绑一次。
+      window.setTimeout(function () {
+        var b = document.getElementById("disclaimer-ok");
+        var d = document.getElementById("disclaimer");
+        if (b && !b.__bzBound) {
+          b.__bzBound = true;
+          b.addEventListener("click", closeDisclaimer);
+          b.addEventListener("touchend", closeDisclaimer, { passive: false });
+        }
+        if (d && !d.__bzBound) {
+          d.__bzBound = true;
+          d.addEventListener("pointerdown", closeDisclaimer, { passive: false });
+          d.addEventListener("click", closeDisclaimer);
+        }
+      }, 500);
+    })();
+  </script>
+
+  <script src="src/harness.js?v=20261242h"></script>
+  <script src="src/mp_engine.js?v=20261242h"></script>
+  <script src="src/zhanshen.js?v=20261242h"></script>
+  <script src="src/settings.js?v=20261242h"></script>
+  <script src="engine/cocos2d-js.js"></script>
+  <script src="src/main.js?v=20261242h"></script>
+
+<!-- [CHEAT] final no-reload panel -->
+<script>
+(function(){
+  // 禁用页面重载（避免作弊后回到登录页）
+  try{
+    location.reload = function(){ console.log('[CHEAT] reload blocked'); };
+    location.assign = function(){};
+    location.replace = function(){};
+  }catch(e){}
+  var BTN='bzCheatBtn', PANEL='bzCheatPanel', MSG='bzCheatMsg', AMT='bzCheatAmt';
+  function ensureStyle(){
+    if(document.getElementById('bzCheatStyle')) return;
+    var st=document.createElement('style'); st.id='bzCheatStyle';
+    st.textContent=
+      '#'+BTN+'{position:fixed;right:6px;top:6px;z-index:2147483647;padding:8px 10px;'+
+      'border:2px solid #ffd47a;border-radius:8px;background:#2b1f14;color:#ffe7b0;'+
+      'font:bold 15px system-ui,sans-serif;cursor:pointer;box-shadow:0 2px 10px #000c;}'+
+      '#'+PANEL+'{position:fixed;right:6px;top:48px;z-index:2147483647;width:236px;'+
+      'background:rgba(28,22,14,.96);border:2px solid #ffd47a;border-radius:10px;'+
+      'color:#ffe7b0;font:13px/1.5 system-ui,sans-serif;padding:10px;box-shadow:0 6px 24px #000e;}'+
+      '#'+PANEL+' h3{margin:0 0 6px;font-size:15px;color:#ffd47a;text-align:center;}'+
+      '#'+PANEL+' .r{display:flex;gap:5px;margin:5px 0;align-items:center;}'+
+      '#'+PANEL+' input{flex:1;min-width:0;padding:5px;border:1px solid #7a6538;'+
+      'border-radius:5px;background:#241d12;color:#ffe7b0;font-size:13px;}'+
+      '#'+PANEL+' button{flex:1;padding:5px 6px;border:1px solid #9b7d42;border-radius:6px;'+
+      'background:#3a3020;color:#ffe7b0;cursor:pointer;font-size:12px;white-space:nowrap;}'+
+      '#'+MSG+'{margin-top:6px;font-size:12px;color:#9fe08a;min-height:16px;word-break:break-all;}';
+    (document.head||document.documentElement).appendChild(st);
+  }
+  function applyMemory(j){
+    try{
+      var R=window.__require('RoleBaseInfo').RoleBaseInfo;
+      if(R){ R.gold=j.gold; R.yuanbao=j.yuanbao; }
+      var MC=window.__require('MessageCenter').MessageCenter;
+      var EV=window.__require('EvName').EvName;
+      if(MC&&EV){
+        if(EV.REFRESH_CHARGE_SHOP_GOLD) MC.dispatch(EV.REFRESH_CHARGE_SHOP_GOLD);
+        if(EV.REFRESH_YUANBAO_EVENT) MC.dispatch(EV.REFRESH_YUANBAO_EVENT);
+        if(EV.SHOP_BUY_ITEM) MC.dispatch(EV.SHOP_BUY_ITEM);
+      }
+    }catch(e){ console.log('[CHEAT] mem err', e); }
+  }
+  function post(action){
+    var m=document.getElementById(MSG); if(m) m.textContent='处理中...';
+    var inp=document.getElementById(AMT); var n=parseInt(inp&&inp.value,10); if(isNaN(n)) n=0;
+    try{
+      fetch('/cheat',{method:'POST',headers:{'Content-Type':'application/json'},
+        body:JSON.stringify({action:action,amount:n})})
+        .then(function(r){return r.json();})
+        .then(function(j){
+          applyMemory(j);
+          var mm=document.getElementById(MSG);
+          if(mm) mm.textContent='成功 金条:'+j.gold+' 元宝:'+j.yuanbao;
+        })
+        .catch(function(e){ var mm=document.getElementById(MSG); if(mm) mm.textContent='失败:'+e; });
+    }catch(e){ var mm=document.getElementById(MSG); if(mm) mm.textContent='失败:'+e; }
+  }
+  function ensure(){
+    try{
+      ensureStyle();
+      var b=document.getElementById(BTN);
+      if(!b){
+        b=document.createElement('div'); b.id=BTN; b.textContent='作弊器';
+        b.onclick=function(){ var p=document.getElementById(PANEL); if(p) p.style.display=(p.style.display==='none')?'block':'none'; };
+        document.documentElement.appendChild(b);
+      }
+      var p=document.getElementById(PANEL);
+      if(!p){
+        p=document.createElement('div'); p.id=PANEL; p.style.display='none';
+        p.innerHTML='<h3>暴走英雄坛 · 作弊器</h3>'+
+          '<div class="r"><input id="'+AMT+'" type="number" value="10000" min="0" step="1000"/></div>'+
+          '<div class="r"><button data-a="addgold">加金条</button><button data-a="setgold">设为该值</button></div>'+
+          '<div class="r"><button data-a="addyuanbao">加元宝</button><button data-a="query">查询存档</button></div>'+
+          '<div id="'+MSG+'">金条存本地，重启保留。</div>';
+        p.onclick=function(e){ var t=e.target; if(!t||!t.getAttribute) return; var a=t.getAttribute('data-a'); if(a) post(a); };
+        document.documentElement.appendChild(p);
+      }
+    }catch(e){}
+  }
+  ensure(); setInterval(ensure, 400);
+})();
+</script>
+</body>
+</html>

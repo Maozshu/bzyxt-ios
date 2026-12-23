@@ -1,0 +1,41 @@
+
+Q113401001.png
+size: 336,152
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+youmingguzhua_00
+  rotate: true
+  xy: 250, 2
+  size: 56, 74
+  orig: 125, 175
+  offset: 16, 89
+  index: -1
+youmingguzhua_01
+  rotate: false
+  xy: 98, 19
+  size: 65, 128
+  orig: 125, 175
+  offset: 17, 40
+  index: -1
+youmingguzhua_02
+  rotate: false
+  xy: 2, 28
+  size: 94, 119
+  orig: 125, 175
+  offset: 13, 9
+  index: -1
+youmingguzhua_03
+  rotate: false
+  xy: 165, 58
+  size: 83, 89
+  orig: 125, 175
+  offset: 24, 11
+  index: -1
+youmingguzhua_04
+  rotate: false
+  xy: 250, 60
+  size: 81, 87
+  orig: 125, 175
+  offset: 25, 12
+  index: -1

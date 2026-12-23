@@ -1,0 +1,55 @@
+
+QuanGedoutx2.png
+size: 416,416
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+quanTX/gedouquan_pugong_00000
+  rotate: false
+  xy: 0, 350
+  size: 89, 63
+  orig: 220, 129
+  offset: 130, 34
+  index: -1
+quanTX/gedouquan_pugong_00001
+  rotate: false
+  xy: 0, 240
+  size: 191, 87
+  orig: 220, 129
+  offset: 26, 23
+  index: -1
+quanTX/gedouquan_pugong_00002
+  rotate: false
+  xy: 203, 136
+  size: 210, 99
+  orig: 220, 129
+  offset: 8, 20
+  index: -1
+quanTX/gedouquan_pugong_00003
+  rotate: false
+  xy: 0, 140
+  size: 201, 95
+  orig: 220, 129
+  offset: 18, 23
+  index: -1
+quanTX/gedouquan_pugong_00004
+  rotate: false
+  xy: 241, 328
+  size: 167, 85
+  orig: 220, 129
+  offset: 53, 25
+  index: -1
+quanTX/gedouquan_pugong_00005
+  rotate: false
+  xy: 193, 237
+  size: 114, 89
+  orig: 220, 129
+  offset: 105, 23
+  index: -1
+quanTX/gedouquan_pugong_00006
+  rotate: false
+  xy: 91, 329
+  size: 148, 84
+  orig: 220, 129
+  offset: 69, 33
+  index: -1

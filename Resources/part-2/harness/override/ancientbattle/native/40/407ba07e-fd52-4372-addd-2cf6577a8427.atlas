@@ -1,0 +1,41 @@
+
+1053_st.png
+size: 512, 1024
+format: RGBA8888
+filter: Linear, Linear
+repeat: none
+huoyanbuff_01
+  rotate: true
+  xy:  2, 436
+  size: 212, 330
+  orig: 252, 354
+  offset: 26, 15
+  index: -1
+huoyanbuff_02
+  rotate: false
+  xy:  2, 650
+  size: 210, 316
+  orig: 252, 354
+  offset: 23, 23
+  index: -1
+huoyanbuff_03
+  rotate: true
+  xy:  2, 218
+  size: 216, 334
+  orig: 252, 354
+  offset: 21, 15
+  index: -1
+huoyanbuff_04
+  rotate: true
+  xy:  2, 2
+  size: 214, 342
+  orig: 252, 354
+  offset: 22, 12
+  index: -1
+huoyanbuff_05
+  rotate: false
+  xy:  214, 650
+  size: 216, 312
+  orig: 252, 354
+  offset: 20, 27
+  index: -1

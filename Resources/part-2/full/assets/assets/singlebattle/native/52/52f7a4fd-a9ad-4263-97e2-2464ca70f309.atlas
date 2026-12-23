@@ -1,0 +1,90 @@
+
+DaoSudutx2.png
+size: 432,432
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+texiao/sududao/sududjineng_2_00049
+  rotate: false
+  xy: 270, 50
+  size: 115, 92
+  orig: 160, 109
+  offset: 15, 8
+  index: -1
+texiao/sududao/sududjineng_2_00050
+  rotate: false
+  xy: 295, 144
+  size: 117, 94
+  orig: 160, 109
+  offset: 13, 8
+  index: -1
+texiao/sududao/sududjineng_2_00051
+  rotate: false
+  xy: 150, 4
+  size: 118, 99
+  orig: 160, 109
+  offset: 12, 8
+  index: -1
+texiao/sududao/sududjineng_2_00052
+  rotate: false
+  xy: 149, 105
+  size: 118, 106
+  orig: 160, 109
+  offset: 12, 1
+  index: -1
+texiao/sududao/sududjineng_2_00053
+  rotate: false
+  xy: 150, 213
+  size: 143, 106
+  orig: 160, 109
+  offset: 13, 1
+  index: -1
+texiao/sududao/sududjineng_2_00054
+  rotate: false
+  xy: 151, 321
+  size: 145, 106
+  orig: 160, 109
+  offset: 11, 1
+  index: -1
+texiao/sududao/sududjineng_2_00055
+  rotate: false
+  xy: 2, 213
+  size: 146, 106
+  orig: 160, 109
+  offset: 9, 1
+  index: -1
+texiao/sududao/sududjineng_2_00056
+  rotate: false
+  xy: 2, 321
+  size: 147, 106
+  orig: 160, 109
+  offset: 9, 1
+  index: -1
+texiao/sududao/sududjineng_2_00057
+  rotate: false
+  xy: 2, 105
+  size: 145, 106
+  orig: 160, 109
+  offset: 10, 1
+  index: -1
+texiao/sududao/sududjineng_2_00058
+  rotate: false
+  xy: 2, 2
+  size: 146, 101
+  orig: 160, 109
+  offset: 9, 1
+  index: -1
+texiao/sududao/sududjineng_2_00059
+  rotate: false
+  xy: 298, 335
+  size: 128, 92
+  orig: 160, 109
+  offset: 27, 8
+  index: -1
+texiao/sududao/sududjineng_2_00060
+  rotate: false
+  xy: 298, 240
+  size: 127, 93
+  orig: 160, 109
+  offset: 21, 8
+  index: -1

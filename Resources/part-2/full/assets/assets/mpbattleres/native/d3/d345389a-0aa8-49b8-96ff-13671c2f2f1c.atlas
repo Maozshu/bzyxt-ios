@@ -1,0 +1,76 @@
+
+Qguiyingchanshen.png
+size: 728,400
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+qg_heiying
+  rotate: true
+  xy: 2, 24
+  size: 374, 496
+  orig: 374, 496
+  offset: 0, 0
+  index: -1
+tx20001
+  rotate: false
+  xy: 500, 2
+  size: 67, 64
+  orig: 136, 126
+  offset: 22, 9
+  index: -1
+tx20002
+  rotate: false
+  xy: 620, 91
+  size: 89, 91
+  orig: 136, 126
+  offset: 13, 12
+  index: -1
+tx20003
+  rotate: true
+  xy: 606, 184
+  size: 101, 111
+  orig: 136, 126
+  offset: 7, 9
+  index: -1
+tx20004
+  rotate: true
+  xy: 500, 287
+  size: 111, 108
+  orig: 136, 126
+  offset: 6, 14
+  index: -1
+tx20005
+  rotate: true
+  xy: 500, 171
+  size: 114, 104
+  orig: 136, 126
+  offset: 7, 18
+  index: -1
+tx20006
+  rotate: false
+  xy: 500, 68
+  size: 118, 101
+  orig: 136, 126
+  offset: 8, 18
+  index: -1
+tx20007
+  rotate: false
+  xy: 610, 301
+  size: 108, 97
+  orig: 136, 126
+  offset: 9, 19
+  index: -1
+tx20008
+  rotate: false
+  xy: 620, 3
+  size: 103, 86
+  orig: 136, 126
+  offset: 14, 20
+  index: -1
+tx20009
+  rotate: false
+  xy: 569, 42
+  size: 22, 24
+  orig: 136, 126
+  offset: 34, 60
+  index: -1

@@ -1,0 +1,146 @@
+
+Qliehuo.png
+size: 224,148
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/1537-3
+  rotate: false
+  xy: 145, 98
+  size: 41, 21
+  orig: 43, 23
+  offset: 1, 1
+  index: -1
+images/1537-4
+  rotate: false
+  xy: 177, 128
+  size: 43, 18
+  orig: 45, 20
+  offset: 1, 1
+  index: -1
+images/1537-5
+  rotate: true
+  xy: 62, 38
+  size: 52, 27
+  orig: 53, 31
+  offset: 0, 1
+  index: -1
+images/255-3
+  rotate: true
+  xy: 161, 2
+  size: 46, 39
+  orig: 56, 48
+  offset: 2, 5
+  index: -1
+images/255-4
+  rotate: true
+  xy: 101, 98
+  size: 48, 42
+  orig: 56, 48
+  offset: 4, 1
+  index: -1
+images/255-5
+  rotate: true
+  xy: 91, 44
+  size: 49, 41
+  orig: 56, 48
+  offset: 4, 1
+  index: -1
+images/255-6
+  rotate: true
+  xy: 134, 50
+  size: 46, 41
+  orig: 56, 48
+  offset: 7, 5
+  index: -1
+images/255-7
+  rotate: true
+  xy: 85, 2
+  size: 34, 37
+  orig: 56, 48
+  offset: 16, 4
+  index: -1
+images/255-8
+  rotate: false
+  xy: 124, 2
+  size: 35, 40
+  orig: 56, 48
+  offset: 17, 2
+  index: -1
+images/255-9
+  rotate: false
+  xy: 188, 89
+  size: 32, 37
+  orig: 56, 48
+  offset: 19, 1
+  index: -1
+images/522-3
+  rotate: false
+  xy: 55, 2
+  size: 28, 33
+  orig: 40, 40
+  offset: 6, 1
+  index: -1
+images/522-4
+  rotate: false
+  xy: 177, 52
+  size: 28, 35
+  orig: 40, 40
+  offset: 6, 1
+  index: -1
+images/522-5
+  rotate: true
+  xy: 145, 121
+  size: 25, 30
+  orig: 40, 40
+  offset: 8, 2
+  index: -1
+images/huozhanM_01
+  rotate: true
+  xy: 41, 37
+  size: 53, 19
+  orig: 60, 36
+  offset: 5, 1
+  index: -1
+images/huozhanM_02
+  rotate: true
+  xy: 75, 95
+  size: 51, 24
+  orig: 60, 36
+  offset: 9, 1
+  index: -1
+images/huozhanM_03
+  rotate: false
+  xy: 2, 2
+  size: 51, 31
+  orig: 60, 36
+  offset: 8, 1
+  index: -1
+images/huozhanM_04
+  rotate: false
+  xy: 202, 18
+  size: 16, 32
+  orig: 60, 36
+  offset: 44, 2
+  index: -1
+images/xuanzhuancanying_01
+  rotate: false
+  xy: 2, 35
+  size: 37, 54
+  orig: 39, 55
+  offset: 2, 0
+  index: -1
+images/xuanzhuancanying_02
+  rotate: false
+  xy: 41, 92
+  size: 32, 54
+  orig: 39, 55
+  offset: 6, 1
+  index: -1
+images/xuanzhuancanying_03
+  rotate: false
+  xy: 2, 91
+  size: 37, 55
+  orig: 39, 55
+  offset: 0, 0
+  index: -1

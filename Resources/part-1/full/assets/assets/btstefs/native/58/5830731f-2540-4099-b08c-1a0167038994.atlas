@@ -1,0 +1,13 @@
+
+fengxue_eff.png
+size: 48,64
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+suo
+  rotate: false
+  xy: 1, 1
+  size: 46, 62
+  orig: 68, 68
+  offset: 11, 3
+  index: -1

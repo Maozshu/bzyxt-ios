@@ -1,0 +1,132 @@
+
+zhuoqibengfa.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+baozha_zq_00
+  rotate: false
+  xy: 639, 859
+  size: 100, 92
+  orig: 270, 270
+  offset: 79, 87
+  index: -1
+baozha_zq_01
+  rotate: true
+  xy: 634, 0
+  size: 126, 139
+  orig: 270, 270
+  offset: 72, 64
+  index: -1
+baozha_zq_02
+  rotate: false
+  xy: 635, 497
+  size: 153, 161
+  orig: 270, 270
+  offset: 61, 57
+  index: -1
+baozha_zq_03
+  rotate: false
+  xy: 635, 317
+  size: 167, 178
+  orig: 270, 270
+  offset: 55, 50
+  index: -1
+baozha_zq_04
+  rotate: false
+  xy: 447, 88
+  size: 185, 187
+  orig: 270, 270
+  offset: 48, 50
+  index: -1
+baozha_zq_05
+  rotate: false
+  xy: 439, 317
+  size: 194, 195
+  orig: 270, 270
+  offset: 44, 48
+  index: -1
+baozha_zq_06
+  rotate: false
+  xy: 435, 748
+  size: 202, 203
+  orig: 270, 270
+  offset: 40, 46
+  index: -1
+baozha_zq_07
+  rotate: false
+  xy: 227, 306
+  size: 210, 206
+  orig: 270, 270
+  offset: 38, 49
+  index: -1
+baozha_zq_08
+  rotate: false
+  xy: 226, 514
+  size: 216, 211
+  orig: 270, 270
+  offset: 36, 50
+  index: -1
+baozha_zq_09
+  rotate: true
+  xy: 226, 54
+  size: 221, 219
+  orig: 270, 270
+  offset: 36, 50
+  index: -1
+baozha_zq_10
+  rotate: false
+  xy: 0, 54
+  size: 224, 221
+  orig: 270, 270
+  offset: 34, 49
+  index: -1
+baozha_zq_11
+  rotate: false
+  xy: 0, 727
+  size: 224, 224
+  orig: 270, 270
+  offset: 36, 46
+  index: -1
+baozha_zq_12
+  rotate: false
+  xy: 0, 277
+  size: 225, 222
+  orig: 270, 270
+  offset: 36, 48
+  index: -1
+baozha_zq_13
+  rotate: false
+  xy: 0, 501
+  size: 224, 224
+  orig: 270, 270
+  offset: 37, 46
+  index: -1
+baozha_zq_14
+  rotate: false
+  xy: 226, 727
+  size: 207, 224
+  orig: 270, 270
+  offset: 37, 46
+  index: -1
+baozha_zq_15
+  rotate: false
+  xy: 444, 549
+  size: 189, 197
+  orig: 270, 270
+  offset: 37, 53
+  index: -1
+baozha_zq_16
+  rotate: false
+  xy: 634, 128
+  size: 177, 187
+  orig: 270, 270
+  offset: 50, 63
+  index: -1
+baozha_zq_17
+  rotate: false
+  xy: 639, 660
+  size: 131, 174
+  orig: 230, 230
+  offset: 61, 13
+  index: -1

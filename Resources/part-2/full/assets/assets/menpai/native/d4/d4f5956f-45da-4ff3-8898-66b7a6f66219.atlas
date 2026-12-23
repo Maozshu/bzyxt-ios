@@ -1,0 +1,433 @@
+
+school.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+chool_di_01
+  rotate: false
+  xy: 663, 12
+  size: 42, 48
+  orig: 50, 58
+  offset: 4, 5
+  index: -1
+chool_glowhuan_01
+  rotate: false
+  xy: 972, 178
+  size: 41, 114
+  orig: 51, 119
+  offset: 6, 1
+  index: -1
+chool_glowhuan_02
+  rotate: true
+  xy: 716, 169
+  size: 74, 98
+  orig: 84, 114
+  offset: 6, 3
+  index: -1
+chool_glowhuan_03
+  rotate: false
+  xy: 545, 240
+  size: 90, 105
+  orig: 105, 108
+  offset: 8, 3
+  index: -1
+chool_glowhuan_04
+  rotate: false
+  xy: 450, 240
+  size: 93, 105
+  orig: 110, 109
+  offset: 6, 4
+  index: -1
+chool_glowhuan_05
+  rotate: true
+  xy: 640, 146
+  size: 94, 72
+  orig: 112, 81
+  offset: 8, 8
+  index: -1
+chool_glowhuan_06
+  rotate: false
+  xy: 546, 90
+  size: 90, 70
+  orig: 100, 74
+  offset: 3, 3
+  index: -1
+chool_glowhuan_07
+  rotate: false
+  xy: 184, 89
+  size: 81, 75
+  orig: 92, 77
+  offset: 1, 1
+  index: -1
+chool_glowhuan_08
+  rotate: true
+  xy: 2, 151
+  size: 91, 75
+  orig: 93, 78
+  offset: 1, 2
+  index: -1
+chool_glowhuan_09
+  rotate: false
+  xy: 894, 92
+  size: 90, 74
+  orig: 92, 76
+  offset: 1, 1
+  index: -1
+chool_glowhuan_10
+  rotate: true
+  xy: 638, 62
+  size: 82, 70
+  orig: 83, 71
+  offset: 0, 0
+  index: -1
+chool_glowhuan_11
+  rotate: true
+  xy: 236, 23
+  size: 39, 67
+  orig: 43, 67
+  offset: 4, 0
+  index: -1
+cstx_01
+  rotate: true
+  xy: 589, 28
+  size: 32, 72
+  orig: 41, 79
+  offset: 1, 2
+  index: -1
+cstx_03
+  rotate: true
+  xy: 788, 3
+  size: 31, 70
+  orig: 41, 79
+  offset: 2, 3
+  index: -1
+cstx_05
+  rotate: true
+  xy: 305, 10
+  size: 32, 71
+  orig: 41, 79
+  offset: 4, 3
+  index: -1
+cstx_07
+  rotate: false
+  xy: 986, 104
+  size: 33, 72
+  orig: 41, 79
+  offset: 5, 2
+  index: -1
+cstx_09
+  rotate: true
+  xy: 860, 2
+  size: 31, 67
+  orig: 41, 79
+  offset: 4, 4
+  index: -1
+cstx_11
+  rotate: true
+  xy: 166, 48
+  size: 39, 68
+  orig: 41, 79
+  offset: 2, 3
+  index: -1
+cstx_13
+  rotate: true
+  xy: 443, 31
+  size: 39, 68
+  orig: 41, 79
+  offset: 2, 2
+  index: -1
+cstx_15
+  rotate: true
+  xy: 74, 6
+  size: 32, 69
+  orig: 41, 79
+  offset: 3, 3
+  index: -1
+cstx_17
+  rotate: true
+  xy: 2, 6
+  size: 32, 70
+  orig: 41, 79
+  offset: 3, 1
+  index: -1
+cstx_19
+  rotate: false
+  xy: 991, 29
+  size: 31, 73
+  orig: 41, 79
+  offset: 2, 0
+  index: -1
+school_cglizi_01
+  rotate: false
+  xy: 368, 125
+  size: 76, 88
+  orig: 99, 115
+  offset: 11, 0
+  index: -1
+school_cglizi_02
+  rotate: true
+  xy: 714, 91
+  size: 76, 88
+  orig: 99, 115
+  offset: 11, 0
+  index: -1
+school_cglizi_03
+  rotate: true
+  xy: 874, 168
+  size: 77, 96
+  orig: 99, 115
+  offset: 11, 4
+  index: -1
+school_cglizi_04
+  rotate: true
+  xy: 80, 166
+  size: 77, 96
+  orig: 99, 115
+  offset: 10, 4
+  index: -1
+school_cglizi_05
+  rotate: false
+  xy: 141, 245
+  size: 76, 99
+  orig: 99, 115
+  offset: 10, 6
+  index: -1
+school_cglizi_06
+  rotate: false
+  xy: 2, 244
+  size: 76, 99
+  orig: 99, 115
+  offset: 10, 6
+  index: -1
+school_cglizi_07
+  rotate: false
+  xy: 874, 247
+  size: 77, 98
+  orig: 99, 115
+  offset: 10, 9
+  index: -1
+school_cglizi_08
+  rotate: false
+  xy: 637, 242
+  size: 77, 103
+  orig: 99, 115
+  offset: 10, 4
+  index: -1
+school_cglizi_09
+  rotate: false
+  xy: 716, 245
+  size: 77, 100
+  orig: 99, 115
+  offset: 10, 7
+  index: -1
+school_cglizi_10
+  rotate: false
+  xy: 795, 246
+  size: 77, 99
+  orig: 99, 115
+  offset: 10, 8
+  index: -1
+school_cglizi_11
+  rotate: true
+  xy: 178, 166
+  size: 77, 96
+  orig: 99, 115
+  offset: 10, 13
+  index: -1
+school_cglizi_12
+  rotate: true
+  xy: 450, 161
+  size: 77, 94
+  orig: 99, 115
+  offset: 10, 15
+  index: -1
+school_cglizi_13
+  rotate: true
+  xy: 546, 162
+  size: 76, 92
+  orig: 99, 115
+  offset: 11, 17
+  index: -1
+school_cglizi_14
+  rotate: true
+  xy: 276, 136
+  size: 77, 90
+  orig: 99, 115
+  offset: 10, 19
+  index: -1
+school_cglizi_15
+  rotate: true
+  xy: 804, 90
+  size: 76, 88
+  orig: 99, 115
+  offset: 11, 22
+  index: -1
+school_sg_lizi_01
+  rotate: false
+  xy: 958, 405
+  size: 61, 112
+  orig: 90, 135
+  offset: 19, 9
+  index: -1
+school_sg_lizi_02
+  rotate: false
+  xy: 958, 294
+  size: 61, 109
+  orig: 90, 135
+  offset: 19, 10
+  index: -1
+school_sg_lizi_03
+  rotate: false
+  xy: 219, 249
+  size: 55, 95
+  orig: 90, 135
+  offset: 22, 15
+  index: -1
+school_sg_lizi_04
+  rotate: false
+  xy: 446, 72
+  size: 68, 87
+  orig: 90, 135
+  offset: 8, 20
+  index: -1
+school_sg_lizi_05
+  rotate: true
+  xy: 710, 25
+  size: 64, 76
+  orig: 90, 135
+  offset: 11, 24
+  index: -1
+school_sg_lizi_06
+  rotate: false
+  xy: 80, 249
+  size: 58, 94
+  orig: 90, 135
+  offset: 18, 27
+  index: -1
+school_sg_lizi_07
+  rotate: false
+  xy: 2, 60
+  size: 65, 89
+  orig: 90, 135
+  offset: 9, 30
+  index: -1
+school_sg_lizi_08
+  rotate: false
+  xy: 371, 44
+  size: 70, 79
+  orig: 90, 135
+  offset: 11, 33
+  index: -1
+school_sg_lizi_09
+  rotate: true
+  xy: 516, 26
+  size: 62, 71
+  orig: 90, 135
+  offset: 14, 35
+  index: -1
+school_sg_lizi_10
+  rotate: true
+  xy: 69, 40
+  size: 59, 95
+  orig: 90, 135
+  offset: 16, 8
+  index: -1
+school_sg_lizi_11
+  rotate: true
+  xy: 79, 101
+  size: 63, 103
+  orig: 90, 135
+  offset: 17, 16
+  index: -1
+school_sg_lizi_12
+  rotate: true
+  xy: 267, 64
+  size: 59, 102
+  orig: 90, 135
+  offset: 18, 20
+  index: -1
+school_sg_lizi_13
+  rotate: true
+  xy: 894, 35
+  size: 55, 95
+  orig: 90, 135
+  offset: 19, 23
+  index: -1
+school_sg_lizi_14
+  rotate: true
+  xy: 788, 36
+  size: 52, 84
+  orig: 90, 135
+  offset: 21, 27
+  index: -1
+school_sg_lizi_15
+  rotate: false
+  xy: 816, 169
+  size: 47, 75
+  orig: 90, 135
+  offset: 24, 32
+  index: -1
+school_sg_lizi_16
+  rotate: true
+  xy: 166, 8
+  size: 38, 59
+  orig: 90, 135
+  offset: 27, 38
+  index: -1
+school_xishou_01
+  rotate: false
+  xy: 2, 345
+  size: 137, 172
+  orig: 144, 180
+  offset: 5, 2
+  index: -1
+school_xishou_02
+  rotate: false
+  xy: 279, 347
+  size: 135, 170
+  orig: 144, 180
+  offset: 6, 4
+  index: -1
+school_xishou_03
+  rotate: false
+  xy: 689, 347
+  size: 133, 170
+  orig: 144, 180
+  offset: 6, 3
+  index: -1
+school_xishou_04
+  rotate: true
+  xy: 279, 215
+  size: 130, 169
+  orig: 144, 180
+  offset: 7, 3
+  index: -1
+school_xishou_05
+  rotate: false
+  xy: 824, 347
+  size: 132, 170
+  orig: 144, 180
+  offset: 8, 2
+  index: -1
+school_xishou_06
+  rotate: false
+  xy: 553, 347
+  size: 134, 170
+  orig: 144, 180
+  offset: 7, 2
+  index: -1
+school_xishou_07
+  rotate: false
+  xy: 416, 347
+  size: 135, 170
+  orig: 144, 180
+  offset: 6, 2
+  index: -1
+school_xishou_08
+  rotate: false
+  xy: 141, 346
+  size: 136, 171
+  orig: 144, 180
+  offset: 5, 3
+  index: -1

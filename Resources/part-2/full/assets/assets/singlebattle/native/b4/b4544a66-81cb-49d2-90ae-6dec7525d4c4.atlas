@@ -1,0 +1,167 @@
+
+1921atk.png
+size: 1020,296
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1905atk_yanwu_0
+  rotate: false
+  xy: 425, 53
+  size: 179, 28
+  orig: 240, 60
+  offset: 6, 3
+  index: -1
+1905atk_yanwu_10
+  rotate: false
+  xy: 813, 15
+  size: 142, 25
+  orig: 240, 60
+  offset: 77, 4
+  index: -1
+1905atk_yanwu_12
+  rotate: false
+  xy: 2, 2
+  size: 148, 23
+  orig: 240, 60
+  offset: 74, 3
+  index: -1
+1905atk_yanwu_14
+  rotate: false
+  xy: 213, 62
+  size: 26, 20
+  orig: 240, 60
+  offset: 196, 3
+  index: -1
+1905atk_yanwu_2
+  rotate: true
+  xy: 979, 137
+  size: 154, 25
+  orig: 240, 60
+  offset: 32, 4
+  index: -1
+1905atk_yanwu_4
+  rotate: false
+  xy: 2, 27
+  size: 181, 27
+  orig: 240, 60
+  offset: 20, 3
+  index: -1
+1905atk_yanwu_6
+  rotate: false
+  xy: 425, 26
+  size: 192, 25
+  orig: 240, 60
+  offset: 11, 3
+  index: -1
+1905atk_yanwu_8
+  rotate: false
+  xy: 2, 56
+  size: 209, 26
+  orig: 240, 60
+  offset: 8, 3
+  index: -1
+bian_fucheng_hit0001
+  rotate: false
+  xy: 821, 117
+  size: 156, 174
+  orig: 240, 240
+  offset: 31, 38
+  index: -1
+bian_fucheng_hit0002
+  rotate: true
+  xy: 442, 83
+  size: 208, 184
+  orig: 240, 240
+  offset: 0, 33
+  index: -1
+bian_fucheng_hit0003
+  rotate: false
+  xy: 628, 97
+  size: 191, 194
+  orig: 240, 240
+  offset: 28, 28
+  index: -1
+bian_fucheng_hit0004
+  rotate: false
+  xy: 2, 84
+  size: 240, 207
+  orig: 240, 240
+  offset: 0, 21
+  index: -1
+bian_fucheng_hit0005
+  rotate: false
+  xy: 244, 92
+  size: 196, 199
+  orig: 240, 240
+  offset: 32, 31
+  index: -1
+daoguangci_01
+  rotate: true
+  xy: 821, 42
+  size: 73, 96
+  orig: 95, 113
+  offset: 18, 5
+  index: -1
+daoguangci_02
+  rotate: true
+  xy: 919, 44
+  size: 71, 96
+  orig: 95, 113
+  offset: 16, 7
+  index: -1
+daoguangci_03
+  rotate: true
+  xy: 628, 22
+  size: 73, 93
+  orig: 95, 113
+  offset: 7, 13
+  index: -1
+daoguangci_04
+  rotate: true
+  xy: 723, 26
+  size: 69, 88
+  orig: 95, 113
+  offset: 7, 19
+  index: -1
+daoguangci_06
+  rotate: true
+  xy: 244, 22
+  size: 68, 88
+  orig: 95, 113
+  offset: 5, 21
+  index: -1
+daoguangci_08
+  rotate: true
+  xy: 334, 29
+  size: 61, 89
+  orig: 95, 113
+  offset: 12, 21
+  index: -1
+yueyinghit2_1
+  rotate: false
+  xy: 1006, 207
+  size: 8, 84
+  orig: 10, 105
+  offset: 1, 20
+  index: -1
+yueyinghit2_2
+  rotate: true
+  xy: 152, 20
+  size: 5, 84
+  orig: 10, 105
+  offset: 3, 20
+  index: -1
+yueyinghit2_3
+  rotate: true
+  xy: 441, 20
+  size: 4, 95
+  orig: 10, 105
+  offset: 3, 10
+  index: -1
+yueyinghit2_4
+  rotate: true
+  xy: 334, 20
+  size: 4, 105
+  orig: 10, 105
+  offset: 3, 0
+  index: -1

@@ -1,0 +1,55 @@
+
+DaoSandaotx2.png
+size: 360,360
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+texiao/manroudao/agq_00096
+  rotate: false
+  xy: 2, 8
+  size: 178, 69
+  orig: 205, 205
+  offset: 11, 101
+  index: -1
+texiao/manroudao/agq_00097
+  rotate: false
+  xy: 2, 219
+  size: 184, 137
+  orig: 205, 205
+  offset: 11, 33
+  index: -1
+texiao/manroudao/agq_00098
+  rotate: false
+  xy: 2, 79
+  size: 166, 138
+  orig: 205, 205
+  offset: 29, 32
+  index: -1
+texiao/manroudao/agq_00099
+  rotate: true
+  xy: 188, 227
+  size: 129, 138
+  orig: 205, 205
+  offset: 66, 32
+  index: -1
+texiao/manroudao/agq_00100
+  rotate: false
+  xy: 170, 83
+  size: 93, 134
+  orig: 205, 205
+  offset: 102, 32
+  index: -1
+texiao/manroudao/agq_00101
+  rotate: false
+  xy: 265, 93
+  size: 84, 132
+  orig: 205, 205
+  offset: 111, 32
+  index: -1
+texiao/manroudao/agq_00102
+  rotate: true
+  xy: 182, 2
+  size: 79, 131
+  orig: 205, 205
+  offset: 116, 32
+  index: -1

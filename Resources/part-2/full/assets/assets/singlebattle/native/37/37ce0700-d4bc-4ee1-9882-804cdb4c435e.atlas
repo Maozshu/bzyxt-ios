@@ -1,0 +1,125 @@
+
+1165atk.png
+size: 372,372
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+texiao/xieedao/qixuedao_00026
+  rotate: true
+  xy: 0, 77
+  size: 34, 61
+  orig: 75, 90
+  offset: 15, 2
+  index: -1
+texiao/xieedao/qixuedao_00028
+  rotate: true
+  xy: 85, 65
+  size: 53, 70
+  orig: 75, 90
+  offset: 12, 9
+  index: -1
+texiao/xieedao/qixuedao_00030
+  rotate: true
+  xy: 215, 128
+  size: 61, 75
+  orig: 75, 90
+  offset: 8, 10
+  index: -1
+texiao/xieedao/qixuedao_00032
+  rotate: false
+  xy: 306, 197
+  size: 65, 78
+  orig: 75, 90
+  offset: 5, 8
+  index: -1
+texiao/xieedao/qixuedao_00034
+  rotate: true
+  xy: 292, 122
+  size: 67, 75
+  orig: 75, 90
+  offset: 3, 6
+  index: -1
+texiao/xieedao/qixuedao_00036
+  rotate: true
+  xy: 85, 120
+  size: 66, 75
+  orig: 75, 90
+  offset: 2, 6
+  index: -1
+texiao/xieedao/qixuedao_00038
+  rotate: true
+  xy: 162, 64
+  size: 62, 75
+  orig: 75, 90
+  offset: 4, 8
+  index: -1
+texiao/xieedao/xieedao_fangxuedao_01_00000
+  rotate: true
+  xy: 0, 277
+  size: 95, 119
+  orig: 128, 128
+  offset: 20, 8
+  index: -1
+texiao/xieedao/xieedao_fangxuedao_01_00001
+  rotate: false
+  xy: 314, 60
+  size: 58, 60
+  orig: 100, 100
+  offset: 17, 19
+  index: -1
+texiao/xieedao/xieedao_fangxuedao_01_00003
+  rotate: true
+  xy: 239, 49
+  size: 71, 73
+  orig: 100, 100
+  offset: 12, 12
+  index: -1
+texiao/xieedao/xieedao_fangxuedao_01_00005
+  rotate: true
+  xy: 0, 113
+  size: 78, 83
+  orig: 100, 100
+  offset: 9, 8
+  index: -1
+texiao/xieedao/xieedao_fangxuedao_01_00007
+  rotate: true
+  xy: 0, 193
+  size: 82, 88
+  orig: 100, 100
+  offset: 8, 5
+  index: -1
+texiao/xieedao/xieedao_fangxuedao_01_00009
+  rotate: true
+  xy: 215, 191
+  size: 86, 89
+  orig: 100, 100
+  offset: 6, 3
+  index: -1
+texiao/xieedao/xieedao_fangxuedao_01_00011
+  rotate: true
+  xy: 121, 188
+  size: 89, 92
+  orig: 100, 100
+  offset: 5, 1
+  index: -1
+texiao/xieedao/xieedao_fangxuedao_01_00013
+  rotate: true
+  xy: 121, 279
+  size: 93, 96
+  orig: 100, 100
+  offset: 4, 0
+  index: -1
+texiao/xieedao/xieedao_fangxuedao_01_00015
+  rotate: true
+  xy: 219, 279
+  size: 93, 96
+  orig: 100, 100
+  offset: 6, 2
+  index: -1
+texiao/xieedao/xieedao_fangxuedao_01_00017
+  rotate: false
+  xy: 317, 277
+  size: 49, 95
+  orig: 100, 100
+  offset: 24, 4
+  index: -1

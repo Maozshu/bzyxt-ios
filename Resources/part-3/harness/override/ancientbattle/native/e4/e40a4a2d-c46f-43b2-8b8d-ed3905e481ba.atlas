@@ -1,0 +1,34 @@
+
+2285_st.png
+size: 316,160
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+2285_zhao1
+  rotate: false
+  xy: 2, 3
+  size: 154, 154
+  orig: 154, 154
+  offset: 0, 0
+  index: -1
+2285_zhao2
+  rotate: false
+  xy: 2, 3
+  size: 154, 154
+  orig: 154, 154
+  offset: 0, 0
+  index: -1
+2285_zhao1_01
+  rotate: false
+  xy: 157, 3
+  size: 154, 154
+  orig: 154, 154
+  offset: 0, 0
+  index: -1
+2285_zhao1_02
+  rotate: false
+  xy: 157, 3
+  size: 154, 154
+  orig: 154, 154
+  offset: 0, 0
+  index: -1

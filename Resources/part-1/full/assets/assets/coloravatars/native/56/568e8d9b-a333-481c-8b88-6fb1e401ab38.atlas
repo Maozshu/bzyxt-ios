@@ -1,0 +1,188 @@
+
+friend_partner26.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+partner26_huxi
+  rotate: false
+  xy: 202, 14
+  size: 25, 28
+  orig: 25, 28
+  offset: 0, 0
+  index: -1
+partner26_shenti
+  rotate: false
+  xy: 0, 68
+  size: 53, 58
+  orig: 53, 58
+  offset: 0, 0
+  index: -1
+partner26_tou
+  rotate: true
+  xy: 356, 64
+  size: 68, 114
+  orig: 68, 114
+  offset: 0, 0
+  index: -1
+partner26_weibo
+  rotate: false
+  xy: 127, 27
+  size: 47, 28
+  orig: 48, 29
+  offset: 1, 0
+  index: -1
+partner26_wuqi
+  rotate: false
+  xy: 412, 134
+  size: 95, 100
+  orig: 95, 100
+  offset: 0, 0
+  index: -1
+partner26_yihou
+  rotate: false
+  xy: 178, 63
+  size: 67, 64
+  orig: 67, 64
+  offset: 0, 0
+  index: -1
+partner26_yiyou
+  rotate: false
+  xy: 308, 8
+  size: 22, 33
+  orig: 22, 33
+  offset: 0, 0
+  index: -1
+partner26_yizuo
+  rotate: 270
+  xy: 382, 29
+  size: 43, 76
+  orig: 43, 76
+  offset: 0, 0
+  index: -1
+partner26_youdabi
+  rotate: false
+  xy: 229, 21
+  size: 28, 21
+  orig: 28, 21
+  offset: 0, 0
+  index: -1
+partner26_youshou01
+  rotate: false
+  xy: 0, 31
+  size: 40, 35
+  orig: 40, 35
+  offset: 0, 0
+  index: -1
+partner26_youshou02
+  rotate: true
+  xy: 247, 80
+  size: 47, 103
+  orig: 47, 103
+  offset: 0, 0
+  index: -1
+partner26_youtui
+  rotate: 270
+  xy: 304, 35
+  size: 34, 70
+  orig: 34, 70
+  offset: 0, 0
+  index: -1
+partner26_youxiaobi
+  rotate: false
+  xy: 42, 21
+  size: 26, 30
+  orig: 27, 30
+  offset: 1, 0
+  index: -1
+partner26_zuodabi01
+  rotate: false
+  xy: 85, 20
+  size: 40, 35
+  orig: 41, 36
+  offset: 0, 1
+  index: -1
+partner26_zuodabi02
+  rotate: false
+  xy: 280, 20
+  size: 18, 43
+  orig: 18, 44
+  offset: 0, 0
+  index: -1
+partner26_zuoshoumo
+  rotate: 270
+  xy: 456, 1
+  size: 57, 56
+  orig: 57, 56
+  offset: 0, 0
+  index: -1
+partner26_zuotui01
+  rotate: false
+  xy: 453, 44
+  size: 58, 74
+  orig: 58, 74
+  offset: 0, 0
+  index: -1
+partner26_zuotui02
+  rotate: false
+  xy: 53, 51
+  size: 48, 74
+  orig: 48, 74
+  offset: 0, 0
+  index: -1
+partner26_zuoxiaobi
+  rotate: true
+  xy: 155, 6
+  size: 36, 45
+  orig: 45, 47
+  offset: 9, 2
+  index: -1
+partner27_tx_smoke_00
+  rotate: true
+  xy: 104, 57
+  size: 70, 72
+  orig: 128, 128
+  offset: 32, 15
+  index: -1
+partner27_tx_smoke_01
+  rotate: false
+  xy: 312, 131
+  size: 98, 103
+  orig: 128, 128
+  offset: 18, 13
+  index: -1
+partner27_tx_smoke_02
+  rotate: false
+  xy: 104, 129
+  size: 102, 105
+  orig: 128, 128
+  offset: 16, 13
+  index: -1
+partner27_tx_smoke_03
+  rotate: false
+  xy: 0, 127
+  size: 102, 107
+  orig: 128, 128
+  offset: 16, 14
+  index: -1
+partner27_tx_smoke_04
+  rotate: false
+  xy: 208, 129
+  size: 102, 105
+  orig: 128, 128
+  offset: 16, 15
+  index: -1
+partner27_tx_smoke_05
+  rotate: false
+  xy: 230, 65
+  size: 100, 20
+  orig: 128, 128
+  offset: 17, 21
+  index: -1
+partner27_tx_smoke_06
+  rotate: false
+  xy: 178, 44
+  size: 100, 17
+  orig: 128, 128
+  offset: 17, 22
+  index: -1

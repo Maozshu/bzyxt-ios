@@ -1,0 +1,13 @@
+
+yezi_ym.png
+size: 68,64
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+yeziyoumiao
+  rotate: false
+  xy: 2, 2
+  size: 61, 60
+  orig: 150, 150
+  offset: 46, 3
+  index: -1

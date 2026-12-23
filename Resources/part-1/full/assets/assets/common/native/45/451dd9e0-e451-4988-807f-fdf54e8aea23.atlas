@@ -1,0 +1,34 @@
+
+choukaS.png
+size: 400,360
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+dazhuzhu
+  rotate: false
+  xy: 204, 6
+  size: 192, 192
+  orig: 194, 192
+  offset: 1, 0
+  index: -1
+kapai1
+  rotate: false
+  xy: 301, 217
+  size: 88, 140
+  orig: 89, 143
+  offset: 0, 2
+  index: -1
+wazuiA
+  rotate: false
+  xy: 2, 200
+  size: 297, 157
+  orig: 297, 157
+  offset: 0, 0
+  index: -1
+zhenmang
+  rotate: false
+  xy: 2, 2
+  size: 200, 196
+  orig: 200, 200
+  offset: 0, 4
+  index: -1

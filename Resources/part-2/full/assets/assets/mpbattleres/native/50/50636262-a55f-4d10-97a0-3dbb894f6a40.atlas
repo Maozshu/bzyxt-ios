@@ -1,0 +1,13 @@
+
+Txiaolfd.png
+size: 128,16
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+feid
+  rotate: false
+  xy: 1, 1
+  size: 65, 9
+  orig: 74, 20
+  offset: 4, 6
+  index: -1

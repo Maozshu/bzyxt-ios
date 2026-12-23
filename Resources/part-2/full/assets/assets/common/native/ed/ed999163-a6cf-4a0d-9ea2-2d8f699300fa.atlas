@@ -1,0 +1,41 @@
+
+DDchoujiang.png
+size: 948,436
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+DDdeng01
+  rotate: false
+  xy: 858, 347
+  size: 86, 87
+  orig: 99, 100
+  offset: 6, 7
+  index: -1
+DDdeng02
+  rotate: false
+  xy: 858, 239
+  size: 39, 40
+  orig: 99, 100
+  offset: 29, 31
+  index: -1
+DDtubiao
+  rotate: false
+  xy: 858, 281
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+DDzhuanpang
+  rotate: true
+  xy: 2, 2
+  size: 432, 456
+  orig: 432, 456
+  offset: 0, 0
+  index: -1
+DDzhuanpang2
+  rotate: false
+  xy: 460, 36
+  size: 396, 398
+  orig: 396, 398
+  offset: 0, 0
+  index: -1

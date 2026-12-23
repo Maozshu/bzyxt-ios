@@ -1,0 +1,76 @@
+
+jianqi1_eff.png
+size: 256,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1007st_gz_00
+  rotate: false
+  xy: 1, 1
+  size: 124, 39
+  orig: 126, 45
+  offset: 1, 3
+  index: -1
+1007st_gz_01
+  rotate: false
+  xy: 127, 1
+  size: 124, 40
+  orig: 126, 45
+  offset: 1, 2
+  index: -1
+1007st_gz_02
+  rotate: false
+  xy: 1, 42
+  size: 124, 42
+  orig: 126, 45
+  offset: 1, 1
+  index: -1
+1007st_gz_03
+  rotate: false
+  xy: 1, 86
+  size: 124, 44
+  orig: 126, 45
+  offset: 1, 0
+  index: -1
+1007st_gz_04
+  rotate: false
+  xy: 127, 88
+  size: 124, 44
+  orig: 126, 45
+  offset: 1, 0
+  index: -1
+1007st_gz_05
+  rotate: false
+  xy: 127, 134
+  size: 124, 45
+  orig: 126, 45
+  offset: 1, 0
+  index: -1
+1007st_gz_06
+  rotate: false
+  xy: 1, 178
+  size: 124, 45
+  orig: 126, 45
+  offset: 1, 0
+  index: -1
+1007st_gz_07
+  rotate: false
+  xy: 127, 181
+  size: 124, 45
+  orig: 126, 45
+  offset: 1, 0
+  index: -1
+1007st_gz_08
+  rotate: false
+  xy: 1, 132
+  size: 124, 44
+  orig: 126, 45
+  offset: 1, 1
+  index: -1
+1007st_gz_09
+  rotate: false
+  xy: 127, 43
+  size: 124, 43
+  orig: 126, 45
+  offset: 1, 2
+  index: -1

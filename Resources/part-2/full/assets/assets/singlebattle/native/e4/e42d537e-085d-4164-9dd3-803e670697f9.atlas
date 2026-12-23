@@ -1,0 +1,62 @@
+
+GunDogtx3.png
+size: 748,748
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+texiao/dagougun_jdazhao_1/dgungundagou_00063
+  rotate: true
+  xy: 499, 669
+  size: 74, 77
+  orig: 102, 102
+  offset: 14, 11
+  index: -1
+texiao/dagougun_jdazhao_1/dgungundagou_00064
+  rotate: false
+  xy: 578, 669
+  size: 74, 74
+  orig: 102, 102
+  offset: 15, 16
+  index: -1
+texiao/dagougun_jdazhao_1/dgungundagou_00065
+  rotate: false
+  xy: 426, 679
+  size: 71, 64
+  orig: 102, 102
+  offset: 13, 16
+  index: -1
+texiao/dagougun_jdazhao_1/dgungundagou_00066
+  rotate: false
+  xy: 654, 665
+  size: 89, 78
+  orig: 102, 102
+  offset: 7, 17
+  index: -1
+texiao/dagougun_jdazhao_1/dgungundagou_00067
+  rotate: false
+  xy: 2, 689
+  size: 90, 54
+  orig: 102, 102
+  offset: 7, 37
+  index: -1
+texiao/dagougun_jdazhao_1/tongyongyan_yan_08_00088
+  rotate: false
+  xy: 209, 680
+  size: 123, 63
+  orig: 124, 64
+  offset: 1, 1
+  index: -1
+texiao/dagougun_jdazhao_1/tongyongyan_yan_08_00090
+  rotate: false
+  xy: 94, 682
+  size: 113, 61
+  orig: 124, 64
+  offset: 9, 1
+  index: -1
+texiao/dagougun_jdazhao_1/tongyongyan_yan_08_00092
+  rotate: false
+  xy: 334, 680
+  size: 90, 63
+  orig: 124, 64
+  offset: 33, 1
+  index: -1

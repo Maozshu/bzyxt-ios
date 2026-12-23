@@ -1,0 +1,55 @@
+
+QheidaoG.png
+size: 512,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/heidao2_01
+  rotate: true
+  xy: 281, 11
+  size: 115, 33
+  orig: 128, 95
+  offset: 13, 62
+  index: -1
+images/heidao2_02
+  rotate: true
+  xy: 2, 2
+  size: 124, 95
+  orig: 128, 95
+  offset: 4, 0
+  index: -1
+images/heidao2_03
+  rotate: true
+  xy: 99, 7
+  size: 119, 91
+  orig: 128, 95
+  offset: 0, 0
+  index: -1
+images/heidao2_04
+  rotate: true
+  xy: 192, 10
+  size: 116, 87
+  orig: 128, 95
+  offset: 0, 0
+  index: -1
+images/heidao2_05
+  rotate: true
+  xy: 316, 15
+  size: 111, 86
+  orig: 128, 95
+  offset: 1, 0
+  index: -1
+images/heidao2_06
+  rotate: false
+  xy: 404, 57
+  size: 105, 69
+  orig: 128, 95
+  offset: 2, 1
+  index: -1
+images/heidao2_07
+  rotate: false
+  xy: 404, 9
+  size: 95, 46
+  orig: 128, 95
+  offset: 4, 2
+  index: -1

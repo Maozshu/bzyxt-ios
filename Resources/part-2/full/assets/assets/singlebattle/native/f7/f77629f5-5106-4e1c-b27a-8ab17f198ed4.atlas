@@ -1,0 +1,83 @@
+
+AnqiCommontx1.png
+size: 384,384
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+texiao/commonline1_14
+  rotate: true
+  xy: 269, 194
+  size: 186, 55
+  orig: 265, 64
+  offset: 48, 5
+  index: -1
+texiao/commonline1_15
+  rotate: false
+  xy: 2, 329
+  size: 265, 51
+  orig: 265, 64
+  offset: 0, 7
+  index: -1
+texiao/commonline1_16
+  rotate: false
+  xy: 2, 280
+  size: 265, 47
+  orig: 265, 64
+  offset: 0, 9
+  index: -1
+texiao/commonline1_17
+  rotate: false
+  xy: 2, 232
+  size: 265, 46
+  orig: 265, 64
+  offset: 0, 9
+  index: -1
+texiao/commonline1_18
+  rotate: false
+  xy: 2, 185
+  size: 265, 45
+  orig: 265, 64
+  offset: 0, 10
+  index: -1
+texiao/dawqwangza_00068_00027
+  rotate: true
+  xy: 326, 213
+  size: 167, 54
+  orig: 176, 64
+  offset: 5, 5
+  index: -1
+texiao/tongyongyan_yan_08_00088
+  rotate: false
+  xy: 2, 104
+  size: 156, 79
+  orig: 182, 124
+  offset: 11, 31
+  index: -1
+texiao/tongyongyan_yan_08_00089
+  rotate: false
+  xy: 2, 24
+  size: 153, 78
+  orig: 182, 124
+  offset: 13, 31
+  index: -1
+texiao/tongyongyan_yan_08_00090
+  rotate: true
+  xy: 292, 49
+  size: 143, 77
+  orig: 182, 124
+  offset: 20, 31
+  index: -1
+texiao/tongyongyan_yan_08_00091
+  rotate: false
+  xy: 157, 24
+  size: 133, 78
+  orig: 182, 124
+  offset: 29, 31
+  index: -1
+texiao/tongyongyan_yan_08_00092
+  rotate: false
+  xy: 160, 104
+  size: 113, 79
+  orig: 182, 124
+  offset: 50, 31
+  index: -1

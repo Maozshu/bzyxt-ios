@@ -1,0 +1,69 @@
+
+1067atk.png
+size: 128,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+quanTX/111
+  rotate: false
+  xy: 0, 0
+  size: 73, 73
+  orig: 77, 77
+  offset: 2, 2
+  index: -1
+quanTX/cj_00
+  rotate: true
+  xy: 104, 0
+  size: 7, 21
+  orig: 19, 77
+  offset: 6, 1
+  index: -1
+quanTX/cj_01
+  rotate: false
+  xy: 75, 2
+  size: 9, 71
+  orig: 19, 77
+  offset: 5, 2
+  index: -1
+quanTX/cj_02
+  rotate: false
+  xy: 86, 4
+  size: 8, 69
+  orig: 19, 77
+  offset: 5, 3
+  index: -1
+quanTX/cj_03
+  rotate: false
+  xy: 96, 4
+  size: 6, 69
+  orig: 19, 77
+  offset: 6, 4
+  index: -1
+quanTX/cj_04
+  rotate: false
+  xy: 104, 9
+  size: 5, 64
+  orig: 19, 77
+  offset: 7, 9
+  index: -1
+quanTX/cj_05
+  rotate: false
+  xy: 111, 10
+  size: 3, 63
+  orig: 19, 77
+  offset: 8, 9
+  index: -1
+quanTX/cj_06
+  rotate: false
+  xy: 116, 10
+  size: 3, 63
+  orig: 19, 77
+  offset: 8, 9
+  index: -1
+quanTX/cj_07
+  rotate: false
+  xy: 121, 9
+  size: 2, 41
+  orig: 19, 77
+  offset: 8, 32
+  index: -1

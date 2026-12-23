@@ -1,0 +1,13 @@
+
+nh01.png
+size: 152,136
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+nh01_1
+  rotate: false
+  xy: 2, 2
+  size: 145, 131
+  orig: 150, 150
+  offset: 2, 11
+  index: -1

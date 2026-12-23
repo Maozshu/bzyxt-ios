@@ -1,0 +1,48 @@
+
+DaoWuqingtx2.png
+size: 312,312
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+texiao/wuqingdao/pugong_wuqing_9_00030
+  rotate: false
+  xy: 150, 86
+  size: 135, 78
+  orig: 176, 96
+  offset: 3, 16
+  index: -1
+texiao/wuqingdao/pugong_wuqing_9_00031
+  rotate: false
+  xy: 2, 178
+  size: 82, 82
+  orig: 176, 96
+  offset: 71, 3
+  index: -1
+texiao/wuqingdao/pugong_wuqing_9_00032
+  rotate: false
+  xy: 2, 90
+  size: 146, 74
+  orig: 176, 96
+  offset: 18, 2
+  index: -1
+texiao/wuqingdao/pugong_wuqing_9_00033
+  rotate: false
+  xy: 86, 166
+  size: 169, 71
+  orig: 176, 96
+  offset: 0, 13
+  index: -1
+texiao/wuqingdao/pugong_wuqing_9_00034
+  rotate: false
+  xy: 132, 239
+  size: 175, 68
+  orig: 176, 96
+  offset: 0, 16
+  index: -1
+texiao/wuqingdao/pugong_wuqing_9_00035
+  rotate: false
+  xy: 2, 262
+  size: 128, 45
+  orig: 176, 96
+  offset: 48, 12
+  index: -1

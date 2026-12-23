@@ -1,0 +1,62 @@
+
+QuanStrongtx3.png
+size: 496,496
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+quanTX/7061gangmeng_00010
+  rotate: false
+  xy: 0, 453
+  size: 55, 42
+  orig: 77, 77
+  offset: 22, 16
+  index: -1
+quanTX/7061gangmeng_00011
+  rotate: false
+  xy: 163, 441
+  size: 61, 54
+  orig: 77, 77
+  offset: 15, 10
+  index: -1
+quanTX/7061gangmeng_00012
+  rotate: false
+  xy: 226, 441
+  size: 65, 54
+  orig: 77, 77
+  offset: 9, 10
+  index: -1
+quanTX/7061gangmeng_00013
+  rotate: false
+  xy: 428, 440
+  size: 67, 55
+  orig: 77, 77
+  offset: 8, 10
+  index: -1
+quanTX/7061gangmeng_00014
+  rotate: false
+  xy: 293, 441
+  size: 68, 54
+  orig: 77, 77
+  offset: 7, 10
+  index: -1
+quanTX/7061gangmeng_00015
+  rotate: false
+  xy: 363, 441
+  size: 63, 54
+  orig: 77, 77
+  offset: 7, 10
+  index: -1
+quanTX/7061gangmeng_00016
+  rotate: false
+  xy: 110, 445
+  size: 51, 50
+  orig: 77, 77
+  offset: 6, 14
+  index: -1
+quanTX/7061gangmeng_00017
+  rotate: false
+  xy: 57, 447
+  size: 51, 48
+  orig: 77, 77
+  offset: 6, 15
+  index: -1

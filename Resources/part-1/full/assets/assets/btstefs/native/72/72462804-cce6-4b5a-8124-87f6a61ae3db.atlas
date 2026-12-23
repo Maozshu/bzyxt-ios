@@ -1,0 +1,76 @@
+
+xieqi_eff.png
+size: 128,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+zt_xieqi_00
+  rotate: true
+  xy: 1, 1
+  size: 41, 61
+  orig: 41, 61
+  offset: 0, 0
+  index: -1
+zt_xieqi_02
+  rotate: true
+  xy: 64, 1
+  size: 41, 61
+  orig: 41, 61
+  offset: 0, 0
+  index: -1
+zt_xieqi_04
+  rotate: true
+  xy: 1, 44
+  size: 41, 61
+  orig: 41, 61
+  offset: 0, 0
+  index: -1
+zt_xieqi_06
+  rotate: true
+  xy: 64, 44
+  size: 41, 61
+  orig: 41, 61
+  offset: 0, 0
+  index: -1
+zt_xieqi_08
+  rotate: true
+  xy: 1, 87
+  size: 41, 61
+  orig: 41, 61
+  offset: 0, 0
+  index: -1
+zt_xieqi_10
+  rotate: true
+  xy: 64, 87
+  size: 41, 61
+  orig: 41, 61
+  offset: 0, 0
+  index: -1
+zt_xieqi_12
+  rotate: false
+  xy: 1, 130
+  size: 41, 61
+  orig: 41, 61
+  offset: 0, 0
+  index: -1
+zt_xieqi_14
+  rotate: false
+  xy: 1, 193
+  size: 41, 61
+  orig: 41, 61
+  offset: 0, 0
+  index: -1
+zt_xieqi_16
+  rotate: true
+  xy: 44, 130
+  size: 41, 61
+  orig: 41, 61
+  offset: 0, 0
+  index: -1
+zt_xieqi_18
+  rotate: false
+  xy: 44, 173
+  size: 41, 61
+  orig: 41, 61
+  offset: 0, 0
+  index: -1

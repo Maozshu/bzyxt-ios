@@ -1,0 +1,41 @@
+
+rich_draw.png
+size: 488,240
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+rich_draw_1
+  rotate: false
+  xy: 267, 5
+  size: 150, 145
+  orig: 150, 145
+  offset: 0, 0
+  index: -1
+rich_draw_2
+  rotate: false
+  xy: 267, 152
+  size: 218, 88
+  orig: 221, 90
+  offset: 2, 1
+  index: -1
+rich_draw_3
+  rotate: false
+  xy: 0, 0
+  size: 265, 240
+  orig: 267, 242
+  offset: 2, 2
+  index: -1
+rich_draw_4
+  rotate: false
+  xy: 419, 61
+  size: 17, 89
+  orig: 17, 89
+  offset: 0, 0
+  index: -1
+rich_draw_5
+  rotate: false
+  xy: 438, 113
+  size: 36, 37
+  orig: 50, 50
+  offset: 8, 6
+  index: -1

@@ -1,0 +1,13 @@
+
+hzywbuff.png
+size: 100,100
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+chanzj_eff_st_00
+  rotate: false
+  xy: 2, 2
+  size: 83, 96
+  orig: 128, 128
+  offset: 24, 16
+  index: -1

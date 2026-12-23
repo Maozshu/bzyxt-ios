@@ -1,0 +1,76 @@
+
+Ttonghuas.png
+size: 128,32
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+tonhhs0001
+  rotate: false
+  xy: 1, 17
+  size: 20, 13
+  orig: 38, 25
+  offset: 10, 8
+  index: -1
+tonhhs0002
+  rotate: false
+  xy: 1, 1
+  size: 19, 14
+  orig: 38, 25
+  offset: 10, 7
+  index: -1
+tonhhs0003
+  rotate: false
+  xy: 88, 17
+  size: 18, 13
+  orig: 38, 25
+  offset: 11, 8
+  index: -1
+tonhhs0004
+  rotate: false
+  xy: 67, 17
+  size: 19, 13
+  orig: 38, 25
+  offset: 10, 8
+  index: -1
+tonhhs0005
+  rotate: false
+  xy: 23, 17
+  size: 20, 13
+  orig: 38, 25
+  offset: 10, 8
+  index: -1
+tonhhs0006
+  rotate: false
+  xy: 64, 2
+  size: 19, 13
+  orig: 38, 25
+  offset: 10, 8
+  index: -1
+tonhhs0007
+  rotate: false
+  xy: 22, 1
+  size: 19, 14
+  orig: 38, 25
+  offset: 10, 7
+  index: -1
+tonhhs0008
+  rotate: false
+  xy: 85, 1
+  size: 18, 14
+  orig: 38, 25
+  offset: 11, 7
+  index: -1
+tonhhs0009
+  rotate: false
+  xy: 45, 17
+  size: 20, 13
+  orig: 38, 25
+  offset: 10, 8
+  index: -1
+tonhhs0010
+  rotate: false
+  xy: 43, 2
+  size: 19, 13
+  orig: 38, 25
+  offset: 10, 8
+  index: -1

@@ -1,0 +1,27 @@
+
+muban.png
+size: 664,452
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+muban
+  rotate: false
+  xy: 2, 230
+  size: 660, 217
+  orig: 660, 217
+  offset: 0, 0
+  index: -1
+mubanyinying
+  rotate: false
+  xy: 2, 2
+  size: 658, 17
+  orig: 658, 17
+  offset: 0, 0
+  index: -1
+nanbeiqihuo
+  rotate: false
+  xy: 2, 21
+  size: 611, 207
+  orig: 611, 207
+  offset: 0, 0
+  index: -1

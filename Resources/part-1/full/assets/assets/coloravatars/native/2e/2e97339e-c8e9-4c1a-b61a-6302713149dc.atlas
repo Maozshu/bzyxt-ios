@@ -1,0 +1,300 @@
+
+mount_1020.png
+size: 816,523
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+dd_00
+  rotate: false
+  xy: 357, 6
+  size: 14, 22
+  orig: 20, 26
+  offset: 3, 0
+  index: -1
+dd_01
+  rotate: false
+  xy: 339, 6
+  size: 16, 22
+  orig: 20, 26
+  offset: 1, 0
+  index: -1
+dd_02
+  rotate: false
+  xy: 241, 4
+  size: 15, 23
+  orig: 20, 26
+  offset: 1, 0
+  index: -1
+dd_03
+  rotate: false
+  xy: 258, 4
+  size: 15, 23
+  orig: 20, 26
+  offset: 1, 0
+  index: -1
+dd_05
+  rotate: false
+  xy: 373, 6
+  size: 14, 22
+  orig: 20, 26
+  offset: 1, 0
+  index: -1
+dd_07
+  rotate: false
+  xy: 275, 4
+  size: 13, 23
+  orig: 20, 26
+  offset: 3, 0
+  index: -1
+dd_09
+  rotate: false
+  xy: 212, 3
+  size: 13, 24
+  orig: 20, 26
+  offset: 4, 0
+  index: -1
+dd_11
+  rotate: false
+  xy: 227, 3
+  size: 12, 24
+  orig: 20, 26
+  offset: 5, 0
+  index: -1
+dd_13
+  rotate: false
+  xy: 323, 2
+  size: 14, 26
+  orig: 20, 26
+  offset: 3, 0
+  index: -1
+dd_15
+  rotate: false
+  xy: 196, 3
+  size: 14, 24
+  orig: 20, 26
+  offset: 3, 0
+  index: -1
+zixinche_B_2_1
+  rotate: false
+  xy: 356, 139
+  size: 44, 47
+  orig: 44, 47
+  offset: 0, 0
+  index: -1
+zixinche_B_2_2
+  rotate: false
+  xy: 402, 474
+  size: 44, 47
+  orig: 44, 47
+  offset: 0, 0
+  index: -1
+zixinche_B_2_3
+  rotate: false
+  xy: 356, 474
+  size: 44, 47
+  orig: 44, 47
+  offset: 0, 0
+  index: -1
+zixinche_B_3_1
+  rotate: true
+  xy: 775, 129
+  size: 27, 28
+  orig: 27, 28
+  offset: 0, 0
+  index: -1
+zixinche_B_3_2
+  rotate: false
+  xy: 757, 99
+  size: 27, 28
+  orig: 27, 28
+  offset: 0, 0
+  index: -1
+zixinche_B_3_3
+  rotate: true
+  xy: 786, 100
+  size: 27, 28
+  orig: 27, 28
+  offset: 0, 0
+  index: -1
+zixinche_B_l_1
+  rotate: false
+  xy: 356, 282
+  size: 83, 92
+  orig: 83, 93
+  offset: 0, 0
+  index: -1
+zixinche_B_l_2
+  rotate: false
+  xy: 356, 188
+  size: 83, 92
+  orig: 83, 93
+  offset: 0, 0
+  index: -1
+zixinche_B_l_3
+  rotate: false
+  xy: 587, 94
+  size: 83, 92
+  orig: 83, 93
+  offset: 0, 0
+  index: -1
+zixinche_B_st
+  rotate: true
+  xy: 448, 15
+  size: 171, 137
+  orig: 171, 157
+  offset: 0, 0
+  index: -1
+zixinche_B_st1
+  rotate: true
+  xy: 448, 188
+  size: 333, 363
+  orig: 357, 384
+  offset: 24, 0
+  index: -1
+zixinche_B_st111
+  rotate: true
+  xy: 164, 29
+  size: 106, 137
+  orig: 171, 157
+  offset: 65, 0
+  index: -1
+zixinche_B_tb1
+  rotate: true
+  xy: 389, 7
+  size: 21, 10
+  orig: 21, 10
+  offset: 0, 0
+  index: -1
+zixinche_B_tb2
+  rotate: false
+  xy: 356, 380
+  size: 13, 13
+  orig: 16, 15
+  offset: 3, 0
+  index: -1
+zixinche_F_1_1
+  rotate: true
+  xy: 587, 9
+  size: 83, 92
+  orig: 83, 93
+  offset: 0, 0
+  index: -1
+zixinche_F_1_2
+  rotate: false
+  xy: 672, 94
+  size: 83, 92
+  orig: 83, 93
+  offset: 0, 0
+  index: -1
+zixinche_F_1_3
+  rotate: true
+  xy: 681, 9
+  size: 83, 92
+  orig: 83, 93
+  offset: 0, 0
+  index: -1
+zixinche_F_2_1
+  rotate: false
+  xy: 402, 425
+  size: 44, 47
+  orig: 44, 47
+  offset: 0, 0
+  index: -1
+zixinche_F_2_2
+  rotate: false
+  xy: 356, 425
+  size: 44, 47
+  orig: 44, 47
+  offset: 0, 0
+  index: -1
+zixinche_F_2_3
+  rotate: false
+  xy: 402, 376
+  size: 44, 47
+  orig: 44, 47
+  offset: 0, 0
+  index: -1
+zixinche_F_3_1
+  rotate: true
+  xy: 356, 395
+  size: 28, 30
+  orig: 28, 30
+  offset: 0, 0
+  index: -1
+zixinche_F_3_2
+  rotate: true
+  xy: 402, 158
+  size: 28, 30
+  orig: 28, 30
+  offset: 0, 0
+  index: -1
+zixinche_F_3_3
+  rotate: true
+  xy: 775, 158
+  size: 28, 30
+  orig: 28, 30
+  offset: 0, 0
+  index: -1
+zixinche_F_h1
+  rotate: true
+  xy: 401, 8
+  size: 20, 13
+  orig: 20, 13
+  offset: 0, 0
+  index: -1
+zixinche_F_h2
+  rotate: true
+  xy: 164, 3
+  size: 24, 30
+  orig: 24, 30
+  offset: 0, 0
+  index: -1
+zixinche_F_h3
+  rotate: false
+  xy: 290, 5
+  size: 31, 22
+  orig: 31, 22
+  offset: 0, 0
+  index: -1
+zixinche_F_st
+  rotate: false
+  xy: 2, 8
+  size: 160, 127
+  orig: 160, 152
+  offset: 0, 6
+  index: -1
+zixinche_F_st1
+  rotate: false
+  xy: 2, 137
+  size: 352, 384
+  orig: 352, 384
+  offset: 0, 0
+  index: -1
+zixinche_F_st11
+  rotate: false
+  xy: 303, 30
+  size: 143, 105
+  orig: 160, 152
+  offset: 0, 8
+  index: -1
+zixinche_F_tb1
+  rotate: true
+  xy: 416, 10
+  size: 18, 12
+  orig: 18, 12
+  offset: 0, 0
+  index: -1
+zixinche_F_tb2
+  rotate: false
+  xy: 430, 14
+  size: 13, 14
+  orig: 15, 16
+  offset: 1, 0
+  index: -1
+zixinche_F_tb3
+  rotate: false
+  xy: 416, 2
+  size: 7, 6
+  orig: 7, 6
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,97 @@
+
+Xiaolitx2.png
+size: 428,428
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+texiao/dawqwangza_00068_00027
+  rotate: true
+  xy: 342, 259
+  size: 167, 54
+  orig: 176, 64
+  offset: 5, 5
+  index: -1
+texiao/dgq_00041
+  rotate: true
+  xy: 2, 2
+  size: 259, 71
+  orig: 352, 141
+  offset: 88, 28
+  index: -1
+texiao/xiaolifei_00
+  rotate: true
+  xy: 398, 226
+  size: 200, 17
+  orig: 200, 20
+  offset: 0, 2
+  index: -1
+texiao/xiuhuazhen_beiji0001
+  rotate: false
+  xy: 75, 3
+  size: 123, 111
+  orig: 175, 175
+  offset: 31, 35
+  index: -1
+texiao/xiuhuazhen_beiji0002
+  rotate: true
+  xy: 75, 116
+  size: 145, 137
+  orig: 175, 175
+  offset: 19, 22
+  index: -1
+texiao/xiuhuazhen_beiji0003
+  rotate: false
+  xy: 172, 264
+  size: 168, 162
+  orig: 175, 175
+  offset: 7, 10
+  index: -1
+texiao/xiuhuazhen_beiji0004
+  rotate: false
+  xy: 2, 263
+  size: 168, 163
+  orig: 175, 175
+  offset: 7, 9
+  index: -1
+texiao/xuejian_00
+  rotate: true
+  xy: 385, 148
+  size: 76, 27
+  orig: 160, 64
+  offset: 5, 6
+  index: -1
+texiao/xuejian_01
+  rotate: false
+  xy: 200, 8
+  size: 122, 48
+  orig: 160, 64
+  offset: 6, 5
+  index: -1
+texiao/xuejian_02
+  rotate: false
+  xy: 200, 58
+  size: 128, 55
+  orig: 160, 64
+  offset: 8, 3
+  index: -1
+texiao/xuejian_03
+  rotate: true
+  xy: 327, 118
+  size: 139, 56
+  orig: 160, 64
+  offset: 10, 3
+  index: -1
+texiao/xuejian_04
+  rotate: true
+  xy: 214, 116
+  size: 146, 55
+  orig: 160, 64
+  offset: 9, 4
+  index: -1
+texiao/xuejian_05
+  rotate: true
+  xy: 271, 115
+  size: 147, 54
+  orig: 160, 64
+  offset: 10, 5
+  index: -1

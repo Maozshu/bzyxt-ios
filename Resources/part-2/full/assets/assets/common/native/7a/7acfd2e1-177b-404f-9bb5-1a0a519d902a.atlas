@@ -1,0 +1,167 @@
+
+chuan_13016.png
+size: 148,1032
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+chongzhuan
+  rotate: false
+  xy: 2, 110
+  size: 129, 106
+  orig: 133, 133
+  offset: 2, 11
+  index: -1
+chongzhuan_1
+  rotate: false
+  xy: 2, 2
+  size: 129, 106
+  orig: 133, 133
+  offset: 2, 11
+  index: -1
+chongzhuan_B
+  rotate: true
+  xy: 2, 740
+  size: 125, 93
+  orig: 133, 133
+  offset: 3, 15
+  index: -1
+chuan_jiang
+  rotate: true
+  xy: 117, 339
+  size: 20, 28
+  orig: 20, 28
+  offset: 0, 0
+  index: -1
+hailang1
+  rotate: false
+  xy: 2, 222
+  size: 39, 41
+  orig: 170, 170
+  offset: 117, 11
+  index: -1
+hailang1_1
+  rotate: true
+  xy: 89, 562
+  size: 138, 42
+  orig: 170, 170
+  offset: 18, 11
+  index: -1
+hailang1_2
+  rotate: true
+  xy: 2, 431
+  size: 138, 56
+  orig: 170, 170
+  offset: 14, 17
+  index: -1
+hailang1_3
+  rotate: true
+  xy: 77, 361
+  size: 132, 66
+  orig: 170, 170
+  offset: 20, 22
+  index: -1
+hailang1_4
+  rotate: true
+  xy: 2, 867
+  size: 162, 93
+  orig: 170, 170
+  offset: 4, 13
+  index: -1
+hailang1_5
+  rotate: true
+  xy: 2, 571
+  size: 167, 57
+  orig: 170, 170
+  offset: 3, 15
+  index: -1
+hailang1_6
+  rotate: true
+  xy: 97, 868
+  size: 161, 49
+  orig: 170, 170
+  offset: 5, 12
+  index: -1
+hailang1_7
+  rotate: true
+  xy: 97, 702
+  size: 164, 47
+  orig: 170, 170
+  offset: 4, 3
+  index: -1
+hailang1_8
+  rotate: true
+  xy: 61, 568
+  size: 170, 26
+  orig: 170, 170
+  offset: 0, 4
+  index: -1
+hailang2
+  rotate: true
+  xy: 2, 327
+  size: 47, 55
+  orig: 170, 170
+  offset: 105, 18
+  index: -1
+hailang3
+  rotate: true
+  xy: 2, 376
+  size: 53, 66
+  orig: 170, 170
+  offset: 99, 22
+  index: -1
+hailang4
+  rotate: true
+  xy: 44, 218
+  size: 96, 98
+  orig: 170, 170
+  offset: 70, 8
+  index: -1
+hailang5
+  rotate: true
+  xy: 88, 495
+  size: 65, 56
+  orig: 170, 170
+  offset: 105, 16
+  index: -1
+hailang6
+  rotate: true
+  xy: 2, 265
+  size: 60, 40
+  orig: 170, 170
+  offset: 106, 13
+  index: -1
+hailang7
+  rotate: false
+  xy: 59, 316
+  size: 56, 43
+  orig: 170, 170
+  offset: 112, 7
+  index: -1
+hailang8
+  rotate: true
+  xy: 60, 517
+  size: 49, 26
+  orig: 170, 170
+  offset: 121, 4
+  index: -1
+shuibo01
+  rotate: true
+  xy: 89, 715
+  size: 23, 6
+  orig: 33, 13
+  offset: 6, 3
+  index: -1
+shuibo03
+  rotate: true
+  xy: 60, 457
+  size: 58, 15
+  orig: 58, 15
+  offset: 0, 0
+  index: -1
+shuobo02
+  rotate: true
+  xy: 133, 663
+  size: 37, 8
+  orig: 47, 15
+  offset: 5, 3
+  index: -1

@@ -1,0 +1,244 @@
+
+Gunyuejiatx2.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+baonu_00
+  rotate: true
+  xy: 439, 2
+  size: 71, 80
+  orig: 218, 208
+  offset: 75, 62
+  index: -1
+baonu_01
+  rotate: false
+  xy: 2, 199
+  size: 167, 171
+  orig: 218, 208
+  offset: 41, 19
+  index: -1
+baonu_02
+  rotate: true
+  xy: 171, 204
+  size: 166, 165
+  orig: 218, 208
+  offset: 36, 22
+  index: -1
+baonu_03
+  rotate: false
+  xy: 504, 210
+  size: 157, 160
+  orig: 218, 208
+  offset: 30, 26
+  index: -1
+baonu_04
+  rotate: true
+  xy: 338, 203
+  size: 167, 164
+  orig: 218, 208
+  offset: 25, 22
+  index: -1
+baonu_05
+  rotate: false
+  xy: 663, 233
+  size: 119, 137
+  orig: 218, 208
+  offset: 48, 34
+  index: -1
+baonu_06
+  rotate: false
+  xy: 784, 231
+  size: 90, 139
+  orig: 218, 208
+  offset: 61, 33
+  index: -1
+baonu_07
+  rotate: false
+  xy: 876, 230
+  size: 89, 140
+  orig: 218, 208
+  offset: 61, 33
+  index: -1
+baonu_08
+  rotate: true
+  xy: 843, 141
+  size: 87, 139
+  orig: 218, 208
+  offset: 62, 32
+  index: -1
+baoqi_00031
+  rotate: false
+  xy: 828, 49
+  size: 48, 21
+  orig: 98, 46
+  offset: 23, 4
+  index: -1
+baoqi_00032
+  rotate: false
+  xy: 108, 2
+  size: 84, 35
+  orig: 98, 46
+  offset: 4, 2
+  index: -1
+baoqi_00033
+  rotate: false
+  xy: 537, 171
+  size: 89, 37
+  orig: 98, 46
+  offset: 2, 2
+  index: -1
+baoqi_00034
+  rotate: true
+  xy: 984, 170
+  size: 80, 32
+  orig: 98, 46
+  offset: 13, 9
+  index: -1
+baoqi_00035
+  rotate: false
+  xy: 194, 6
+  size: 85, 31
+  orig: 98, 46
+  offset: 10, 10
+  index: -1
+baoqi_00036
+  rotate: false
+  xy: 712, 149
+  size: 85, 10
+  orig: 98, 46
+  offset: 10, 22
+  index: -1
+baoqi_00037
+  rotate: false
+  xy: 537, 165
+  size: 42, 4
+  orig: 98, 46
+  offset: 22, 30
+  index: -1
+jiannu_00
+  rotate: false
+  xy: 712, 72
+  size: 170, 67
+  orig: 191, 70
+  offset: 17, 0
+  index: -1
+jiannu_01
+  rotate: false
+  xy: 354, 136
+  size: 181, 65
+  orig: 191, 70
+  offset: 6, 0
+  index: -1
+jiannu_02
+  rotate: false
+  xy: 164, 77
+  size: 184, 56
+  orig: 191, 70
+  offset: 3, 4
+  index: -1
+jiannu_03
+  rotate: false
+  xy: 159, 39
+  size: 171, 36
+  orig: 191, 70
+  offset: 10, 17
+  index: -1
+juejia_ci_00
+  rotate: true
+  xy: 684, 30
+  size: 40, 142
+  orig: 69, 205
+  offset: 14, 0
+  index: -1
+juejia_ci_01
+  rotate: true
+  xy: 354, 75
+  size: 59, 178
+  orig: 69, 205
+  offset: 3, 0
+  index: -1
+juejia_ci_02
+  rotate: true
+  xy: 171, 135
+  size: 66, 181
+  orig: 69, 205
+  offset: 3, 8
+  index: -1
+juejia_ci_03
+  rotate: true
+  xy: 663, 161
+  size: 68, 178
+  orig: 69, 205
+  offset: 1, 18
+  index: -1
+juejia_ci_04
+  rotate: true
+  xy: 537, 91
+  size: 68, 173
+  orig: 69, 205
+  offset: 0, 27
+  index: -1
+juejia_ci_05
+  rotate: true
+  xy: 2, 64
+  size: 64, 155
+  orig: 69, 205
+  offset: 1, 46
+  index: -1
+y00001
+  rotate: false
+  xy: 332, 15
+  size: 105, 58
+  orig: 139, 82
+  offset: 13, 11
+  index: -1
+y00002
+  rotate: true
+  xy: 967, 252
+  size: 118, 53
+  orig: 139, 82
+  offset: 7, 16
+  index: -1
+y00004
+  rotate: false
+  xy: 884, 14
+  size: 103, 58
+  orig: 139, 82
+  offset: 28, 16
+  index: -1
+y00006
+  rotate: false
+  xy: 2, 9
+  size: 104, 53
+  orig: 139, 82
+  offset: 28, 19
+  index: -1
+yuejia_quan_00
+  rotate: false
+  xy: 989, 6
+  size: 28, 66
+  orig: 50, 102
+  offset: 21, 20
+  index: -1
+yuejia_xz_00
+  rotate: false
+  xy: 884, 74
+  size: 125, 65
+  orig: 171, 71
+  offset: 24, 0
+  index: -1
+yuejia_xz_01
+  rotate: false
+  xy: 2, 130
+  size: 160, 67
+  orig: 171, 71
+  offset: 7, 0
+  index: -1
+yuejia_xz_02
+  rotate: false
+  xy: 534, 26
+  size: 148, 63
+  orig: 171, 71
+  offset: 2, 3
+  index: -1

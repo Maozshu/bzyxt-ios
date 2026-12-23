@@ -1,0 +1,41 @@
+
+1020_st.png
+size: 128, 256
+format: RGBA8888
+filter: Linear, Linear
+repeat: none
+guang
+  rotate: false
+  xy:  2, 120
+  size: 60, 60
+  orig: 60, 60
+  offset: 0, 0
+  index: -1
+huaban
+  rotate: true
+  xy:  116, 120
+  size: 14, 8
+  orig: 14, 8
+  offset: 0, 0
+  index: -1
+xianxian
+  rotate: true
+  xy:  2, 2
+  size: 116, 118
+  orig: 120, 120
+  offset: 4, 2
+  index: -1
+xiaoHD
+  rotate: true
+  xy:  64, 120
+  size: 20, 27
+  orig: 20, 27
+  offset: 0, 0
+  index: -1
+xiaohuanduo01
+  rotate: false
+  xy:  93, 120
+  size: 21, 21
+  orig: 21, 21
+  offset: 0, 0
+  index: -1

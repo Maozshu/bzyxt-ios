@@ -1,0 +1,90 @@
+
+1620atk.png
+size: 372,372
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+mvyanwu_00
+  rotate: false
+  xy: 87, 246
+  size: 79, 124
+  orig: 85, 128
+  offset: 0, 0
+  index: -1
+mvyanwu_02
+  rotate: false
+  xy: 86, 119
+  size: 82, 124
+  orig: 85, 128
+  offset: 0, 0
+  index: -1
+mvyanwu_04
+  rotate: false
+  xy: 170, 123
+  size: 81, 122
+  orig: 85, 128
+  offset: 1, 0
+  index: -1
+mvyanwu_06
+  rotate: false
+  xy: 2, 245
+  size: 83, 125
+  orig: 85, 128
+  offset: 0, 0
+  index: -1
+mvyanwu_08
+  rotate: true
+  xy: 2, 33
+  size: 83, 123
+  orig: 85, 128
+  offset: 0, 0
+  index: -1
+mvyanwu_10
+  rotate: false
+  xy: 2, 118
+  size: 82, 125
+  orig: 85, 128
+  offset: 0, 0
+  index: -1
+mvyanwu_12
+  rotate: true
+  xy: 127, 35
+  size: 82, 122
+  orig: 85, 128
+  offset: 2, 0
+  index: -1
+mvyanwu_14
+  rotate: false
+  xy: 168, 247
+  size: 82, 123
+  orig: 85, 128
+  offset: 2, 0
+  index: -1
+mvyanwu_16
+  rotate: false
+  xy: 252, 248
+  size: 81, 122
+  orig: 85, 128
+  offset: 2, 0
+  index: -1
+mvyanwu_18
+  rotate: false
+  xy: 253, 124
+  size: 81, 122
+  orig: 85, 128
+  offset: 1, 0
+  index: -1
+shuiwen
+  rotate: false
+  xy: 253, 63
+  size: 59, 59
+  orig: 64, 64
+  offset: 3, 2
+  index: -1
+shuiwen2
+  rotate: false
+  xy: 251, 2
+  size: 59, 59
+  orig: 64, 64
+  offset: 3, 2
+  index: -1

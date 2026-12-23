@@ -1,0 +1,62 @@
+
+lhyanwu.png
+size: 780,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+3013_sy_00
+  rotate: false
+  xy: 681, 2
+  size: 49, 49
+  orig: 130, 130
+  offset: 44, 45
+  index: -1
+3013_sy_01
+  rotate: false
+  xy: 588, 29
+  size: 91, 94
+  orig: 130, 130
+  offset: 23, 23
+  index: -1
+3013_sy_02
+  rotate: true
+  xy: 255, 4
+  size: 119, 116
+  orig: 130, 130
+  offset: 8, 12
+  index: -1
+3013_sy_03
+  rotate: false
+  xy: 2, 2
+  size: 129, 121
+  orig: 130, 130
+  offset: 0, 5
+  index: -1
+3013_sy_04
+  rotate: true
+  xy: 133, 2
+  size: 121, 120
+  orig: 130, 130
+  offset: 7, 6
+  index: -1
+3013_sy_05
+  rotate: true
+  xy: 373, 8
+  size: 115, 109
+  orig: 130, 130
+  offset: 10, 10
+  index: -1
+3013_sy_06
+  rotate: true
+  xy: 484, 15
+  size: 108, 102
+  orig: 130, 130
+  offset: 13, 14
+  index: -1
+3013_sy_07
+  rotate: true
+  xy: 681, 53
+  size: 70, 97
+  orig: 130, 130
+  offset: 15, 16
+  index: -1

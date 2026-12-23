@@ -1,0 +1,41 @@
+
+Qciqiangguang.png
+size: 256,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ciqiangguang_00
+  rotate: true
+  xy: 2, 2
+  size: 31, 57
+  orig: 180, 180
+  offset: 82, 33
+  index: -1
+ciqiangguang_01
+  rotate: false
+  xy: 2, 92
+  size: 59, 146
+  orig: 180, 180
+  offset: 57, 16
+  index: -1
+ciqiangguang_02
+  rotate: false
+  xy: 63, 106
+  size: 57, 132
+  orig: 180, 180
+  offset: 64, 10
+  index: -1
+ciqiangguang_03
+  rotate: true
+  xy: 2, 35
+  size: 55, 125
+  orig: 180, 180
+  offset: 69, 0
+  index: -1
+ciqiangguang_04
+  rotate: true
+  xy: 61, 5
+  size: 28, 49
+  orig: 180, 180
+  offset: 78, 66
+  index: -1

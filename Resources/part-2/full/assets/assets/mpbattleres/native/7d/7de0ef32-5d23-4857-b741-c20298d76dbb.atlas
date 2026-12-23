@@ -1,0 +1,76 @@
+
+QtiannvSH.png
+size: 136,308
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Bianxuanfeng_01
+  rotate: true
+  xy: 69, 35
+  size: 121, 62
+  orig: 162, 66
+  offset: 38, 4
+  index: -1
+Bianxuanfeng_02
+  rotate: true
+  xy: 2, 142
+  size: 162, 65
+  orig: 162, 66
+  offset: 0, 0
+  index: -1
+Bianxuanfeng_03
+  rotate: true
+  xy: 69, 158
+  size: 146, 59
+  orig: 162, 66
+  offset: 7, 7
+  index: -1
+KFZ_01
+  rotate: false
+  xy: 2, 72
+  size: 35, 33
+  orig: 38, 36
+  offset: 2, 2
+  index: -1
+KFZ_02
+  rotate: true
+  xy: 2, 37
+  size: 33, 34
+  orig: 38, 36
+  offset: 3, 1
+  index: -1
+KFZ_03
+  rotate: true
+  xy: 2, 2
+  size: 33, 34
+  orig: 38, 36
+  offset: 3, 1
+  index: -1
+hua_00
+  rotate: true
+  xy: 67, 2
+  size: 31, 34
+  orig: 37, 37
+  offset: 4, 2
+  index: -1
+zhuanying01
+  rotate: false
+  xy: 39, 65
+  size: 27, 40
+  orig: 37, 40
+  offset: 0, 0
+  index: -1
+zhuanying02
+  rotate: true
+  xy: 2, 107
+  size: 33, 40
+  orig: 37, 40
+  offset: 2, 0
+  index: -1
+zhuanying03
+  rotate: false
+  xy: 38, 23
+  size: 27, 40
+  orig: 37, 40
+  offset: 10, 0
+  index: -1

@@ -1,0 +1,97 @@
+
+Qfumo.png
+size: 1024,360
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+texiao/1036bz_00
+  rotate: false
+  xy: 236, 134
+  size: 194, 159
+  orig: 240, 200
+  offset: 27, 20
+  index: -1
+texiao/1036bz_02
+  rotate: false
+  xy: 2, 166
+  size: 232, 189
+  orig: 240, 200
+  offset: 6, 6
+  index: -1
+texiao/1036bz_04
+  rotate: false
+  xy: 432, 147
+  size: 183, 146
+  orig: 240, 200
+  offset: 15, 25
+  index: -1
+texiao/1036bz_06
+  rotate: false
+  xy: 617, 161
+  size: 161, 132
+  orig: 240, 200
+  offset: 35, 25
+  index: -1
+texiao/suojingang
+  rotate: true
+  xy: 236, 295
+  size: 61, 712
+  orig: 61, 712
+  offset: 0, 0
+  index: -1
+texiao/suoliancy_01
+  rotate: false
+  xy: 780, 142
+  size: 240, 74
+  orig: 240, 80
+  offset: 0, 2
+  index: -1
+texiao/suoliancy_02
+  rotate: false
+  xy: 780, 218
+  size: 240, 75
+  orig: 240, 80
+  offset: 0, 4
+  index: -1
+texiao/suoliancy_03
+  rotate: false
+  xy: 432, 72
+  size: 237, 73
+  orig: 240, 80
+  offset: 3, 7
+  index: -1
+texiao/suoliancy_04
+  rotate: false
+  xy: 2, 17
+  size: 224, 73
+  orig: 240, 80
+  offset: 16, 7
+  index: -1
+texiao/suoliancy_05
+  rotate: false
+  xy: 2, 92
+  size: 231, 72
+  orig: 240, 80
+  offset: 9, 8
+  index: -1
+texiao/suoliancy_06
+  rotate: false
+  xy: 671, 68
+  size: 233, 72
+  orig: 240, 80
+  offset: 7, 8
+  index: -1
+texiao/suoliancy_07
+  rotate: false
+  xy: 228, 4
+  size: 229, 66
+  orig: 240, 80
+  offset: 11, 13
+  index: -1
+texiao/suoliancy_08
+  rotate: false
+  xy: 459, 3
+  size: 215, 63
+  orig: 240, 80
+  offset: 23, 13
+  index: -1

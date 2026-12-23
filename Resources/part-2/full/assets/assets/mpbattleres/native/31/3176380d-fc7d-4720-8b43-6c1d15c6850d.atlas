@@ -1,0 +1,55 @@
+
+QwuhuaXS.png
+size: 384,64
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+yan01
+  rotate: false
+  xy: 335, 13
+  size: 44, 47
+  orig: 67, 68
+  offset: 14, 12
+  index: -1
+yan02
+  rotate: false
+  xy: 231, 6
+  size: 52, 54
+  orig: 67, 68
+  offset: 9, 8
+  index: -1
+yan03
+  rotate: false
+  xy: 121, 3
+  size: 55, 57
+  orig: 67, 68
+  offset: 7, 6
+  index: -1
+yan04
+  rotate: false
+  xy: 62, 2
+  size: 57, 58
+  orig: 67, 68
+  offset: 6, 6
+  index: -1
+yan05
+  rotate: false
+  xy: 2, 2
+  size: 58, 58
+  orig: 67, 68
+  offset: 5, 6
+  index: -1
+yan06
+  rotate: true
+  xy: 178, 3
+  size: 57, 51
+  orig: 67, 68
+  offset: 5, 13
+  index: -1
+yan07
+  rotate: true
+  xy: 285, 2
+  size: 58, 48
+  orig: 67, 68
+  offset: 5, 16
+  index: -1

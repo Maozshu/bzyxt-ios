@@ -1,0 +1,139 @@
+
+1178atk.png
+size: 1072,532
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+texiao/1178/1178duqi_00
+  rotate: false
+  xy: 212, 170
+  size: 193, 160
+  orig: 210, 160
+  offset: 0, 0
+  index: -1
+texiao/1178/1178duqi_02
+  rotate: false
+  xy: 407, 279
+  size: 192, 160
+  orig: 210, 160
+  offset: 0, 0
+  index: -1
+texiao/1178/1178duqi_04
+  rotate: false
+  xy: 204, 12
+  size: 195, 156
+  orig: 210, 160
+  offset: 0, 4
+  index: -1
+texiao/1178/1178duqi_06
+  rotate: false
+  xy: 0, 23
+  size: 202, 152
+  orig: 210, 160
+  offset: 2, 8
+  index: -1
+texiao/1178/1178duqi_08
+  rotate: false
+  xy: 0, 177
+  size: 210, 153
+  orig: 210, 160
+  offset: 0, 7
+  index: -1
+texiao/1178/1178duqi_10
+  rotate: false
+  xy: 819, 154
+  size: 185, 146
+  orig: 210, 160
+  offset: 0, 14
+  index: -1
+texiao/1178/1178duqi_12
+  rotate: false
+  xy: 604, 149
+  size: 191, 147
+  orig: 210, 160
+  offset: 0, 13
+  index: -1
+texiao/1178/1178duqi_14
+  rotate: false
+  xy: 407, 121
+  size: 195, 156
+  orig: 210, 160
+  offset: 0, 4
+  index: -1
+texiao/1178/1178duwu_00
+  rotate: false
+  xy: 804, 41
+  size: 144, 111
+  orig: 256, 128
+  offset: 62, 3
+  index: -1
+texiao/1178/1178duwu_01
+  rotate: false
+  xy: 839, 421
+  size: 230, 110
+  orig: 256, 128
+  offset: 14, 3
+  index: -1
+texiao/1178/1178duwu_03
+  rotate: false
+  xy: 601, 298
+  size: 216, 121
+  orig: 256, 128
+  offset: 21, 3
+  index: -1
+texiao/1178/1178duwu_05
+  rotate: false
+  xy: 604, 26
+  size: 198, 121
+  orig: 256, 128
+  offset: 30, 2
+  index: -1
+texiao/1178/1178duwu_07
+  rotate: false
+  xy: 401, 0
+  size: 200, 119
+  orig: 256, 128
+  offset: 29, 3
+  index: -1
+texiao/1178/1178duwu_09
+  rotate: false
+  xy: 819, 302
+  size: 206, 117
+  orig: 256, 128
+  offset: 26, 6
+  index: -1
+texiao/1178/1178guanzi
+  rotate: false
+  xy: 950, 16
+  size: 113, 136
+  orig: 150, 150
+  offset: 22, 7
+  index: -1
+texiao/1178/1178wugu_00
+  rotate: false
+  xy: 0, 421
+  size: 311, 110
+  orig: 318, 115
+  offset: 7, 4
+  index: -1
+texiao/1178/1178wugu_01
+  rotate: false
+  xy: 313, 441
+  size: 291, 90
+  orig: 318, 115
+  offset: 8, 8
+  index: -1
+texiao/1178/1178wugu_02
+  rotate: false
+  xy: 0, 332
+  size: 300, 87
+  orig: 318, 115
+  offset: 14, 14
+  index: -1
+texiao/1178/1178wugu_03
+  rotate: false
+  xy: 606, 421
+  size: 231, 110
+  orig: 318, 115
+  offset: 0, 0
+  index: -1

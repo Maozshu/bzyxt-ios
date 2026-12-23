@@ -1,0 +1,41 @@
+
+3029AjianQ.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+3029jianling02
+  rotate: false
+  xy: 149, 2
+  size: 592, 407
+  orig: 592, 407
+  offset: 0, 0
+  index: -1
+jianbasejg2_00
+  rotate: false
+  xy: 2, 408
+  size: 357, 359
+  orig: 386, 386
+  offset: 6, 6
+  index: -1
+jianbasejg2_01
+  rotate: true
+  xy: 361, 411
+  size: 356, 312
+  orig: 386, 386
+  offset: 7, 55
+  index: -1
+jianbasejg2_02
+  rotate: true
+  xy: 675, 437
+  size: 330, 264
+  orig: 386, 386
+  offset: 31, 101
+  index: -1
+jianbasejg2_03
+  rotate: true
+  xy: 685, 121
+  size: 314, 102
+  orig: 386, 386
+  offset: 35, 252
+  index: -1

@@ -1,0 +1,27 @@
+
+1010_st.png
+size: 256, 256
+format: RGBA8888
+filter: Linear, Linear
+repeat: none
+bingdun02
+  rotate: false
+  xy:  2, 2
+  size: 102, 137
+  orig: 102, 137
+  offset: 0, 0
+  index: -1
+bingduncs
+  rotate: false
+  xy:  2, 141
+  size: 83, 108
+  orig: 83, 108
+  offset: 0, 0
+  index: -1
+guang
+  rotate: false
+  xy:  87, 141
+  size: 60, 60
+  orig: 60, 60
+  offset: 0, 0
+  index: -1

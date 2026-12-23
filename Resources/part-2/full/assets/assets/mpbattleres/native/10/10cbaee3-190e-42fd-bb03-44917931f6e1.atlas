@@ -1,0 +1,153 @@
+
+Stianxg.png
+size: 144,352
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/duxie_beiji0001
+  rotate: true
+  xy: 80, 2
+  size: 27, 20
+  orig: 62, 62
+  offset: 16, 22
+  index: -1
+images/duxie_beiji0002
+  rotate: false
+  xy: 50, 6
+  size: 28, 23
+  orig: 62, 62
+  offset: 16, 19
+  index: -1
+images/duxie_beiji0003
+  rotate: false
+  xy: 102, 33
+  size: 39, 25
+  orig: 62, 62
+  offset: 12, 18
+  index: -1
+images/duxie_beiji0004
+  rotate: false
+  xy: 102, 6
+  size: 39, 25
+  orig: 62, 62
+  offset: 12, 18
+  index: -1
+images/duxie_beiji0005
+  rotate: true
+  xy: 108, 60
+  size: 43, 28
+  orig: 62, 62
+  offset: 9, 16
+  index: -1
+images/duxie_beiji0006
+  rotate: true
+  xy: 110, 105
+  size: 44, 30
+  orig: 62, 62
+  offset: 8, 15
+  index: -1
+images/duxie_beiji0007
+  rotate: false
+  xy: 2, 2
+  size: 46, 35
+  orig: 62, 62
+  offset: 8, 13
+  index: -1
+images/duxie_beiji0008
+  rotate: false
+  xy: 53, 31
+  size: 47, 35
+  orig: 62, 62
+  offset: 7, 13
+  index: -1
+images/duxie_beiji0009
+  rotate: false
+  xy: 2, 39
+  size: 49, 38
+  orig: 62, 62
+  offset: 7, 11
+  index: -1
+images/duxie_beiji0010
+  rotate: false
+  xy: 56, 68
+  size: 50, 38
+  orig: 62, 62
+  offset: 6, 11
+  index: -1
+images/duxie_beiji0011
+  rotate: false
+  xy: 2, 122
+  size: 52, 41
+  orig: 62, 62
+  offset: 5, 10
+  index: -1
+images/duxie_beiji0012
+  rotate: false
+  xy: 56, 108
+  size: 52, 41
+  orig: 62, 62
+  offset: 5, 10
+  index: -1
+images/duxie_beiji0013
+  rotate: false
+  xy: 81, 199
+  size: 55, 46
+  orig: 62, 62
+  offset: 4, 9
+  index: -1
+images/duxie_beiji0014
+  rotate: false
+  xy: 74, 151
+  size: 55, 46
+  orig: 62, 62
+  offset: 4, 9
+  index: -1
+images/duxie_beiji0015
+  rotate: false
+  xy: 83, 299
+  size: 59, 50
+  orig: 62, 62
+  offset: 2, 5
+  index: -1
+images/duxie_beiji0016
+  rotate: false
+  xy: 81, 247
+  size: 59, 50
+  orig: 62, 62
+  offset: 2, 5
+  index: -1
+images/duxiegu_beiji
+  rotate: true
+  xy: 2, 79
+  size: 41, 52
+  orig: 43, 53
+  offset: 1, 1
+  index: -1
+images/lingchan
+  rotate: true
+  xy: 2, 308
+  size: 41, 79
+  orig: 78, 79
+  offset: 18, 0
+  index: -1
+images/wugonggu_beiji
+  rotate: false
+  xy: 131, 151
+  size: 11, 46
+  orig: 13, 47
+  offset: 1, 1
+  index: -1
+images/yanjingshe
+  rotate: false
+  xy: 2, 165
+  size: 70, 66
+  orig: 78, 79
+  offset: 1, 6
+  index: -1
+images/zhizhu
+  rotate: true
+  xy: 2, 233
+  size: 73, 77
+  orig: 78, 79
+  offset: 2, 1
+  index: -1

@@ -1,0 +1,125 @@
+
+Qlmyyz.png
+size: 128,416
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+141_00
+  rotate: false
+  xy: 36, 98
+  size: 28, 29
+  orig: 40, 40
+  offset: 4, 4
+  index: -1
+141_01
+  rotate: true
+  xy: 30, 46
+  size: 24, 26
+  orig: 40, 40
+  offset: 6, 7
+  index: -1
+141_02
+  rotate: true
+  xy: 28, 24
+  size: 20, 23
+  orig: 40, 40
+  offset: 9, 7
+  index: -1
+141_03
+  rotate: false
+  xy: 25, 2
+  size: 20, 20
+  orig: 40, 40
+  offset: 10, 9
+  index: -1
+141_04
+  rotate: false
+  xy: 2, 7
+  size: 21, 21
+  orig: 40, 40
+  offset: 7, 7
+  index: -1
+141_05
+  rotate: false
+  xy: 34, 72
+  size: 29, 24
+  orig: 40, 40
+  offset: 6, 5
+  index: -1
+141_06
+  rotate: true
+  xy: 2, 54
+  size: 25, 26
+  orig: 40, 40
+  offset: 7, 9
+  index: -1
+141_07
+  rotate: true
+  xy: 2, 30
+  size: 22, 24
+  orig: 40, 40
+  offset: 11, 9
+  index: -1
+141_08
+  rotate: false
+  xy: 2, 81
+  size: 30, 20
+  orig: 40, 40
+  offset: 7, 10
+  index: -1
+141_09
+  rotate: false
+  xy: 2, 103
+  size: 32, 24
+  orig: 40, 40
+  offset: 3, 11
+  index: -1
+Sliumaizhi_04
+  rotate: false
+  xy: 53, 24
+  size: 11, 20
+  orig: 12, 21
+  offset: 0, 1
+  index: -1
+YYzhibo1_01
+  rotate: false
+  xy: 2, 399
+  size: 119, 15
+  orig: 123, 22
+  offset: 3, 4
+  index: -1
+YYzhibo_00
+  rotate: true
+  xy: 72, 139
+  size: 125, 49
+  orig: 140, 68
+  offset: 12, 10
+  index: -1
+YYzhibo_01
+  rotate: true
+  xy: 72, 266
+  size: 131, 50
+  orig: 140, 68
+  offset: 8, 8
+  index: -1
+YYzhibo_02
+  rotate: true
+  xy: 66, 6
+  size: 131, 59
+  orig: 140, 68
+  offset: 5, 4
+  index: -1
+YYzhibo_03
+  rotate: true
+  xy: 2, 129
+  size: 129, 62
+  orig: 140, 68
+  offset: 4, 3
+  index: -1
+YYzhibo_04
+  rotate: true
+  xy: 2, 260
+  size: 137, 68
+  orig: 140, 68
+  offset: 2, 0
+  index: -1

@@ -1,0 +1,97 @@
+
+friend_partner12.png
+size: 256,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+partner12_houfa
+  rotate: true
+  xy: 95, 82
+  size: 68, 104
+  orig: 68, 104
+  offset: 0, 0
+  index: -1
+partner12_shenti
+  rotate: 180
+  xy: 190, 67
+  size: 64, 78
+  orig: 64, 78
+  offset: 0, 0
+  index: -1
+partner12_shou01
+  rotate: 270
+  xy: 29, 3
+  size: 25, 31
+  orig: 25, 31
+  offset: 0, 0
+  index: -1
+partner12_shou02
+  rotate: true
+  xy: 10, 11
+  size: 28, 36
+  orig: 28, 36
+  offset: 0, 0
+  index: -1
+partner12_shou4
+  rotate: true
+  xy: 90, 12
+  size: 29, 36
+  orig: 29, 40
+  offset: 0, 0
+  index: -1
+partner12_tou
+  rotate: false
+  xy: 2, 65
+  size: 91, 84
+  orig: 91, 84
+  offset: 0, 0
+  index: -1
+partner12_youdabi
+  rotate: true
+  xy: 133, 37
+  size: 29, 41
+  orig: 29, 41
+  offset: 0, 0
+  index: -1
+partner12_youdatui
+  rotate: 270
+  xy: 48, 26
+  size: 29, 45
+  orig: 29, 81
+  offset: 0, 36
+  index: -1
+partner12_youxiaotui
+  rotate: true
+  xy: 145, 17
+  size: 23, 54
+  orig: 23, 68
+  offset: 0, 0
+  index: -1
+partner12_zuodabi
+  rotate: false
+  xy: 95, 43
+  size: 36, 37
+  orig: 36, 37
+  offset: 0, 0
+  index: -1
+partner12_zuodatui01
+  rotate: true
+  xy: 2, 33
+  size: 30, 47
+  orig: 30, 82
+  offset: 0, 35
+  index: -1
+partner12_zuojiao
+  rotate: 270
+  xy: 156, 42
+  size: 47, 72
+  orig: 47, 72
+  offset: 0, 0
+  index: -1
+partner12_zuotui
+  rotate: true
+  xy: 201, 24
+  size: 23, 53
+  orig: 23, 68
+  offset: 0, 0
+  index: -1

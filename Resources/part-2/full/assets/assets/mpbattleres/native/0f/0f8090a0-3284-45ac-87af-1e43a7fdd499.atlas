@@ -1,0 +1,13 @@
+
+Tshizixiu.png
+size: 64,32
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+zhenSSS
+  rotate: false
+  xy: 2, 2
+  size: 51, 14
+  orig: 56, 16
+  offset: 2, 1
+  index: -1

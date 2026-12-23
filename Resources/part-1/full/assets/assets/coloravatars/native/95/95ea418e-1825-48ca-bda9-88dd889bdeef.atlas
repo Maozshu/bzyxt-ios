@@ -1,0 +1,153 @@
+
+friend_partner28.png
+size: 512,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fp_28_L_arm1
+  rotate: false
+  xy: 156, 44
+  size: 50, 39
+  orig: 50, 39
+  offset: 0, 0
+  index: -1
+fp_28_L_arm2
+  rotate: false
+  xy: 405, 26
+  size: 27, 34
+  orig: 27, 34
+  offset: 0, 0
+  index: -1
+fp_28_L_leg
+  rotate: false
+  xy: 173, 102
+  size: 37, 36
+  orig: 37, 36
+  offset: 0, 0
+  index: -1
+fp_28_R_leg
+  rotate: false
+  xy: 173, 102
+  size: 37, 36
+  orig: 37, 36
+  offset: 0, 0
+  index: -1
+fp_28_L_pants
+  rotate: false
+  xy: 88, 77
+  size: 47, 55
+  orig: 47, 55
+  offset: 0, 0
+  index: -1
+fp_28_R_arm1
+  rotate: false
+  xy: 405, 99
+  size: 23, 41
+  orig: 23, 41
+  offset: 0, 0
+  index: -1
+fp_28_R_arm2
+  rotate: false
+  xy: 405, 62
+  size: 29, 35
+  orig: 29, 35
+  offset: 0, 0
+  index: -1
+fp_28_R_hand
+  rotate: false
+  xy: 421, 3
+  size: 29, 27
+  orig: 29, 27
+  offset: 0, 0
+  index: -1
+fp_28_R_pants
+  rotate: false
+  xy: 137, 84
+  size: 52, 55
+  orig: 52, 55
+  offset: 0, 0
+  index: -1
+fp_28_body
+  rotate: false
+  xy: 81, 1
+  size: 88, 74
+  orig: 88, 74
+  offset: 0, 0
+  index: -1
+fp_28_hair
+  rotate: false
+  xy: 191, 69
+  size: 28, 31
+  orig: 30, 31
+  offset: 0, 0
+  index: -1
+fp_28_head
+  rotate: false
+  xy: 0, 36
+  size: 90, 103
+  orig: 90, 103
+  offset: 0, 0
+  index: -1
+fp_28_liuhai1
+  rotate: false
+  xy: 429, 81
+  size: 19, 41
+  orig: 19, 41
+  offset: 0, 0
+  index: -1
+fp_28_liuhai2
+  rotate: false
+  xy: 67, 114
+  size: 8, 23
+  orig: 8, 23
+  offset: 0, 0
+  index: -1
+fp_28_liuhai3
+  rotate: false
+  xy: 0, 124
+  size: 8, 14
+  orig: 8, 15
+  offset: 0, 1
+  index: -1
+fp_28_pd
+  rotate: false
+  xy: 0, 2
+  size: 39, 35
+  orig: 39, 35
+  offset: 0, 0
+  index: -1
+gdfj_zhang_00
+  rotate: false
+  xy: 221, 0
+  size: 182, 139
+  orig: 256, 200
+  offset: 74, 25
+  index: -1
+gdfj_zhang_01
+  rotate: false
+  xy: 221, 141
+  size: 209, 179
+  orig: 256, 200
+  offset: 47, 6
+  index: -1
+gdfj_zhang_02
+  rotate: false
+  xy: 0, 140
+  size: 219, 181
+  orig: 256, 200
+  offset: 27, 6
+  index: -1
+gdfj_zhang_03
+  rotate: false
+  xy: 230, 322
+  size: 224, 180
+  orig: 256, 200
+  offset: 23, 6
+  index: -1
+gdfj_zhang_04
+  rotate: false
+  xy: 0, 323
+  size: 228, 179
+  orig: 256, 200
+  offset: 20, 6
+  index: -1

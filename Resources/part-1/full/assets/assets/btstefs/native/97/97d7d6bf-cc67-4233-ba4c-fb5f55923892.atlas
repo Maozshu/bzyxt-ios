@@ -1,0 +1,20 @@
+
+dongjie_eff.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1612_bing
+  rotate: false
+  xy: 2, 3
+  size: 256, 124
+  orig: 256, 128
+  offset: 0, 2
+  index: -1
+1612bs_00
+  rotate: false
+  xy: 260, 2
+  size: 51, 125
+  orig: 64, 128
+  offset: 6, 0
+  index: -1

@@ -1,0 +1,97 @@
+
+Yueyingtx3.png
+size: 144,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+yueyinghit2_0
+  rotate: false
+  xy: 138, 133
+  size: 3, 30
+  orig: 8, 88
+  offset: 3, 54
+  index: -1
+yueyinghit2_1
+  rotate: false
+  xy: 131, 183
+  size: 6, 70
+  orig: 8, 88
+  offset: 1, 17
+  index: -1
+yueyinghit2_2
+  rotate: false
+  xy: 134, 29
+  size: 4, 70
+  orig: 8, 88
+  offset: 2, 17
+  index: -1
+yueyinghit2_3
+  rotate: false
+  xy: 132, 101
+  size: 4, 80
+  orig: 8, 88
+  offset: 2, 8
+  index: -1
+yueyinghit2_4
+  rotate: false
+  xy: 139, 165
+  size: 2, 88
+  orig: 8, 88
+  offset: 3, 0
+  index: -1
+yueyinghit_00
+  rotate: true
+  xy: 81, 128
+  size: 63, 45
+  orig: 84, 62
+  offset: 6, 0
+  index: -1
+yueyinghit_01
+  rotate: false
+  xy: 2, 69
+  size: 76, 57
+  orig: 84, 62
+  offset: 3, 0
+  index: -1
+yueyinghit_02
+  rotate: false
+  xy: 2, 128
+  size: 77, 61
+  orig: 84, 62
+  offset: 2, 0
+  index: -1
+yueyinghit_03
+  rotate: false
+  xy: 2, 191
+  size: 76, 62
+  orig: 84, 62
+  offset: 4, 0
+  index: -1
+yueyinghit_04
+  rotate: false
+  xy: 2, 7
+  size: 71, 60
+  orig: 84, 62
+  offset: 7, 0
+  index: -1
+yueyinghit_05
+  rotate: true
+  xy: 75, 2
+  size: 65, 57
+  orig: 84, 62
+  offset: 11, 0
+  index: -1
+yueyinghit_06
+  rotate: true
+  xy: 80, 193
+  size: 60, 49
+  orig: 84, 62
+  offset: 14, 5
+  index: -1
+yueyinghit_07
+  rotate: false
+  xy: 80, 96
+  size: 50, 30
+  orig: 84, 62
+  offset: 24, 7
+  index: -1

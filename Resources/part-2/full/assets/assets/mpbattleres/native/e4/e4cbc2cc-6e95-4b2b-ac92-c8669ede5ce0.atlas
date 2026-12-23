@@ -1,0 +1,48 @@
+
+QkanglongYH.png
+size: 124,144
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Qlong_02
+  rotate: false
+  xy: 2, 56
+  size: 70, 83
+  orig: 93, 93
+  offset: 12, 9
+  index: -1
+qishouA_00
+  rotate: true
+  xy: 108, 39
+  size: 18, 13
+  orig: 62, 62
+  offset: 4, 37
+  index: -1
+qishouA_01
+  rotate: false
+  xy: 2, 2
+  size: 54, 52
+  orig: 62, 62
+  offset: 1, 2
+  index: -1
+qishouA_02
+  rotate: true
+  xy: 74, 91
+  size: 48, 42
+  orig: 62, 62
+  offset: 6, 12
+  index: -1
+qishouA_03
+  rotate: false
+  xy: 58, 10
+  size: 48, 44
+  orig: 62, 62
+  offset: 7, 9
+  index: -1
+qishouA_04
+  rotate: false
+  xy: 74, 59
+  size: 45, 30
+  orig: 62, 62
+  offset: 10, 23
+  index: -1

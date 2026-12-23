@@ -1,0 +1,20 @@
+
+Qlongzhang.png
+size: 124,44
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+longtoufengS
+  rotate: false
+  xy: 72, 2
+  size: 49, 38
+  orig: 54, 42
+  offset: 3, 2
+  index: -1
+longtoufengS2
+  rotate: false
+  xy: 2, 10
+  size: 68, 30
+  orig: 73, 36
+  offset: 2, 3
+  index: -1

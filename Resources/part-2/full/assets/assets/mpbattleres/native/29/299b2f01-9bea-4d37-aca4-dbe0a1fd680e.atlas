@@ -1,0 +1,76 @@
+
+Qsanhuajuding.png
+size: 724,80
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+lianhua_03
+  rotate: true
+  xy: 695, 45
+  size: 33, 25
+  orig: 34, 25
+  offset: 1, 0
+  index: -1
+sanhua_06
+  rotate: false
+  xy: 619, 3
+  size: 74, 75
+  orig: 78, 78
+  offset: 2, 2
+  index: -1
+sanhua_07
+  rotate: false
+  xy: 542, 3
+  size: 75, 75
+  orig: 78, 78
+  offset: 2, 2
+  index: -1
+sanhua_08
+  rotate: true
+  xy: 80, 2
+  size: 76, 75
+  orig: 78, 78
+  offset: 1, 2
+  index: -1
+sanhua_09
+  rotate: true
+  xy: 157, 2
+  size: 76, 75
+  orig: 78, 78
+  offset: 1, 2
+  index: -1
+sanhua_10
+  rotate: true
+  xy: 234, 2
+  size: 76, 75
+  orig: 78, 78
+  offset: 1, 2
+  index: -1
+sanhua_11
+  rotate: true
+  xy: 311, 2
+  size: 76, 75
+  orig: 78, 78
+  offset: 1, 2
+  index: -1
+sanhua_12
+  rotate: false
+  xy: 2, 2
+  size: 76, 76
+  orig: 78, 78
+  offset: 1, 2
+  index: -1
+sanhua_13
+  rotate: true
+  xy: 388, 2
+  size: 76, 75
+  orig: 78, 78
+  offset: 1, 2
+  index: -1
+sanhua_14
+  rotate: false
+  xy: 465, 3
+  size: 75, 75
+  orig: 78, 78
+  offset: 1, 2
+  index: -1

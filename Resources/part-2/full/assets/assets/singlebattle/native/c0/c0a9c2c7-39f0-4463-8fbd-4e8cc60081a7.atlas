@@ -1,0 +1,97 @@
+
+1280atk.png
+size: 408,408
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1280_duzi
+  rotate: true
+  xy: 296, 50
+  size: 139, 101
+  orig: 139, 101
+  offset: 0, 0
+  index: -1
+1280_sh
+  rotate: false
+  xy: 356, 20
+  size: 27, 28
+  orig: 27, 28
+  offset: 0, 0
+  index: -1
+1280_shoubi
+  rotate: true
+  xy: 296, 5
+  size: 43, 58
+  orig: 43, 58
+  offset: 0, 0
+  index: -1
+1280_tou
+  rotate: false
+  xy: 98, 49
+  size: 102, 66
+  orig: 102, 66
+  offset: 0, 0
+  index: -1
+1280_tui
+  rotate: true
+  xy: 116, 199
+  size: 52, 59
+  orig: 52, 59
+  offset: 0, 0
+  index: -1
+yanwuzadi_00
+  rotate: false
+  xy: 0, 220
+  size: 114, 31
+  orig: 225, 100
+  offset: 48, 15
+  index: -1
+yanwuzadi_02
+  rotate: false
+  xy: 0, 253
+  size: 184, 58
+  orig: 225, 100
+  offset: 17, 14
+  index: -1
+yanwuzadi_04
+  rotate: false
+  xy: 0, 117
+  size: 210, 78
+  orig: 225, 100
+  offset: 6, 8
+  index: -1
+yanwuzadi_06
+  rotate: true
+  xy: 313, 191
+  size: 215, 84
+  orig: 225, 100
+  offset: 4, 6
+  index: -1
+yanwuzadi_08
+  rotate: false
+  xy: 0, 313
+  size: 215, 93
+  orig: 225, 100
+  offset: 4, 2
+  index: -1
+yanwuzadi_10
+  rotate: true
+  xy: 217, 197
+  size: 209, 94
+  orig: 225, 100
+  offset: 7, 2
+  index: -1
+yanwuzadi_12
+  rotate: true
+  xy: 212, 0
+  size: 195, 82
+  orig: 225, 100
+  offset: 15, 6
+  index: -1
+zhenmang_00
+  rotate: true
+  xy: 0, 15
+  size: 100, 96
+  orig: 100, 100
+  offset: 0, 3
+  index: -1

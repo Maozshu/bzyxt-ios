@@ -1,0 +1,13 @@
+
+shengzhang_3921.png
+size: 64,104
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+mantuoluo_01
+  rotate: false
+  xy: 2, 2
+  size: 60, 98
+  orig: 150, 150
+  offset: 45, 3
+  index: -1

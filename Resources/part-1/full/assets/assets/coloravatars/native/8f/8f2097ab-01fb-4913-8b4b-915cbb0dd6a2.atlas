@@ -1,0 +1,62 @@
+
+mount_1013.png
+size: 322,140
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+SSB_01
+  rotate: false
+  xy: 125, 71
+  size: 144, 67
+  orig: 144, 67
+  offset: 0, 0
+  index: -1
+SSB_01_1
+  rotate: false
+  xy: 125, 3
+  size: 144, 66
+  orig: 144, 67
+  offset: 0, 1
+  index: -1
+SSB_02
+  rotate: false
+  xy: 2, 46
+  size: 121, 92
+  orig: 121, 92
+  offset: 0, 0
+  index: -1
+SSB_03
+  rotate: true
+  xy: 271, 74
+  size: 64, 49
+  orig: 64, 49
+  offset: 0, 0
+  index: -1
+SSB_04
+  rotate: false
+  xy: 2, 18
+  size: 79, 26
+  orig: 79, 26
+  offset: 0, 0
+  index: -1
+SSB_05
+  rotate: false
+  xy: 83, 3
+  size: 38, 41
+  orig: 38, 41
+  offset: 0, 0
+  index: -1
+SSB_06
+  rotate: false
+  xy: 271, 17
+  size: 49, 55
+  orig: 49, 57
+  offset: 0, 2
+  index: -1
+dian
+  rotate: false
+  xy: 2, 2
+  size: 14, 14
+  orig: 16, 16
+  offset: 1, 1
+  index: -1

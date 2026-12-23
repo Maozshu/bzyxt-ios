@@ -1,0 +1,139 @@
+
+Qslx.png
+size: 368,280
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+suoliankb
+  rotate: true
+  xy: 197, 6
+  size: 33, 55
+  orig: 34, 55
+  offset: 1, 0
+  index: -1
+suolianlj_01
+  rotate: false
+  xy: 202, 41
+  size: 58, 52
+  orig: 99, 63
+  offset: 37, 5
+  index: -1
+suolianlj_02
+  rotate: true
+  xy: 311, 28
+  size: 48, 50
+  orig: 99, 63
+  offset: 49, 7
+  index: -1
+suolianlj_03
+  rotate: false
+  xy: 282, 229
+  size: 81, 47
+  orig: 99, 63
+  offset: 16, 11
+  index: -1
+suolianlj_04
+  rotate: true
+  xy: 145, 13
+  size: 62, 50
+  orig: 99, 63
+  offset: 5, 7
+  index: -1
+suolianlj_05
+  rotate: true
+  xy: 94, 2
+  size: 64, 49
+  orig: 99, 63
+  offset: 7, 4
+  index: -1
+suoliansz0001
+  rotate: true
+  xy: 262, 39
+  size: 54, 47
+  orig: 146, 71
+  offset: 5, 16
+  index: -1
+suoliansz0002
+  rotate: true
+  xy: 202, 95
+  size: 113, 64
+  orig: 146, 71
+  offset: 3, 4
+  index: -1
+suoliansz0003
+  rotate: false
+  xy: 2, 208
+  size: 138, 68
+  orig: 146, 71
+  offset: 4, 2
+  index: -1
+suoliansz0004
+  rotate: true
+  xy: 2, 67
+  size: 139, 67
+  orig: 146, 71
+  offset: 5, 2
+  index: -1
+suoliansz0005
+  rotate: true
+  xy: 71, 68
+  size: 138, 64
+  orig: 146, 71
+  offset: 6, 4
+  index: -1
+suoliansz0006
+  rotate: false
+  xy: 142, 210
+  size: 138, 66
+  orig: 146, 71
+  offset: 7, 2
+  index: -1
+suoliansz0007
+  rotate: true
+  xy: 137, 77
+  size: 129, 63
+  orig: 146, 71
+  offset: 13, 3
+  index: -1
+suoliansz0008
+  rotate: false
+  xy: 2, 2
+  size: 90, 63
+  orig: 146, 71
+  offset: 52, 3
+  index: -1
+suoliansz0009
+  rotate: false
+  xy: 311, 78
+  size: 54, 57
+  orig: 146, 71
+  offset: 77, 2
+  index: -1
+suoliansz0010
+  rotate: true
+  xy: 254, 16
+  size: 21, 36
+  orig: 146, 71
+  offset: 108, 4
+  index: -1
+zhuanDDD_00
+  rotate: true
+  xy: 336, 137
+  size: 90, 28
+  orig: 95, 36
+  offset: 2, 2
+  index: -1
+zhuanDDD_01
+  rotate: true
+  xy: 303, 138
+  size: 89, 31
+  orig: 95, 36
+  offset: 5, 4
+  index: -1
+zhuanDDD_02
+  rotate: true
+  xy: 268, 116
+  size: 92, 33
+  orig: 95, 36
+  offset: 1, 0
+  index: -1

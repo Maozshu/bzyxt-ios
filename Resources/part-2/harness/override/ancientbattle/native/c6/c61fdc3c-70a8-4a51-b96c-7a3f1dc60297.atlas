@@ -1,0 +1,20 @@
+
+2660_st.png
+size: 124,248
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+2660_xuesz2_00
+  rotate: false
+  xy: 2, 124
+  size: 120, 120
+  orig: 128, 128
+  offset: 4, 2
+  index: -1
+2660_xuesz_00
+  rotate: false
+  xy: 2, 2
+  size: 120, 120
+  orig: 128, 128
+  offset: 4, 2
+  index: -1

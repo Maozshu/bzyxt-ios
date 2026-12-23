@@ -1,0 +1,20 @@
+
+chuilian.png
+size: 728,392
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+duanzao01
+  rotate: false
+  xy: 2, 2
+  size: 360, 386
+  orig: 360, 386
+  offset: 0, 0
+  index: -1
+duanzao02
+  rotate: false
+  xy: 364, 2
+  size: 360, 386
+  orig: 360, 386
+  offset: 0, 0
+  index: -1

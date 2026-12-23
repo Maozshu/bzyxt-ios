@@ -1,0 +1,20 @@
+
+SdianX.png
+size: 88,52
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+huan_00
+  rotate: false
+  xy: 2, 2
+  size: 47, 47
+  orig: 47, 47
+  offset: 0, 0
+  index: -1
+sanhuaA
+  rotate: true
+  xy: 51, 13
+  size: 36, 34
+  orig: 41, 41
+  offset: 3, 3
+  index: -1

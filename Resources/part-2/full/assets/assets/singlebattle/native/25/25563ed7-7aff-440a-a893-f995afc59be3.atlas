@@ -1,0 +1,125 @@
+
+1048atk.png
+size: 1548,1548
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+quanTX/1048/1048bamen_26
+  rotate: true
+  xy: 2, 1276
+  size: 209, 249
+  orig: 400, 360
+  offset: 95, 37
+  index: -1
+quanTX/1048/1048bamen_27
+  rotate: true
+  xy: 600, 924
+  size: 291, 297
+  orig: 400, 360
+  offset: 68, 2
+  index: -1
+quanTX/1048/1048bamen_28
+  rotate: true
+  xy: 637, 619
+  size: 302, 320
+  orig: 400, 360
+  offset: 57, 2
+  index: -1
+quanTX/1048/1048bamen_29
+  rotate: false
+  xy: 959, 614
+  size: 317, 307
+  orig: 400, 360
+  offset: 53, 3
+  index: -1
+quanTX/1048/1048bamen_30
+  rotate: false
+  xy: 899, 923
+  size: 343, 292
+  orig: 400, 360
+  offset: 42, 3
+  index: -1
+quanTX/1048/1048bamen_31
+  rotate: false
+  xy: 298, 626
+  size: 337, 296
+  orig: 400, 360
+  offset: 60, 3
+  index: -1
+quanTX/1048/1048bamen_32
+  rotate: true
+  xy: 1244, 923
+  size: 292, 294
+  orig: 400, 360
+  offset: 67, 10
+  index: -1
+quanTX/1048/1048bamen_33
+  rotate: true
+  xy: 2, 638
+  size: 293, 294
+  orig: 400, 360
+  offset: 65, 12
+  index: -1
+quanTX/1048/1048bamen_34
+  rotate: true
+  xy: 2, 933
+  size: 286, 298
+  orig: 400, 360
+  offset: 66, 12
+  index: -1
+quanTX/1048/1048bamen_35
+  rotate: true
+  xy: 302, 929
+  size: 288, 296
+  orig: 400, 360
+  offset: 64, 14
+  index: -1
+quanTX/1048/1048bamen_36
+  rotate: true
+  xy: 253, 1221
+  size: 258, 295
+  orig: 400, 360
+  offset: 73, 15
+  index: -1
+quanTX/1048/1048bamen_37
+  rotate: true
+  xy: 550, 1219
+  size: 260, 293
+  orig: 400, 360
+  offset: 72, 14
+  index: -1
+quanTX/1048/1048bamen_38
+  rotate: true
+  xy: 845, 1217
+  size: 260, 293
+  orig: 400, 360
+  offset: 72, 12
+  index: -1
+quanTX/1048/1048bamen_40
+  rotate: true
+  xy: 1140, 1217
+  size: 260, 294
+  orig: 400, 360
+  offset: 72, 9
+  index: -1
+quanTX/1048/1048quan_00
+  rotate: false
+  xy: 1036, 1479
+  size: 509, 66
+  orig: 528, 72
+  offset: 7, 2
+  index: -1
+quanTX/1048/1048quan_01
+  rotate: false
+  xy: 523, 1481
+  size: 511, 64
+  orig: 528, 72
+  offset: 6, 3
+  index: -1
+quanTX/1048/1048quan_02
+  rotate: false
+  xy: 2, 1487
+  size: 519, 58
+  orig: 528, 72
+  offset: 2, 4
+  index: -1

@@ -1,0 +1,27 @@
+
+1017_st.png
+size: 256, 256
+format: RGBA8888
+filter: Linear, Linear
+repeat: none
+jianqics
+  rotate: true
+  xy:  2, 161
+  size: 65, 143
+  orig: 81, 179
+  offset: 8, 18
+  index: -1
+jianqics02
+  rotate: true
+  xy:  71, 2
+  size: 65, 157
+  orig: 81, 179
+  offset: 9, 20
+  index: -1
+jianqics03
+  rotate: false
+  xy:  2, 2
+  size: 67, 157
+  orig: 81, 179
+  offset: 8, 22
+  index: -1

@@ -1,0 +1,118 @@
+
+Daomiejuetx1.png
+size: 512,492
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+miejue_hit1_00
+  rotate: true
+  xy: 142, 4
+  size: 103, 109
+  orig: 144, 120
+  offset: 6, 7
+  index: -1
+miejue_hit1_01
+  rotate: false
+  xy: 2, 210
+  size: 139, 113
+  orig: 144, 120
+  offset: 5, 4
+  index: -1
+miejue_hit1_02
+  rotate: false
+  xy: 173, 211
+  size: 140, 114
+  orig: 144, 120
+  offset: 4, 4
+  index: -1
+miejue_hit1_03
+  rotate: false
+  xy: 2, 102
+  size: 138, 106
+  orig: 144, 120
+  offset: 6, 9
+  index: -1
+miejue_hit1_04
+  rotate: false
+  xy: 301, 84
+  size: 121, 99
+  orig: 144, 120
+  offset: 21, 14
+  index: -1
+miejue_hit1_05
+  rotate: true
+  xy: 424, 83
+  size: 100, 84
+  orig: 144, 120
+  offset: 36, 23
+  index: -1
+miejue_hit1_06
+  rotate: false
+  xy: 383, 17
+  size: 57, 64
+  orig: 144, 120
+  offset: 57, 34
+  index: -1
+miejue_hit1_07
+  rotate: false
+  xy: 442, 25
+  size: 52, 56
+  orig: 144, 120
+  offset: 56, 38
+  index: -1
+miejuepg_dg2_01
+  rotate: false
+  xy: 173, 327
+  size: 169, 163
+  orig: 180, 180
+  offset: 10, 1
+  index: -1
+miejuepg_dg2_02
+  rotate: false
+  xy: 2, 325
+  size: 169, 165
+  orig: 180, 180
+  offset: 9, 0
+  index: -1
+miejuepg_dg2_03
+  rotate: true
+  xy: 344, 331
+  size: 159, 158
+  orig: 180, 180
+  offset: 7, 0
+  index: -1
+miejuepg_dg2_04
+  rotate: false
+  xy: 344, 185
+  size: 158, 144
+  orig: 180, 180
+  offset: 6, 1
+  index: -1
+miejuepg_dg2_05
+  rotate: false
+  xy: 143, 109
+  size: 156, 100
+  orig: 180, 180
+  offset: 6, 13
+  index: -1
+miejuepg_dg2_06
+  rotate: false
+  xy: 2, 27
+  size: 129, 73
+  orig: 180, 180
+  offset: 10, 15
+  index: -1
+miejuepg_dg2_07
+  rotate: false
+  xy: 253, 17
+  size: 128, 65
+  orig: 180, 180
+  offset: 17, 16
+  index: -1
+miejuepg_hitl1_00
+  rotate: false
+  xy: 253, 2
+  size: 205, 13
+  orig: 205, 13
+  offset: 0, 0
+  index: -1

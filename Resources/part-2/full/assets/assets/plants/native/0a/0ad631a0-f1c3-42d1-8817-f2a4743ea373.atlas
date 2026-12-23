@@ -1,0 +1,13 @@
+
+chengshu_3901.png
+size: 100,108
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+zhixuecao_02
+  rotate: false
+  xy: 2, 2
+  size: 95, 103
+  orig: 150, 150
+  offset: 31, 1
+  index: -1

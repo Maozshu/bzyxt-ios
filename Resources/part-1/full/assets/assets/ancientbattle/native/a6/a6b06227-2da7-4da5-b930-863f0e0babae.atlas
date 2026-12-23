@@ -1,0 +1,20 @@
+
+1143_st.png
+size: 512, 512
+format: RGBA8888
+filter: Linear, Linear
+repeat: none
+QXLZcs
+  rotate: false
+  xy:  2, 2
+  size: 402, 123
+  orig: 402, 123
+  offset: 0, 0
+  index: -1
+taijitucs
+  rotate: true
+  xy:  2, 127
+  size: 230, 228
+  orig: 282, 282
+  offset: 27, 28
+  index: -1

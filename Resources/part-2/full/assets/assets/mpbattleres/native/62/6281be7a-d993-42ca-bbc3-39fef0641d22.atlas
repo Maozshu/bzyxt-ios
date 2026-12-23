@@ -1,0 +1,41 @@
+
+S_npc_fenbijishu.png
+size: 1063,286
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+S_gouyao_01
+  rotate: false
+  xy: 832, 0
+  size: 118, 102
+  orig: 118, 102
+  offset: 0, 0
+  index: -1
+S_huihuiA
+  rotate: false
+  xy: 832, 102
+  size: 216, 184
+  orig: 216, 184
+  offset: 0, 0
+  index: -1
+S_quxianA
+  rotate: false
+  xy: 0, 1
+  size: 577, 285
+  orig: 577, 285
+  offset: 0, 0
+  index: -1
+S_xiaogouA_01
+  rotate: false
+  xy: 950, 1
+  size: 113, 101
+  orig: 113, 101
+  offset: 0, 0
+  index: -1
+nangong
+  rotate: false
+  xy: 577, 31
+  size: 255, 255
+  orig: 255, 255
+  offset: 0, 0
+  index: -1

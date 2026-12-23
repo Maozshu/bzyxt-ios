@@ -1,0 +1,41 @@
+
+Sxuanshanguang.png
+size: 164,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+00000_00
+  rotate: false
+  xy: 107, 67
+  size: 55, 58
+  orig: 115, 62
+  offset: 28, 4
+  index: -1
+00000_01
+  rotate: false
+  xy: 95, 3
+  size: 64, 62
+  orig: 115, 62
+  offset: 24, 0
+  index: -1
+00000_02
+  rotate: false
+  xy: 2, 27
+  size: 85, 54
+  orig: 115, 62
+  offset: 14, 4
+  index: -1
+00000_03
+  rotate: false
+  xy: 2, 83
+  size: 103, 42
+  orig: 115, 62
+  offset: 3, 10
+  index: -1
+00000_04
+  rotate: false
+  xy: 2, 2
+  size: 91, 23
+  orig: 115, 62
+  offset: 7, 21
+  index: -1

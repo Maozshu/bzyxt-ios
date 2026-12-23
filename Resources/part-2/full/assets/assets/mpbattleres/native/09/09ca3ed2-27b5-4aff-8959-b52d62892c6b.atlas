@@ -1,0 +1,104 @@
+
+hzhuoli1.png
+size: 416,416
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/firequan_00
+  rotate: false
+  xy: 2, 295
+  size: 248, 119
+  orig: 248, 120
+  offset: 0, 0
+  index: -1
+images/hl_paodan_00
+  rotate: false
+  xy: 237, 98
+  size: 113, 113
+  orig: 120, 120
+  offset: 4, 3
+  index: -1
+images/huoli_fire_06
+  rotate: true
+  xy: 118, 25
+  size: 88, 85
+  orig: 102, 102
+  offset: 6, 11
+  index: -1
+images/huoli_fire_07
+  rotate: false
+  xy: 146, 208
+  size: 89, 85
+  orig: 102, 102
+  offset: 5, 11
+  index: -1
+images/huoli_fire_08
+  rotate: true
+  xy: 146, 115
+  size: 91, 83
+  orig: 102, 102
+  offset: 3, 13
+  index: -1
+images/huoli_fire_09
+  rotate: true
+  xy: 205, 7
+  size: 89, 84
+  orig: 102, 102
+  offset: 3, 13
+  index: -1
+images/huoli_fire_10
+  rotate: false
+  xy: 291, 9
+  size: 72, 81
+  orig: 102, 102
+  offset: 3, 16
+  index: -1
+images/huoli_fire_11
+  rotate: false
+  xy: 352, 151
+  size: 62, 60
+  orig: 102, 102
+  offset: 5, 19
+  index: -1
+images/huoli_fire_12
+  rotate: true
+  xy: 352, 92
+  size: 57, 58
+  orig: 102, 102
+  offset: 5, 23
+  index: -1
+images/huoli_fire_13
+  rotate: false
+  xy: 2, 3
+  size: 48, 39
+  orig: 102, 102
+  offset: 5, 25
+  index: -1
+images/huoli_fire_14
+  rotate: true
+  xy: 379, 375
+  size: 39, 32
+  orig: 102, 102
+  offset: 7, 31
+  index: -1
+images/huoli_speedline_00
+  rotate: true
+  xy: 252, 213
+  size: 201, 125
+  orig: 205, 137
+  offset: 2, 0
+  index: -1
+images/huoli_speedline_01
+  rotate: false
+  xy: 2, 156
+  size: 142, 137
+  orig: 205, 137
+  offset: 43, 0
+  index: -1
+images/huoli_speedline_02
+  rotate: false
+  xy: 2, 44
+  size: 114, 110
+  orig: 205, 137
+  offset: 52, 27
+  index: -1

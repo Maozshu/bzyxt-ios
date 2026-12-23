@@ -1,0 +1,132 @@
+
+142701001atk.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+texiao/1427/dgq_00031
+  rotate: false
+  xy: 433, 251
+  size: 267, 68
+  orig: 272, 92
+  offset: 5, 3
+  index: -1
+texiao/1427/dgq_00033
+  rotate: false
+  xy: 2, 339
+  size: 232, 78
+  orig: 272, 92
+  offset: 40, 4
+  index: -1
+texiao/1427/dgq_00035
+  rotate: false
+  xy: 2, 255
+  size: 219, 82
+  orig: 272, 92
+  offset: 53, 5
+  index: -1
+texiao/1427/dgq_00037
+  rotate: true
+  xy: 922, 780
+  size: 217, 63
+  orig: 272, 92
+  offset: 55, 5
+  index: -1
+texiao/1427/dgq_00039
+  rotate: false
+  xy: 702, 253
+  size: 216, 66
+  orig: 272, 92
+  offset: 56, 1
+  index: -1
+texiao/1427/dgq_00041
+  rotate: true
+  xy: 888, 572
+  size: 206, 57
+  orig: 272, 92
+  offset: 63, 5
+  index: -1
+texiao/1427/dgq_00043
+  rotate: true
+  xy: 947, 596
+  size: 182, 50
+  orig: 272, 92
+  offset: 79, 5
+  index: -1
+texiao/1427/jje-0001
+  rotate: false
+  xy: 590, 459
+  size: 296, 136
+  orig: 320, 212
+  offset: 3, 24
+  index: -1
+texiao/1427/jje-0002
+  rotate: false
+  xy: 590, 321
+  size: 290, 136
+  orig: 320, 212
+  offset: 3, 29
+  index: -1
+texiao/1427/jje-0003
+  rotate: false
+  xy: 2, 601
+  size: 283, 193
+  orig: 320, 212
+  offset: 3, 5
+  index: -1
+texiao/1427/jje-0004
+  rotate: false
+  xy: 287, 425
+  size: 301, 175
+  orig: 320, 212
+  offset: 3, 8
+  index: -1
+texiao/1427/jje-0005
+  rotate: false
+  xy: 321, 805
+  size: 317, 192
+  orig: 320, 212
+  offset: 3, 6
+  index: -1
+texiao/1427/jje-0006
+  rotate: false
+  xy: 2, 796
+  size: 317, 201
+  orig: 320, 212
+  offset: 3, 4
+  index: -1
+texiao/1427/jje-0007
+  rotate: false
+  xy: 640, 792
+  size: 280, 205
+  orig: 320, 212
+  offset: 40, 3
+  index: -1
+texiao/1427/jje-0008
+  rotate: false
+  xy: 595, 597
+  size: 276, 193
+  orig: 320, 212
+  offset: 44, 1
+  index: -1
+texiao/1427/jje-0009
+  rotate: false
+  xy: 2, 419
+  size: 259, 180
+  orig: 320, 212
+  offset: 44, 1
+  index: -1
+texiao/1427/jje-0010
+  rotate: false
+  xy: 321, 602
+  size: 272, 201
+  orig: 320, 212
+  offset: 44, 1
+  index: -1
+texiao/1427/kol
+  rotate: true
+  xy: 263, 256
+  size: 167, 168
+  orig: 168, 168
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,125 @@
+
+Daoxiuchuntx1.png
+size: 908,372
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+jinyiweipg_atk_02
+  rotate: false
+  xy: 459, 16
+  size: 234, 158
+  orig: 256, 256
+  offset: 13, 52
+  index: -1
+jinyiweipg_atk_03
+  rotate: false
+  xy: 459, 177
+  size: 224, 190
+  orig: 256, 256
+  offset: 20, 54
+  index: -1
+jinyiweipg_atk_04
+  rotate: false
+  xy: 232, 174
+  size: 225, 193
+  orig: 256, 256
+  offset: 20, 52
+  index: -1
+jinyiweipg_atk_05
+  rotate: false
+  xy: 2, 175
+  size: 228, 192
+  orig: 256, 256
+  offset: 20, 56
+  index: -1
+jinyiweipg_atk_06
+  rotate: false
+  xy: 685, 176
+  size: 219, 191
+  orig: 256, 256
+  offset: 20, 58
+  index: -1
+jinyiweipg_atk_07
+  rotate: false
+  xy: 2, 4
+  size: 212, 169
+  orig: 256, 256
+  offset: 20, 58
+  index: -1
+jinyiweipg_atk_08
+  rotate: true
+  xy: 848, 90
+  size: 84, 58
+  orig: 256, 256
+  offset: 134, 170
+  index: -1
+jinyiweipg_hit2_01
+  rotate: false
+  xy: 216, 84
+  size: 137, 88
+  orig: 173, 106
+  offset: 20, 8
+  index: -1
+jinyiweipg_hit2_02
+  rotate: true
+  xy: 364, 39
+  size: 133, 43
+  orig: 173, 106
+  offset: 22, 36
+  index: -1
+jinyiweipg_hit2_03
+  rotate: true
+  xy: 409, 34
+  size: 138, 39
+  orig: 173, 106
+  offset: 20, 39
+  index: -1
+jinyiweipg_hit2_04
+  rotate: false
+  xy: 216, 35
+  size: 146, 47
+  orig: 173, 106
+  offset: 17, 34
+  index: -1
+jinyiweipg_hit2_05
+  rotate: false
+  xy: 695, 33
+  size: 147, 46
+  orig: 173, 106
+  offset: 16, 34
+  index: -1
+jinyiweipg_hit2_06
+  rotate: false
+  xy: 695, 128
+  size: 149, 46
+  orig: 173, 106
+  offset: 14, 35
+  index: -1
+jinyiweipg_hit2_07
+  rotate: false
+  xy: 695, 81
+  size: 151, 45
+  orig: 173, 106
+  offset: 13, 35
+  index: -1
+jinyiweipg_hit2_08
+  rotate: false
+  xy: 216, 3
+  size: 143, 30
+  orig: 173, 106
+  offset: 19, 37
+  index: -1
+jinyiweipg_hit2_09
+  rotate: false
+  xy: 361, 2
+  size: 86, 30
+  orig: 173, 106
+  offset: 54, 37
+  index: -1
+jinyiweipg_hit2_10
+  rotate: false
+  xy: 695, 2
+  size: 49, 29
+  orig: 173, 106
+  offset: 92, 37
+  index: -1

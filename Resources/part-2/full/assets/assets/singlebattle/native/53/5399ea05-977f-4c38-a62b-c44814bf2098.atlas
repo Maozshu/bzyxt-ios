@@ -1,0 +1,132 @@
+
+DaoFiretx3.png
+size: 640,640
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+texiao/lieyandao/hya_00000
+  rotate: true
+  xy: 573, 514
+  size: 124, 35
+  orig: 280, 154
+  offset: 151, 38
+  index: -1
+texiao/lieyandao/hya_00001
+  rotate: true
+  xy: 573, 514
+  size: 124, 35
+  orig: 280, 154
+  offset: 151, 38
+  index: -1
+texiao/lieyandao/hya_00002
+  rotate: false
+  xy: 179, 21
+  size: 186, 57
+  orig: 280, 154
+  offset: 56, 37
+  index: -1
+texiao/lieyandao/hya_00003
+  rotate: false
+  xy: 179, 80
+  size: 190, 62
+  orig: 280, 154
+  offset: 52, 37
+  index: -1
+texiao/lieyandao/hya_00004
+  rotate: true
+  xy: 502, 477
+  size: 161, 69
+  orig: 280, 154
+  offset: 48, 37
+  index: -1
+texiao/lieyandao/hya_00005
+  rotate: false
+  xy: 456, 79
+  size: 164, 69
+  orig: 280, 154
+  offset: 48, 37
+  index: -1
+texiao/lieyandao/hya_00006
+  rotate: false
+  xy: 367, 11
+  size: 164, 66
+  orig: 280, 154
+  offset: 48, 41
+  index: -1
+texiao/lieyandao/hya_00008
+  rotate: true
+  xy: 610, 595
+  size: 43, 25
+  orig: 280, 154
+  offset: 47, 81
+  index: -1
+texiao/lieyandao/sam_00000
+  rotate: true
+  xy: 2, 2
+  size: 144, 81
+  orig: 256, 180
+  offset: 4, 4
+  index: -1
+texiao/lieyandao/sam_00001
+  rotate: false
+  xy: 239, 144
+  size: 215, 167
+  orig: 256, 180
+  offset: 4, 1
+  index: -1
+texiao/lieyandao/sam_00002
+  rotate: false
+  xy: 256, 313
+  size: 227, 164
+  orig: 256, 180
+  offset: 0, 8
+  index: -1
+texiao/lieyandao/sam_00003
+  rotate: false
+  xy: 2, 148
+  size: 235, 164
+  orig: 256, 180
+  offset: 1, 12
+  index: -1
+texiao/lieyandao/sam_00004
+  rotate: false
+  xy: 256, 479
+  size: 244, 159
+  orig: 256, 180
+  offset: 4, 15
+  index: -1
+texiao/lieyandao/sam_00005
+  rotate: false
+  xy: 2, 475
+  size: 252, 163
+  orig: 256, 180
+  offset: 4, 15
+  index: -1
+texiao/lieyandao/sam_00006
+  rotate: false
+  xy: 2, 314
+  size: 246, 159
+  orig: 256, 180
+  offset: 2, 20
+  index: -1
+texiao/lieyandao/sam_00007
+  rotate: false
+  xy: 456, 150
+  size: 159, 160
+  orig: 256, 180
+  offset: 92, 11
+  index: -1
+texiao/lieyandao/sam_00008
+  rotate: true
+  xy: 485, 312
+  size: 163, 152
+  orig: 256, 180
+  offset: 90, 11
+  index: -1
+texiao/lieyandao/sam_00009
+  rotate: false
+  xy: 85, 23
+  size: 92, 123
+  orig: 280, 280
+  offset: 124, 64
+  index: -1

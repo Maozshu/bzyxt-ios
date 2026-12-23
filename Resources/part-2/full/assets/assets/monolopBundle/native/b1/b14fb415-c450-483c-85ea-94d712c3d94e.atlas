@@ -1,0 +1,90 @@
+
+sezi_0.png
+size: 1316,132
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+SZD01
+  rotate: false
+  xy: 138, 2
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+SZD02
+  rotate: true
+  xy: 641, 7
+  size: 123, 117
+  orig: 124, 119
+  offset: 1, 1
+  index: -1
+SZD03
+  rotate: true
+  xy: 2, 5
+  size: 125, 134
+  orig: 126, 134
+  offset: 1, 0
+  index: -1
+SZD04
+  rotate: true
+  xy: 268, 2
+  size: 128, 125
+  orig: 128, 126
+  offset: 0, 1
+  index: -1
+SZD05
+  rotate: false
+  xy: 395, 4
+  size: 123, 126
+  orig: 124, 127
+  offset: 1, 1
+  index: -1
+shaizi
+  rotate: false
+  xy: 520, 3
+  size: 119, 127
+  orig: 119, 127
+  offset: 0, 0
+  index: -1
+shaizi01
+  rotate: true
+  xy: 1133, 39
+  size: 91, 90
+  orig: 92, 91
+  offset: 0, 1
+  index: -1
+shaizi02
+  rotate: false
+  xy: 1225, 36
+  size: 87, 94
+  orig: 87, 94
+  offset: 0, 0
+  index: -1
+shaizi03
+  rotate: false
+  xy: 1040, 36
+  size: 91, 94
+  orig: 91, 103
+  offset: 0, 0
+  index: -1
+shaizi04
+  rotate: false
+  xy: 854, 25
+  size: 91, 105
+  orig: 92, 105
+  offset: 1, 0
+  index: -1
+shaizi05
+  rotate: false
+  xy: 947, 25
+  size: 91, 105
+  orig: 92, 105
+  offset: 1, 0
+  index: -1
+shaizi06
+  rotate: false
+  xy: 760, 26
+  size: 92, 104
+  orig: 93, 113
+  offset: 1, 0
+  index: -1

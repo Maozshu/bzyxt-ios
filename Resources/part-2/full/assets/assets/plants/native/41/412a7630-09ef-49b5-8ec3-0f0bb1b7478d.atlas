@@ -1,0 +1,20 @@
+
+chengshu_3907.png
+size: 120,216
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fuling_02
+  rotate: true
+  xy: 2, 88
+  size: 124, 110
+  orig: 150, 150
+  offset: 13, 2
+  index: -1
+jinyinhua_02
+  rotate: true
+  xy: 2, 2
+  size: 84, 115
+  orig: 150, 150
+  offset: 32, 2
+  index: -1

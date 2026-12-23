@@ -1,0 +1,111 @@
+
+Qmjszz.png
+size: 1024,800
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+2085atk_moji1_00
+  rotate: false
+  xy: 2, 666
+  size: 844, 129
+  orig: 860, 203
+  offset: 8, 41
+  index: -1
+2085atk_moji2_00
+  rotate: true
+  xy: 848, 283
+  size: 512, 61
+  orig: 512, 107
+  offset: 0, 25
+  index: -1
+2085atk_moji3_00
+  rotate: true
+  xy: 911, 283
+  size: 501, 61
+  orig: 512, 107
+  offset: 11, 25
+  index: -1
+2085atk_mojibs_00
+  rotate: false
+  xy: 2, 535
+  size: 844, 129
+  orig: 860, 203
+  offset: 8, 41
+  index: -1
+2085atk_mojibs_01
+  rotate: false
+  xy: 2, 405
+  size: 842, 128
+  orig: 860, 203
+  offset: 9, 41
+  index: -1
+2085atk_mojibs_02
+  rotate: false
+  xy: 2, 275
+  size: 842, 128
+  orig: 860, 203
+  offset: 9, 41
+  index: -1
+2085atk_mojibs_03
+  rotate: false
+  xy: 2, 146
+  size: 842, 127
+  orig: 860, 203
+  offset: 9, 42
+  index: -1
+miejue_hit1_00
+  rotate: false
+  xy: 508, 8
+  size: 130, 136
+  orig: 180, 150
+  offset: 7, 9
+  index: -1
+miejue_hit1_01
+  rotate: false
+  xy: 2, 2
+  size: 174, 142
+  orig: 180, 150
+  offset: 6, 5
+  index: -1
+miejue_hit1_02
+  rotate: false
+  xy: 846, 138
+  size: 175, 143
+  orig: 180, 150
+  offset: 5, 4
+  index: -1
+miejue_hit1_03
+  rotate: false
+  xy: 178, 12
+  size: 175, 132
+  orig: 180, 150
+  offset: 5, 12
+  index: -1
+miejue_hit1_04
+  rotate: false
+  xy: 355, 21
+  size: 151, 123
+  orig: 180, 150
+  offset: 27, 18
+  index: -1
+miejue_hit1_05
+  rotate: false
+  xy: 640, 39
+  size: 125, 105
+  orig: 180, 150
+  offset: 45, 29
+  index: -1
+miejue_hit1_06
+  rotate: false
+  xy: 767, 64
+  size: 72, 80
+  orig: 180, 150
+  offset: 71, 43
+  index: -1
+miejue_hit1_07
+  rotate: false
+  xy: 841, 67
+  size: 65, 69
+  orig: 180, 150
+  offset: 70, 48
+  index: -1

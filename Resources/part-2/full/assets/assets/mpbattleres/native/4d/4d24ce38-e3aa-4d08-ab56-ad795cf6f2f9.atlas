@@ -1,0 +1,27 @@
+
+releasebuff_1.png
+size: 160,96
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+buff_guangcired_1_0
+  rotate: false
+  xy: 2, 2
+  size: 92, 90
+  orig: 93, 93
+  offset: 0, 1
+  index: -1
+buff_gx_10_7
+  rotate: false
+  xy: 96, 14
+  size: 29, 78
+  orig: 31, 93
+  offset: 1, 8
+  index: -1
+buff_quan_10_8
+  rotate: true
+  xy: 127, 18
+  size: 74, 29
+  orig: 78, 31
+  offset: 2, 1
+  index: -1

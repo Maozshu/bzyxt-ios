@@ -1,0 +1,125 @@
+
+plantaction_1120.png
+size: 2036,1068
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+XShuaban
+  rotate: false
+  xy: 824, 171
+  size: 19, 21
+  orig: 22, 21
+  offset: 0, 0
+  index: -1
+XShuacao
+  rotate: true
+  xy: 1697, 46
+  size: 168, 247
+  orig: 173, 247
+  offset: 5, 0
+  index: -1
+XSshuiliu_-1
+  rotate: true
+  xy: 1716, 216
+  size: 850, 212
+  orig: 936, 327
+  offset: 25, 100
+  index: -1
+XSshuiliu_-2
+  rotate: false
+  xy: 2, 15
+  size: 820, 177
+  orig: 936, 327
+  offset: 25, 135
+  index: -1
+XSshuiliu_-3
+  rotate: true
+  xy: 1930, 468
+  size: 598, 101
+  orig: 936, 327
+  offset: 160, 192
+  index: -1
+XSshuiliu_01
+  rotate: false
+  xy: 854, 530
+  size: 860, 251
+  orig: 936, 327
+  offset: 25, 61
+  index: -1
+XSshuiliu_02
+  rotate: false
+  xy: 846, 2
+  size: 849, 260
+  orig: 936, 327
+  offset: 38, 51
+  index: -1
+XSshuiliu_03
+  rotate: false
+  xy: 2, 194
+  size: 842, 271
+  orig: 936, 327
+  offset: 54, 39
+  index: -1
+XSshuiliu_04
+  rotate: false
+  xy: 854, 783
+  size: 849, 283
+  orig: 936, 327
+  offset: 71, 28
+  index: -1
+XSshuiliu_05
+  rotate: false
+  xy: 2, 467
+  size: 843, 300
+  orig: 936, 327
+  offset: 71, 11
+  index: -1
+XSshuiliu_06
+  rotate: false
+  xy: 2, 769
+  size: 850, 297
+  orig: 936, 327
+  offset: 71, 11
+  index: -1
+XSshuiliu_07
+  rotate: false
+  xy: 847, 264
+  size: 850, 264
+  orig: 936, 327
+  offset: 71, 43
+  index: -1
+XSshuiliu_10
+  rotate: false
+  xy: 1809, 19
+  size: 96, 25
+  orig: 125, 41
+  offset: 12, 9
+  index: -1
+XSshuiliu_11
+  rotate: true
+  xy: 1930, 360
+  size: 106, 31
+  orig: 125, 41
+  offset: 7, 4
+  index: -1
+XSshuiliu_12
+  rotate: false
+  xy: 1697, 11
+  size: 110, 33
+  orig: 125, 41
+  offset: 6, 1
+  index: -1
+XSshuiliu_13
+  rotate: true
+  xy: 1930, 306
+  size: 52, 22
+  orig: 125, 41
+  offset: 50, 0
+  index: -1
+XSshuiliu_14
+  rotate: true
+  xy: 1697, 225
+  size: 37, 17
+  orig: 125, 41
+  offset: 65, 0
+  index: -1

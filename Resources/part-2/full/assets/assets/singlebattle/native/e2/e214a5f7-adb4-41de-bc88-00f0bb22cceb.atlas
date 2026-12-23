@@ -1,0 +1,83 @@
+
+1324atk.png
+size: 256,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+texiao/bianbailingchou2_xuanzhuan01
+  rotate: false
+  xy: 109, 153
+  size: 100, 100
+  orig: 106, 102
+  offset: 6, 1
+  index: -1
+texiao/bianbailingchou2_xuanzhuan02
+  rotate: false
+  xy: 2, 156
+  size: 105, 97
+  orig: 106, 102
+  offset: 1, 5
+  index: -1
+texiao/bianbailingchou2_xuanzhuan03
+  rotate: false
+  xy: 2, 55
+  size: 100, 99
+  orig: 106, 102
+  offset: 0, 0
+  index: -1
+texiao/hualbian_00000
+  rotate: true
+  xy: 196, 2
+  size: 70, 17
+  orig: 125, 60
+  offset: 15, 23
+  index: -1
+texiao/hualbian_00002
+  rotate: false
+  xy: 104, 124
+  size: 89, 27
+  orig: 125, 60
+  offset: 10, 17
+  index: -1
+texiao/hualbian_00004
+  rotate: false
+  xy: 2, 24
+  size: 91, 29
+  orig: 125, 60
+  offset: 11, 18
+  index: -1
+texiao/hualbian_00006
+  rotate: true
+  xy: 211, 74
+  size: 88, 34
+  orig: 125, 60
+  offset: 16, 15
+  index: -1
+texiao/hualbian_00008
+  rotate: true
+  xy: 211, 164
+  size: 89, 38
+  orig: 125, 60
+  offset: 15, 11
+  index: -1
+texiao/hualbian_00010
+  rotate: false
+  xy: 104, 40
+  size: 90, 32
+  orig: 125, 60
+  offset: 14, 16
+  index: -1
+texiao/hualbian_00012
+  rotate: false
+  xy: 104, 98
+  size: 93, 24
+  orig: 125, 60
+  offset: 11, 22
+  index: -1
+texiao/hualbian_00014
+  rotate: false
+  xy: 95, 12
+  size: 95, 26
+  orig: 125, 60
+  offset: 10, 22
+  index: -1

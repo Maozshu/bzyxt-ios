@@ -1,0 +1,90 @@
+
+106201001atk.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+texiao/1062/1062sx2_00
+  rotate: false
+  xy: 2, 464
+  size: 351, 264
+  orig: 384, 280
+  offset: 11, 4
+  index: -1
+texiao/1062/1062sx2_01
+  rotate: false
+  xy: 2, 730
+  size: 351, 272
+  orig: 384, 280
+  offset: 9, 4
+  index: -1
+texiao/1062/1062sx2_02
+  rotate: false
+  xy: 2, 204
+  size: 357, 258
+  orig: 384, 280
+  offset: 9, 4
+  index: -1
+texiao/1062/1062sx2_03
+  rotate: false
+  xy: 2, 2
+  size: 355, 200
+  orig: 384, 280
+  offset: 14, 40
+  index: -1
+texiao/1062/1062sx2_04
+  rotate: true
+  xy: 355, 653
+  size: 349, 139
+  orig: 384, 280
+  offset: 21, 73
+  index: -1
+texiao/1062/1062sx2_05
+  rotate: true
+  xy: 361, 204
+  size: 340, 111
+  orig: 384, 280
+  offset: 27, 85
+  index: -1
+texiao/1062/1062sx_00
+  rotate: false
+  xy: 635, 179
+  size: 146, 232
+  orig: 160, 256
+  offset: 3, 0
+  index: -1
+texiao/1062/1062sx_01
+  rotate: false
+  xy: 635, 413
+  size: 143, 238
+  orig: 160, 256
+  offset: 3, 7
+  index: -1
+texiao/1062/1062sx_02
+  rotate: true
+  xy: 359, 54
+  size: 148, 243
+  orig: 160, 256
+  offset: 0, 6
+  index: -1
+texiao/1062/1062sx_03
+  rotate: false
+  xy: 474, 204
+  size: 159, 220
+  orig: 160, 256
+  offset: 0, 4
+  index: -1
+texiao/1062/1062sx_04
+  rotate: false
+  xy: 474, 429
+  size: 155, 222
+  orig: 160, 256
+  offset: 2, 6
+  index: -1
+texiao/1062/1062sx_05
+  rotate: false
+  xy: 496, 653
+  size: 152, 226
+  orig: 160, 256
+  offset: 3, 6
+  index: -1

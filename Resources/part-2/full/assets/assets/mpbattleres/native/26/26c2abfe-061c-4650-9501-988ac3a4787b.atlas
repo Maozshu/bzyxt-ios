@@ -1,0 +1,125 @@
+
+QqiannianS.png
+size: 396,80
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Axuli_02
+  rotate: false
+  xy: 368, 22
+  size: 10, 10
+  orig: 26, 25
+  offset: 9, 8
+  index: -1
+Axuli_03
+  rotate: false
+  xy: 348, 13
+  size: 18, 19
+  orig: 26, 25
+  offset: 7, 6
+  index: -1
+Axuli_04
+  rotate: true
+  xy: 272, 3
+  size: 23, 25
+  orig: 26, 25
+  offset: 2, 0
+  index: -1
+Axuli_05
+  rotate: true
+  xy: 299, 2
+  size: 24, 23
+  orig: 26, 25
+  offset: 1, 1
+  index: -1
+Axuli_06
+  rotate: false
+  xy: 348, 56
+  size: 24, 22
+  orig: 26, 25
+  offset: 0, 2
+  index: -1
+Axuli_07
+  rotate: true
+  xy: 374, 57
+  size: 21, 20
+  orig: 26, 25
+  offset: 3, 3
+  index: -1
+Axuli_08
+  rotate: true
+  xy: 374, 34
+  size: 21, 20
+  orig: 26, 25
+  offset: 3, 3
+  index: -1
+Axuli_09
+  rotate: false
+  xy: 348, 34
+  size: 21, 20
+  orig: 26, 25
+  offset: 3, 3
+  index: -1
+jianci_00
+  rotate: false
+  xy: 272, 28
+  size: 51, 20
+  orig: 124, 62
+  offset: 12, 19
+  index: -1
+jianci_01
+  rotate: false
+  xy: 271, 50
+  size: 55, 28
+  orig: 124, 62
+  offset: 9, 15
+  index: -1
+jianci_02
+  rotate: false
+  xy: 201, 3
+  size: 69, 38
+  orig: 124, 62
+  offset: 5, 10
+  index: -1
+jianci_03
+  rotate: false
+  xy: 2, 34
+  size: 91, 44
+  orig: 124, 62
+  offset: 12, 5
+  index: -1
+jianci_04
+  rotate: false
+  xy: 114, 5
+  size: 85, 36
+  orig: 124, 62
+  offset: 9, 15
+  index: -1
+jianci_05
+  rotate: false
+  xy: 95, 43
+  size: 91, 35
+  orig: 124, 62
+  offset: 5, 13
+  index: -1
+jianci_06
+  rotate: false
+  xy: 2, 2
+  size: 110, 30
+  orig: 124, 62
+  offset: 10, 7
+  index: -1
+jianci_07
+  rotate: false
+  xy: 188, 43
+  size: 81, 35
+  orig: 124, 62
+  offset: 30, 6
+  index: -1
+jianci_08
+  rotate: true
+  xy: 328, 10
+  size: 68, 18
+  orig: 124, 62
+  offset: 40, 23
+  index: -1

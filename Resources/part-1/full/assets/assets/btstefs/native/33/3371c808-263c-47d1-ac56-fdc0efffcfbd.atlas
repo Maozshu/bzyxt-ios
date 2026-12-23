@@ -1,0 +1,20 @@
+
+suixing_eff.png
+size: 108,212
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+2025_starglow_00
+  rotate: false
+  xy: 2, 106
+  size: 102, 102
+  orig: 102, 102
+  offset: 0, 0
+  index: -1
+2025_zuistar_00
+  rotate: false
+  xy: 2, 2
+  size: 102, 102
+  orig: 102, 102
+  offset: 0, 0
+  index: -1

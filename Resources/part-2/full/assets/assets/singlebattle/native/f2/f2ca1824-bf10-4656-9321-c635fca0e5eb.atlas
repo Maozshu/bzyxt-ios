@@ -1,0 +1,139 @@
+
+1143atk.png
+size: 1452,544
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+texiao/1143/jianzhen_22
+  rotate: false
+  xy: 1333, 166
+  size: 113, 205
+  orig: 180, 270
+  offset: 38, 8
+  index: -1
+texiao/1143/jianzhen_24
+  rotate: true
+  xy: 1085, 83
+  size: 126, 239
+  orig: 180, 270
+  offset: 29, 18
+  index: -1
+texiao/1143/jianzhen_26
+  rotate: true
+  xy: 1085, 384
+  size: 157, 248
+  orig: 180, 270
+  offset: 13, 11
+  index: -1
+texiao/1143/jianzhen_28
+  rotate: false
+  xy: 727, 283
+  size: 180, 258
+  orig: 180, 270
+  offset: 0, 3
+  index: -1
+texiao/1143/jianzhen_30
+  rotate: false
+  xy: 546, 19
+  size: 180, 259
+  orig: 180, 270
+  offset: 0, 3
+  index: -1
+texiao/1143/jianzhen_32
+  rotate: false
+  xy: 2, 280
+  size: 180, 261
+  orig: 180, 270
+  offset: 0, 3
+  index: -1
+texiao/1143/jianzhen_34
+  rotate: false
+  xy: 2, 17
+  size: 180, 261
+  orig: 180, 270
+  offset: 0, 4
+  index: -1
+texiao/1143/jianzhen_36
+  rotate: false
+  xy: 184, 280
+  size: 180, 261
+  orig: 180, 270
+  offset: 0, 4
+  index: -1
+texiao/1143/jianzhen_38
+  rotate: false
+  xy: 366, 280
+  size: 179, 261
+  orig: 180, 270
+  offset: 1, 4
+  index: -1
+texiao/1143/jianzhen_40
+  rotate: false
+  xy: 184, 17
+  size: 180, 261
+  orig: 180, 270
+  offset: 0, 4
+  index: -1
+texiao/1143/jianzhen_42
+  rotate: false
+  xy: 366, 17
+  size: 178, 261
+  orig: 180, 270
+  offset: 2, 4
+  index: -1
+texiao/1143/jianzhen_44
+  rotate: false
+  xy: 547, 282
+  size: 178, 259
+  orig: 180, 270
+  offset: 2, 5
+  index: -1
+texiao/1143/jianzhen_46
+  rotate: false
+  xy: 728, 23
+  size: 177, 258
+  orig: 180, 270
+  offset: 3, 5
+  index: -1
+texiao/1143/jianzhen_48
+  rotate: false
+  xy: 907, 25
+  size: 176, 256
+  orig: 180, 270
+  offset: 4, 6
+  index: -1
+texiao/1143/jianzhen_50
+  rotate: false
+  xy: 909, 288
+  size: 174, 253
+  orig: 180, 270
+  offset: 6, 6
+  index: -1
+texiao/1143/jianzhen_52
+  rotate: true
+  xy: 1085, 211
+  size: 171, 246
+  orig: 180, 270
+  offset: 7, 7
+  index: -1
+texiao/1143/jianzhen_54
+  rotate: true
+  xy: 1335, 373
+  size: 168, 115
+  orig: 180, 270
+  offset: 8, 8
+  index: -1
+texiao/1143/jianzhen_56
+  rotate: true
+  xy: 1326, 2
+  size: 162, 74
+  orig: 180, 270
+  offset: 11, 10
+  index: -1
+texiao/1143/jianzhen_58
+  rotate: false
+  xy: 1085, 14
+  size: 146, 67
+  orig: 180, 270
+  offset: 19, 14
+  index: -1

@@ -1,0 +1,216 @@
+
+1415atk.png
+size: 580,580
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+texiao/huoyan/1415_ci_00
+  rotate: true
+  xy: 236, 60
+  size: 28, 140
+  orig: 68, 205
+  offset: 20, 1
+  index: -1
+texiao/huoyan/1415_ci_01
+  rotate: true
+  xy: 407, 233
+  size: 48, 173
+  orig: 68, 205
+  offset: 8, 4
+  index: -1
+texiao/huoyan/1415_ci_02
+  rotate: false
+  xy: 518, 53
+  size: 56, 178
+  orig: 68, 205
+  offset: 8, 11
+  index: -1
+texiao/huoyan/1415_ci_03
+  rotate: false
+  xy: 130, 130
+  size: 61, 174
+  orig: 68, 205
+  offset: 5, 20
+  index: -1
+texiao/huoyan/1415_ci_04
+  rotate: false
+  xy: 133, 306
+  size: 62, 171
+  orig: 68, 205
+  offset: 4, 28
+  index: -1
+texiao/huoyan/1415_ci_05
+  rotate: true
+  xy: 410, 524
+  size: 56, 154
+  orig: 68, 205
+  offset: 4, 47
+  index: -1
+texiao/huoyan/bian_fucheng_hit0001
+  rotate: true
+  xy: 193, 143
+  size: 105, 117
+  orig: 160, 160
+  offset: 20, 25
+  index: -1
+texiao/huoyan/bian_fucheng_hit0002
+  rotate: true
+  xy: 0, 72
+  size: 139, 123
+  orig: 160, 160
+  offset: 0, 22
+  index: -1
+texiao/huoyan/bian_fucheng_hit0003
+  rotate: false
+  xy: 0, 213
+  size: 128, 130
+  orig: 160, 160
+  offset: 18, 18
+  index: -1
+texiao/huoyan/bian_fucheng_hit0004
+  rotate: true
+  xy: 270, 420
+  size: 160, 138
+  orig: 160, 160
+  offset: 0, 14
+  index: -1
+texiao/huoyan/bian_fucheng_hit0005
+  rotate: false
+  xy: 0, 345
+  size: 131, 132
+  orig: 160, 160
+  offset: 21, 21
+  index: -1
+texiao/huoyan/huogun_tongyong_yan09_00000
+  rotate: false
+  xy: 0, 46
+  size: 80, 24
+  orig: 120, 48
+  offset: 9, 8
+  index: -1
+texiao/huoyan/huogun_tongyong_yan09_00001
+  rotate: false
+  xy: 0, 18
+  size: 79, 26
+  orig: 120, 48
+  offset: 27, 8
+  index: -1
+texiao/huoyan/huogun_tongyong_yan09_00002
+  rotate: true
+  xy: 504, 451
+  size: 71, 28
+  orig: 120, 48
+  offset: 36, 8
+  index: -1
+texiao/huoyan/huogun_tongyong_yan09_00003
+  rotate: false
+  xy: 504, 423
+  size: 68, 26
+  orig: 120, 48
+  offset: 50, 10
+  index: -1
+texiao/huoyan/huogun_tongyong_yan09_00004
+  rotate: false
+  xy: 125, 105
+  size: 64, 23
+  orig: 120, 48
+  offset: 54, 11
+  index: -1
+texiao/huoyan/huogun_tongyong_yan09_00005
+  rotate: false
+  xy: 347, 258
+  size: 42, 23
+  orig: 120, 48
+  offset: 64, 11
+  index: -1
+texiao/huoyan/huogunxuanzhuan_juezhao01_0012_00000
+  rotate: false
+  xy: 0, 479
+  size: 268, 101
+  orig: 279, 119
+  offset: 4, 8
+  index: -1
+texiao/huoyan/huogunxuanzhuan_juezhao02_00
+  rotate: true
+  xy: 476, 11
+  size: 220, 40
+  orig: 246, 68
+  offset: 19, 22
+  index: -1
+texiao/huoyan/huogunxuanzhuan_juezhao02_01
+  rotate: false
+  xy: 347, 374
+  size: 232, 44
+  orig: 246, 68
+  offset: 7, 15
+  index: -1
+texiao/huoyan/huogunxuanzhuan_juezhao02_02
+  rotate: false
+  xy: 347, 329
+  size: 232, 43
+  orig: 246, 68
+  offset: 8, 10
+  index: -1
+texiao/huoyan/huogunxuanzhuan_juezhao02_03
+  rotate: false
+  xy: 193, 90
+  size: 234, 51
+  orig: 246, 68
+  offset: 6, 6
+  index: -1
+texiao/huoyan/huogunxuanzhuan_juezhao02_04
+  rotate: true
+  xy: 429, 7
+  size: 224, 45
+  orig: 246, 68
+  offset: 15, 10
+  index: -1
+texiao/huoyan/huogunxuanzhuan_juezhao02_05
+  rotate: false
+  xy: 347, 283
+  size: 225, 44
+  orig: 246, 68
+  offset: 15, 10
+  index: -1
+texiao/huoyan/huogunxuanzhuan_juezhao02_06
+  rotate: true
+  xy: 197, 250
+  size: 227, 53
+  orig: 246, 68
+  offset: 15, 8
+  index: -1
+texiao/huoyan/huogunxuanzhuan_okaly_00000
+  rotate: false
+  xy: 125, 16
+  size: 109, 72
+  orig: 136, 102
+  offset: 21, 5
+  index: -1
+texiao/huoyan/huogunxuanzhuan_okaly_00001
+  rotate: false
+  xy: 252, 333
+  size: 93, 85
+  orig: 136, 102
+  offset: 16, 5
+  index: -1
+texiao/huoyan/huogunxuanzhuan_okaly_00002
+  rotate: true
+  xy: 410, 444
+  size: 78, 92
+  orig: 136, 102
+  offset: 10, 4
+  index: -1
+texiao/huoyan/huogunxuanzhuan_okaly_00003
+  rotate: true
+  xy: 252, 250
+  size: 81, 93
+  orig: 136, 102
+  offset: 8, 4
+  index: -1
+texiao/huoyan/huogunxuanzhuan_okaly_00004
+  rotate: true
+  xy: 312, 163
+  size: 85, 93
+  orig: 136, 102
+  offset: 5, 5
+  index: -1

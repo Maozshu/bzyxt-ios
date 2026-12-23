@@ -1,0 +1,265 @@
+
+Qsuixing.png
+size: 1012,980
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1901hit_00
+  rotate: false
+  xy: 395, 161
+  size: 106, 114
+  orig: 144, 120
+  offset: 4, 2
+  index: -1
+1901hit_01
+  rotate: false
+  xy: 648, 166
+  size: 142, 116
+  orig: 144, 120
+  offset: 2, 2
+  index: -1
+1901hit_02
+  rotate: false
+  xy: 503, 166
+  size: 143, 116
+  orig: 144, 120
+  offset: 1, 3
+  index: -1
+1901hit_03
+  rotate: false
+  xy: 868, 350
+  size: 142, 110
+  orig: 144, 120
+  offset: 2, 7
+  index: -1
+1901hit_04
+  rotate: true
+  xy: 904, 131
+  size: 126, 102
+  orig: 144, 120
+  offset: 17, 13
+  index: -1
+1901hit_05
+  rotate: false
+  xy: 792, 167
+  size: 110, 90
+  orig: 144, 120
+  offset: 31, 21
+  index: -1
+1901hit_06
+  rotate: true
+  xy: 818, 5
+  size: 59, 65
+  orig: 144, 120
+  offset: 56, 34
+  index: -1
+baonu_00
+  rotate: true
+  xy: 693, 656
+  size: 87, 89
+  orig: 218, 208
+  offset: 66, 57
+  index: -1
+baonu_01
+  rotate: true
+  xy: 399, 516
+  size: 174, 177
+  orig: 218, 208
+  offset: 37, 17
+  index: -1
+baonu_02
+  rotate: true
+  xy: 693, 284
+  size: 176, 173
+  orig: 218, 208
+  offset: 29, 18
+  index: -1
+baonu_03
+  rotate: false
+  xy: 215, 516
+  size: 182, 173
+  orig: 218, 208
+  offset: 18, 18
+  index: -1
+baonu_04
+  rotate: false
+  xy: 795, 784
+  size: 202, 194
+  orig: 218, 208
+  offset: 8, 7
+  index: -1
+baonu_05
+  rotate: false
+  xy: 818, 533
+  size: 183, 179
+  orig: 218, 208
+  offset: 17, 14
+  index: -1
+baonu_06
+  rotate: false
+  xy: 429, 14
+  size: 95, 145
+  orig: 218, 208
+  offset: 58, 30
+  index: -1
+baonu_07
+  rotate: false
+  xy: 722, 19
+  size: 94, 145
+  orig: 218, 208
+  offset: 58, 30
+  index: -1
+baonu_08
+  rotate: true
+  xy: 868, 259
+  size: 89, 142
+  orig: 218, 208
+  offset: 60, 32
+  index: -1
+juejia_ci_00
+  rotate: true
+  xy: 329, 692
+  size: 42, 145
+  orig: 69, 205
+  offset: 13, 0
+  index: -1
+juejia_ci_01
+  rotate: true
+  xy: 818, 66
+  size: 63, 180
+  orig: 69, 205
+  offset: 1, 0
+  index: -1
+juejia_ci_02
+  rotate: true
+  xy: 818, 714
+  size: 68, 185
+  orig: 69, 205
+  offset: 1, 6
+  index: -1
+juejia_ci_03
+  rotate: true
+  xy: 818, 462
+  size: 69, 182
+  orig: 69, 205
+  offset: 0, 15
+  index: -1
+juejia_ci_04
+  rotate: false
+  xy: 693, 476
+  size: 69, 178
+  orig: 69, 205
+  offset: 0, 25
+  index: -1
+juejia_ci_05
+  rotate: false
+  xy: 653, 5
+  size: 67, 159
+  orig: 69, 205
+  offset: 0, 43
+  index: -1
+suixingcz0001
+  rotate: true
+  xy: 469, 738
+  size: 240, 99
+  orig: 358, 151
+  offset: 19, 18
+  index: -1
+suixingcz0002
+  rotate: true
+  xy: 215, 691
+  size: 287, 112
+  orig: 358, 151
+  offset: 12, 8
+  index: -1
+suixingcz0003
+  rotate: true
+  xy: 146, 186
+  size: 328, 133
+  orig: 358, 151
+  offset: 9, 6
+  index: -1
+suixingcz0004
+  rotate: true
+  xy: 2, 160
+  size: 354, 142
+  orig: 358, 151
+  offset: 4, 3
+  index: -1
+suixingcz0005
+  rotate: false
+  xy: 2, 10
+  size: 330, 148
+  orig: 358, 151
+  offset: 17, 0
+  index: -1
+suixingcz0006
+  rotate: true
+  xy: 329, 736
+  size: 242, 138
+  orig: 358, 151
+  offset: 47, 5
+  index: -1
+suixingcz0007
+  rotate: true
+  xy: 526, 2
+  size: 162, 125
+  orig: 358, 151
+  offset: 110, 6
+  index: -1
+suixingcz0008
+  rotate: false
+  xy: 281, 161
+  size: 112, 114
+  orig: 358, 151
+  offset: 145, 9
+  index: -1
+suixingcz0009
+  rotate: true
+  xy: 476, 701
+  size: 35, 94
+  orig: 358, 151
+  offset: 157, 21
+  index: -1
+suixingdaoguang0001
+  rotate: true
+  xy: 473, 284
+  size: 230, 218
+  orig: 279, 278
+  offset: 24, 45
+  index: -1
+suixingdaoguang0002
+  rotate: true
+  xy: 570, 745
+  size: 233, 223
+  orig: 279, 278
+  offset: 23, 38
+  index: -1
+suixingdaoguang0003
+  rotate: false
+  xy: 281, 277
+  size: 190, 237
+  orig: 279, 278
+  offset: 67, 22
+  index: -1
+suixingdaoguang0004
+  rotate: false
+  xy: 578, 521
+  size: 99, 222
+  orig: 279, 278
+  offset: 161, 20
+  index: -1
+suixingdaoguang0005
+  rotate: false
+  xy: 334, 11
+  size: 93, 148
+  orig: 279, 278
+  offset: 164, 24
+  index: -1
+yanliuxing_101_87
+  rotate: false
+  xy: 2, 516
+  size: 211, 462
+  orig: 262, 510
+  offset: 24, 26
+  index: -1

@@ -1,0 +1,48 @@
+
+Qzhuaying.png
+size: 412,96
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+zhuazi_00
+  rotate: true
+  xy: 74, 7
+  size: 87, 74
+  orig: 103, 103
+  offset: 1, 10
+  index: -1
+zhuazi_01
+  rotate: true
+  xy: 289, 8
+  size: 86, 65
+  orig: 103, 103
+  offset: 0, 8
+  index: -1
+zhuazi_02
+  rotate: true
+  xy: 150, 2
+  size: 92, 69
+  orig: 103, 103
+  offset: 4, 9
+  index: -1
+zhuazi_03
+  rotate: true
+  xy: 221, 3
+  size: 91, 66
+  orig: 103, 103
+  offset: 4, 10
+  index: -1
+zhuazi_04
+  rotate: true
+  xy: 2, 2
+  size: 92, 70
+  orig: 103, 103
+  offset: 5, 10
+  index: -1
+zhuazi_05
+  rotate: true
+  xy: 356, 4
+  size: 90, 53
+  orig: 103, 103
+  offset: 8, 22
+  index: -1

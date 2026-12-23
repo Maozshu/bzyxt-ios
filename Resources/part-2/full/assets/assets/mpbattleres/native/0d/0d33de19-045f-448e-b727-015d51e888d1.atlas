@@ -1,0 +1,146 @@
+
+Sxuanfqg.png
+size: 116,364
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+kfz00010001
+  rotate: false
+  xy: 45, 32
+  size: 35, 31
+  orig: 87, 87
+  offset: 29, 16
+  index: -1
+kfz00010002
+  rotate: false
+  xy: 71, 252
+  size: 43, 41
+  orig: 87, 87
+  offset: 25, 10
+  index: -1
+kfz00010003
+  rotate: false
+  xy: 62, 65
+  size: 45, 56
+  orig: 87, 87
+  offset: 23, 9
+  index: -1
+kfz00010004
+  rotate: false
+  xy: 67, 123
+  size: 45, 59
+  orig: 87, 87
+  offset: 24, 9
+  index: -1
+kfz00010005
+  rotate: true
+  xy: 2, 133
+  size: 51, 63
+  orig: 87, 87
+  offset: 18, 9
+  index: -1
+kfz00010006
+  rotate: true
+  xy: 2, 252
+  size: 64, 67
+  orig: 87, 87
+  offset: 14, 8
+  index: -1
+kfz00010007
+  rotate: false
+  xy: 2, 186
+  size: 66, 64
+  orig: 87, 87
+  offset: 11, 9
+  index: -1
+kfz00010008
+  rotate: false
+  xy: 2, 318
+  size: 70, 44
+  orig: 87, 87
+  offset: 9, 10
+  index: -1
+kfz00010011
+  rotate: false
+  xy: 2, 95
+  size: 58, 36
+  orig: 87, 87
+  offset: 15, 15
+  index: -1
+xfqg0001
+  rotate: false
+  xy: 67, 9
+  size: 26, 19
+  orig: 60, 47
+  offset: 13, 10
+  index: -1
+xfqg0002
+  rotate: true
+  xy: 2, 4
+  size: 24, 26
+  orig: 60, 47
+  offset: 13, 9
+  index: -1
+xfqg0003
+  rotate: true
+  xy: 2, 30
+  size: 28, 33
+  orig: 60, 47
+  offset: 12, 7
+  index: -1
+xfqg0004
+  rotate: false
+  xy: 74, 329
+  size: 38, 33
+  orig: 60, 47
+  offset: 11, 7
+  index: -1
+xfqg0005
+  rotate: false
+  xy: 2, 60
+  size: 41, 33
+  orig: 60, 47
+  offset: 10, 7
+  index: -1
+xfqg0006
+  rotate: false
+  xy: 70, 218
+  size: 43, 32
+  orig: 60, 47
+  offset: 8, 7
+  index: -1
+xfqg0007
+  rotate: false
+  xy: 70, 184
+  size: 42, 32
+  orig: 60, 47
+  offset: 7, 7
+  index: -1
+xfqg0008
+  rotate: false
+  xy: 74, 295
+  size: 38, 32
+  orig: 60, 47
+  offset: 11, 7
+  index: -1
+xfqg0009
+  rotate: true
+  xy: 82, 30
+  size: 33, 32
+  orig: 60, 47
+  offset: 12, 7
+  index: -1
+xfqg0010
+  rotate: true
+  xy: 37, 4
+  size: 26, 28
+  orig: 60, 47
+  offset: 20, 9
+  index: -1
+xfqg0011
+  rotate: false
+  xy: 95, 2
+  size: 17, 26
+  orig: 60, 47
+  offset: 27, 9
+  index: -1

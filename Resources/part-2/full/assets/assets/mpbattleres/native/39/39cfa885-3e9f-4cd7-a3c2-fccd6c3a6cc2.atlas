@@ -1,0 +1,76 @@
+
+Qbiany.png
+size: 316,148
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+10001
+  rotate: false
+  xy: 149, 103
+  size: 125, 42
+  orig: 134, 49
+  offset: 4, 4
+  index: -1
+10002
+  rotate: false
+  xy: 87, 2
+  size: 84, 29
+  orig: 134, 49
+  offset: 8, 16
+  index: -1
+10003
+  rotate: true
+  xy: 254, 56
+  size: 45, 19
+  orig: 134, 49
+  offset: 17, 22
+  index: -1
+20001
+  rotate: true
+  xy: 2, 6
+  size: 64, 83
+  orig: 71, 91
+  offset: 3, 3
+  index: -1
+20002
+  rotate: false
+  xy: 2, 72
+  size: 145, 73
+  orig: 153, 84
+  offset: 4, 6
+  index: -1
+20003
+  rotate: false
+  xy: 149, 33
+  size: 103, 68
+  orig: 111, 74
+  offset: 4, 3
+  index: -1
+20004
+  rotate: true
+  xy: 276, 47
+  size: 98, 36
+  orig: 107, 44
+  offset: 4, 4
+  index: -1
+20005
+  rotate: false
+  xy: 173, 5
+  size: 84, 26
+  orig: 94, 37
+  offset: 4, 8
+  index: -1
+20006
+  rotate: false
+  xy: 87, 42
+  size: 56, 28
+  orig: 61, 34
+  offset: 3, 3
+  index: -1
+20007
+  rotate: true
+  xy: 259, 20
+  size: 25, 28
+  orig: 30, 33
+  offset: 3, 3
+  index: -1

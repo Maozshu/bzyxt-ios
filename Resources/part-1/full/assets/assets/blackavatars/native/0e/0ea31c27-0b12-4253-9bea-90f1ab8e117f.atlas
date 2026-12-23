@@ -1,0 +1,96 @@
+
+mount_1060.png
+size: 1020,956
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+M1060_B_L_chibangD
+  rotate: false
+  xy: 452, 145
+  size: 231, 169
+  orig: 231, 169
+  offset: 0, 0
+  index: -1
+M1060_B_R_chibangD
+  rotate: false
+  xy: 685, 143
+  size: 189, 171
+  orig: 191, 171
+  offset: 0, 0
+  index: -1
+M1060_B_hua
+  rotate: true
+  xy: 919, 764
+  size: 192, 99
+  orig: 192, 99
+  offset: 0, 0
+  index: -1
+M1060_B_shenti
+  rotate: false
+  xy: 876, 108
+  size: 124, 206
+  orig: 124, 206
+  offset: 0, 0
+  index: -1
+M1060_B_shenti21
+  rotate: true
+  xy: 351, 7
+  size: 124, 206
+  orig: 124, 206
+  offset: 0, 0
+  index: -1
+M1060_F_L_hua26
+  rotate: true
+  xy: 0, 0
+  size: 131, 349
+  orig: 133, 353
+  offset: 1, 2
+  index: -1
+M1060_F_R_chibang1
+  rotate: false
+  xy: 452, 316
+  size: 465, 640
+  orig: 465, 703
+  offset: 0, 63
+  index: -1
+M1060_F_R_hua12
+  rotate: false
+  xy: 0, 290
+  size: 450, 666
+  orig: 450, 666
+  offset: 0, 0
+  index: -1
+M1060_F_R_hua23
+  rotate: true
+  xy: 0, 133
+  size: 155, 384
+  orig: 158, 388
+  offset: 1, 2
+  index: -1
+M1060_F_hua
+  rotate: true
+  xy: 919, 572
+  size: 190, 98
+  orig: 192, 99
+  offset: 1, 1
+  index: -1
+
+mount_10602.png
+size: 776,644
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+M1060_F_L_chibang4
+  rotate: false
+  xy: 389, 37
+  size: 386, 605
+  orig: 386, 674
+  offset: 0, 69
+  index: -1
+M1060_F_L_hua15
+  rotate: false
+  xy: 0, 0
+  size: 387, 642
+  orig: 389, 643
+  offset: 0, 0
+  index: -1

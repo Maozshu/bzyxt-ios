@@ -1,0 +1,76 @@
+
+105401001atk.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1054qg_00
+  rotate: false
+  xy: 171, 2
+  size: 158, 148
+  orig: 195, 165
+  offset: 18, 6
+  index: -1
+1054qg_01
+  rotate: false
+  xy: 331, 4
+  size: 158, 146
+  orig: 195, 165
+  offset: 18, 7
+  index: -1
+1054qg_02
+  rotate: false
+  xy: 731, 6
+  size: 167, 146
+  orig: 195, 165
+  offset: 11, 6
+  index: -1
+1054qg_03
+  rotate: false
+  xy: 2, 6
+  size: 167, 144
+  orig: 195, 165
+  offset: 11, 8
+  index: -1
+1054qg_04
+  rotate: false
+  xy: 565, 160
+  size: 181, 144
+  orig: 195, 165
+  offset: 0, 8
+  index: -1
+1054qg_05
+  rotate: false
+  xy: 748, 154
+  size: 172, 150
+  orig: 195, 165
+  offset: 17, 6
+  index: -1
+1054qg_06
+  rotate: false
+  xy: 386, 152
+  size: 177, 152
+  orig: 195, 165
+  offset: 18, 6
+  index: -1
+1054qg_07
+  rotate: false
+  xy: 2, 152
+  size: 190, 152
+  orig: 195, 165
+  offset: 0, 6
+  index: -1
+1054qg_08
+  rotate: false
+  xy: 194, 152
+  size: 190, 152
+  orig: 195, 165
+  offset: 0, 6
+  index: -1
+1054qg_09
+  rotate: false
+  xy: 565, 9
+  size: 164, 149
+  orig: 195, 165
+  offset: 19, 5
+  index: -1

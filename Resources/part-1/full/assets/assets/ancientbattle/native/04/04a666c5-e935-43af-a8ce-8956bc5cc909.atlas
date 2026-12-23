@@ -1,0 +1,55 @@
+
+3027_st.png
+size: 256,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+baodian_0000
+  rotate: false
+  xy: 136, 250
+  size: 64, 85
+  orig: 158, 131
+  offset: 51, 13
+  index: -1
+baodian_0001
+  rotate: false
+  xy: 129, 6
+  size: 98, 99
+  orig: 158, 131
+  offset: 34, 10
+  index: -1
+baodian_0002
+  rotate: false
+  xy: 2, 107
+  size: 128, 113
+  orig: 158, 131
+  offset: 26, 3
+  index: -1
+baodian_0004
+  rotate: false
+  xy: 2, 337
+  size: 136, 126
+  orig: 158, 131
+  offset: 6, 0
+  index: -1
+baodian_0006
+  rotate: false
+  xy: 2, 222
+  size: 132, 113
+  orig: 158, 131
+  offset: 4, 14
+  index: -1
+baodian_0008
+  rotate: false
+  xy: 2, 2
+  size: 125, 103
+  orig: 158, 131
+  offset: 3, 24
+  index: -1
+baodian_0010
+  rotate: false
+  xy: 132, 114
+  size: 88, 106
+  orig: 158, 131
+  offset: 40, 24
+  index: -1

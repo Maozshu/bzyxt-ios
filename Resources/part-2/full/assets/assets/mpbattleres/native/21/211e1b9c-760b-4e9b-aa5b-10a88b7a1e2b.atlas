@@ -1,0 +1,118 @@
+
+Qhamcz.png
+size: 388,188
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+hmc0001
+  rotate: false
+  xy: 264, 2
+  size: 29, 62
+  orig: 60, 181
+  offset: 14, 0
+  index: -1
+hmc0002
+  rotate: false
+  xy: 325, 12
+  size: 28, 75
+  orig: 60, 181
+  offset: 15, 3
+  index: -1
+hmc0003
+  rotate: false
+  xy: 355, 12
+  size: 28, 75
+  orig: 60, 181
+  offset: 15, 18
+  index: -1
+hmc0004
+  rotate: false
+  xy: 314, 89
+  size: 31, 97
+  orig: 60, 181
+  offset: 13, 23
+  index: -1
+hmc0005
+  rotate: false
+  xy: 278, 85
+  size: 34, 101
+  orig: 60, 181
+  offset: 10, 29
+  index: -1
+hmc0006
+  rotate: false
+  xy: 239, 66
+  size: 37, 120
+  orig: 60, 181
+  offset: 7, 18
+  index: -1
+hmc0007
+  rotate: true
+  xy: 137, 7
+  size: 41, 125
+  orig: 60, 181
+  offset: 4, 14
+  index: -1
+hmc0008
+  rotate: true
+  xy: 2, 3
+  size: 44, 133
+  orig: 60, 181
+  offset: 1, 11
+  index: -1
+hmc0009
+  rotate: false
+  xy: 160, 51
+  size: 40, 135
+  orig: 60, 181
+  offset: 5, 12
+  index: -1
+hmc0010
+  rotate: false
+  xy: 81, 50
+  size: 42, 136
+  orig: 60, 181
+  offset: 4, 15
+  index: -1
+hmc0011
+  rotate: false
+  xy: 2, 49
+  size: 41, 137
+  orig: 60, 181
+  offset: 4, 17
+  index: -1
+hmc0012
+  rotate: false
+  xy: 125, 50
+  size: 33, 136
+  orig: 60, 181
+  offset: 13, 22
+  index: -1
+hmc0013
+  rotate: false
+  xy: 45, 49
+  size: 34, 137
+  orig: 60, 181
+  offset: 12, 25
+  index: -1
+hmc0014
+  rotate: false
+  xy: 202, 51
+  size: 35, 135
+  orig: 60, 181
+  offset: 11, 30
+  index: -1
+hmc0015
+  rotate: false
+  xy: 347, 89
+  size: 29, 97
+  orig: 60, 181
+  offset: 17, 72
+  index: -1
+hmc0016
+  rotate: false
+  xy: 295, 5
+  size: 28, 78
+  orig: 60, 181
+  offset: 18, 96
+  index: -1

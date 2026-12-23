@@ -1,0 +1,34 @@
+
+Qdzxy.png
+size: 500,500
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+douzhuanyan01
+  rotate: false
+  xy: 290, 290
+  size: 166, 210
+  orig: 172, 212
+  offset: 4, 1
+  index: -1
+douzhuanyan02
+  rotate: false
+  xy: 0, 0
+  size: 248, 241
+  orig: 254, 248
+  offset: 3, 3
+  index: -1
+douzhuanyan03
+  rotate: true
+  xy: 250, 33
+  size: 208, 236
+  orig: 214, 237
+  offset: 3, 0
+  index: -1
+douzhuanyan04
+  rotate: false
+  xy: 0, 243
+  size: 288, 257
+  orig: 293, 261
+  offset: 2, 2
+  index: -1

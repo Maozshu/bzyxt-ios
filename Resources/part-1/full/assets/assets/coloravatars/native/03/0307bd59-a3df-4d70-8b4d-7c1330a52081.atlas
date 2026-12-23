@@ -1,0 +1,139 @@
+
+mount_1012.png
+size: 334,152
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+tuzi_B_erduo1
+  rotate: false
+  xy: 221, 110
+  size: 37, 40
+  orig: 37, 40
+  offset: 0, 0
+  index: -1
+tuzi_B_erduo2
+  rotate: true
+  xy: 221, 24
+  size: 39, 31
+  orig: 39, 31
+  offset: 0, 0
+  index: -1
+tuzi_B_shen
+  rotate: false
+  xy: 2, 81
+  size: 107, 69
+  orig: 112, 70
+  offset: 2, 0
+  index: -1
+tuzi_B_tui1
+  rotate: true
+  xy: 221, 3
+  size: 19, 33
+  orig: 19, 33
+  offset: 0, 0
+  index: -1
+tuzi_B_tui2
+  rotate: true
+  xy: 260, 118
+  size: 32, 41
+  orig: 32, 41
+  offset: 0, 0
+  index: -1
+tuzi_B_tui3
+  rotate: true
+  xy: 254, 26
+  size: 22, 27
+  orig: 22, 27
+  offset: 0, 0
+  index: -1
+tuzi_B_tui4
+  rotate: false
+  xy: 303, 116
+  size: 29, 34
+  orig: 29, 34
+  offset: 0, 0
+  index: -1
+tuzi_B_weiba
+  rotate: false
+  xy: 290, 19
+  size: 30, 30
+  orig: 30, 30
+  offset: 0, 0
+  index: -1
+tuzi_F_weiba
+  rotate: false
+  xy: 290, 19
+  size: 30, 30
+  orig: 30, 30
+  offset: 0, 0
+  index: -1
+tuzi_F_erduo1
+  rotate: true
+  xy: 221, 65
+  size: 43, 32
+  orig: 43, 32
+  offset: 0, 0
+  index: -1
+tuzi_F_erduo2
+  rotate: true
+  xy: 255, 50
+  size: 32, 33
+  orig: 32, 33
+  offset: 0, 0
+  index: -1
+tuzi_F_shen
+  rotate: false
+  xy: 111, 86
+  size: 108, 64
+  orig: 109, 65
+  offset: 1, 0
+  index: -1
+tuzi_F_tui1
+  rotate: true
+  xy: 256, 2
+  size: 22, 27
+  orig: 22, 27
+  offset: 0, 0
+  index: -1
+tuzi_F_tui2
+  rotate: true
+  xy: 260, 84
+  size: 32, 36
+  orig: 32, 36
+  offset: 0, 0
+  index: -1
+tuzi_F_tui3
+  rotate: false
+  xy: 290, 51
+  size: 18, 31
+  orig: 19, 33
+  offset: 0, 1
+  index: -1
+tuzi_F_tui4
+  rotate: true
+  xy: 298, 90
+  size: 24, 34
+  orig: 24, 34
+  offset: 0, 0
+  index: -1
+tuzi_ZB_tou
+  rotate: false
+  xy: 75, 2
+  size: 71, 77
+  orig: 71, 96
+  offset: 0, 6
+  index: -1
+tuzi_ZF_tou
+  rotate: false
+  xy: 148, 7
+  size: 71, 77
+  orig: 71, 83
+  offset: 0, 6
+  index: -1
+tuzi_ZF_tou2
+  rotate: false
+  xy: 2, 2
+  size: 71, 77
+  orig: 71, 83
+  offset: 0, 6
+  index: -1

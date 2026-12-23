@@ -1,0 +1,139 @@
+
+suixing_hit.png
+size: 444,508
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+suixing_hit2_01
+  rotate: false
+  xy: 2, 160
+  size: 102, 102
+  orig: 102, 102
+  offset: 0, 0
+  index: -1
+suixing_hit2_02
+  rotate: false
+  xy: 2, 56
+  size: 102, 102
+  orig: 102, 102
+  offset: 0, 0
+  index: -1
+suixing_hit2_03
+  rotate: false
+  xy: 84, 402
+  size: 102, 102
+  orig: 102, 102
+  offset: 0, 0
+  index: -1
+suixing_hit2_04
+  rotate: false
+  xy: 84, 298
+  size: 102, 102
+  orig: 102, 102
+  offset: 0, 0
+  index: -1
+suixing_hit2_05
+  rotate: false
+  xy: 106, 194
+  size: 102, 102
+  orig: 102, 102
+  offset: 0, 0
+  index: -1
+suixing_hit2_06
+  rotate: false
+  xy: 106, 90
+  size: 102, 102
+  orig: 102, 102
+  offset: 0, 0
+  index: -1
+suixing_hit2_07
+  rotate: false
+  xy: 188, 402
+  size: 102, 102
+  orig: 102, 102
+  offset: 0, 0
+  index: -1
+suixing_hit2_08
+  rotate: false
+  xy: 210, 298
+  size: 102, 102
+  orig: 102, 102
+  offset: 0, 0
+  index: -1
+suixing_hit2_09
+  rotate: false
+  xy: 210, 194
+  size: 102, 102
+  orig: 102, 102
+  offset: 0, 0
+  index: -1
+suixing_hit2_10
+  rotate: false
+  xy: 210, 90
+  size: 102, 102
+  orig: 102, 102
+  offset: 0, 0
+  index: -1
+suixing_hit_02
+  rotate: true
+  xy: 106, 10
+  size: 78, 86
+  orig: 78, 86
+  offset: 0, 0
+  index: -1
+suixing_hit_03
+  rotate: true
+  xy: 194, 10
+  size: 78, 86
+  orig: 78, 86
+  offset: 0, 0
+  index: -1
+suixing_hit_04
+  rotate: false
+  xy: 282, 2
+  size: 78, 86
+  orig: 78, 86
+  offset: 0, 0
+  index: -1
+suixing_hit_05
+  rotate: false
+  xy: 292, 418
+  size: 78, 86
+  orig: 78, 86
+  offset: 0, 0
+  index: -1
+suixing_hit_06
+  rotate: false
+  xy: 314, 330
+  size: 78, 86
+  orig: 78, 86
+  offset: 0, 0
+  index: -1
+suixing_hit_07
+  rotate: false
+  xy: 314, 242
+  size: 78, 86
+  orig: 78, 86
+  offset: 0, 0
+  index: -1
+suixing_hit_08
+  rotate: false
+  xy: 314, 154
+  size: 78, 86
+  orig: 78, 86
+  offset: 0, 0
+  index: -1
+suixing_hit_09
+  rotate: false
+  xy: 362, 66
+  size: 78, 86
+  orig: 78, 86
+  offset: 0, 0
+  index: -1
+suixing_liuxingxl_01
+  rotate: false
+  xy: 2, 264
+  size: 80, 240
+  orig: 80, 240
+  offset: 0, 0
+  index: -1

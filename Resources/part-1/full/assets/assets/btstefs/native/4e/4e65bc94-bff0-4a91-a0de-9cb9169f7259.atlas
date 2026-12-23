@@ -1,0 +1,27 @@
+
+magic_psychic.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+quan1_00
+  rotate: false
+  xy: 0, 125
+  size: 463, 464
+  orig: 463, 464
+  offset: 0, 0
+  index: -1
+quan2_00
+  rotate: true
+  xy: 465, 258
+  size: 331, 330
+  orig: 463, 464
+  offset: 65, 68
+  index: -1
+ziti1_00
+  rotate: false
+  xy: 465, 0
+  size: 256, 256
+  orig: 256, 256
+  offset: 0, 0
+  index: -1

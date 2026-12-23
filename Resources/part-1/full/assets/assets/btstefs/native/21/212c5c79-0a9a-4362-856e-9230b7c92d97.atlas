@@ -1,0 +1,76 @@
+
+qifu_eff.png
+size: 56,482
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+qifu_qi_00
+  rotate: false
+  xy: 1, 448
+  size: 51, 33
+  orig: 54, 56
+  offset: 2, 14
+  index: -1
+qifu_qi_01
+  rotate: false
+  xy: 1, 401
+  size: 52, 45
+  orig: 54, 56
+  offset: 1, 11
+  index: -1
+qifu_qi_02
+  rotate: false
+  xy: 1, 353
+  size: 52, 46
+  orig: 54, 56
+  offset: 1, 10
+  index: -1
+qifu_qi_03
+  rotate: false
+  xy: 1, 304
+  size: 52, 47
+  orig: 54, 56
+  offset: 1, 8
+  index: -1
+qifu_qi_04
+  rotate: false
+  xy: 1, 254
+  size: 53, 48
+  orig: 54, 56
+  offset: 1, 6
+  index: -1
+qifu_qi_05
+  rotate: false
+  xy: 1, 154
+  size: 54, 48
+  orig: 54, 56
+  offset: 0, 4
+  index: -1
+qifu_qi_06
+  rotate: false
+  xy: 1, 1
+  size: 54, 49
+  orig: 54, 56
+  offset: 0, 3
+  index: -1
+qifu_qi_07
+  rotate: false
+  xy: 1, 52
+  size: 54, 49
+  orig: 54, 56
+  offset: 0, 2
+  index: -1
+qifu_qi_08
+  rotate: false
+  xy: 1, 103
+  size: 54, 49
+  orig: 54, 56
+  offset: 0, 0
+  index: -1
+qifu_qi_09
+  rotate: false
+  xy: 1, 204
+  size: 54, 48
+  orig: 54, 56
+  offset: 0, 1
+  index: -1

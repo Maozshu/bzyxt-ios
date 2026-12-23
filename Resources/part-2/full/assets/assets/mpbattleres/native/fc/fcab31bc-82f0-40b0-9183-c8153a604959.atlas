@@ -1,0 +1,258 @@
+
+Q127201001.png
+size: 400,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/cy_00
+  rotate: true
+  xy: 113, 111
+  size: 153, 54
+  orig: 155, 62
+  offset: 0, 5
+  index: -1
+images/cy_01
+  rotate: true
+  xy: 143, 388
+  size: 119, 52
+  orig: 155, 62
+  offset: 36, 6
+  index: -1
+images/cy_02
+  rotate: true
+  xy: 329, 182
+  size: 102, 26
+  orig: 155, 62
+  offset: 50, 7
+  index: -1
+images/heidao1_01
+  rotate: false
+  xy: 188, 2
+  size: 104, 35
+  orig: 140, 76
+  offset: 5, 41
+  index: -1
+images/heidao1_02
+  rotate: false
+  xy: 2, 354
+  size: 139, 75
+  orig: 140, 76
+  offset: 1, 1
+  index: -1
+images/heidao1_03
+  rotate: false
+  xy: 2, 431
+  size: 139, 76
+  orig: 140, 76
+  offset: 1, 0
+  index: -1
+images/heidao1_04
+  rotate: false
+  xy: 118, 278
+  size: 94, 74
+  orig: 140, 76
+  offset: 39, 1
+  index: -1
+images/heidao1_05
+  rotate: true
+  xy: 263, 40
+  size: 65, 61
+  orig: 140, 76
+  offset: 62, 2
+  index: -1
+images/heidao1_06
+  rotate: false
+  xy: 294, 3
+  size: 61, 35
+  orig: 140, 76
+  offset: 64, 3
+  index: -1
+images/heidao1_07
+  rotate: false
+  xy: 143, 356
+  size: 54, 30
+  orig: 140, 76
+  offset: 69, 3
+  index: -1
+images/heidao2_01
+  rotate: true
+  xy: 327, 67
+  size: 106, 30
+  orig: 117, 86
+  offset: 11, 56
+  index: -1
+images/heidao2_02
+  rotate: false
+  xy: 2, 266
+  size: 114, 86
+  orig: 117, 86
+  offset: 3, 0
+  index: -1
+images/heidao2_03
+  rotate: false
+  xy: 2, 181
+  size: 109, 83
+  orig: 117, 86
+  offset: 0, 0
+  index: -1
+images/heidao2_04
+  rotate: false
+  xy: 2, 100
+  size: 106, 79
+  orig: 117, 86
+  offset: 0, 0
+  index: -1
+images/heidao2_05
+  rotate: false
+  xy: 2, 20
+  size: 101, 78
+  orig: 117, 86
+  offset: 1, 0
+  index: -1
+images/heidao2_06
+  rotate: true
+  xy: 197, 411
+  size: 96, 62
+  orig: 117, 86
+  offset: 2, 1
+  index: -1
+images/heidao2_07
+  rotate: true
+  xy: 289, 346
+  size: 87, 43
+  orig: 117, 86
+  offset: 4, 1
+  index: -1
+images/heidianji_01
+  rotate: true
+  xy: 214, 329
+  size: 80, 73
+  orig: 85, 74
+  offset: 5, 0
+  index: -1
+images/heidianji_02
+  rotate: true
+  xy: 169, 194
+  size: 82, 74
+  orig: 85, 74
+  offset: 3, 0
+  index: -1
+images/heidianji_03
+  rotate: true
+  xy: 188, 39
+  size: 82, 73
+  orig: 85, 74
+  offset: 2, 0
+  index: -1
+images/heidianji_04
+  rotate: false
+  xy: 334, 349
+  size: 29, 59
+  orig: 85, 74
+  offset: 49, 0
+  index: -1
+images/sandaogui01
+  rotate: false
+  xy: 169, 123
+  size: 87, 69
+  orig: 87, 69
+  offset: 0, 0
+  index: -1
+images/sandaogui02
+  rotate: false
+  xy: 245, 252
+  size: 73, 75
+  orig: 73, 75
+  offset: 0, 0
+  index: -1
+images/sandaogui03
+  rotate: false
+  xy: 261, 435
+  size: 60, 72
+  orig: 60, 72
+  offset: 0, 0
+  index: -1
+images/sandaogui04
+  rotate: false
+  xy: 110, 9
+  size: 76, 100
+  orig: 76, 100
+  offset: 0, 0
+  index: -1
+images/sandaogui05
+  rotate: false
+  xy: 258, 175
+  size: 69, 75
+  orig: 69, 75
+  offset: 0, 0
+  index: -1
+images/shouji1_00
+  rotate: false
+  xy: 214, 295
+  size: 20, 32
+  orig: 78, 68
+  offset: 32, 13
+  index: -1
+images/shouji1_01
+  rotate: false
+  xy: 323, 457
+  size: 39, 50
+  orig: 78, 68
+  offset: 22, 8
+  index: -1
+images/shouji1_02
+  rotate: false
+  xy: 320, 286
+  size: 58, 58
+  orig: 78, 68
+  offset: 8, 5
+  index: -1
+images/shouji1_03
+  rotate: true
+  xy: 263, 107
+  size: 66, 62
+  orig: 78, 68
+  offset: 2, 3
+  index: -1
+images/tysj1_00
+  rotate: false
+  xy: 359, 118
+  size: 34, 33
+  orig: 60, 59
+  offset: 16, 12
+  index: -1
+images/tysj1_01
+  rotate: false
+  xy: 357, 241
+  size: 40, 43
+  orig: 60, 59
+  offset: 11, 8
+  index: -1
+images/tysj1_02
+  rotate: false
+  xy: 334, 410
+  size: 40, 45
+  orig: 60, 59
+  offset: 10, 7
+  index: -1
+images/tysj1_03
+  rotate: false
+  xy: 357, 22
+  size: 39, 43
+  orig: 60, 59
+  offset: 11, 8
+  index: -1
+images/tysj1_04
+  rotate: false
+  xy: 359, 153
+  size: 38, 42
+  orig: 60, 59
+  offset: 11, 9
+  index: -1
+images/tysj1_05
+  rotate: false
+  xy: 357, 197
+  size: 40, 42
+  orig: 60, 59
+  offset: 9, 9
+  index: -1

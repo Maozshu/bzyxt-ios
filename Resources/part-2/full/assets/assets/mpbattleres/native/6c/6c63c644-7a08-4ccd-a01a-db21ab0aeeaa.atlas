@@ -1,0 +1,111 @@
+
+Tzhangfpyz.png
+size: 724,132
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+pyz0001
+  rotate: false
+  xy: 682, 41
+  size: 37, 87
+  orig: 74, 217
+  offset: 22, 130
+  index: -1
+pyz0002
+  rotate: false
+  xy: 598, 17
+  size: 41, 111
+  orig: 74, 217
+  offset: 18, 106
+  index: -1
+pyz0003
+  rotate: false
+  xy: 552, 7
+  size: 44, 121
+  orig: 74, 217
+  offset: 15, 92
+  index: -1
+pyz0004
+  rotate: false
+  xy: 457, 6
+  size: 46, 122
+  orig: 74, 217
+  offset: 13, 79
+  index: -1
+pyz0005
+  rotate: false
+  xy: 307, 3
+  size: 48, 125
+  orig: 74, 217
+  offset: 11, 65
+  index: -1
+pyz0006
+  rotate: false
+  xy: 2, 3
+  size: 49, 125
+  orig: 74, 217
+  offset: 10, 54
+  index: -1
+pyz0007
+  rotate: false
+  xy: 357, 3
+  size: 48, 125
+  orig: 74, 217
+  offset: 10, 43
+  index: -1
+pyz0008
+  rotate: false
+  xy: 53, 3
+  size: 49, 125
+  orig: 74, 217
+  offset: 9, 32
+  index: -1
+pyz0009
+  rotate: false
+  xy: 257, 2
+  size: 48, 126
+  orig: 74, 217
+  offset: 9, 20
+  index: -1
+pyz0010
+  rotate: false
+  xy: 407, 4
+  size: 48, 124
+  orig: 74, 217
+  offset: 8, 17
+  index: -1
+pyz0011
+  rotate: false
+  xy: 104, 3
+  size: 49, 125
+  orig: 74, 217
+  offset: 7, 12
+  index: -1
+pyz0012
+  rotate: false
+  xy: 155, 3
+  size: 49, 125
+  orig: 74, 217
+  offset: 6, 7
+  index: -1
+pyz0013
+  rotate: false
+  xy: 206, 3
+  size: 49, 125
+  orig: 74, 217
+  offset: 5, 2
+  index: -1
+pyz0014
+  rotate: false
+  xy: 505, 6
+  size: 45, 122
+  orig: 74, 217
+  offset: 7, 4
+  index: -1
+pyz0015
+  rotate: false
+  xy: 641, 17
+  size: 39, 111
+  orig: 74, 217
+  offset: 11, 12
+  index: -1

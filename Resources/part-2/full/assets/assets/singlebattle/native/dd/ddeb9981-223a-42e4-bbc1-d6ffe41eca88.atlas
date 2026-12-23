@@ -1,0 +1,118 @@
+
+JianXiuqitx1.png
+size: 224,224
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+suduj2_00
+  rotate: false
+  xy: 2, 14
+  size: 17, 149
+  orig: 23, 150
+  offset: 3, 0
+  index: -1
+suduj2_01
+  rotate: false
+  xy: 21, 54
+  size: 13, 109
+  orig: 23, 150
+  offset: 7, 30
+  index: -1
+suduj2_02
+  rotate: true
+  xy: 109, 76
+  size: 8, 77
+  orig: 23, 150
+  offset: 12, 52
+  index: -1
+suduj2_03
+  rotate: true
+  xy: 108, 38
+  size: 4, 52
+  orig: 23, 150
+  offset: 16, 71
+  index: -1
+xiuqij1_00
+  rotate: false
+  xy: 2, 165
+  size: 189, 57
+  orig: 204, 75
+  offset: 15, 10
+  index: -1
+xiuqijh_01
+  rotate: true
+  xy: 93, 27
+  size: 14, 13
+  orig: 105, 60
+  offset: 33, 38
+  index: -1
+xiuqijh_02
+  rotate: false
+  xy: 108, 44
+  size: 60, 30
+  orig: 105, 60
+  offset: 37, 16
+  index: -1
+xiuqijh_03
+  rotate: false
+  xy: 36, 82
+  size: 71, 37
+  orig: 105, 60
+  offset: 19, 6
+  index: -1
+xiuqijh_04
+  rotate: false
+  xy: 109, 86
+  size: 70, 37
+  orig: 105, 60
+  offset: 14, 7
+  index: -1
+xiuqijh_05
+  rotate: false
+  xy: 36, 43
+  size: 70, 37
+  orig: 105, 60
+  offset: 10, 10
+  index: -1
+xiuqijh_06
+  rotate: true
+  xy: 182, 95
+  size: 68, 40
+  orig: 105, 60
+  offset: 9, 11
+  index: -1
+xiuqijh_07
+  rotate: false
+  xy: 36, 121
+  size: 70, 42
+  orig: 105, 60
+  offset: 9, 14
+  index: -1
+xiuqijh_08
+  rotate: false
+  xy: 108, 125
+  size: 72, 38
+  orig: 105, 60
+  offset: 11, 18
+  index: -1
+xiuqijh_09
+  rotate: false
+  xy: 21, 11
+  size: 70, 30
+  orig: 105, 60
+  offset: 13, 22
+  index: -1
+xiuqijh_10
+  rotate: true
+  xy: 193, 203
+  size: 19, 29
+  orig: 105, 60
+  offset: 13, 22
+  index: -1
+xiuqijh_11
+  rotate: true
+  xy: 170, 56
+  size: 18, 10
+  orig: 105, 60
+  offset: 11, 40
+  index: -1

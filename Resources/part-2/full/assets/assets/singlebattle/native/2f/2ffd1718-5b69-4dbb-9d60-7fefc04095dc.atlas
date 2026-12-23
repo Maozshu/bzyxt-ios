@@ -1,0 +1,216 @@
+
+141501001atk.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+texiao/huoyan/1415_ci_00
+  rotate: false
+  xy: 907, 164
+  size: 49, 245
+  orig: 120, 358
+  offset: 35, 2
+  index: -1
+texiao/huoyan/1415_ci_01
+  rotate: true
+  xy: 389, 148
+  size: 85, 303
+  orig: 120, 358
+  offset: 14, 7
+  index: -1
+texiao/huoyan/1415_ci_02
+  rotate: true
+  xy: 411, 310
+  size: 99, 311
+  orig: 120, 358
+  offset: 14, 19
+  index: -1
+texiao/huoyan/1415_ci_03
+  rotate: true
+  xy: 676, 411
+  size: 107, 303
+  orig: 120, 358
+  offset: 9, 36
+  index: -1
+texiao/huoyan/1415_ci_04
+  rotate: true
+  xy: 676, 520
+  size: 109, 299
+  orig: 120, 358
+  offset: 7, 49
+  index: -1
+texiao/huoyan/1415_ci_05
+  rotate: false
+  xy: 806, 141
+  size: 99, 268
+  orig: 120, 358
+  offset: 7, 83
+  index: -1
+texiao/huoyan/bian_fucheng_hit0001
+  rotate: true
+  xy: 471, 447
+  size: 182, 203
+  orig: 280, 280
+  offset: 36, 44
+  index: -1
+texiao/huoyan/bian_fucheng_hit0002
+  rotate: false
+  xy: 2, 572
+  size: 243, 215
+  orig: 280, 280
+  offset: 0, 38
+  index: -1
+texiao/huoyan/bian_fucheng_hit0003
+  rotate: false
+  xy: 247, 561
+  size: 222, 226
+  orig: 280, 280
+  offset: 33, 33
+  index: -1
+texiao/huoyan/bian_fucheng_hit0004
+  rotate: false
+  xy: 473, 726
+  size: 280, 240
+  orig: 280, 280
+  offset: 0, 25
+  index: -1
+texiao/huoyan/bian_fucheng_hit0005
+  rotate: false
+  xy: 755, 734
+  size: 229, 232
+  orig: 280, 280
+  offset: 37, 36
+  index: -1
+texiao/huoyan/huogun_tongyong_yan09_00000
+  rotate: false
+  xy: 870, 690
+  size: 140, 42
+  orig: 210, 84
+  offset: 15, 14
+  index: -1
+texiao/huoyan/huogun_tongyong_yan09_00001
+  rotate: true
+  xy: 413, 421
+  size: 138, 46
+  orig: 210, 84
+  offset: 48, 14
+  index: -1
+texiao/huoyan/huogun_tongyong_yan09_00002
+  rotate: true
+  xy: 852, 15
+  size: 124, 48
+  orig: 210, 84
+  offset: 63, 15
+  index: -1
+texiao/huoyan/huogun_tongyong_yan09_00003
+  rotate: false
+  xy: 870, 643
+  size: 118, 45
+  orig: 210, 84
+  offset: 88, 18
+  index: -1
+texiao/huoyan/huogun_tongyong_yan09_00004
+  rotate: true
+  xy: 902, 26
+  size: 113, 40
+  orig: 210, 84
+  offset: 94, 19
+  index: -1
+texiao/huoyan/huogun_tongyong_yan09_00005
+  rotate: false
+  xy: 724, 370
+  size: 74, 39
+  orig: 210, 84
+  offset: 112, 20
+  index: -1
+texiao/huoyan/huogunxuanzhuan_juezhao01_0012_00000
+  rotate: false
+  xy: 2, 789
+  size: 469, 177
+  orig: 488, 209
+  offset: 7, 14
+  index: -1
+texiao/huoyan/huogunxuanzhuan_juezhao02_00
+  rotate: false
+  xy: 2, 165
+  size: 385, 69
+  orig: 431, 118
+  offset: 33, 39
+  index: -1
+texiao/huoyan/huogunxuanzhuan_juezhao02_01
+  rotate: false
+  xy: 2, 393
+  size: 407, 76
+  orig: 431, 118
+  offset: 12, 26
+  index: -1
+texiao/huoyan/huogunxuanzhuan_juezhao02_02
+  rotate: false
+  xy: 397, 235
+  size: 407, 73
+  orig: 431, 118
+  offset: 14, 18
+  index: -1
+texiao/huoyan/huogunxuanzhuan_juezhao02_03
+  rotate: false
+  xy: 2, 471
+  size: 409, 88
+  orig: 431, 118
+  offset: 11, 11
+  index: -1
+texiao/huoyan/huogunxuanzhuan_juezhao02_04
+  rotate: false
+  xy: 2, 314
+  size: 391, 77
+  orig: 431, 118
+  offset: 27, 18
+  index: -1
+texiao/huoyan/huogunxuanzhuan_juezhao02_05
+  rotate: false
+  xy: 2, 236
+  size: 393, 76
+  orig: 431, 118
+  offset: 27, 17
+  index: -1
+texiao/huoyan/huogunxuanzhuan_juezhao02_06
+  rotate: false
+  xy: 471, 631
+  size: 397, 93
+  orig: 431, 118
+  offset: 26, 13
+  index: -1
+texiao/huoyan/huogunxuanzhuan_okaly_00000
+  rotate: false
+  xy: 332, 20
+  size: 190, 126
+  orig: 239, 179
+  offset: 38, 9
+  index: -1
+texiao/huoyan/huogunxuanzhuan_okaly_00001
+  rotate: false
+  xy: 2, 14
+  size: 163, 149
+  orig: 239, 179
+  offset: 28, 9
+  index: -1
+texiao/huoyan/huogunxuanzhuan_okaly_00002
+  rotate: true
+  xy: 689, 2
+  size: 137, 161
+  orig: 239, 179
+  offset: 17, 8
+  index: -1
+texiao/huoyan/huogunxuanzhuan_okaly_00003
+  rotate: true
+  xy: 524, 4
+  size: 142, 163
+  orig: 239, 179
+  offset: 14, 8
+  index: -1
+texiao/huoyan/huogunxuanzhuan_okaly_00004
+  rotate: true
+  xy: 167, 14
+  size: 149, 163
+  orig: 239, 179
+  offset: 9, 9
+  index: -1

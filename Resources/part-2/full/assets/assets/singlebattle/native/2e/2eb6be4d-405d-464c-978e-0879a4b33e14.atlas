@@ -1,0 +1,55 @@
+
+133001001atk.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+texiao/bianfx_xiannv_00
+  rotate: false
+  xy: 2, 116
+  size: 114, 84
+  orig: 118, 89
+  offset: 2, 5
+  index: -1
+texiao/bianfx_xiannv_1
+  rotate: false
+  xy: 2, 3
+  size: 207, 87
+  orig: 209, 87
+  offset: 1, 0
+  index: -1
+texiao/bianfx_xiannv_2
+  rotate: true
+  xy: 178, 76
+  size: 326, 373
+  orig: 349, 373
+  offset: 0, 0
+  index: -1
+texiao/bianfx_xiannv_3
+  rotate: 270
+  xy: 492, 147
+  size: 285, 187
+  orig: 285, 187
+  offset: 0, 0
+  index: -1
+texiao/bianfx_xiannv_4
+  rotate: false
+  xy: 2, 202
+  size: 289, 231
+  orig: 289, 231
+  offset: 0, 0
+  index: -1
+texiao/bianfx_xiannv_5
+  rotate: false
+  xy: 410, 52
+  size: 208, 93
+  orig: 209, 93
+  offset: 1, 0
+  index: -1
+texiao/xiannv_yinghuaA
+  rotate: false
+  xy: 118, 168
+  size: 34, 32
+  orig: 34, 32
+  offset: 0, 0
+  index: -1

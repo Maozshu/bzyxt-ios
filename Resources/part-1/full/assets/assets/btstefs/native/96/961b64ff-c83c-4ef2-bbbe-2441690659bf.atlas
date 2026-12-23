@@ -1,0 +1,62 @@
+
+hzrsbuff.png
+size: 232,232
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/hz_rs_00
+  rotate: false
+  xy: 67, 15
+  size: 57, 104
+  orig: 64, 128
+  offset: 3, 14
+  index: -1
+images/hz_rs_01
+  rotate: false
+  xy: 112, 126
+  size: 59, 103
+  orig: 64, 128
+  offset: 5, 13
+  index: -1
+images/hz_rs_02
+  rotate: false
+  xy: 2, 3
+  size: 63, 110
+  orig: 64, 128
+  offset: 0, 9
+  index: -1
+images/hz_rs_03
+  rotate: false
+  xy: 2, 115
+  size: 51, 114
+  orig: 64, 128
+  offset: 7, 6
+  index: -1
+images/hz_rs_04
+  rotate: true
+  xy: 126, 15
+  size: 52, 91
+  orig: 64, 128
+  offset: 4, 14
+  index: -1
+images/hz_rs_05
+  rotate: false
+  xy: 55, 121
+  size: 55, 108
+  orig: 64, 128
+  offset: 4, 14
+  index: -1
+images/hz_rs_06
+  rotate: true
+  xy: 126, 69
+  size: 55, 103
+  orig: 64, 128
+  offset: 2, 14
+  index: -1
+images/hz_rs_07
+  rotate: false
+  xy: 173, 134
+  size: 55, 95
+  orig: 64, 128
+  offset: 1, 17
+  index: -1

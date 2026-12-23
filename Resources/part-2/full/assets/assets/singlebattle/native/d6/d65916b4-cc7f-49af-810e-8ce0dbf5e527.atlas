@@ -1,0 +1,55 @@
+
+JianTaijitx2.png
+size: 196,196
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+manroujty
+  rotate: false
+  xy: 135, 10
+  size: 21, 122
+  orig: 21, 123
+  offset: 0, 0
+  index: -1
+taijij1_00
+  rotate: false
+  xy: 89, 134
+  size: 72, 59
+  orig: 90, 72
+  offset: 16, 11
+  index: -1
+taijij1_01
+  rotate: false
+  xy: 2, 134
+  size: 85, 59
+  orig: 90, 72
+  offset: 3, 11
+  index: -1
+taijij1_02
+  rotate: false
+  xy: 2, 68
+  size: 80, 64
+  orig: 90, 72
+  offset: 3, 1
+  index: -1
+taijij1_03
+  rotate: false
+  xy: 2, 2
+  size: 54, 64
+  orig: 90, 72
+  offset: 3, 1
+  index: -1
+taijij1_04
+  rotate: false
+  xy: 84, 68
+  size: 49, 64
+  orig: 90, 72
+  offset: 3, 1
+  index: -1
+taijij1_05
+  rotate: false
+  xy: 58, 2
+  size: 47, 64
+  orig: 90, 72
+  offset: 3, 1
+  index: -1

@@ -1,0 +1,90 @@
+
+1798atk.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+texiao/D_2D_Aim_01_00
+  rotate: false
+  xy: 2, 3
+  size: 124, 124
+  orig: 128, 128
+  offset: 2, 2
+  index: -1
+texiao/apple_00
+  rotate: false
+  xy: 322, 69
+  size: 55, 58
+  orig: 64, 64
+  offset: 4, 4
+  index: -1
+texiao/zhangzhen_001
+  rotate: false
+  xy: 409, 6
+  size: 35, 61
+  orig: 61, 65
+  offset: 15, 1
+  index: -1
+texiao/zhangzhen_002
+  rotate: true
+  xy: 379, 69
+  size: 39, 64
+  orig: 61, 65
+  offset: 18, 1
+  index: -1
+texiao/zhangzhen_003
+  rotate: false
+  xy: 366, 4
+  size: 41, 63
+  orig: 61, 65
+  offset: 18, 0
+  index: -1
+texiao/zhangzhen_004
+  rotate: false
+  xy: 322, 4
+  size: 42, 63
+  orig: 61, 65
+  offset: 19, 1
+  index: -1
+texiao/zhangzhen_005
+  rotate: false
+  xy: 476, 65
+  size: 6, 62
+  orig: 61, 65
+  offset: 31, 1
+  index: -1
+texiao/zk_00
+  rotate: false
+  xy: 446, 57
+  size: 28, 70
+  orig: 51, 128
+  offset: 14, 25
+  index: -1
+texiao/zk_01
+  rotate: false
+  xy: 279, 26
+  size: 41, 101
+  orig: 51, 128
+  offset: 6, 11
+  index: -1
+texiao/zk_02
+  rotate: false
+  xy: 230, 6
+  size: 47, 121
+  orig: 51, 128
+  offset: 1, 2
+  index: -1
+texiao/zk_03
+  rotate: false
+  xy: 128, 2
+  size: 49, 125
+  orig: 51, 128
+  offset: 1, 2
+  index: -1
+texiao/zk_04
+  rotate: false
+  xy: 179, 3
+  size: 49, 124
+  orig: 51, 128
+  offset: 1, 2
+  index: -1

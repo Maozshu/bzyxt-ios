@@ -1,0 +1,286 @@
+
+125301001atk.png
+size: 1024,900
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+texiao/gangmenggun/jinzhong_02_00000
+  rotate: false
+  xy: 592, 457
+  size: 302, 90
+  orig: 316, 131
+  offset: 11, 13
+  index: -1
+texiao/gangmenggun/jinzhong_02_00001
+  rotate: false
+  xy: 599, 279
+  size: 288, 88
+  orig: 316, 131
+  offset: 9, 13
+  index: -1
+texiao/gangmenggun/jinzhong_02_00002
+  rotate: false
+  xy: 301, 194
+  size: 295, 85
+  orig: 316, 131
+  offset: 8, 14
+  index: -1
+texiao/gangmenggun/jinzhong_02_00003
+  rotate: false
+  xy: 301, 281
+  size: 296, 86
+  orig: 316, 131
+  offset: 13, 11
+  index: -1
+texiao/gangmenggun/jinzhong_02_00004
+  rotate: true
+  xy: 935, 594
+  size: 303, 86
+  orig: 316, 131
+  offset: 13, 12
+  index: -1
+texiao/gangmenggun/jinzhong_02_00005
+  rotate: false
+  xy: 592, 369
+  size: 303, 86
+  orig: 316, 131
+  offset: 13, 13
+  index: -1
+texiao/gangmenggun/jinzhong_02_00006
+  rotate: true
+  xy: 897, 292
+  size: 300, 86
+  orig: 316, 131
+  offset: 16, 13
+  index: -1
+texiao/gangmenggun/jinzhong_02_00007
+  rotate: false
+  xy: 2, 367
+  size: 297, 87
+  orig: 316, 131
+  offset: 14, 11
+  index: -1
+texiao/gangmenggun/jinzhong_02_00008
+  rotate: false
+  xy: 2, 194
+  size: 297, 85
+  orig: 316, 131
+  offset: 14, 11
+  index: -1
+texiao/gangmenggun/jinzhong_02_00009
+  rotate: false
+  xy: 291, 456
+  size: 299, 91
+  orig: 316, 131
+  offset: 13, 13
+  index: -1
+texiao/gangmenggun/jinzhong_02_00010
+  rotate: false
+  xy: 483, 2
+  size: 78, 58
+  orig: 316, 131
+  offset: 25, 72
+  index: -1
+texiao/gangmenggun/jinzhong_02_00011
+  rotate: false
+  xy: 478, 62
+  size: 167, 103
+  orig: 316, 131
+  offset: 20, 5
+  index: -1
+texiao/gangmenggun/jinzhong_02_00012
+  rotate: false
+  xy: 504, 549
+  size: 279, 114
+  orig: 316, 131
+  offset: 20, 0
+  index: -1
+texiao/gangmenggun/jinzhong_02_00013
+  rotate: false
+  xy: 544, 782
+  size: 279, 115
+  orig: 316, 131
+  offset: 20, 0
+  index: -1
+texiao/gangmenggun/jinzhong_02_00014
+  rotate: false
+  xy: 544, 665
+  size: 278, 115
+  orig: 316, 131
+  offset: 20, 0
+  index: -1
+texiao/gangmenggun/jinzhong_02_00015
+  rotate: false
+  xy: 2, 581
+  size: 278, 115
+  orig: 316, 131
+  offset: 20, 0
+  index: -1
+texiao/gangmenggun/jinzhong_103_00009_0000
+  rotate: false
+  xy: 2, 462
+  size: 287, 101
+  orig: 290, 128
+  offset: 3, 2
+  index: -1
+texiao/gangmenggun/jinzhong_103_00009_0001
+  rotate: true
+  xy: 825, 607
+  size: 290, 108
+  orig: 290, 128
+  offset: 0, 2
+  index: -1
+texiao/gangmenggun/jinzhong_103_00009_0002
+  rotate: true
+  xy: 889, 86
+  size: 204, 104
+  orig: 290, 128
+  offset: 60, 18
+  index: -1
+texiao/gangmenggun/jinzhong_103_00009_0003
+  rotate: false
+  xy: 265, 90
+  size: 211, 102
+  orig: 290, 128
+  offset: 72, 18
+  index: -1
+texiao/gangmenggun/liumeffecets_00011
+  rotate: false
+  xy: 647, 76
+  size: 146, 89
+  orig: 325, 225
+  offset: 91, 30
+  index: -1
+texiao/gangmenggun/liumeffecets_00012
+  rotate: false
+  xy: 598, 167
+  size: 221, 110
+  orig: 325, 225
+  offset: 56, 27
+  index: -1
+texiao/gangmenggun/liumeffecets_00013
+  rotate: false
+  xy: 278, 712
+  size: 264, 185
+  orig: 325, 225
+  offset: 44, 23
+  index: -1
+texiao/gangmenggun/liumeffecets_00014
+  rotate: false
+  xy: 2, 698
+  size: 274, 199
+  orig: 325, 225
+  offset: 39, 15
+  index: -1
+texiao/gangmenggun/liumeffecets_00015
+  rotate: false
+  xy: 282, 565
+  size: 220, 145
+  orig: 325, 225
+  offset: 53, 11
+  index: -1
+texiao/gangmenggun/liumeffecets_00016
+  rotate: false
+  xy: 2, 294
+  size: 241, 71
+  orig: 325, 225
+  offset: 41, 20
+  index: -1
+texiao/gangmenggun/liumeffecets_00017
+  rotate: false
+  xy: 2, 100
+  size: 261, 92
+  orig: 325, 225
+  offset: 31, 11
+  index: -1
+texiao/gangmenggun/liumeffecets_00018
+  rotate: false
+  xy: 301, 378
+  size: 264, 76
+  orig: 325, 225
+  offset: 30, 15
+  index: -1
+texiao/gangmenggun/liumeffyud06_00004
+  rotate: false
+  xy: 563, 3
+  size: 78, 57
+  orig: 112, 84
+  offset: 25, 11
+  index: -1
+texiao/gangmenggun/liumeffyud06_00005
+  rotate: true
+  xy: 959, 3
+  size: 81, 59
+  orig: 112, 84
+  offset: 22, 11
+  index: -1
+texiao/gangmenggun/liumeffyud06_00006
+  rotate: false
+  xy: 393, 3
+  size: 88, 57
+  orig: 112, 84
+  offset: 16, 11
+  index: -1
+texiao/gangmenggun/liumeffyud06_00007
+  rotate: false
+  xy: 741, 3
+  size: 91, 61
+  orig: 112, 84
+  offset: 14, 9
+  index: -1
+texiao/gangmenggun/liumeffyud06_00008
+  rotate: false
+  xy: 100, 31
+  size: 95, 67
+  orig: 112, 84
+  offset: 9, 8
+  index: -1
+texiao/gangmenggun/liumeffyud06_00009
+  rotate: false
+  xy: 2, 30
+  size: 96, 68
+  orig: 112, 84
+  offset: 8, 9
+  index: -1
+texiao/gangmenggun/liumeffyud06_00010
+  rotate: true
+  xy: 795, 66
+  size: 99, 68
+  orig: 112, 84
+  offset: 6, 8
+  index: -1
+texiao/gangmenggun/liumeffyud06_00011
+  rotate: false
+  xy: 197, 22
+  size: 95, 66
+  orig: 112, 84
+  offset: 9, 9
+  index: -1
+texiao/gangmenggun/liumeffyud06_00012
+  rotate: false
+  xy: 294, 24
+  size: 97, 64
+  orig: 112, 84
+  offset: 8, 9
+  index: -1
+texiao/gangmenggun/liumeffyud06_00013
+  rotate: true
+  xy: 821, 183
+  size: 94, 65
+  orig: 112, 84
+  offset: 8, 8
+  index: -1
+texiao/gangmenggun/liumeffyud06_00014
+  rotate: false
+  xy: 865, 19
+  size: 92, 65
+  orig: 112, 84
+  offset: 7, 8
+  index: -1
+texiao/gangmenggun/liumeffyud06_00015
+  rotate: false
+  xy: 647, 10
+  size: 92, 64
+  orig: 112, 84
+  offset: 7, 9
+  index: -1

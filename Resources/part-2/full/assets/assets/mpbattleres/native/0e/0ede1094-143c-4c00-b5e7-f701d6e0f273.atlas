@@ -1,0 +1,139 @@
+
+QbamenDJ.png
+size: 520,152
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bamen_02
+  rotate: false
+  xy: 2, 62
+  size: 49, 87
+  orig: 62, 93
+  offset: 7, 3
+  index: -1
+bamen_03
+  rotate: false
+  xy: 53, 62
+  size: 47, 87
+  orig: 62, 93
+  offset: 8, 3
+  index: -1
+bamen_04
+  rotate: false
+  xy: 366, 71
+  size: 49, 78
+  orig: 62, 93
+  offset: 6, 4
+  index: -1
+bamen_05
+  rotate: false
+  xy: 417, 71
+  size: 49, 78
+  orig: 62, 93
+  offset: 6, 4
+  index: -1
+bamen_06
+  rotate: false
+  xy: 210, 67
+  size: 51, 82
+  orig: 62, 93
+  offset: 6, 4
+  index: -1
+bamen_07
+  rotate: true
+  xy: 150, 10
+  size: 53, 78
+  orig: 62, 93
+  offset: 6, 5
+  index: -1
+bamen_08
+  rotate: false
+  xy: 316, 70
+  size: 48, 79
+  orig: 62, 93
+  offset: 6, 5
+  index: -1
+bamen_09
+  rotate: false
+  xy: 102, 65
+  size: 52, 84
+  orig: 62, 93
+  offset: 4, 2
+  index: -1
+bamen_10
+  rotate: false
+  xy: 156, 65
+  size: 52, 84
+  orig: 62, 93
+  offset: 4, 2
+  index: -1
+bamen_11
+  rotate: true
+  xy: 230, 13
+  size: 52, 81
+  orig: 62, 93
+  offset: 5, 1
+  index: -1
+bamen_12
+  rotate: false
+  xy: 263, 70
+  size: 51, 79
+  orig: 62, 93
+  offset: 8, 5
+  index: -1
+bamen_13
+  rotate: true
+  xy: 313, 16
+  size: 52, 78
+  orig: 62, 93
+  offset: 6, 5
+  index: -1
+bamen_14
+  rotate: true
+  xy: 69, 7
+  size: 53, 79
+  orig: 62, 93
+  offset: 6, 4
+  index: -1
+baoqi_02
+  rotate: true
+  xy: 485, 28
+  size: 22, 23
+  orig: 78, 78
+  offset: 28, 23
+  index: -1
+baoqi_03
+  rotate: false
+  xy: 393, 17
+  size: 40, 52
+  orig: 78, 78
+  offset: 19, 7
+  index: -1
+baoqi_04
+  rotate: false
+  xy: 2, 5
+  size: 65, 55
+  orig: 78, 78
+  offset: 8, 16
+  index: -1
+baoqi_05
+  rotate: false
+  xy: 468, 52
+  size: 49, 47
+  orig: 78, 78
+  offset: 15, 11
+  index: -1
+baoqi_06
+  rotate: false
+  xy: 435, 2
+  size: 48, 48
+  orig: 78, 78
+  offset: 15, 10
+  index: -1
+baoqi_07
+  rotate: true
+  xy: 468, 101
+  size: 48, 49
+  orig: 78, 78
+  offset: 15, 10
+  index: -1

@@ -1,0 +1,139 @@
+
+Qpojianshi.png
+size: 800,532
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1148_dilie_16
+  rotate: false
+  xy: 160, 289
+  size: 156, 239
+  orig: 159, 264
+  offset: 3, 0
+  index: -1
+1148_dilie_17
+  rotate: false
+  xy: 2, 271
+  size: 156, 257
+  orig: 159, 264
+  offset: 3, 6
+  index: -1
+1148_dilie_18
+  rotate: false
+  xy: 2, 12
+  size: 156, 257
+  orig: 159, 264
+  offset: 3, 6
+  index: -1
+1148_dilie_19
+  rotate: false
+  xy: 318, 398
+  size: 156, 130
+  orig: 159, 264
+  offset: 3, 6
+  index: -1
+1148_dilie_20
+  rotate: false
+  xy: 476, 405
+  size: 156, 123
+  orig: 159, 264
+  offset: 3, 6
+  index: -1
+1148_dilie_21
+  rotate: false
+  xy: 634, 409
+  size: 156, 119
+  orig: 159, 264
+  offset: 3, 6
+  index: -1
+1148_dilie_22
+  rotate: false
+  xy: 318, 277
+  size: 156, 119
+  orig: 159, 264
+  offset: 3, 6
+  index: -1
+1148_dilie_23
+  rotate: false
+  xy: 634, 311
+  size: 156, 96
+  orig: 159, 264
+  offset: 3, 6
+  index: -1
+1148_dilie_24
+  rotate: false
+  xy: 623, 252
+  size: 156, 57
+  orig: 159, 264
+  offset: 3, 6
+  index: -1
+jiugu_fei01_00
+  rotate: false
+  xy: 476, 269
+  size: 145, 134
+  orig: 175, 171
+  offset: 13, 19
+  index: -1
+jiugu_fei01_01
+  rotate: false
+  xy: 160, 17
+  size: 147, 134
+  orig: 175, 171
+  offset: 14, 19
+  index: -1
+jiugu_fei01_02
+  rotate: false
+  xy: 316, 141
+  size: 145, 134
+  orig: 175, 171
+  offset: 14, 19
+  index: -1
+jiugu_fei01_03
+  rotate: false
+  xy: 309, 7
+  size: 143, 132
+  orig: 175, 171
+  offset: 15, 21
+  index: -1
+jiugu_fei01_04
+  rotate: false
+  xy: 454, 2
+  size: 141, 134
+  orig: 175, 171
+  offset: 17, 22
+  index: -1
+jiugu_fei01_05
+  rotate: false
+  xy: 463, 138
+  size: 142, 129
+  orig: 175, 171
+  offset: 17, 28
+  index: -1
+jiugu_fei01_06
+  rotate: false
+  xy: 607, 136
+  size: 144, 114
+  orig: 175, 171
+  offset: 19, 38
+  index: -1
+jiugu_fei01_07
+  rotate: false
+  xy: 160, 153
+  size: 154, 134
+  orig: 175, 171
+  offset: 13, 19
+  index: -1
+jiujianmo_01
+  rotate: true
+  xy: 597, 73
+  size: 61, 201
+  orig: 148, 409
+  offset: 21, 58
+  index: -1
+jiujianmo_02
+  rotate: true
+  xy: 597, 4
+  size: 67, 137
+  orig: 148, 409
+  offset: 18, 123
+  index: -1

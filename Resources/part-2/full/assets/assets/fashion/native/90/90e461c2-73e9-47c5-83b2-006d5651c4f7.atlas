@@ -1,0 +1,90 @@
+
+skinmoqi1.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skinmoqi1_smoke_01
+  rotate: false
+  xy: 391, 747
+  size: 181, 246
+  orig: 200, 256
+  offset: 11, 0
+  index: -1
+skinmoqi1_smoke_03
+  rotate: true
+  xy: 391, 564
+  size: 181, 246
+  orig: 200, 256
+  offset: 11, 0
+  index: -1
+skinmoqi1_smoke_05
+  rotate: false
+  xy: 389, 5
+  size: 186, 244
+  orig: 200, 256
+  offset: 6, 0
+  index: -1
+skinmoqi1_smoke_07
+  rotate: false
+  xy: 197, 502
+  size: 192, 244
+  orig: 200, 256
+  offset: 0, 0
+  index: -1
+skinmoqi1_smoke_09
+  rotate: false
+  xy: 390, 253
+  size: 183, 247
+  orig: 200, 256
+  offset: 9, 0
+  index: -1
+skinmoqi1_smoke_11
+  rotate: false
+  xy: 196, 2
+  size: 191, 247
+  orig: 200, 256
+  offset: 1, 0
+  index: -1
+skinmoqi1_smoke_13
+  rotate: false
+  xy: 2, 747
+  size: 193, 246
+  orig: 200, 256
+  offset: 0, 0
+  index: -1
+skinmoqi1_smoke_15
+  rotate: false
+  xy: 2, 499
+  size: 193, 246
+  orig: 200, 256
+  offset: 0, 0
+  index: -1
+skinmoqi1_smoke_17
+  rotate: false
+  xy: 2, 2
+  size: 192, 246
+  orig: 200, 256
+  offset: 0, 0
+  index: -1
+skinmoqi1_smoke_19
+  rotate: false
+  xy: 197, 748
+  size: 192, 245
+  orig: 200, 256
+  offset: 0, 0
+  index: -1
+skinmoqi1_smoke_21
+  rotate: false
+  xy: 196, 251
+  size: 192, 246
+  orig: 200, 256
+  offset: 0, 0
+  index: -1
+skinmoqi1_smoke_23
+  rotate: false
+  xy: 2, 250
+  size: 192, 247
+  orig: 200, 256
+  offset: 0, 0
+  index: -1

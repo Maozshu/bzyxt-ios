@@ -1,0 +1,13 @@
+
+Tleiguan.png
+size: 64,64
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+leig
+  rotate: false
+  xy: 1, 1
+  size: 51, 40
+  orig: 58, 45
+  offset: 5, 2
+  index: -1

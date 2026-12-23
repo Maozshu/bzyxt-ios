@@ -1,0 +1,188 @@
+
+Gunruyitx4.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+gunruyi_di_01
+  rotate: true
+  xy: 757, 134
+  size: 209, 56
+  orig: 225, 58
+  offset: 6, 2
+  index: -1
+gunruyi_fire_01
+  rotate: true
+  xy: 213, 159
+  size: 182, 198
+  orig: 193, 200
+  offset: 7, 1
+  index: -1
+ruyi_atktx1_2_01
+  rotate: false
+  xy: 113, 66
+  size: 121, 91
+  orig: 210, 185
+  offset: 0, 87
+  index: -1
+ruyi_atktx1_2_02
+  rotate: false
+  xy: 2, 159
+  size: 209, 184
+  orig: 210, 185
+  offset: 0, 0
+  index: -1
+ruyi_atktx1_2_03
+  rotate: false
+  xy: 413, 159
+  size: 165, 184
+  orig: 210, 185
+  offset: 45, 0
+  index: -1
+ruyi_atktx1_2_04
+  rotate: false
+  xy: 660, 168
+  size: 95, 175
+  orig: 210, 185
+  offset: 115, 0
+  index: -1
+ruyi_atktx1_2_05
+  rotate: false
+  xy: 343, 54
+  size: 95, 103
+  orig: 210, 185
+  offset: 115, 0
+  index: -1
+ruyi_atktx1_2_06
+  rotate: false
+  xy: 650, 3
+  size: 60, 50
+  orig: 210, 185
+  offset: 150, 0
+  index: -1
+ruyi_bang_01
+  rotate: true
+  xy: 580, 120
+  size: 223, 78
+  orig: 235, 90
+  offset: 9, 7
+  index: -1
+ruyi_ct_01
+  rotate: false
+  xy: 844, 65
+  size: 118, 57
+  orig: 128, 64
+  offset: 5, 1
+  index: -1
+ruyi_ct_02
+  rotate: false
+  xy: 219, 3
+  size: 104, 52
+  orig: 128, 64
+  offset: 13, 4
+  index: -1
+ruyi_ct_03
+  rotate: false
+  xy: 440, 2
+  size: 104, 51
+  orig: 128, 64
+  offset: 13, 4
+  index: -1
+ruyi_ct_04
+  rotate: false
+  xy: 113, 6
+  size: 104, 58
+  orig: 128, 64
+  offset: 13, 4
+  index: -1
+ruyi_ct_05
+  rotate: false
+  xy: 844, 9
+  size: 102, 54
+  orig: 128, 64
+  offset: 14, 5
+  index: -1
+ruyi_ct_06
+  rotate: false
+  xy: 546, 2
+  size: 102, 51
+  orig: 128, 64
+  offset: 13, 6
+  index: -1
+ruyi_ct_07
+  rotate: false
+  xy: 2, 22
+  size: 100, 29
+  orig: 128, 64
+  offset: 14, 6
+  index: -1
+ruyi_ct_08
+  rotate: false
+  xy: 712, 26
+  size: 97, 22
+  orig: 128, 64
+  offset: 15, 7
+  index: -1
+ruyi_stone_01
+  rotate: false
+  xy: 746, 50
+  size: 96, 72
+  orig: 128, 128
+  offset: 17, 7
+  index: -1
+ruyi_stone_02
+  rotate: false
+  xy: 440, 65
+  size: 99, 92
+  orig: 128, 128
+  offset: 15, 7
+  index: -1
+ruyi_stone_03
+  rotate: false
+  xy: 2, 53
+  size: 109, 104
+  orig: 128, 128
+  offset: 13, 9
+  index: -1
+ruyi_stone_04
+  rotate: false
+  xy: 815, 124
+  size: 106, 107
+  orig: 128, 128
+  offset: 17, 10
+  index: -1
+ruyi_stone_05
+  rotate: false
+  xy: 815, 233
+  size: 105, 110
+  orig: 128, 128
+  offset: 17, 10
+  index: -1
+ruyi_stone_06
+  rotate: false
+  xy: 236, 57
+  size: 105, 100
+  orig: 128, 128
+  offset: 15, 10
+  index: -1
+ruyi_stone_07
+  rotate: true
+  xy: 660, 58
+  size: 108, 84
+  orig: 128, 128
+  offset: 13, 10
+  index: -1
+ruyi_stone_08
+  rotate: false
+  xy: 541, 55
+  size: 109, 63
+  orig: 128, 128
+  offset: 11, 10
+  index: -1
+ruyi_stone_09
+  rotate: false
+  xy: 325, 15
+  size: 109, 37
+  orig: 128, 128
+  offset: 10, 11
+  index: -1

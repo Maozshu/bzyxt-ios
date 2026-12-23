@@ -1,0 +1,188 @@
+
+QliuyangRX.png
+size: 428,76
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Axuli_00
+  rotate: false
+  xy: 355, 43
+  size: 5, 5
+  orig: 26, 25
+  offset: 11, 10
+  index: -1
+Axuli_01
+  rotate: false
+  xy: 390, 16
+  size: 10, 10
+  orig: 26, 25
+  offset: 9, 8
+  index: -1
+Axuli_02
+  rotate: true
+  xy: 407, 55
+  size: 18, 19
+  orig: 26, 25
+  offset: 7, 6
+  index: -1
+Axuli_03
+  rotate: false
+  xy: 320, 13
+  size: 23, 25
+  orig: 26, 25
+  offset: 2, 0
+  index: -1
+Axuli_04
+  rotate: false
+  xy: 355, 50
+  size: 24, 23
+  orig: 26, 25
+  offset: 1, 1
+  index: -1
+Axuli_05
+  rotate: false
+  xy: 381, 51
+  size: 24, 22
+  orig: 26, 25
+  offset: 0, 2
+  index: -1
+Axuli_06
+  rotate: true
+  xy: 345, 17
+  size: 21, 20
+  orig: 26, 25
+  offset: 3, 3
+  index: -1
+Axuli_07
+  rotate: true
+  xy: 367, 27
+  size: 21, 20
+  orig: 26, 25
+  offset: 3, 3
+  index: -1
+Axuli_08
+  rotate: true
+  xy: 389, 28
+  size: 21, 20
+  orig: 26, 25
+  offset: 3, 3
+  index: -1
+Axuli_09
+  rotate: false
+  xy: 367, 5
+  size: 21, 20
+  orig: 26, 25
+  offset: 3, 3
+  index: -1
+banyuan2_00
+  rotate: false
+  xy: 2, 2
+  size: 71, 71
+  orig: 71, 71
+  offset: 0, 0
+  index: -1
+liuyangqiu_01_01
+  rotate: false
+  xy: 75, 40
+  size: 33, 33
+  orig: 37, 37
+  offset: 2, 2
+  index: -1
+liuyangqiu_01_02
+  rotate: false
+  xy: 75, 5
+  size: 33, 33
+  orig: 37, 37
+  offset: 2, 2
+  index: -1
+liuyangqiu_01_03
+  rotate: false
+  xy: 110, 40
+  size: 33, 33
+  orig: 37, 37
+  offset: 2, 2
+  index: -1
+liuyangqiu_01_04
+  rotate: false
+  xy: 110, 5
+  size: 33, 33
+  orig: 37, 37
+  offset: 2, 2
+  index: -1
+liuyangqiu_01_05
+  rotate: false
+  xy: 145, 40
+  size: 33, 33
+  orig: 37, 37
+  offset: 2, 2
+  index: -1
+liuyangqiu_01_06
+  rotate: false
+  xy: 145, 5
+  size: 33, 33
+  orig: 37, 37
+  offset: 2, 2
+  index: -1
+liuyangqiu_01_07
+  rotate: false
+  xy: 180, 40
+  size: 33, 33
+  orig: 37, 37
+  offset: 2, 2
+  index: -1
+liuyangqiu_01_08
+  rotate: false
+  xy: 180, 5
+  size: 33, 33
+  orig: 37, 37
+  offset: 2, 2
+  index: -1
+liuyangqiu_01_09
+  rotate: false
+  xy: 215, 40
+  size: 33, 33
+  orig: 37, 37
+  offset: 2, 2
+  index: -1
+liuyangqiu_01_10
+  rotate: false
+  xy: 215, 5
+  size: 33, 33
+  orig: 37, 37
+  offset: 2, 2
+  index: -1
+liuyangqiu_01_11
+  rotate: false
+  xy: 250, 40
+  size: 33, 33
+  orig: 37, 37
+  offset: 2, 2
+  index: -1
+liuyangqiu_01_12
+  rotate: false
+  xy: 250, 5
+  size: 33, 33
+  orig: 37, 37
+  offset: 2, 2
+  index: -1
+liuyangqiu_01_13
+  rotate: false
+  xy: 285, 40
+  size: 33, 33
+  orig: 37, 37
+  offset: 2, 2
+  index: -1
+liuyangqiu_01_14
+  rotate: false
+  xy: 285, 5
+  size: 33, 33
+  orig: 37, 37
+  offset: 2, 2
+  index: -1
+liuyangqiu_01_15
+  rotate: false
+  xy: 320, 40
+  size: 33, 33
+  orig: 37, 37
+  offset: 2, 2
+  index: -1

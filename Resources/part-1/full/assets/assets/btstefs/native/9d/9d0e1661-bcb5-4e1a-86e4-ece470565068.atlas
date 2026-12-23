@@ -1,0 +1,174 @@
+
+4050_eff.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+2529atk_xueqi1_00
+  rotate: false
+  xy: 113, 126
+  size: 45, 11
+  orig: 128, 32
+  offset: 4, 16
+  index: -1
+2529atk_xueqi1_01
+  rotate: false
+  xy: 392, 20
+  size: 110, 22
+  orig: 128, 32
+  offset: 6, 6
+  index: -1
+2529atk_xueqi1_02
+  rotate: false
+  xy: 95, 18
+  size: 108, 24
+  orig: 128, 32
+  offset: 13, 5
+  index: -1
+2529atk_xueqi1_03
+  rotate: false
+  xy: 392, 44
+  size: 102, 27
+  orig: 128, 32
+  offset: 18, 3
+  index: -1
+2529atk_xueqi1_04
+  rotate: false
+  xy: 2, 71
+  size: 99, 30
+  orig: 128, 32
+  offset: 24, 2
+  index: -1
+2529atk_xueqi1_05
+  rotate: false
+  xy: 103, 44
+  size: 98, 30
+  orig: 128, 32
+  offset: 27, 1
+  index: -1
+2529atk_xueqi1_06
+  rotate: false
+  xy: 295, 41
+  size: 95, 30
+  orig: 128, 32
+  offset: 30, 1
+  index: -1
+2529atk_xueqi1_07
+  rotate: false
+  xy: 2, 40
+  size: 91, 29
+  orig: 128, 32
+  offset: 35, 2
+  index: -1
+2529atk_xueqi1_08
+  rotate: false
+  xy: 205, 32
+  size: 86, 29
+  orig: 128, 32
+  offset: 38, 2
+  index: -1
+2529atk_xueqi1_09
+  rotate: false
+  xy: 293, 14
+  size: 83, 25
+  orig: 128, 32
+  offset: 41, 3
+  index: -1
+2529atk_xueqi1_10
+  rotate: false
+  xy: 2, 14
+  size: 80, 24
+  orig: 128, 32
+  offset: 44, 4
+  index: -1
+2529atk_xueqi1_12
+  rotate: false
+  xy: 205, 9
+  size: 75, 21
+  orig: 128, 32
+  offset: 49, 6
+  index: -1
+2529atk_xueqi1_14
+  rotate: false
+  xy: 113, 139
+  size: 46, 17
+  orig: 128, 32
+  offset: 77, 10
+  index: -1
+2529atk_xueqi2_02
+  rotate: false
+  xy: 222, 63
+  size: 71, 49
+  orig: 180, 64
+  offset: 1, 8
+  index: -1
+2529atk_xueqi2_04
+  rotate: false
+  xy: 2, 103
+  size: 109, 53
+  orig: 180, 64
+  offset: 1, 9
+  index: -1
+2529atk_xueqi2_06
+  rotate: false
+  xy: 2, 158
+  size: 163, 58
+  orig: 180, 64
+  offset: 0, 6
+  index: -1
+2529atk_xueqi2_08
+  rotate: false
+  xy: 167, 114
+  size: 170, 49
+  orig: 180, 64
+  offset: 1, 6
+  index: -1
+2529atk_xueqi2_10
+  rotate: false
+  xy: 167, 165
+  size: 169, 51
+  orig: 180, 64
+  offset: 2, 8
+  index: -1
+2529atk_xueqi2_12
+  rotate: false
+  xy: 338, 165
+  size: 164, 51
+  orig: 180, 64
+  offset: 2, 8
+  index: -1
+2529atk_xueqi2_14
+  rotate: false
+  xy: 339, 118
+  size: 155, 45
+  orig: 180, 64
+  offset: 7, 11
+  index: -1
+2529atk_xueqi2_16
+  rotate: false
+  xy: 339, 73
+  size: 132, 43
+  orig: 180, 64
+  offset: 25, 12
+  index: -1
+2529atk_xueqi2_18
+  rotate: false
+  xy: 113, 76
+  size: 107, 36
+  orig: 180, 64
+  offset: 48, 15
+  index: -1
+2529atk_xueqi2_20
+  rotate: false
+  xy: 378, 2
+  size: 100, 16
+  orig: 180, 64
+  offset: 52, 30
+  index: -1
+2529atk_xueqi2_22
+  rotate: false
+  xy: 113, 116
+  size: 45, 8
+  orig: 180, 64
+  offset: 55, 32
+  index: -1

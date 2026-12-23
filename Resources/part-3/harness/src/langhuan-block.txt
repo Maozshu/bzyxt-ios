@@ -1,0 +1,164 @@
+    // -----------------------------------------------------------------------
+    // 琅嬛福地：保留原版 TowerModel 的楼层/地图/奇遇流程。
+    //
+    // 原版每一层由服务端返回 mapID（lh_randommap 的 41001~41005 / 41101~41105），
+    // 客户端 enterNextTower() 载入一张新地图，地图里的 monster / nextfloor /
+    // eventnpc 对象再由原版 TowerScene 处理。这里不伪造楼层 UI，只把塔内
+    // LangHMode 战斗换成离线可用的普通战斗，并在胜利后把进度写回服务端。
+    // -----------------------------------------------------------------------
+    var langhuanTowerPatched = false;
+    function patchLanghuanTower() {
+      if (langhuanTowerPatched) return true;
+      var tmMod = requireFn("TowerModel");
+      var tsMod = requireFn("TowerStartUI");
+      var TM = tmMod && tmMod.TowerModel;
+      var TSUI = tsMod && tsMod.TowerStartUI;
+      var CF = requireFn("CFMgr");
+      var BMmod = requireFn("BattleMgr");
+      var BM = BMmod && BMmod.BattleMgr;
+      var MCmod = requireFn("MessageCenter");
+      var MC = MCmod && MCmod.MessageCenter;
+      var EvMod = requireFn("EvName");
+      var Ev = EvMod && (EvMod.EvName || EvMod.default);
+      var MadMod = requireFn("MadUtilsTS");
+      var Mad = MadMod && MadMod.MadUtilsTS;
+      if (!TM || !TSUI || !CF || !BM || !MC || !Ev) return false;
+
+      function addClose(node) {
+        if (!node || node.getChildByName("langhuanClose")) return;
+        var close = new cc.Node("langhuanClose");
+        close.parent = node;
+        close.setContentSize(56, 56);
+        close.setPosition(302, 506);
+        var canvas = document.createElement("canvas");
+        canvas.width = 4;
+        canvas.height = 4;
+        var ctx = canvas.getContext("2d");
+        ctx.fillStyle = "#202020";
+        ctx.fillRect(0, 0, 4, 4);
+        var tex = new cc.Texture2D();
+        tex.initWithElement(canvas);
+        tex.handleLoadedTexture();
+        var sprite = close.addComponent(cc.Sprite);
+        sprite.spriteFrame = new cc.SpriteFrame(tex);
+        sprite.sizeMode = cc.Sprite.SizeMode.CUSTOM;
+        sprite.trim = false;
+        close.color = cc.color(40, 40, 40, 210);
+        var labelNode = new cc.Node("label");
+        labelNode.parent = close;
+        var label = labelNode.addComponent(cc.Label);
+        label.string = "×";
+        label.fontSize = 38;
+        label.lineHeight = 38;
+        labelNode.color = cc.color(255, 255, 255);
+        var btn = close.addComponent(cc.Button);
+        btn.transition = cc.Button.Transition.NONE;
+        close.on(cc.Node.EventType.TOUCH_END, function () {
+          try {
+            var P = requireFn("PopUpMgr");
+            (P.PopUpMgr || P.default).removePopUp(node);
+          } catch (e) {}
+          try { TM.towerStartUI = null; } catch (e) {}
+        });
+      }
+
+      // 原版塔内 NPC 走 BattleMgr.startLangHFight -> User.enterPVEBattle。
+      // 离线服务端没有这套 PVE 协议；改用普通 Local1v1，保留原 NPC 数据。
+      var originalLangH = BM.startLangHFight;
+      BM.startLangHFight = function (fightData) {
+        var npcID = Number(fightData && fightData.npcID) || 0;
+        var npcData = (fightData && fightData.npcData) || CF.getItem(npcID, "npc");
+        if (!npcData) return Promise.resolve(false);
+        var npc = JSON.parse(JSON.stringify(npcData));
+        if (!npc.skillID2Level && Mad && Mad.getNpcSkLvDic) {
+          npc.skillID2Level = Mad.getNpcSkLvDic(npc);
+        }
+        npc.BeforeBattle = 0;
+        npc.Dialog = [];
+        npc.BehindBattle = [];
+        npc.Task = [];
+        npc.fightarray = [];
+        return BM.startNpcFight({ npcID: npcID, npcData: npc }).then(function (result) {
+          var won = result && typeof result === "object" ? !!result.win : !!result;
+          if (won) {
+            try { TM.setKillMonsterState(); } catch (e) {}
+            try { MC.dispatch(Ev.SHOW_ADVENTURE_NPC_EVENT, 0); } catch (e) {}
+            var mapID = 0;
+            try { mapID = requireFn("GSceneMgr").GSceneMgr.getCurSceneID(); } catch (e) {}
+            fetch("/api/tower/win", {
+              method: "POST",
+              headers: { "Content-Type": "application/json" },
+              body: JSON.stringify({
+                floor: TM.curFloorNum,
+                npcID: npcID,
+                mapID: mapID
+              })
+            }).then(function (r) { return r.json(); }).then(function (j) {
+              if (!j || j.eRet !== 1) return;
+              if (j.rewardArray) {
+                try { TM.updateTowerItem(j.rewardArray); } catch (e) {}
+              }
+              if (j.muscle != null) TM.curStrengthNum = j.muscle;
+              if (j.pandaChoices && j.pandaChoices.length) showPandaChoice(j.pandaChoices);
+            }).catch(function () {});
+          }
+          return won;
+        });
+      };
+
+      function towerItemName(id) {
+        var LM = requireFn("LangMgr");
+        var row = CF.getItem(id, "item");
+        return row ? LM.getText(row.Name) : String(id);
+      }
+      function choosePandaItem(id) {
+        fetch("/api/tower/pandaItem", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ itemID: id })
+        }).then(function (r) { return r.json(); }).then(function (j) {
+          if (j && j.eRet === 1) {
+            showAlert("获得熊猫人信物：" + towerItemName(id), [ { name: "确定", flag: 0 } ]);
+          }
+        }).catch(function () {});
+      }
+      function showPandaChoice(ids) {
+        if (!ids || !ids.length) return;
+        var pages = [];
+        for (var i = 0; i < ids.length; i += 3) pages.push(ids.slice(i, i + 3));
+        var page = 0;
+        function showPage() {
+          var pageIds = pages[page] || [];
+          if (!pageIds.length) return;
+          var buttons = pageIds.map(function (id, idx) {
+            return { name: towerItemName(id), flag: idx };
+          });
+          if (page + 1 < pages.length) buttons.push({ name: "更多", flag: 9 });
+          showAlert("熊猫人信物：选择一样（" + (page + 1) + "/" + pages.length + "）", buttons, function (flag) {
+            if (flag === 9) {
+              page++;
+              showPage();
+              return;
+            }
+            var id = pageIds[flag];
+            if (id) choosePandaItem(id);
+          });
+        }
+        showPage();
+      }
+
+      // 原版 TowerStartUI 没有关闭按钮，补一个；挑战/扫荡/排行榜仍走原版。
+      var originalStart = TSUI.prototype.start;
+      TSUI.prototype.start = function () {
+        var ret = originalStart.apply(this, arguments);
+        try { addClose(this.node); } catch (e) {}
+        return ret;
+      };
+
+      // 石头 Type 56 调用原版接口；保留服务端返回的 towerArray。
+      window.__harnessLanghuanOpen = function () { TM.reqOpenClimbingTower(); };
+      langhuanTowerPatched = true;
+      console.log("[langhuan] original tower flow patched");
+      return true;
+    }
+

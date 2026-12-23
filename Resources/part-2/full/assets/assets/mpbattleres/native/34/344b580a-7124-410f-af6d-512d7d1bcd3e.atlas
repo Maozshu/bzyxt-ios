@@ -1,0 +1,111 @@
+
+S_npc_11193.png
+size: 652,908
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+S_gouyao_01
+  rotate: true
+  xy: 554, 533
+  size: 59, 51
+  orig: 59, 51
+  offset: 0, 0
+  index: -1
+S_huihuiA
+  rotate: true
+  xy: 554, 594
+  size: 108, 74
+  orig: 108, 92
+  offset: 0, 8
+  index: -1
+S_quxianA
+  rotate: true
+  xy: 471, 476
+  size: 226, 81
+  orig: 289, 143
+  offset: 29, 30
+  index: -1
+S_xiaogouA_01
+  rotate: false
+  xy: 554, 480
+  size: 57, 51
+  orig: 57, 51
+  offset: 0, 0
+  index: -1
+gedang_00
+  rotate: false
+  xy: 238, 230
+  size: 203, 207
+  orig: 249, 257
+  offset: 35, 20
+  index: -1
+gedang_01
+  rotate: false
+  xy: 238, 699
+  size: 209, 206
+  orig: 249, 257
+  offset: 29, 21
+  index: -1
+gedang_02
+  rotate: true
+  xy: 235, 439
+  size: 227, 234
+  orig: 249, 257
+  offset: 11, 23
+  index: -1
+gedang_03
+  rotate: true
+  xy: 2, 202
+  size: 229, 234
+  orig: 249, 257
+  offset: 9, 23
+  index: -1
+gedang_04
+  rotate: true
+  xy: 2, 668
+  size: 237, 234
+  orig: 249, 257
+  offset: 1, 23
+  index: -1
+gedang_05
+  rotate: false
+  xy: 2, 433
+  size: 231, 233
+  orig: 249, 257
+  offset: 6, 24
+  index: -1
+gedang_06
+  rotate: false
+  xy: 449, 704
+  size: 198, 201
+  orig: 249, 257
+  offset: 39, 25
+  index: -1
+gedang_07
+  rotate: true
+  xy: 238, 30
+  size: 198, 200
+  orig: 249, 257
+  offset: 39, 26
+  index: -1
+gedang_08
+  rotate: false
+  xy: 2, 2
+  size: 198, 198
+  orig: 249, 257
+  offset: 39, 28
+  index: -1
+gedang_09
+  rotate: true
+  xy: 440, 30
+  size: 198, 197
+  orig: 249, 257
+  offset: 39, 29
+  index: -1
+gedang_10
+  rotate: false
+  xy: 443, 243
+  size: 197, 194
+  orig: 249, 257
+  offset: 40, 31
+  index: -1

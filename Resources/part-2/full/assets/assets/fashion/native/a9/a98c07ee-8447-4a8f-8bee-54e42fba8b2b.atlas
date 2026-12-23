@@ -1,0 +1,265 @@
+
+skinfood.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skinfood084
+  rotate: false
+  xy: 488, 2
+  size: 483, 437
+  orig: 600, 600
+  offset: 63, 69
+  index: -1
+skinfood131
+  rotate: false
+  xy: 2, 2
+  size: 483, 434
+  orig: 600, 600
+  offset: 70, 63
+  index: -1
+skinfood138
+  rotate: false
+  xy: 2, 438
+  size: 484, 457
+  orig: 600, 600
+  offset: 69, 62
+  index: -1
+skinfood213
+  rotate: false
+  xy: 488, 441
+  size: 482, 454
+  orig: 600, 600
+  offset: 69, 64
+  index: -1
+
+skinfood2.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skinfood098
+  rotate: false
+  xy: 2, 43
+  size: 466, 399
+  orig: 600, 600
+  offset: 65, 105
+  index: -1
+skinfood099
+  rotate: false
+  xy: 470, 2
+  size: 447, 401
+  orig: 600, 600
+  offset: 65, 103
+  index: -1
+skinfood124
+  rotate: false
+  xy: 2, 444
+  size: 512, 388
+  orig: 600, 600
+  offset: 65, 64
+  index: -1
+skinfood206
+  rotate: false
+  xy: 516, 405
+  size: 461, 427
+  orig: 600, 600
+  offset: 90, 64
+  index: -1
+
+skinfood3.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skinfood079
+  rotate: false
+  xy: 2, 2
+  size: 427, 400
+  orig: 600, 600
+  offset: 86, 74
+  index: -1
+skinfood146
+  rotate: false
+  xy: 2, 404
+  size: 445, 395
+  orig: 600, 600
+  offset: 85, 111
+  index: -1
+skinfood199
+  rotate: false
+  xy: 431, 14
+  size: 438, 377
+  orig: 600, 600
+  offset: 131, 107
+  index: -1
+skinfood204
+  rotate: false
+  xy: 449, 393
+  size: 423, 406
+  orig: 600, 600
+  offset: 136, 71
+  index: -1
+
+skinfood4.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skinfood053
+  rotate: false
+  xy: 443, 234
+  size: 409, 387
+  orig: 600, 600
+  offset: 113, 101
+  index: -1
+skinfood104
+  rotate: false
+  xy: 515, 623
+  size: 425, 387
+  orig: 600, 600
+  offset: 65, 113
+  index: -1
+skinfood119
+  rotate: false
+  xy: 2, 688
+  size: 511, 322
+  orig: 600, 600
+  offset: 65, 128
+  index: -1
+skinfood171
+  rotate: false
+  xy: 2, 320
+  size: 439, 366
+  orig: 600, 600
+  offset: 97, 88
+  index: -1
+skinfood184
+  rotate: false
+  xy: 2, 2
+  size: 348, 316
+  orig: 600, 600
+  offset: 130, 135
+  index: -1
+
+skinfood5.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skinfood046
+  rotate: false
+  xy: 2, 2
+  size: 428, 353
+  orig: 600, 600
+  offset: 103, 128
+  index: -1
+skinfood151
+  rotate: false
+  xy: 2, 357
+  size: 419, 375
+  orig: 600, 600
+  offset: 98, 127
+  index: -1
+skinfood164
+  rotate: true
+  xy: 432, 2
+  size: 436, 344
+  orig: 600, 600
+  offset: 92, 125
+  index: -1
+
+skinfood6.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skinfood039
+  rotate: true
+  xy: 384, 2
+  size: 367, 368
+  orig: 600, 600
+  offset: 102, 129
+  index: -1
+skinfood106
+  rotate: false
+  xy: 2, 388
+  size: 418, 351
+  orig: 600, 600
+  offset: 65, 127
+  index: -1
+skinfood179
+  rotate: false
+  xy: 2, 21
+  size: 380, 365
+  orig: 600, 600
+  offset: 125, 88
+  index: -1
+skinfood224
+  rotate: true
+  xy: 422, 371
+  size: 368, 396
+  orig: 600, 600
+  offset: 117, 97
+  index: -1
+
+skinfood7.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skinfood058
+  rotate: true
+  xy: 352, 355
+  size: 396, 336
+  orig: 600, 600
+  offset: 118, 145
+  index: -1
+skinfood066
+  rotate: true
+  xy: 690, 406
+  size: 345, 317
+  orig: 600, 600
+  offset: 129, 142
+  index: -1
+skinfood073
+  rotate: true
+  xy: 378, 2
+  size: 351, 347
+  orig: 600, 600
+  offset: 132, 123
+  index: -1
+skinfood158
+  rotate: false
+  xy: 2, 5
+  size: 374, 348
+  orig: 600, 600
+  offset: 114, 125
+  index: -1
+skinfood186
+  rotate: false
+  xy: 2, 364
+  size: 348, 387
+  orig: 600, 600
+  offset: 132, 135
+  index: -1
+
+skinfood8.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+skinfood024
+  rotate: false
+  xy: 365, 2
+  size: 346, 340
+  orig: 600, 600
+  offset: 125, 129
+  index: -1
+skinfood033
+  rotate: false
+  xy: 2, 10
+  size: 361, 332
+  orig: 600, 600
+  offset: 106, 133
+  index: -1

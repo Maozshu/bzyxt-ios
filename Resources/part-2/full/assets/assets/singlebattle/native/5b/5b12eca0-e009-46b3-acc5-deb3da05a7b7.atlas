@@ -1,0 +1,34 @@
+
+2478qg.png
+size: 760,604
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+douzhuanyan01
+  rotate: 270
+  xy: 413, 8
+  size: 248, 314
+  orig: 258, 319
+  offset: 6, 2
+  index: -1
+douzhuanyan02
+  rotate: false
+  xy: 386, 241
+  size: 373, 361
+  orig: 381, 372
+  offset: 4, 5
+  index: -1
+douzhuanyan03
+  rotate: 270
+  xy: 104, 3
+  size: 312, 353
+  orig: 320, 356
+  offset: 5, 1
+  index: -1
+douzhuanyan04
+  rotate: false
+  xy: 2, 218
+  size: 432, 384
+  orig: 440, 392
+  offset: 3, 4
+  index: -1

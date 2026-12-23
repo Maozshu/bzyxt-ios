@@ -1,0 +1,83 @@
+
+star_blue1.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+pot_c1
+  rotate: true
+  xy: 279, 2
+  size: 63, 80
+  orig: 83, 83
+  offset: 9, 2
+  index: -1
+star_white_light_00
+  rotate: false
+  xy: 281, 67
+  size: 91, 90
+  orig: 100, 100
+  offset: 4, 6
+  index: -1
+star_white_light_02
+  rotate: true
+  xy: 374, 67
+  size: 90, 91
+  orig: 100, 100
+  offset: 4, 5
+  index: -1
+star_white_light_04
+  rotate: false
+  xy: 2, 157
+  size: 91, 94
+  orig: 100, 100
+  offset: 3, 4
+  index: -1
+star_white_light_06
+  rotate: false
+  xy: 95, 158
+  size: 91, 93
+  orig: 100, 100
+  offset: 3, 4
+  index: -1
+star_white_light_08
+  rotate: true
+  xy: 188, 65
+  size: 92, 89
+  orig: 100, 100
+  offset: 3, 5
+  index: -1
+star_white_light_10
+  rotate: true
+  xy: 374, 159
+  size: 92, 90
+  orig: 100, 100
+  offset: 3, 4
+  index: -1
+star_white_light_12
+  rotate: false
+  xy: 95, 66
+  size: 91, 90
+  orig: 100, 100
+  offset: 4, 5
+  index: -1
+star_white_light_14
+  rotate: true
+  xy: 188, 159
+  size: 92, 91
+  orig: 100, 100
+  offset: 3, 6
+  index: -1
+star_white_light_16
+  rotate: false
+  xy: 281, 159
+  size: 91, 92
+  orig: 100, 100
+  offset: 3, 6
+  index: -1
+star_white_light_18
+  rotate: true
+  xy: 2, 64
+  size: 91, 88
+  orig: 100, 100
+  offset: 4, 7
+  index: -1

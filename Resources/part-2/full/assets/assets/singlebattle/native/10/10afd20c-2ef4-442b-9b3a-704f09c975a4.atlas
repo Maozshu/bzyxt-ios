@@ -1,0 +1,139 @@
+
+GunStrongQiangtx3.png
+size: 468,468
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+texiao/dagougun_jdazhao_1/zhakai_00001
+  rotate: false
+  xy: 2, 3
+  size: 95, 29
+  orig: 96, 60
+  offset: 1, 1
+  index: -1
+texiao/dagougun_jdazhao_1/zhakai_00003
+  rotate: false
+  xy: 133, 2
+  size: 87, 53
+  orig: 96, 60
+  offset: 2, 1
+  index: -1
+texiao/dagougun_jdazhao_1/zhakai_00005
+  rotate: false
+  xy: 292, 77
+  size: 86, 56
+  orig: 96, 60
+  offset: 4, 0
+  index: -1
+texiao/dagougun_jdazhao_1/zhakai_00007
+  rotate: false
+  xy: 380, 77
+  size: 81, 56
+  orig: 96, 60
+  offset: 3, 2
+  index: -1
+texiao/dagougun_jdazhao_1/zhakai_00009
+  rotate: false
+  xy: 222, 14
+  size: 75, 41
+  orig: 96, 60
+  offset: 9, 4
+  index: -1
+texiao/dagougun_jdazhao_1/zhakai_00011
+  rotate: false
+  xy: 376, 42
+  size: 72, 33
+  orig: 96, 60
+  offset: 11, 4
+  index: -1
+texiao/dagougun_jdazhao_1/zhakai_00013
+  rotate: true
+  xy: 435, 170
+  size: 63, 31
+  orig: 96, 60
+  offset: 17, 4
+  index: -1
+texiao/dagougun_jdazhao_1/zhakai_00015
+  rotate: false
+  xy: 376, 11
+  size: 63, 29
+  orig: 96, 60
+  offset: 17, 7
+  index: -1
+texiao/jianbasejg2_00
+  rotate: false
+  xy: 2, 189
+  size: 143, 144
+  orig: 154, 154
+  offset: 2, 2
+  index: -1
+texiao/jianbasejg2_01
+  rotate: false
+  xy: 315, 342
+  size: 142, 124
+  orig: 154, 154
+  offset: 3, 22
+  index: -1
+texiao/jianbasejg2_02
+  rotate: false
+  xy: 315, 235
+  size: 132, 105
+  orig: 154, 154
+  offset: 12, 41
+  index: -1
+texiao/jianbasejg2_03
+  rotate: false
+  xy: 133, 57
+  size: 125, 41
+  orig: 154, 154
+  offset: 14, 101
+  index: -1
+texiao/quangedang_sj_00
+  rotate: false
+  xy: 299, 12
+  size: 75, 63
+  orig: 160, 140
+  offset: 30, 34
+  index: -1
+texiao/quangedang_sj_01
+  rotate: false
+  xy: 303, 135
+  size: 130, 98
+  orig: 160, 140
+  offset: 12, 25
+  index: -1
+texiao/quangedang_sj_02
+  rotate: false
+  xy: 147, 100
+  size: 143, 109
+  orig: 160, 140
+  offset: 8, 20
+  index: -1
+texiao/quangedang_sj_03
+  rotate: false
+  xy: 147, 211
+  size: 154, 122
+  orig: 160, 140
+  offset: 4, 11
+  index: -1
+texiao/quangedang_sj_04
+  rotate: false
+  xy: 2, 335
+  size: 157, 131
+  orig: 160, 140
+  offset: 3, 4
+  index: -1
+texiao/quangedang_sj_05
+  rotate: true
+  xy: 2, 34
+  size: 153, 129
+  orig: 160, 140
+  offset: 4, 4
+  index: -1
+texiao/quangedang_sj_06
+  rotate: false
+  xy: 161, 335
+  size: 152, 131
+  orig: 160, 140
+  offset: 5, 2
+  index: -1

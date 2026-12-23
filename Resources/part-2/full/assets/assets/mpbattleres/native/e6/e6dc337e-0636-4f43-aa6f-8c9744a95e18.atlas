@@ -1,0 +1,83 @@
+
+QyanjingXY.png
+size: 164,144
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+acceye01
+  rotate: true
+  xy: 144, 72
+  size: 50, 17
+  orig: 50, 34
+  offset: 0, 0
+  index: -1
+acceye02
+  rotate: true
+  xy: 137, 4
+  size: 50, 18
+  orig: 50, 34
+  offset: 0, 0
+  index: -1
+acceye03
+  rotate: true
+  xy: 123, 56
+  size: 50, 19
+  orig: 50, 34
+  offset: 0, 0
+  index: -1
+acceye04
+  rotate: true
+  xy: 112, 4
+  size: 50, 23
+  orig: 50, 34
+  offset: 0, 0
+  index: -1
+acceye05
+  rotate: true
+  xy: 90, 56
+  size: 50, 31
+  orig: 50, 34
+  offset: 0, 0
+  index: -1
+acceye06
+  rotate: false
+  xy: 90, 108
+  size: 50, 33
+  orig: 50, 34
+  offset: 0, 0
+  index: -1
+acceye07
+  rotate: true
+  xy: 40, 2
+  size: 50, 34
+  orig: 50, 34
+  offset: 0, 0
+  index: -1
+acceyelight
+  rotate: true
+  xy: 2, 3
+  size: 49, 36
+  orig: 51, 36
+  offset: 1, 0
+  index: -1
+backlight
+  rotate: true
+  xy: 2, 54
+  size: 87, 86
+  orig: 89, 88
+  offset: 1, 1
+  index: -1
+spinlight
+  rotate: false
+  xy: 76, 2
+  size: 34, 50
+  orig: 37, 62
+  offset: 2, 9
+  index: -1
+starlight
+  rotate: false
+  xy: 142, 124
+  size: 17, 17
+  orig: 19, 19
+  offset: 1, 1
+  index: -1

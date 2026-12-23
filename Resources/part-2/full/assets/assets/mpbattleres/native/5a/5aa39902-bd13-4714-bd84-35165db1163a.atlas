@@ -1,0 +1,20 @@
+
+QjinzhongXC.png
+size: 168,88
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+guangxianll_00
+  rotate: true
+  xy: 2, 3
+  size: 80, 90
+  orig: 93, 109
+  offset: 5, 9
+  index: -1
+jinzhongB_00
+  rotate: false
+  xy: 94, 2
+  size: 69, 81
+  orig: 93, 109
+  offset: 13, 18
+  index: -1

@@ -1,0 +1,13 @@
+
+star_blue3.png
+size: 64,64
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+pot_c3
+  rotate: false
+  xy: 2, 2
+  size: 36, 47
+  orig: 48, 48
+  offset: 6, 1
+  index: -1

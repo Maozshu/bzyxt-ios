@@ -1,0 +1,153 @@
+
+Qte_nlbp_determine.png
+size: 2048,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+chenggong_0009
+  rotate: false
+  xy: 248, 79
+  size: 226, 118
+  orig: 256, 128
+  offset: 18, 7
+  index: -1
+neiliquan
+  rotate: false
+  xy: 1785, 13
+  size: 85, 81
+  orig: 85, 81
+  offset: 0, 0
+  index: -1
+neiliquan_0000
+  rotate: false
+  xy: 586, 3
+  size: 87, 82
+  orig: 89, 85
+  offset: 1, 2
+  index: -1
+nlbp_quan_0051
+  rotate: false
+  xy: 872, 73
+  size: 124, 124
+  orig: 128, 128
+  offset: 2, 2
+  index: -1
+nlbp_success_0000
+  rotate: false
+  xy: 67, 28
+  size: 51, 53
+  orig: 128, 128
+  offset: 39, 38
+  index: -1
+nlbp_success_0001
+  rotate: false
+  xy: 2, 28
+  size: 63, 53
+  orig: 128, 128
+  offset: 37, 38
+  index: -1
+nlbp_success_0002
+  rotate: false
+  xy: 1872, 3
+  size: 83, 82
+  orig: 128, 128
+  offset: 25, 24
+  index: -1
+nlbp_success_0003
+  rotate: false
+  xy: 1781, 96
+  size: 98, 101
+  orig: 128, 128
+  offset: 16, 14
+  index: -1
+nlbp_success_0004
+  rotate: false
+  xy: 1675, 88
+  size: 104, 109
+  orig: 128, 128
+  offset: 12, 10
+  index: -1
+nlbp_success_0005
+  rotate: false
+  xy: 1347, 83
+  size: 110, 114
+  orig: 128, 128
+  offset: 8, 7
+  index: -1
+nlbp_success_0006
+  rotate: false
+  xy: 1116, 81
+  size: 114, 116
+  orig: 128, 128
+  offset: 5, 6
+  index: -1
+nlbp_success_0007
+  rotate: false
+  xy: 998, 81
+  size: 116, 116
+  orig: 128, 128
+  offset: 3, 6
+  index: -1
+nlbp_success_0008
+  rotate: true
+  xy: 1232, 80
+  size: 117, 113
+  orig: 128, 128
+  offset: 2, 7
+  index: -1
+nlbp_success_0009
+  rotate: true
+  xy: 1459, 81
+  size: 116, 108
+  orig: 128, 128
+  offset: 2, 11
+  index: -1
+nlbp_success_0010
+  rotate: true
+  xy: 1569, 84
+  size: 113, 104
+  orig: 128, 128
+  offset: 1, 13
+  index: -1
+nlbp_success_0011
+  rotate: true
+  xy: 1881, 87
+  size: 110, 84
+  orig: 128, 128
+  offset: 0, 25
+  index: -1
+nlbp_success_0012
+  rotate: false
+  xy: 476, 2
+  size: 108, 83
+  orig: 128, 128
+  offset: 0, 25
+  index: -1
+nlbp_success_0013
+  rotate: false
+  xy: 1675, 2
+  size: 108, 84
+  orig: 128, 128
+  offset: 0, 24
+  index: -1
+nlbp_waiquan_42
+  rotate: false
+  xy: 719, 46
+  size: 151, 151
+  orig: 160, 160
+  offset: 4, 6
+  index: -1
+shibai_0056
+  rotate: false
+  xy: 2, 83
+  size: 244, 114
+  orig: 256, 128
+  offset: 10, 9
+  index: -1
+shibai_56
+  rotate: false
+  xy: 476, 87
+  size: 241, 110
+  orig: 256, 128
+  offset: 12, 11
+  index: -1

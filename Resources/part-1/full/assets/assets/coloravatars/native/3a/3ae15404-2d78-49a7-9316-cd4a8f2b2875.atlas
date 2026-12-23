@@ -1,0 +1,167 @@
+
+friend_partner35.png
+size: 512,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+dimianchongji_00001
+  rotate: false
+  xy: 2, 19
+  size: 182, 66
+  orig: 202, 88
+  offset: 11, 4
+  index: -1
+dimianchongji_00003
+  rotate: false
+  xy: 2, 158
+  size: 189, 73
+  orig: 202, 88
+  offset: 8, 6
+  index: -1
+dimianchongji_00005
+  rotate: false
+  xy: 2, 233
+  size: 198, 74
+  orig: 202, 88
+  offset: 0, 6
+  index: -1
+dimianchongji_00007
+  rotate: false
+  xy: 2, 87
+  size: 194, 69
+  orig: 202, 88
+  offset: 5, 6
+  index: -1
+partner35glowquan2_00
+  rotate: false
+  xy: 2, 309
+  size: 134, 134
+  orig: 137, 137
+  offset: 2, 0
+  index: -1
+partner35glowquan_00
+  rotate: false
+  xy: 313, 72
+  size: 54, 54
+  orig: 64, 64
+  offset: 5, 5
+  index: -1
+partner35houfa
+  rotate: 180
+  xy: 186, 30
+  size: 125, 132
+  orig: 125, 132
+  offset: 0, 0
+  index: -1
+partner35qianfa
+  rotate: false
+  xy: 334, 252
+  size: 28, 105
+  orig: 28, 105
+  offset: 0, 0
+  index: -1
+partner35qing
+  rotate: 270
+  xy: 267, 164
+  size: 179, 75
+  orig: 179, 75
+  offset: 0, 0
+  index: -1
+partner35qunzi
+  rotate: true
+  xy: 202, 221
+  size: 120, 99
+  orig: 120, 99
+  offset: 0, 0
+  index: -1
+partner35shenti
+  rotate: 180
+  xy: 193, 154
+  size: 72, 80
+  orig: 72, 80
+  offset: 0, 0
+  index: -1
+partner35tou
+  rotate: false
+  xy: 257, 333
+  size: 83, 93
+  orig: 83, 93
+  offset: 0, 0
+  index: -1
+partner35yinbo_00
+  rotate: true
+  xy: 138, 332
+  size: 111, 105
+  orig: 128, 128
+  offset: 9, 12
+  index: -1
+partner35youbaijian
+  rotate: false
+  xy: 330, 3
+  size: 33, 67
+  orig: 33, 67
+  offset: 0, 0
+  index: -1
+partner35youdabi
+  rotate: false
+  xy: 329, 201
+  size: 32, 48
+  orig: 33, 49
+  offset: 1, 0
+  index: -1
+partner35youjiao
+  rotate: true
+  xy: 317, 406
+  size: 32, 48
+  orig: 32, 48
+  offset: 0, 0
+  index: -1
+partner35zuojiao
+  rotate: true
+  xy: 317, 406
+  size: 32, 48
+  orig: 32, 48
+  offset: 0, 0
+  index: -1
+partner35youshouzhang
+  rotate: false
+  xy: 138, 314
+  size: 33, 16
+  orig: 33, 16
+  offset: 0, 0
+  index: -1
+partner35youxiaobi
+  rotate: false
+  xy: 309, 137
+  size: 55, 62
+  orig: 55, 62
+  offset: 0, 0
+  index: -1
+partner35zuobaijian
+  rotate: true
+  xy: 245, 412
+  size: 31, 66
+  orig: 31, 66
+  offset: 0, 0
+  index: -1
+partner35zuodabi
+  rotate: false
+  xy: 342, 359
+  size: 26, 44
+  orig: 27, 45
+  offset: 0, 0
+  index: -1
+partner35zuojiao01
+  rotate: true
+  xy: 186, 4
+  size: 24, 50
+  orig: 24, 50
+  offset: 0, 0
+  index: -1
+partner35zuoxiaobi
+  rotate: true
+  xy: 249, 5
+  size: 66, 97
+  orig: 66, 98
+  offset: 0, 1
+  index: -1

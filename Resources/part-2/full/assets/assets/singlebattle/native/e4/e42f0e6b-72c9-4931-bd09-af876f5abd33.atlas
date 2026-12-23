@@ -1,0 +1,146 @@
+
+GunFiretx3.png
+size: 604,604
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+texiao/huoyan/daihuogun_tonghuo_00000
+  rotate: true
+  xy: 2, 195
+  size: 57, 130
+  orig: 71, 170
+  offset: 11, 13
+  index: -1
+texiao/huoyan/daihuogun_tonghuo_00001
+  rotate: false
+  xy: 531, 106
+  size: 64, 154
+  orig: 71, 170
+  offset: 6, 13
+  index: -1
+texiao/huoyan/daihuogun_tonghuo_00002
+  rotate: false
+  xy: 307, 7
+  size: 58, 128
+  orig: 71, 170
+  offset: 9, 13
+  index: -1
+texiao/huoyan/huogun_tongyong_yan09_00000
+  rotate: false
+  xy: 2, 157
+  size: 120, 36
+  orig: 180, 72
+  offset: 13, 12
+  index: -1
+texiao/huoyan/huogun_tongyong_yan09_00001
+  rotate: true
+  xy: 552, 262
+  size: 119, 39
+  orig: 180, 72
+  offset: 41, 12
+  index: -1
+texiao/huoyan/huogun_tongyong_yan09_00002
+  rotate: true
+  xy: 134, 146
+  size: 106, 41
+  orig: 180, 72
+  offset: 54, 13
+  index: -1
+texiao/huoyan/huogun_tongyong_yan09_00003
+  rotate: true
+  xy: 531, 2
+  size: 102, 38
+  orig: 180, 72
+  offset: 75, 16
+  index: -1
+texiao/huoyan/huogun_tongyong_yan09_00004
+  rotate: true
+  xy: 177, 155
+  size: 97, 34
+  orig: 180, 72
+  offset: 80, 16
+  index: -1
+texiao/huoyan/huogun_tongyong_yan09_00005
+  rotate: true
+  xy: 213, 189
+  size: 63, 34
+  orig: 180, 72
+  offset: 96, 17
+  index: -1
+texiao/huoyan/huogunxuanzhuan_okaly_00000
+  rotate: false
+  xy: 2, 26
+  size: 163, 109
+  orig: 205, 154
+  offset: 32, 7
+  index: -1
+texiao/huoyan/huogunxuanzhuan_okaly_00001
+  rotate: false
+  xy: 389, 149
+  size: 140, 129
+  orig: 205, 154
+  offset: 24, 7
+  index: -1
+texiao/huoyan/huogunxuanzhuan_okaly_00002
+  rotate: true
+  xy: 167, 18
+  size: 117, 138
+  orig: 205, 154
+  offset: 15, 7
+  index: -1
+texiao/huoyan/huogunxuanzhuan_okaly_00003
+  rotate: true
+  xy: 389, 25
+  size: 122, 140
+  orig: 205, 154
+  offset: 12, 7
+  index: -1
+texiao/huoyan/huogunxuanzhuan_okaly_00004
+  rotate: false
+  xy: 258, 137
+  size: 129, 141
+  orig: 205, 154
+  offset: 7, 7
+  index: -1
+texiao/huoyan/huogunxuanzhuan_pugong05_00000
+  rotate: false
+  xy: 2, 254
+  size: 254, 110
+  orig: 296, 120
+  offset: 32, 7
+  index: -1
+texiao/huoyan/huogunxuanzhuan_pugong05_00001
+  rotate: false
+  xy: 2, 480
+  size: 290, 120
+  orig: 296, 120
+  offset: 6, 0
+  index: -1
+texiao/huoyan/huogunxuanzhuan_pugong05_00002
+  rotate: false
+  xy: 266, 280
+  size: 284, 101
+  orig: 296, 120
+  offset: 0, 8
+  index: -1
+texiao/huoyan/huogunxuanzhuan_pugong05_00003
+  rotate: false
+  xy: 294, 491
+  size: 282, 109
+  orig: 296, 120
+  offset: 0, 5
+  index: -1
+texiao/huoyan/huogunxuanzhuan_pugong05_00004
+  rotate: false
+  xy: 2, 366
+  size: 262, 112
+  orig: 296, 120
+  offset: 19, 4
+  index: -1
+texiao/huoyan/huogunxuanzhuan_pugong05_00005
+  rotate: false
+  xy: 294, 383
+  size: 282, 106
+  orig: 296, 120
+  offset: 6, 10
+  index: -1

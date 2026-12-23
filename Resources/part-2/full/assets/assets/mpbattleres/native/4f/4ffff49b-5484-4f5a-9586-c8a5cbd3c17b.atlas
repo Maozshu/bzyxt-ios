@@ -1,0 +1,174 @@
+
+Qtiexian.png
+size: 808,160
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bao_00
+  rotate: true
+  xy: 690, 72
+  size: 86, 48
+  orig: 140, 93
+  offset: 20, 24
+  index: -1
+bao_01
+  rotate: false
+  xy: 519, 6
+  size: 93, 57
+  orig: 140, 93
+  offset: 15, 17
+  index: -1
+bao_02
+  rotate: true
+  xy: 377, 63
+  size: 95, 57
+  orig: 140, 93
+  offset: 13, 19
+  index: -1
+bao_03
+  rotate: true
+  xy: 148, 38
+  size: 120, 62
+  orig: 140, 93
+  offset: 11, 16
+  index: -1
+bao_04
+  rotate: true
+  xy: 622, 72
+  size: 86, 66
+  orig: 140, 93
+  offset: 43, 12
+  index: -1
+bao_05
+  rotate: true
+  xy: 381, 2
+  size: 59, 65
+  orig: 140, 93
+  offset: 43, 12
+  index: -1
+bao_06
+  rotate: true
+  xy: 614, 2
+  size: 62, 68
+  orig: 140, 93
+  offset: 42, 11
+  index: -1
+bao_07
+  rotate: true
+  xy: 448, 3
+  size: 60, 69
+  orig: 140, 93
+  offset: 45, 10
+  index: -1
+bao_08
+  rotate: false
+  xy: 334, 2
+  size: 45, 55
+  orig: 140, 93
+  offset: 50, 12
+  index: -1
+baopo_00
+  rotate: true
+  xy: 199, 18
+  size: 18, 14
+  orig: 124, 124
+  offset: 86, 56
+  index: -1
+baopo_01
+  rotate: true
+  xy: 298, 59
+  size: 99, 77
+  orig: 124, 124
+  offset: 15, 26
+  index: -1
+baopo_02
+  rotate: true
+  xy: 212, 58
+  size: 100, 84
+  orig: 124, 124
+  offset: 15, 19
+  index: -1
+baopo_03
+  rotate: false
+  xy: 531, 66
+  size: 89, 92
+  orig: 124, 124
+  offset: 15, 11
+  index: -1
+baopo_04
+  rotate: false
+  xy: 436, 65
+  size: 93, 93
+  orig: 124, 124
+  offset: 11, 9
+  index: -1
+baopo_05
+  rotate: false
+  xy: 180, 3
+  size: 96, 12
+  orig: 124, 124
+  offset: 8, 57
+  index: -1
+baopo_06
+  rotate: false
+  xy: 2, 8
+  size: 95, 4
+  orig: 124, 124
+  offset: 9, 61
+  index: -1
+fsg0001
+  rotate: true
+  xy: 180, 17
+  size: 19, 17
+  orig: 81, 78
+  offset: 31, 30
+  index: -1
+fsg0003
+  rotate: true
+  xy: 148, 5
+  size: 31, 30
+  orig: 81, 78
+  offset: 25, 24
+  index: -1
+fsg0005
+  rotate: false
+  xy: 215, 20
+  size: 36, 36
+  orig: 81, 78
+  offset: 22, 20
+  index: -1
+fsg0007
+  rotate: false
+  xy: 750, 50
+  size: 42, 42
+  orig: 81, 78
+  offset: 19, 17
+  index: -1
+fsg0009
+  rotate: false
+  xy: 278, 2
+  size: 54, 54
+  orig: 81, 78
+  offset: 13, 11
+  index: -1
+fsg0011
+  rotate: false
+  xy: 684, 6
+  size: 64, 64
+  orig: 81, 78
+  offset: 8, 6
+  index: -1
+fsg0013
+  rotate: false
+  xy: 740, 94
+  size: 64, 64
+  orig: 81, 78
+  offset: 8, 6
+  index: -1
+huan
+  rotate: false
+  xy: 2, 14
+  size: 144, 144
+  orig: 159, 159
+  offset: 8, 8
+  index: -1

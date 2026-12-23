@@ -1,0 +1,237 @@
+
+1049atk.png
+size: 1048,1048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+texiao/sududao/acgq_00023
+  rotate: false
+  xy: 815, 375
+  size: 101, 163
+  orig: 138, 198
+  offset: 30, 2
+  index: -1
+texiao/sududao/acgq_00024
+  rotate: false
+  xy: 453, 455
+  size: 110, 122
+  orig: 138, 198
+  offset: 21, 17
+  index: -1
+texiao/sududao/acgq_00025
+  rotate: false
+  xy: 918, 341
+  size: 121, 139
+  orig: 138, 198
+  offset: 5, 18
+  index: -1
+texiao/sududao/acgq_00026
+  rotate: true
+  xy: 0, 398
+  size: 70, 165
+  orig: 138, 198
+  offset: 5, 28
+  index: -1
+texiao/sududao/acgq_00027
+  rotate: false
+  xy: 565, 462
+  size: 44, 94
+  orig: 138, 198
+  offset: 6, 99
+  index: -1
+texiao/sududao/aftq_00037
+  rotate: true
+  xy: 871, 750
+  size: 152, 47
+  orig: 307, 307
+  offset: 142, 128
+  index: -1
+texiao/sududao/aftq_00038
+  rotate: true
+  xy: 172, 461
+  size: 152, 72
+  orig: 307, 307
+  offset: 142, 107
+  index: -1
+texiao/sududao/aftq_00039
+  rotate: true
+  xy: 836, 540
+  size: 143, 75
+  orig: 307, 307
+  offset: 137, 104
+  index: -1
+texiao/sududao/aftq_00040
+  rotate: true
+  xy: 568, 726
+  size: 196, 51
+  orig: 307, 307
+  offset: 70, 104
+  index: -1
+texiao/sududao/aftq_00041
+  rotate: true
+  xy: 568, 558
+  size: 166, 51
+  orig: 307, 307
+  offset: 46, 109
+  index: -1
+texiao/sududao/aftq_00042
+  rotate: true
+  xy: 871, 685
+  size: 63, 46
+  orig: 307, 307
+  offset: 46, 114
+  index: -1
+texiao/sududao/afy_00013
+  rotate: true
+  xy: 525, 357
+  size: 96, 93
+  orig: 168, 168
+  offset: 27, 23
+  index: -1
+texiao/sududao/afy_00014
+  rotate: true
+  xy: 922, 773
+  size: 136, 124
+  orig: 168, 168
+  offset: 10, 24
+  index: -1
+texiao/sududao/afy_00015
+  rotate: true
+  xy: 922, 911
+  size: 137, 126
+  orig: 168, 168
+  offset: 11, 25
+  index: -1
+texiao/sududao/afy_00017
+  rotate: false
+  xy: 246, 374
+  size: 144, 131
+  orig: 168, 168
+  offset: 8, 20
+  index: -1
+texiao/sududao/afy_00019
+  rotate: false
+  xy: 620, 334
+  size: 117, 87
+  orig: 168, 168
+  offset: 25, 19
+  index: -1
+texiao/sududao/atwq_00012
+  rotate: false
+  xy: 0, 470
+  size: 170, 143
+  orig: 307, 307
+  offset: 16, 88
+  index: -1
+texiao/sududao/atwq_00013
+  rotate: false
+  xy: 621, 575
+  size: 213, 163
+  orig: 307, 307
+  offset: 50, 68
+  index: -1
+texiao/sududao/atwq_00014
+  rotate: true
+  xy: 392, 349
+  size: 104, 131
+  orig: 307, 307
+  offset: 159, 68
+  index: -1
+texiao/sududao/atwq_00015
+  rotate: true
+  xy: 920, 691
+  size: 80, 128
+  orig: 307, 307
+  offset: 183, 67
+  index: -1
+texiao/sududao/didiehei_00013
+  rotate: false
+  xy: 632, 904
+  size: 288, 144
+  orig: 300, 210
+  offset: 7, 64
+  index: -1
+texiao/sududao/didiehei_00014
+  rotate: false
+  xy: 0, 777
+  size: 288, 187
+  orig: 300, 210
+  offset: 7, 21
+  index: -1
+texiao/sududao/didiehei_00016
+  rotate: true
+  xy: 258, 507
+  size: 147, 193
+  orig: 300, 210
+  offset: 148, 2
+  index: -1
+texiao/sududao/didiehei_00017
+  rotate: true
+  xy: 258, 656
+  size: 71, 202
+  orig: 168, 270
+  offset: 94, 4
+  index: -1
+texiao/sududao/didiehei_00018
+  rotate: true
+  xy: 621, 423
+  size: 150, 192
+  orig: 168, 270
+  offset: 15, 4
+  index: -1
+texiao/sududao/didiehei_00019
+  rotate: true
+  xy: 621, 740
+  size: 162, 248
+  orig: 168, 270
+  offset: 3, 4
+  index: -1
+texiao/sududao/didiehei_00020
+  rotate: true
+  xy: 0, 615
+  size: 160, 256
+  orig: 168, 270
+  offset: 3, 4
+  index: -1
+texiao/sududao/didiehei_00021
+  rotate: true
+  xy: 290, 729
+  size: 132, 259
+  orig: 168, 270
+  offset: 3, 10
+  index: -1
+texiao/sududao/didiehei_00022
+  rotate: false
+  xy: 290, 863
+  size: 276, 59
+  orig: 324, 132
+  offset: 8, 72
+  index: -1
+texiao/sududao/didiehei_00023
+  rotate: true
+  xy: 919, 482
+  size: 207, 129
+  orig: 324, 132
+  offset: 116, 2
+  index: -1
+texiao/sududao/didiehei_00024
+  rotate: false
+  xy: 317, 924
+  size: 313, 124
+  orig: 324, 132
+  offset: 10, 2
+  index: -1
+texiao/sududao/didiehei_00025
+  rotate: false
+  xy: 0, 966
+  size: 315, 82
+  orig: 324, 132
+  offset: 2, 2
+  index: -1
+texiao/sududao/didiehei_00026
+  rotate: true
+  xy: 462, 579
+  size: 148, 104
+  orig: 324, 132
+  offset: 3, 6
+  index: -1

@@ -1,0 +1,62 @@
+
+bingdun_eff.png
+size: 244,228
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+xuanbinghuti_00
+  rotate: true
+  xy: 82, 1
+  size: 74, 79
+  orig: 75, 80
+  offset: 0, 0
+  index: -1
+xuanbinghuti_02
+  rotate: true
+  xy: 163, 1
+  size: 74, 80
+  orig: 75, 80
+  offset: 0, 0
+  index: -1
+xuanbinghuti_04
+  rotate: true
+  xy: 82, 77
+  size: 74, 80
+  orig: 75, 80
+  offset: 0, 0
+  index: -1
+xuanbinghuti_06
+  rotate: true
+  xy: 1, 153
+  size: 74, 80
+  orig: 75, 80
+  offset: 0, 0
+  index: -1
+xuanbinghuti_08
+  rotate: true
+  xy: 83, 153
+  size: 74, 80
+  orig: 75, 80
+  offset: 0, 0
+  index: -1
+xuanbinghuti_10
+  rotate: true
+  xy: 1, 1
+  size: 73, 79
+  orig: 75, 80
+  offset: 0, 0
+  index: -1
+xuanbinghuti_12
+  rotate: true
+  xy: 1, 76
+  size: 74, 79
+  orig: 75, 80
+  offset: 0, 0
+  index: -1
+xuanbinghuti_14
+  rotate: true
+  xy: 164, 77
+  size: 74, 79
+  orig: 75, 80
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,55 @@
+
+1254atk.png
+size: 264,264
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+texiao/bian_canyin2g
+  rotate: false
+  xy: 2, 122
+  size: 241, 140
+  orig: 275, 140
+  offset: 8, 0
+  index: -1
+texiao/bian_pugong0101_00017
+  rotate: false
+  xy: 138, 75
+  size: 80, 45
+  orig: 81, 48
+  offset: 1, 2
+  index: -1
+texiao/bian_pugong0101_00019
+  rotate: false
+  xy: 138, 30
+  size: 77, 43
+  orig: 81, 48
+  offset: 4, 4
+  index: -1
+texiao/bian_pugong0101_00021
+  rotate: false
+  xy: 2, 23
+  size: 76, 32
+  orig: 81, 48
+  offset: 4, 15
+  index: -1
+texiao/bianzi_beiji0001
+  rotate: false
+  xy: 220, 72
+  size: 42, 48
+  orig: 66, 66
+  offset: 15, 10
+  index: -1
+texiao/bianzi_beiji0002
+  rotate: true
+  xy: 2, 57
+  size: 63, 66
+  orig: 66, 66
+  offset: 1, 0
+  index: -1
+texiao/bianzi_beiji0003
+  rotate: true
+  xy: 70, 57
+  size: 63, 66
+  orig: 66, 66
+  offset: 1, 0
+  index: -1

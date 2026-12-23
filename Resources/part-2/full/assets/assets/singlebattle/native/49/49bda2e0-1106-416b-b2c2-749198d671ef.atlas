@@ -1,0 +1,41 @@
+
+3029tx1.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+3029jianling05
+  rotate: false
+  xy: 2, 14
+  size: 552, 281
+  orig: 577, 281
+  offset: 9, 0
+  index: -1
+manrou1_03
+  rotate: false
+  xy: 346, 169
+  size: 478, 126
+  orig: 500, 160
+  offset: 11, 19
+  index: -1
+manrou1_04
+  rotate: false
+  xy: 539, 3
+  size: 483, 96
+  orig: 500, 160
+  offset: 9, 35
+  index: -1
+manrou1_05
+  rotate: false
+  xy: 449, 138
+  size: 450, 29
+  orig: 500, 160
+  offset: 43, 66
+  index: -1
+manrou1_06
+  rotate: false
+  xy: 544, 121
+  size: 453, 15
+  orig: 500, 160
+  offset: 39, 72
+  index: -1

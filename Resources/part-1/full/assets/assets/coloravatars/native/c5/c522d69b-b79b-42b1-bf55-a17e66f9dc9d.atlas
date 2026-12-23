@@ -1,0 +1,132 @@
+
+mount_1006.png
+size: 191,266
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+B_erduo1
+  rotate: true
+  xy: 64, 16
+  size: 21, 13
+  orig: 22, 13
+  offset: 0, 0
+  index: -1
+B_erduo2
+  rotate: true
+  xy: 85, 154
+  size: 21, 23
+  orig: 21, 23
+  offset: 0, 0
+  index: -1
+B_shen
+  rotate: false
+  xy: 2, 70
+  size: 110, 81
+  orig: 110, 81
+  offset: 0, 0
+  index: -1
+B_tui1
+  rotate: true
+  xy: 168, 219
+  size: 20, 19
+  orig: 20, 19
+  offset: 0, 0
+  index: -1
+B_tui2
+  rotate: true
+  xy: 2, 39
+  size: 29, 37
+  orig: 29, 37
+  offset: 0, 0
+  index: -1
+B_tui3
+  rotate: false
+  xy: 79, 12
+  size: 19, 18
+  orig: 19, 18
+  offset: 0, 0
+  index: -1
+B_tui4
+  rotate: true
+  xy: 2, 10
+  size: 27, 35
+  orig: 27, 35
+  offset: 0, 0
+  index: -1
+F_erduo1
+  rotate: false
+  xy: 168, 241
+  size: 21, 23
+  orig: 21, 23
+  offset: 0, 0
+  index: -1
+F_erduo2
+  rotate: true
+  xy: 39, 2
+  size: 21, 13
+  orig: 22, 13
+  offset: 0, 0
+  index: -1
+F_shen
+  rotate: true
+  xy: 2, 153
+  size: 111, 81
+  orig: 111, 81
+  offset: 0, 0
+  index: -1
+F_tui1
+  rotate: true
+  xy: 168, 197
+  size: 20, 19
+  orig: 20, 19
+  offset: 0, 0
+  index: -1
+F_tui2
+  rotate: true
+  xy: 41, 39
+  size: 29, 37
+  orig: 29, 37
+  offset: 0, 0
+  index: -1
+F_tui3
+  rotate: false
+  xy: 168, 177
+  size: 20, 18
+  orig: 20, 18
+  offset: 0, 0
+  index: -1
+F_tui4
+  rotate: false
+  xy: 80, 32
+  size: 28, 36
+  orig: 28, 36
+  offset: 0, 0
+  index: -1
+ZB_tou
+  rotate: true
+  xy: 85, 177
+  size: 87, 81
+  orig: 87, 81
+  offset: 0, 0
+  index: -1
+ZF_tou
+  rotate: false
+  xy: 114, 96
+  size: 75, 79
+  orig: 87, 81
+  offset: 0, 2
+  index: -1
+ZF_tou2
+  rotate: false
+  xy: 114, 15
+  size: 73, 79
+  orig: 87, 81
+  offset: 0, 2
+  index: -1
+hudiejie
+  rotate: false
+  xy: 39, 25
+  size: 23, 12
+  orig: 23, 12
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,83 @@
+
+Shuagong.png
+size: 108,264
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/SheimozhuaA_01
+  rotate: true
+  xy: 70, 218
+  size: 43, 36
+  orig: 67, 53
+  offset: 11, 2
+  index: -1
+images/SheimozhuaA_02
+  rotate: false
+  xy: 2, 210
+  size: 66, 51
+  orig: 67, 53
+  offset: 1, 1
+  index: -1
+images/SheimozhuaA_03
+  rotate: false
+  xy: 2, 2
+  size: 54, 45
+  orig: 67, 53
+  offset: 5, 3
+  index: -1
+images/SheimozhuaA_04
+  rotate: true
+  xy: 70, 178
+  size: 38, 33
+  orig: 67, 53
+  offset: 13, 2
+  index: -1
+images/SheimozhuaA_05
+  rotate: false
+  xy: 63, 111
+  size: 43, 37
+  orig: 67, 53
+  offset: 9, 0
+  index: -1
+images/Syuanying_01
+  rotate: false
+  xy: 63, 65
+  size: 25, 44
+  orig: 26, 44
+  offset: 1, 0
+  index: -1
+images/Syuanying_02
+  rotate: true
+  xy: 65, 150
+  size: 26, 41
+  orig: 26, 41
+  offset: 0, 0
+  index: -1
+images/Syuanyingyeti_01
+  rotate: true
+  xy: 60, 18
+  size: 45, 46
+  orig: 54, 61
+  offset: 6, 7
+  index: -1
+images/Syuanyingyeti_02
+  rotate: true
+  xy: 2, 49
+  size: 51, 56
+  orig: 54, 61
+  offset: 3, 2
+  index: -1
+images/Syuanyingyeti_03
+  rotate: true
+  xy: 2, 102
+  size: 51, 59
+  orig: 54, 61
+  offset: 1, 2
+  index: -1
+images/Syuanyingyeti_04
+  rotate: true
+  xy: 2, 155
+  size: 53, 61
+  orig: 54, 61
+  offset: 0, 0
+  index: -1

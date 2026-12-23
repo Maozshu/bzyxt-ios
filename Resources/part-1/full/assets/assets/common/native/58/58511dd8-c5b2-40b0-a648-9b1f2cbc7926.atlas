@@ -1,0 +1,62 @@
+
+leiyutian.png
+size: 1736,588
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+leiyuS-0001
+  rotate: false
+  xy: 1233, 390
+  size: 463, 193
+  orig: 550, 400
+  offset: 11, 72
+  index: -1
+leiyuS-0002
+  rotate: false
+  xy: 2, 455
+  size: 415, 128
+  orig: 550, 400
+  offset: 0, 109
+  index: -1
+leiyuS-0003
+  rotate: false
+  xy: 691, 395
+  size: 540, 188
+  orig: 550, 400
+  offset: 4, 46
+  index: -1
+xiayu10001
+  rotate: true
+  xy: 815, 2
+  size: 386, 458
+  orig: 401, 524
+  offset: 15, 8
+  index: -1
+xiayu10002
+  rotate: true
+  xy: 381, 40
+  size: 353, 432
+  orig: 401, 524
+  offset: 0, 86
+  index: -1
+xiayu10003
+  rotate: true
+  xy: 2, 123
+  size: 330, 377
+  orig: 401, 524
+  offset: 68, 23
+  index: -1
+xiayu10004
+  rotate: true
+  xy: 1275, 2
+  size: 386, 458
+  orig: 401, 524
+  offset: 15, 8
+  index: -1
+yushanpingS
+  rotate: true
+  xy: 419, 419
+  size: 164, 270
+  orig: 164, 270
+  offset: 0, 0
+  index: -1

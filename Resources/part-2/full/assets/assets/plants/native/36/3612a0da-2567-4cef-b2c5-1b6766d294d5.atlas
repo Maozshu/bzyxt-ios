@@ -1,0 +1,20 @@
+
+chonghaiyzym.png
+size: 132,68
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+yeziyoumiao
+  rotate: true
+  xy: 69, 4
+  size: 61, 60
+  orig: 150, 150
+  offset: 46, 3
+  index: -1
+youmiaochonghai
+  rotate: false
+  xy: 2, 2
+  size: 65, 63
+  orig: 166, 150
+  offset: 52, 3
+  index: -1

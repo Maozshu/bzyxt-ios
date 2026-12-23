@@ -1,0 +1,13 @@
+
+Tpaixunhuan.png
+size: 32,32
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+pai
+  rotate: false
+  xy: 1, 1
+  size: 16, 21
+  orig: 20, 22
+  offset: 2, 0
+  index: -1

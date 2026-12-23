@@ -1,0 +1,13 @@
+
+Tjinghong.png
+size: 236,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+jinghong_dayan_00
+  rotate: false
+  xy: 2, 2
+  size: 232, 121
+  orig: 256, 128
+  offset: 4, 4
+  index: -1

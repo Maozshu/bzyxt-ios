@@ -1,0 +1,146 @@
+
+132401001atk.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+texiao/bianbailingchou2_xuanzhuan01
+  rotate: false
+  xy: 466, 245
+  size: 200, 202
+  orig: 212, 204
+  offset: 12, 1
+  index: -1
+texiao/bianbailingchou2_xuanzhuan02
+  rotate: false
+  xy: 254, 255
+  size: 210, 193
+  orig: 212, 204
+  offset: 2, 10
+  index: -1
+texiao/bianbailingchou2_xuanzhuan03
+  rotate: false
+  xy: 668, 250
+  size: 201, 197
+  orig: 212, 204
+  offset: 0, 0
+  index: -1
+texiao/biancom_00
+  rotate: false
+  xy: 244, 459
+  size: 70, 73
+  orig: 307, 307
+  offset: 123, 119
+  index: -1
+texiao/biancom_01
+  rotate: false
+  xy: 254, 58
+  size: 197, 195
+  orig: 307, 307
+  offset: 51, 52
+  index: -1
+texiao/biancom_02
+  rotate: false
+  xy: 2, 450
+  size: 240, 243
+  orig: 307, 307
+  offset: 34, 24
+  index: -1
+texiao/biancom_03
+  rotate: false
+  xy: 337, 450
+  size: 276, 270
+  orig: 307, 307
+  offset: 13, 17
+  index: -1
+texiao/biancom_04
+  rotate: true
+  xy: 623, 727
+  size: 287, 281
+  orig: 307, 307
+  offset: 11, 13
+  index: -1
+texiao/biancom_05
+  rotate: true
+  xy: 337, 722
+  size: 292, 284
+  orig: 307, 307
+  offset: 10, 11
+  index: -1
+texiao/biancom_06
+  rotate: false
+  xy: 623, 449
+  size: 281, 276
+  orig: 307, 307
+  offset: 21, 11
+  index: -1
+texiao/biancom_07
+  rotate: true
+  xy: 2, 215
+  size: 233, 250
+  orig: 307, 307
+  offset: 29, 30
+  index: -1
+texiao/chan01
+  rotate: false
+  xy: 453, 46
+  size: 181, 89
+  orig: 213, 119
+  offset: 14, 4
+  index: -1
+texiao/chan02
+  rotate: false
+  xy: 453, 137
+  size: 198, 106
+  orig: 213, 119
+  offset: 10, 5
+  index: -1
+texiao/chan03
+  rotate: false
+  xy: 2, 107
+  size: 199, 106
+  orig: 213, 119
+  offset: 9, 5
+  index: -1
+texiao/chan04
+  rotate: true
+  xy: 668, 47
+  size: 201, 104
+  orig: 213, 119
+  offset: 8, 7
+  index: -1
+texiao/chan05
+  rotate: true
+  xy: 774, 47
+  size: 201, 104
+  orig: 213, 119
+  offset: 7, 8
+  index: -1
+texiao/chan06
+  rotate: false
+  xy: 2, 2
+  size: 201, 103
+  orig: 213, 119
+  offset: 7, 9
+  index: -1
+texiao/chan07
+  rotate: true
+  xy: 244, 534
+  size: 159, 78
+  orig: 213, 119
+  offset: 48, 11
+  index: -1
+texiao/chan08
+  rotate: true
+  xy: 871, 290
+  size: 157, 77
+  orig: 213, 119
+  offset: 48, 11
+  index: -1
+texiao/huaz_00
+  rotate: false
+  xy: 2, 695
+  size: 333, 319
+  orig: 360, 360
+  offset: 13, 34
+  index: -1

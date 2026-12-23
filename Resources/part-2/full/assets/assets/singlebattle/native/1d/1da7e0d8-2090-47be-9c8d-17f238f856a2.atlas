@@ -1,0 +1,76 @@
+
+Fumotx3.png
+size: 472,468
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1169_cy_00
+  rotate: true
+  xy: 373, 233
+  size: 230, 94
+  orig: 230, 102
+  offset: 0, 4
+  index: -1
+1169_cy_02
+  rotate: true
+  xy: 345, 46
+  size: 185, 94
+  orig: 230, 102
+  offset: 0, 4
+  index: -1
+1169_cy_03
+  rotate: false
+  xy: 174, 55
+  size: 156, 70
+  orig: 230, 102
+  offset: 13, 18
+  index: -1
+1985atk_bying_01
+  rotate: false
+  xy: 2, 50
+  size: 102, 57
+  orig: 108, 64
+  offset: 6, 6
+  index: -1
+1985atk_bying_02
+  rotate: false
+  xy: 218, 11
+  size: 102, 42
+  orig: 108, 64
+  offset: 5, 20
+  index: -1
+longshoujizhua_00
+  rotate: true
+  xy: 106, 2
+  size: 51, 110
+  orig: 205, 205
+  offset: 90, 33
+  index: -1
+longshoujizhua_02
+  rotate: false
+  xy: 189, 258
+  size: 182, 205
+  orig: 205, 205
+  offset: 19, 0
+  index: -1
+longshoujizhua_04
+  rotate: false
+  xy: 2, 258
+  size: 185, 205
+  orig: 205, 205
+  offset: 20, 0
+  index: -1
+longshoujizhua_06
+  rotate: false
+  xy: 2, 109
+  size: 170, 147
+  orig: 205, 205
+  offset: 35, 21
+  index: -1
+longshoujizhua_08
+  rotate: false
+  xy: 174, 127
+  size: 169, 129
+  orig: 205, 205
+  offset: 36, 23
+  index: -1

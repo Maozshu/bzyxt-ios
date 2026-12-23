@@ -1,0 +1,132 @@
+
+Xiaolitx1.png
+size: 492,492
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+texiao/dawqwangza_00068_00027
+  rotate: false
+  xy: 300, 238
+  size: 167, 54
+  orig: 176, 64
+  offset: 5, 5
+  index: -1
+texiao/dgq_00041
+  rotate: true
+  xy: 2, 64
+  size: 259, 71
+  orig: 352, 141
+  offset: 88, 28
+  index: -1
+texiao/tongyongyan_yan_08_00088
+  rotate: true
+  xy: 75, 167
+  size: 156, 79
+  orig: 182, 124
+  offset: 11, 31
+  index: -1
+texiao/tongyongyan_yan_08_00089
+  rotate: false
+  xy: 175, 133
+  size: 153, 78
+  orig: 182, 124
+  offset: 13, 31
+  index: -1
+texiao/tongyongyan_yan_08_00090
+  rotate: false
+  xy: 330, 159
+  size: 143, 77
+  orig: 182, 124
+  offset: 20, 31
+  index: -1
+texiao/tongyongyan_yan_08_00091
+  rotate: false
+  xy: 316, 23
+  size: 133, 78
+  orig: 182, 124
+  offset: 29, 31
+  index: -1
+texiao/tongyongyan_yan_08_00092
+  rotate: true
+  xy: 75, 52
+  size: 113, 79
+  orig: 182, 124
+  offset: 50, 31
+  index: -1
+texiao/xiaolifei_00
+  rotate: true
+  xy: 156, 123
+  size: 200, 17
+  orig: 200, 20
+  offset: 0, 2
+  index: -1
+texiao/xiuhuazhen_beiji0001
+  rotate: false
+  xy: 175, 213
+  size: 123, 111
+  orig: 175, 175
+  offset: 31, 35
+  index: -1
+texiao/xiuhuazhen_beiji0002
+  rotate: false
+  xy: 342, 351
+  size: 145, 137
+  orig: 175, 175
+  offset: 19, 22
+  index: -1
+texiao/xiuhuazhen_beiji0003
+  rotate: false
+  xy: 172, 326
+  size: 168, 162
+  orig: 175, 175
+  offset: 7, 10
+  index: -1
+texiao/xiuhuazhen_beiji0004
+  rotate: false
+  xy: 2, 325
+  size: 168, 163
+  orig: 175, 175
+  offset: 7, 9
+  index: -1
+texiao/xuejian_00
+  rotate: true
+  xy: 451, 25
+  size: 76, 27
+  orig: 160, 64
+  offset: 5, 6
+  index: -1
+texiao/xuejian_01
+  rotate: false
+  xy: 2, 2
+  size: 122, 48
+  orig: 160, 64
+  offset: 6, 5
+  index: -1
+texiao/xuejian_02
+  rotate: false
+  xy: 156, 18
+  size: 128, 55
+  orig: 160, 64
+  offset: 8, 3
+  index: -1
+texiao/xuejian_03
+  rotate: false
+  xy: 175, 75
+  size: 139, 56
+  orig: 160, 64
+  offset: 10, 3
+  index: -1
+texiao/xuejian_04
+  rotate: false
+  xy: 342, 294
+  size: 146, 55
+  orig: 160, 64
+  offset: 9, 4
+  index: -1
+texiao/xuejian_05
+  rotate: false
+  xy: 330, 103
+  size: 147, 54
+  orig: 160, 64
+  offset: 10, 5
+  index: -1

@@ -1,0 +1,48 @@
+
+DaoSudutx1.png
+size: 884,884
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+texiao/sududao/sudupugong_00011
+  rotate: false
+  xy: 516, 837
+  size: 188, 44
+  orig: 201, 45
+  offset: 13, 0
+  index: -1
+texiao/sududao/sudupugong_00013
+  rotate: false
+  xy: 706, 836
+  size: 175, 45
+  orig: 201, 45
+  offset: 26, 0
+  index: -1
+texiao/sududao/sudupugong_00015
+  rotate: false
+  xy: 360, 838
+  size: 154, 43
+  orig: 201, 45
+  offset: 46, 0
+  index: -1
+texiao/sududao/sudupugong_00017
+  rotate: false
+  xy: 208, 840
+  size: 150, 41
+  orig: 201, 45
+  offset: 50, 0
+  index: -1
+texiao/sududao/sudupugong_00019
+  rotate: false
+  xy: 2, 844
+  size: 101, 37
+  orig: 201, 45
+  offset: 99, 0
+  index: -1
+texiao/sududao/sudupugong_00021
+  rotate: false
+  xy: 105, 844
+  size: 101, 37
+  orig: 201, 45
+  offset: 94, 1
+  index: -1

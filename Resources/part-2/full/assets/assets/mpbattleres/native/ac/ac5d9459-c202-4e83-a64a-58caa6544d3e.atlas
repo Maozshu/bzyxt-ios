@@ -1,0 +1,132 @@
+
+Q162001001.png
+size: 1024,220
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/gmyanwu_00
+  rotate: true
+  xy: 437, 15
+  size: 79, 124
+  orig: 85, 128
+  offset: 0, 0
+  index: -1
+images/gmyanwu_02
+  rotate: false
+  xy: 522, 96
+  size: 82, 124
+  orig: 85, 128
+  offset: 0, 0
+  index: -1
+images/gmyanwu_04
+  rotate: false
+  xy: 859, 98
+  size: 81, 122
+  orig: 85, 128
+  offset: 1, 0
+  index: -1
+images/gmyanwu_06
+  rotate: false
+  xy: 268, 95
+  size: 83, 125
+  orig: 85, 128
+  offset: 0, 0
+  index: -1
+images/gmyanwu_08
+  rotate: false
+  xy: 437, 97
+  size: 83, 123
+  orig: 85, 128
+  offset: 0, 0
+  index: -1
+images/gmyanwu_10
+  rotate: false
+  xy: 353, 95
+  size: 82, 125
+  orig: 85, 128
+  offset: 0, 0
+  index: -1
+images/gmyanwu_12
+  rotate: false
+  xy: 775, 98
+  size: 82, 122
+  orig: 85, 128
+  offset: 2, 0
+  index: -1
+images/gmyanwu_14
+  rotate: false
+  xy: 691, 97
+  size: 82, 123
+  orig: 85, 128
+  offset: 2, 0
+  index: -1
+images/gmyanwu_16
+  rotate: false
+  xy: 942, 98
+  size: 81, 122
+  orig: 85, 128
+  offset: 2, 0
+  index: -1
+images/gmyanwu_18
+  rotate: true
+  xy: 775, 15
+  size: 81, 122
+  orig: 85, 128
+  offset: 1, 0
+  index: -1
+images/guimeit_01
+  rotate: false
+  xy: 179, 94
+  size: 87, 126
+  orig: 128, 150
+  offset: 18, 10
+  index: -1
+images/guimeit_02
+  rotate: false
+  xy: 0, 92
+  size: 88, 128
+  orig: 128, 150
+  offset: 15, 10
+  index: -1
+images/guimeit_03
+  rotate: false
+  xy: 90, 93
+  size: 87, 127
+  orig: 128, 150
+  offset: 14, 11
+  index: -1
+images/guimeit_04
+  rotate: false
+  xy: 606, 98
+  size: 83, 122
+  orig: 128, 150
+  offset: 14, 13
+  index: -1
+images/guimeit_05
+  rotate: true
+  xy: 0, 9
+  size: 81, 106
+  orig: 128, 150
+  offset: 15, 24
+  index: -1
+images/guimeit_06
+  rotate: false
+  xy: 899, 0
+  size: 96, 96
+  orig: 128, 150
+  offset: 0, 24
+  index: -1
+images/guimeiyuan_00
+  rotate: false
+  xy: 108, 16
+  size: 75, 75
+  orig: 75, 75
+  offset: 0, 0
+  index: -1
+images/shuiwen2
+  rotate: false
+  xy: 185, 33
+  size: 59, 59
+  orig: 64, 64
+  offset: 3, 2
+  index: -1

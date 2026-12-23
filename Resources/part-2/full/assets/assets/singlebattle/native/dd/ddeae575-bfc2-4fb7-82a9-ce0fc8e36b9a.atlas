@@ -1,0 +1,62 @@
+
+DaoFiretx1.png
+size: 508,508
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+texiao/lieyandao/ffaq_00019
+  rotate: false
+  xy: 2, 2
+  size: 238, 125
+  orig: 264, 224
+  offset: 1, 2
+  index: -1
+texiao/lieyandao/ffaq_00020
+  rotate: false
+  xy: 2, 320
+  size: 261, 183
+  orig: 264, 224
+  offset: 3, 25
+  index: -1
+texiao/lieyandao/ffaq_00022
+  rotate: false
+  xy: 2, 129
+  size: 210, 189
+  orig: 264, 224
+  offset: 53, 28
+  index: -1
+texiao/lieyandao/ffaq_00023
+  rotate: false
+  xy: 265, 326
+  size: 207, 177
+  orig: 264, 224
+  offset: 56, 40
+  index: -1
+texiao/lieyandao/ffaq_00024
+  rotate: true
+  xy: 326, 121
+  size: 203, 149
+  orig: 264, 224
+  offset: 51, 59
+  index: -1
+texiao/lieyandao/ffaq_00028
+  rotate: true
+  xy: 214, 150
+  size: 168, 110
+  orig: 264, 224
+  offset: 88, 110
+  index: -1
+texiao/lieyandao/ffaq_00033
+  rotate: false
+  xy: 325, 55
+  size: 122, 64
+  orig: 264, 224
+  offset: 99, 147
+  index: -1
+texiao/lieyandao/sam_00000
+  rotate: true
+  xy: 242, 4
+  size: 144, 81
+  orig: 256, 180
+  offset: 4, 4
+  index: -1

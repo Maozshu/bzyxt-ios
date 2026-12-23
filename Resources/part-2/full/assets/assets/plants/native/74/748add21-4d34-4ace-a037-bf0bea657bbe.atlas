@@ -1,0 +1,34 @@
+
+shengzhang_9543.png
+size: 260,156
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+chengshu_dot_00
+  rotate: false
+  xy: 239, 134
+  size: 18, 18
+  orig: 20, 20
+  offset: 1, 1
+  index: -1
+shengzhang_9543
+  rotate: false
+  xy: 154, 67
+  size: 83, 85
+  orig: 150, 150
+  offset: 33, 1
+  index: -1
+shengzhang_9543_gaung
+  rotate: false
+  xy: 2, 2
+  size: 150, 150
+  orig: 150, 150
+  offset: 0, 0
+  index: -1
+shengzhang_9543_guangdian
+  rotate: false
+  xy: 154, 2
+  size: 88, 63
+  orig: 150, 150
+  offset: 29, 14
+  index: -1

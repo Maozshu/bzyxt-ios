@@ -1,0 +1,160 @@
+
+Qbgz.png
+size: 604,272
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+baguaz_00
+  rotate: true
+  xy: 457, 55
+  size: 66, 25
+  orig: 223, 109
+  offset: 79, 49
+  index: -1
+baguaz_01
+  rotate: true
+  xy: 457, 55
+  size: 66, 25
+  orig: 223, 109
+  offset: 79, 49
+  index: -1
+baguaz_02
+  rotate: false
+  xy: 383, 16
+  size: 74, 28
+  orig: 223, 109
+  offset: 74, 47
+  index: -1
+baguaz_03
+  rotate: false
+  xy: 383, 16
+  size: 74, 28
+  orig: 223, 109
+  offset: 74, 47
+  index: -1
+baguaz_04
+  rotate: false
+  xy: 315, 14
+  size: 66, 30
+  orig: 223, 109
+  offset: 77, 45
+  index: -1
+baguaz_05
+  rotate: false
+  xy: 46, 3
+  size: 95, 41
+  orig: 223, 109
+  offset: 64, 40
+  index: -1
+baguaz_06
+  rotate: true
+  xy: 457, 123
+  size: 146, 57
+  orig: 223, 109
+  offset: 38, 29
+  index: -1
+baguaz_07
+  rotate: true
+  xy: 2, 46
+  size: 223, 89
+  orig: 223, 109
+  offset: 0, 5
+  index: -1
+baguaz_08
+  rotate: true
+  xy: 93, 46
+  size: 223, 89
+  orig: 223, 109
+  offset: 0, 5
+  index: -1
+baguaz_09
+  rotate: true
+  xy: 184, 46
+  size: 223, 89
+  orig: 223, 109
+  offset: 0, 5
+  index: -1
+baguaz_10
+  rotate: true
+  xy: 275, 46
+  size: 223, 89
+  orig: 223, 109
+  offset: 0, 5
+  index: -1
+baguaz_11
+  rotate: true
+  xy: 366, 46
+  size: 223, 89
+  orig: 223, 109
+  offset: 0, 5
+  index: -1
+fsg0001
+  rotate: true
+  xy: 539, 62
+  size: 19, 17
+  orig: 81, 78
+  offset: 31, 30
+  index: -1
+fsg0003
+  rotate: true
+  xy: 283, 13
+  size: 31, 30
+  orig: 81, 78
+  offset: 25, 24
+  index: -1
+fsg0005
+  rotate: false
+  xy: 143, 8
+  size: 36, 36
+  orig: 81, 78
+  offset: 22, 20
+  index: -1
+fsg0007
+  rotate: false
+  xy: 2, 2
+  size: 42, 42
+  orig: 81, 78
+  offset: 19, 17
+  index: -1
+fsg0009
+  rotate: false
+  xy: 539, 83
+  size: 54, 54
+  orig: 81, 78
+  offset: 13, 11
+  index: -1
+fsg0011
+  rotate: false
+  xy: 516, 205
+  size: 64, 64
+  orig: 81, 78
+  offset: 8, 6
+  index: -1
+fsg0013
+  rotate: false
+  xy: 516, 139
+  size: 64, 64
+  orig: 81, 78
+  offset: 8, 6
+  index: -1
+shou
+  rotate: false
+  xy: 484, 56
+  size: 53, 65
+  orig: 53, 66
+  offset: 0, 0
+  index: -1
+shou2_00
+  rotate: true
+  xy: 459, 2
+  size: 51, 143
+  orig: 62, 159
+  offset: 5, 10
+  index: -1
+shoucy_00
+  rotate: true
+  xy: 181, 13
+  size: 31, 100
+  orig: 34, 109
+  offset: 2, 7
+  index: -1

@@ -1,0 +1,13 @@
+
+shixue_eff.png
+size: 76,76
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+shixuehy_00
+  rotate: false
+  xy: 0, 2
+  size: 73, 71
+  orig: 77, 74
+  offset: 0, 0
+  index: -1

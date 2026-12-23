@@ -1,0 +1,13 @@
+
+Qjuxzf.png
+size: 64,32
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+juxzf
+  rotate: true
+  xy: 1, 1
+  size: 29, 62
+  orig: 47, 68
+  offset: 8, 3
+  index: -1

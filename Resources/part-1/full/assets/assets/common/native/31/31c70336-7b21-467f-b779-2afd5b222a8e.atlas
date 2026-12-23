@@ -1,0 +1,139 @@
+
+piantou4.png
+size: 1583,1583
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+01
+  rotate: false
+  xy: 1167, 476
+  size: 36, 64
+  orig: 36, 64
+  offset: 0, 0
+  index: -1
+P04_01_01
+  rotate: false
+  xy: 724, 890
+  size: 720, 328
+  orig: 720, 328
+  offset: 0, 0
+  index: -1
+P04_01_02
+  rotate: false
+  xy: 2, 28
+  size: 720, 320
+  orig: 720, 320
+  offset: 0, 0
+  index: -1
+P04_02_01
+  rotate: false
+  xy: 2, 712
+  size: 720, 367
+  orig: 720, 367
+  offset: 0, 0
+  index: -1
+P04_02_02
+  rotate: false
+  xy: 724, 71
+  size: 500, 362
+  orig: 501, 362
+  offset: 0, 0
+  index: -1
+P04_02_03
+  rotate: false
+  xy: 1446, 1462
+  size: 99, 119
+  orig: 99, 119
+  offset: 0, 0
+  index: -1
+P04_02_04
+  rotate: false
+  xy: 2, 350
+  size: 720, 360
+  orig: 720, 360
+  offset: 0, 0
+  index: -1
+P04_02_05
+  rotate: false
+  xy: 1434, 691
+  size: 147, 197
+  orig: 148, 199
+  offset: 0, 1
+  index: -1
+P04_02_06
+  rotate: false
+  xy: 724, 1220
+  size: 720, 361
+  orig: 720, 361
+  offset: 0, 0
+  index: -1
+P04_02_07
+  rotate: true
+  xy: 1446, 1273
+  size: 81, 77
+  orig: 82, 77
+  offset: 1, 0
+  index: -1
+P04_02_08
+  rotate: false
+  xy: 1446, 1356
+  size: 79, 104
+  orig: 80, 105
+  offset: 0, 0
+  index: -1
+P04_02_09
+  rotate: false
+  xy: 1434, 610
+  size: 121, 79
+  orig: 121, 79
+  offset: 0, 0
+  index: -1
+P04_03_01
+  rotate: false
+  xy: 2, 19
+  size: 720, 7
+  orig: 720, 7
+  offset: 0, 0
+  index: -1
+P04_03_02
+  rotate: false
+  xy: 1226, 40
+  size: 345, 500
+  orig: 346, 500
+  offset: 0, 0
+  index: -1
+P04_03_03
+  rotate: false
+  xy: 724, 435
+  size: 441, 453
+  orig: 441, 454
+  offset: 0, 0
+  index: -1
+P04_03_04
+  rotate: false
+  xy: 2, 1081
+  size: 720, 500
+  orig: 720, 500
+  offset: 0, 0
+  index: -1
+P04_03_05
+  rotate: true
+  xy: 1167, 542
+  size: 346, 265
+  orig: 346, 265
+  offset: 0, 0
+  index: -1
+P04_03_06
+  rotate: false
+  xy: 1446, 1204
+  size: 73, 67
+  orig: 73, 67
+  offset: 0, 0
+  index: -1
+Pheidi
+  rotate: false
+  xy: 724, 19
+  size: 72, 50
+  orig: 72, 50
+  offset: 0, 0
+  index: -1

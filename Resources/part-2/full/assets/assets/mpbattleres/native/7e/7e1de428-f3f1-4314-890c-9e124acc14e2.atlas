@@ -1,0 +1,132 @@
+
+Qbaihuaqifang.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bian_fucheng_huahit_00
+  rotate: false
+  xy: 685, 196
+  size: 134, 149
+  orig: 134, 149
+  offset: 0, 0
+  index: -1
+bian_fucheng_huahit_01
+  rotate: true
+  xy: 369, 171
+  size: 174, 153
+  orig: 174, 153
+  offset: 0, 0
+  index: -1
+bian_fucheng_huahit_02
+  rotate: false
+  xy: 524, 183
+  size: 159, 162
+  orig: 159, 162
+  offset: 0, 0
+  index: -1
+bian_fucheng_huahit_03
+  rotate: false
+  xy: 2, 166
+  size: 200, 179
+  orig: 200, 179
+  offset: 0, 0
+  index: -1
+bian_fucheng_huahit_04
+  rotate: false
+  xy: 204, 176
+  size: 163, 169
+  orig: 163, 170
+  offset: 0, 1
+  index: -1
+bian_fucheng_huahit_05
+  rotate: true
+  xy: 855, 85
+  size: 99, 152
+  orig: 99, 152
+  offset: 0, 0
+  index: -1
+bian_fucheng_huahit_06
+  rotate: true
+  xy: 685, 73
+  size: 111, 168
+  orig: 111, 168
+  offset: 0, 0
+  index: -1
+bian_fucheng_huahit_07
+  rotate: false
+  xy: 821, 186
+  size: 123, 159
+  orig: 123, 159
+  offset: 0, 0
+  index: -1
+bian_fucheng_huahit_08
+  rotate: true
+  xy: 834, 39
+  size: 32, 173
+  orig: 32, 174
+  offset: 0, 1
+  index: -1
+bian_fuxiutexiao0001
+  rotate: false
+  xy: 2, 2
+  size: 209, 34
+  orig: 250, 75
+  offset: 39, 33
+  index: -1
+bian_fuxiutexiao0002
+  rotate: false
+  xy: 366, 24
+  size: 226, 38
+  orig: 250, 75
+  offset: 16, 27
+  index: -1
+bian_fuxiutexiao0003
+  rotate: false
+  xy: 435, 64
+  size: 225, 49
+  orig: 250, 75
+  offset: 11, 18
+  index: -1
+bian_fuxiutexiao0004
+  rotate: false
+  xy: 435, 115
+  size: 228, 54
+  orig: 250, 75
+  offset: 6, 17
+  index: -1
+bian_fuxiutexiao0005
+  rotate: false
+  xy: 204, 113
+  size: 229, 56
+  orig: 250, 75
+  offset: 3, 16
+  index: -1
+bian_fuxiutexiao0006
+  rotate: false
+  xy: 182, 52
+  size: 182, 59
+  orig: 250, 75
+  offset: 2, 14
+  index: -1
+bian_fuxiutexiao0007
+  rotate: false
+  xy: 2, 102
+  size: 178, 62
+  orig: 250, 75
+  offset: 2, 11
+  index: -1
+bian_fuxiutexiao0008
+  rotate: false
+  xy: 2, 38
+  size: 173, 62
+  orig: 250, 75
+  offset: 3, 10
+  index: -1
+bian_fuxiutexiao0009
+  rotate: false
+  xy: 662, 10
+  size: 170, 61
+  orig: 250, 75
+  offset: 4, 10
+  index: -1

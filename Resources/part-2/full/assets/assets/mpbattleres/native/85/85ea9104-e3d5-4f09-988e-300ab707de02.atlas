@@ -1,0 +1,97 @@
+
+Sheiwsj.png
+size: 656,56
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+hwsj0001
+  rotate: false
+  xy: 632, 30
+  size: 22, 24
+  orig: 74, 74
+  offset: 25, 29
+  index: -1
+hwsj0002
+  rotate: false
+  xy: 597, 18
+  size: 33, 36
+  orig: 74, 74
+  offset: 19, 25
+  index: -1
+hwsj0003
+  rotate: false
+  xy: 457, 5
+  size: 45, 49
+  orig: 74, 74
+  offset: 16, 15
+  index: -1
+hwsj0004
+  rotate: false
+  xy: 407, 3
+  size: 48, 51
+  orig: 74, 74
+  offset: 15, 14
+  index: -1
+hwsj0005
+  rotate: true
+  xy: 352, 5
+  size: 49, 53
+  orig: 74, 74
+  offset: 14, 12
+  index: -1
+hwsj0006
+  rotate: true
+  xy: 295, 6
+  size: 48, 55
+  orig: 74, 74
+  offset: 14, 11
+  index: -1
+hwsj0007
+  rotate: true
+  xy: 238, 4
+  size: 50, 55
+  orig: 74, 74
+  offset: 13, 11
+  index: -1
+hwsj0008
+  rotate: true
+  xy: 61, 3
+  size: 51, 57
+  orig: 74, 74
+  offset: 13, 9
+  index: -1
+hwsj0009
+  rotate: true
+  xy: 2, 2
+  size: 52, 57
+  orig: 74, 74
+  offset: 12, 9
+  index: -1
+hwsj0010
+  rotate: true
+  xy: 120, 3
+  size: 51, 57
+  orig: 74, 74
+  offset: 13, 9
+  index: -1
+hwsj0011
+  rotate: true
+  xy: 179, 4
+  size: 50, 57
+  orig: 74, 74
+  offset: 14, 9
+  index: -1
+hwsj0012
+  rotate: true
+  xy: 504, 5
+  size: 49, 45
+  orig: 74, 74
+  offset: 15, 15
+  index: -1
+hwsj0013
+  rotate: true
+  xy: 551, 6
+  size: 48, 44
+  orig: 74, 74
+  offset: 16, 17
+  index: -1

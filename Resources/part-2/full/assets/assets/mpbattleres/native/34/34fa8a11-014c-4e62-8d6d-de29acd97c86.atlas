@@ -1,0 +1,55 @@
+
+Szhendangbo.png
+size: 280,32
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+zhendangbo_00
+  rotate: false
+  xy: 2, 2
+  size: 41, 27
+  orig: 47, 37
+  offset: 3, 5
+  index: -1
+zhendangbo_01
+  rotate: false
+  xy: 45, 2
+  size: 38, 27
+  orig: 47, 37
+  offset: 4, 5
+  index: -1
+zhendangbo_02
+  rotate: false
+  xy: 85, 3
+  size: 39, 26
+  orig: 47, 37
+  offset: 3, 5
+  index: -1
+zhendangbo_03
+  rotate: false
+  xy: 126, 4
+  size: 37, 25
+  orig: 47, 37
+  offset: 4, 7
+  index: -1
+zhendangbo_04
+  rotate: false
+  xy: 203, 4
+  size: 36, 25
+  orig: 47, 37
+  offset: 6, 7
+  index: -1
+zhendangbo_05
+  rotate: false
+  xy: 241, 4
+  size: 36, 25
+  orig: 47, 37
+  offset: 6, 7
+  index: -1
+zhendangbo_06
+  rotate: false
+  xy: 165, 4
+  size: 36, 25
+  orig: 47, 37
+  offset: 6, 7
+  index: -1

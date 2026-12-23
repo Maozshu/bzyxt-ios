@@ -1,0 +1,111 @@
+
+1068atk.png
+size: 684,684
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+texiao/gangmenggun/gangmengdilie
+  rotate: false
+  xy: 558, 192
+  size: 123, 128
+  orig: 128, 128
+  offset: 2, 0
+  index: -1
+texiao/gangmenggun/gangmengdilie004_00000
+  rotate: true
+  xy: 152, 24
+  size: 161, 113
+  orig: 325, 225
+  offset: 60, 30
+  index: -1
+texiao/gangmenggun/gangmengdilie004_00001
+  rotate: false
+  xy: 0, 187
+  size: 226, 164
+  orig: 325, 225
+  offset: 31, 11
+  index: -1
+texiao/gangmenggun/gangmengdilie004_00002
+  rotate: false
+  xy: 300, 335
+  size: 285, 188
+  orig: 325, 225
+  offset: 18, 7
+  index: -1
+texiao/gangmenggun/gangmengdilie004_00003
+  rotate: false
+  xy: 0, 476
+  size: 298, 205
+  orig: 325, 225
+  offset: 14, 14
+  index: -1
+texiao/gangmenggun/gangmengdilie004_00004
+  rotate: false
+  xy: 300, 525
+  size: 294, 156
+  orig: 325, 225
+  offset: 17, 14
+  index: -1
+texiao/gangmenggun/gangmengdilie004_00005
+  rotate: true
+  xy: 596, 556
+  size: 125, 83
+  orig: 325, 225
+  offset: 187, 66
+  index: -1
+texiao/gangmenggun/gangmengdilie02_00053
+  rotate: true
+  xy: 407, 100
+  size: 97, 120
+  orig: 304, 220
+  offset: 119, 49
+  index: -1
+texiao/gangmenggun/gangmengdilie02_00055
+  rotate: false
+  xy: 228, 191
+  size: 106, 142
+  orig: 304, 220
+  offset: 113, 50
+  index: -1
+texiao/gangmenggun/gangmengdilie02_00057
+  rotate: false
+  xy: 267, 37
+  size: 138, 152
+  orig: 304, 220
+  offset: 97, 50
+  index: -1
+texiao/gangmenggun/gangmengdilie02_00059
+  rotate: true
+  xy: 0, 4
+  size: 181, 150
+  orig: 304, 220
+  offset: 70, 49
+  index: -1
+texiao/gangmenggun/gangmengdilie02_00061
+  rotate: false
+  xy: 336, 199
+  size: 220, 134
+  orig: 304, 220
+  offset: 46, 52
+  index: -1
+texiao/gangmenggun/gangmengdilie02_00063
+  rotate: false
+  xy: 0, 353
+  size: 250, 121
+  orig: 304, 220
+  offset: 24, 31
+  index: -1
+texiao/gangmenggun/gangmengdilie02_00067
+  rotate: true
+  xy: 529, 84
+  size: 106, 110
+  orig: 128, 128
+  offset: 12, 8
+  index: -1
+texiao/gangmenggun/gangmengdilie03_00066
+  rotate: false
+  xy: 596, 322
+  size: 57, 232
+  orig: 64, 247
+  offset: 6, 9
+  index: -1

@@ -1,0 +1,69 @@
+
+rsdan.png
+size: 392,392
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/rsdan_00
+  rotate: false
+  xy: 226, 13
+  size: 110, 122
+  orig: 110, 128
+  offset: 0, 0
+  index: -1
+images/rsdan_01
+  rotate: false
+  xy: 226, 137
+  size: 110, 123
+  orig: 110, 128
+  offset: 0, 0
+  index: -1
+images/rsdan_02
+  rotate: false
+  xy: 2, 262
+  size: 110, 128
+  orig: 110, 128
+  offset: 0, 0
+  index: -1
+images/rsdan_04
+  rotate: false
+  xy: 2, 132
+  size: 110, 128
+  orig: 110, 128
+  offset: 0, 0
+  index: -1
+images/rsdan_05
+  rotate: false
+  xy: 114, 262
+  size: 110, 128
+  orig: 110, 128
+  offset: 0, 0
+  index: -1
+images/rsdan_06
+  rotate: false
+  xy: 2, 2
+  size: 110, 128
+  orig: 110, 128
+  offset: 0, 0
+  index: -1
+images/rsdan_07
+  rotate: false
+  xy: 114, 132
+  size: 110, 128
+  orig: 110, 128
+  offset: 0, 0
+  index: -1
+images/rsdan_08
+  rotate: false
+  xy: 226, 262
+  size: 110, 128
+  orig: 110, 128
+  offset: 0, 0
+  index: -1
+images/rsdan_09
+  rotate: false
+  xy: 114, 6
+  size: 110, 124
+  orig: 110, 128
+  offset: 0, 0
+  index: -1

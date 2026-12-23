@@ -1,0 +1,153 @@
+
+148401001atk.png
+size: 1012,236
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/1484hmfx1_00
+  rotate: false
+  xy: 409, 30
+  size: 200, 30
+  orig: 210, 38
+  offset: 10, 6
+  index: -1
+images/1484hmfx1_01
+  rotate: false
+  xy: 463, 62
+  size: 206, 34
+  orig: 210, 38
+  offset: 4, 3
+  index: -1
+images/1484hmfx1_02
+  rotate: true
+  xy: 980, 38
+  size: 198, 30
+  orig: 210, 38
+  offset: 12, 4
+  index: -1
+images/1484hmfx1_03
+  rotate: false
+  xy: 671, 50
+  size: 202, 31
+  orig: 210, 38
+  offset: 8, 3
+  index: -1
+images/1484hmfx1_04
+  rotate: false
+  xy: 0, 52
+  size: 210, 33
+  orig: 210, 38
+  offset: 0, 2
+  index: -1
+images/1484hmfx1_05
+  rotate: false
+  xy: 212, 51
+  size: 195, 34
+  orig: 210, 38
+  offset: 15, 1
+  index: -1
+images/1484hmfx1_06
+  rotate: false
+  xy: 774, 200
+  size: 204, 36
+  orig: 210, 38
+  offset: 6, 0
+  index: -1
+images/1484hmsj_00
+  rotate: false
+  xy: 568, 118
+  size: 114, 118
+  orig: 150, 135
+  offset: 17, 5
+  index: -1
+images/1484hmsj_01
+  rotate: true
+  xy: 463, 98
+  size: 138, 103
+  orig: 150, 135
+  offset: 6, 17
+  index: -1
+images/1484hmsj_02
+  rotate: false
+  xy: 0, 101
+  size: 147, 135
+  orig: 150, 135
+  offset: 3, 0
+  index: -1
+images/1484hmsj_03
+  rotate: true
+  xy: 259, 87
+  size: 149, 101
+  orig: 150, 135
+  offset: 1, 17
+  index: -1
+images/1484hmsj_04
+  rotate: true
+  xy: 362, 87
+  size: 149, 99
+  orig: 150, 135
+  offset: 1, 17
+  index: -1
+images/1484hmsj_05
+  rotate: true
+  xy: 149, 87
+  size: 149, 108
+  orig: 150, 135
+  offset: 1, 17
+  index: -1
+images/1484hmsj_06
+  rotate: false
+  xy: 684, 141
+  size: 88, 95
+  orig: 150, 135
+  offset: 26, 16
+  index: -1
+images/yanwuzadi_00
+  rotate: false
+  xy: 684, 121
+  size: 68, 18
+  orig: 135, 60
+  offset: 29, 9
+  index: -1
+images/yanwuzadi_02
+  rotate: false
+  xy: 248, 14
+  size: 111, 35
+  orig: 135, 60
+  offset: 10, 8
+  index: -1
+images/yanwuzadi_04
+  rotate: false
+  xy: 0, 3
+  size: 127, 47
+  orig: 135, 60
+  offset: 3, 5
+  index: -1
+images/yanwuzadi_06
+  rotate: true
+  xy: 905, 69
+  size: 129, 51
+  orig: 135, 60
+  offset: 2, 3
+  index: -1
+images/yanwuzadi_08
+  rotate: false
+  xy: 774, 142
+  size: 129, 56
+  orig: 135, 60
+  offset: 2, 1
+  index: -1
+images/yanwuzadi_10
+  rotate: false
+  xy: 774, 83
+  size: 126, 57
+  orig: 135, 60
+  offset: 4, 1
+  index: -1
+images/yanwuzadi_12
+  rotate: false
+  xy: 129, 0
+  size: 117, 49
+  orig: 135, 60
+  offset: 9, 4
+  index: -1

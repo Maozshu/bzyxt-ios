@@ -1,0 +1,130 @@
+{
+  "1008": {
+    "ID": 1008,
+    "item": 9279,
+    "price": 300,
+    "item_name": 2104502,
+    "item_describe": 2304502,
+    "sect_list": [
+      10
+    ],
+    "rankopen": 1,
+    "rank1Num": 0,
+    "rank2Num": 0,
+    "rank3Num": 0,
+    "rank4Num": 0,
+    "rank5Num": 0
+  },
+  "1009": {
+    "ID": 1009,
+    "item": 9291,
+    "price": 300,
+    "item_name": 2104514,
+    "item_describe": 2304514,
+    "sect_list": [
+      11
+    ],
+    "rankopen": 1,
+    "rank1Num": 0,
+    "rank2Num": 0,
+    "rank3Num": 0,
+    "rank4Num": 0,
+    "rank5Num": 0
+  },
+  "1015": {
+    "ID": 1015,
+    "item": 9285,
+    "price": 1350,
+    "item_name": 2104508,
+    "item_describe": 2304508,
+    "sect_list": [
+      10
+    ],
+    "rankopen": 2,
+    "rank1Num": 0,
+    "rank2Num": 0,
+    "rank3Num": 0,
+    "rank4Num": 0,
+    "rank5Num": 0
+  },
+  "1016": {
+    "ID": 1016,
+    "item": 9297,
+    "price": 1350,
+    "item_name": 2104520,
+    "item_describe": 2304520,
+    "sect_list": [
+      11
+    ],
+    "rankopen": 2,
+    "rank1Num": 0,
+    "rank2Num": 0,
+    "rank3Num": 0,
+    "rank4Num": 0,
+    "rank5Num": 0
+  },
+  "1020": {
+    "ID": 1020,
+    "item": 9288,
+    "price": 4000,
+    "item_name": 2104511,
+    "item_describe": 2304511,
+    "sect_list": [
+      10
+    ],
+    "rankopen": 3,
+    "rank1Num": 0,
+    "rank2Num": 0,
+    "rank3Num": 0,
+    "rank4Num": 0,
+    "rank5Num": 0
+  },
+  "1021": {
+    "ID": 1021,
+    "item": 9300,
+    "price": 4000,
+    "item_name": 2104523,
+    "item_describe": 2304523,
+    "sect_list": [
+      11
+    ],
+    "rankopen": 3,
+    "rank1Num": 0,
+    "rank2Num": 0,
+    "rank3Num": 0,
+    "rank4Num": 0,
+    "rank5Num": 0
+  },
+  "1024": {
+    "ID": 1024,
+    "item": 9283,
+    "price": 12000,
+    "item_name": 2104506,
+    "item_describe": 2304506,
+    "sect_list": [
+      10
+    ],
+    "rankopen": 5,
+    "rank1Num": 0,
+    "rank2Num": 0,
+    "rank3Num": 0,
+    "rank4Num": 0,
+    "rank5Num": 0
+  },
+  "1025": {
+    "ID": 1025,
+    "item": 9295,
+    "price": 12000,
+    "item_name": 2104518,
+    "item_describe": 2304518,
+    "sect_list": [
+      11
+    ],
+    "rankopen": 5,
+    "rank1Num": 0,
+    "rank2Num": 0,
+    "rank3Num": 0,
+    "rank4Num": 0,
+    "rank5Num": 0
+  }
+}

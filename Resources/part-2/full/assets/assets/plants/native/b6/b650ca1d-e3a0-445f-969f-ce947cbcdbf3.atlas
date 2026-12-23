@@ -1,0 +1,118 @@
+
+plantaction_1147.png
+size: 944,436
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+dayanA_01
+  rotate: true
+  xy: 669, 109
+  size: 45, 15
+  orig: 52, 42
+  offset: 4, 14
+  index: -1
+dayanA_02
+  rotate: true
+  xy: 669, 185
+  size: 33, 26
+  orig: 52, 42
+  offset: 10, 15
+  index: -1
+dayanA_03
+  rotate: false
+  xy: 669, 156
+  size: 23, 27
+  orig: 52, 42
+  offset: 14, 15
+  index: -1
+dayanA_04
+  rotate: true
+  xy: 685, 296
+  size: 34, 22
+  orig: 52, 42
+  offset: 9, 16
+  index: -1
+dayanA_05
+  rotate: true
+  xy: 672, 22
+  size: 43, 10
+  orig: 52, 42
+  offset: 5, 16
+  index: -1
+dayanA_06
+  rotate: true
+  xy: 686, 109
+  size: 45, 8
+  orig: 52, 42
+  offset: 4, 11
+  index: -1
+dayanA_07
+  rotate: true
+  xy: 672, 67
+  size: 40, 16
+  orig: 52, 42
+  offset: 6, 3
+  index: -1
+dayanA_08
+  rotate: true
+  xy: 685, 260
+  size: 34, 18
+  orig: 52, 42
+  offset: 8, 1
+  index: -1
+shuibowen_01
+  rotate: false
+  xy: 347, 9
+  size: 323, 97
+  orig: 427, 117
+  offset: 51, 0
+  index: -1
+shuibowen_02
+  rotate: false
+  xy: 2, 2
+  size: 343, 104
+  orig: 427, 117
+  offset: 40, 0
+  index: -1
+shuibowen_03
+  rotate: false
+  xy: 295, 108
+  size: 372, 110
+  orig: 427, 117
+  offset: 27, 0
+  index: -1
+shuibowen_04
+  rotate: false
+  xy: 295, 220
+  size: 388, 110
+  orig: 427, 117
+  offset: 21, 0
+  index: -1
+shuibowen_05
+  rotate: true
+  xy: 829, 32
+  size: 402, 112
+  orig: 427, 117
+  offset: 14, 0
+  index: -1
+shuibowen_06
+  rotate: true
+  xy: 715, 21
+  size: 413, 112
+  orig: 427, 117
+  offset: 8, 0
+  index: -1
+shuibowen_07
+  rotate: false
+  xy: 295, 332
+  size: 418, 102
+  orig: 427, 117
+  offset: 4, 0
+  index: -1
+xiaochuanA
+  rotate: false
+  xy: 2, 210
+  size: 291, 224
+  orig: 336, 240
+  offset: 23, 0
+  index: -1

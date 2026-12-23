@@ -1,0 +1,41 @@
+
+Qlongzhuafei.png
+size: 120,92
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+longzhua_03
+  rotate: false
+  xy: 100, 30
+  size: 13, 15
+  orig: 16, 15
+  offset: 0, 0
+  index: -1
+longzhua_04
+  rotate: true
+  xy: 100, 47
+  size: 18, 14
+  orig: 18, 14
+  offset: 0, 0
+  index: -1
+longzhua_06
+  rotate: true
+  xy: 100, 67
+  size: 21, 18
+  orig: 21, 19
+  offset: 0, 0
+  index: -1
+longzhua_05
+  rotate: true
+  xy: 100, 67
+  size: 21, 18
+  orig: 21, 19
+  offset: 0, 0
+  index: -1
+longzhuashen
+  rotate: true
+  xy: 2, 2
+  size: 86, 96
+  orig: 88, 97
+  offset: 1, 0
+  index: -1

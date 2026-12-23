@@ -1,0 +1,419 @@
+
+shouhuoyuan.png
+size: 1240,272
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+shouhuoyuan_1
+  rotate: false
+  xy: 1024, 224
+  size: 50, 46
+  orig: 54, 51
+  offset: 0, 5
+  index: -1
+shouhuoyuan_10
+  rotate: true
+  xy: 1114, 224
+  size: 46, 85
+  orig: 47, 87
+  offset: 0, 1
+  index: -1
+shouhuoyuan_11
+  rotate: true
+  xy: 1114, 3
+  size: 47, 75
+  orig: 47, 75
+  offset: 0, 0
+  index: -1
+shouhuoyuan_12
+  rotate: false
+  xy: 1076, 235
+  size: 36, 35
+  orig: 37, 35
+  offset: 0, 0
+  index: -1
+shouhuoyuan_13
+  rotate: false
+  xy: 773, 133
+  size: 107, 137
+  orig: 109, 138
+  offset: 1, 0
+  index: -1
+shouhuoyuan_14
+  rotate: false
+  xy: 1024, 140
+  size: 80, 82
+  orig: 81, 84
+  offset: 1, 1
+  index: -1
+shouhuoyuan_15
+  rotate: false
+  xy: 355, 3
+  size: 96, 104
+  orig: 96, 104
+  offset: 0, 0
+  index: -1
+shouhuoyuan_16
+  rotate: false
+  xy: 606, 9
+  size: 100, 114
+  orig: 105, 114
+  offset: 0, 0
+  index: -1
+shouhuoyuan_17
+  rotate: false
+  xy: 480, 109
+  size: 18, 14
+  orig: 18, 15
+  offset: 0, 0
+  index: -1
+shouhuoyuan_18
+  rotate: false
+  xy: 500, 110
+  size: 17, 13
+  orig: 20, 14
+  offset: 0, 1
+  index: -1
+shouhuoyuan_19
+  rotate: false
+  xy: 1081, 121
+  size: 17, 17
+  orig: 18, 17
+  offset: 1, 0
+  index: -1
+shouhuoyuan_2
+  rotate: false
+  xy: 1196, 172
+  size: 42, 40
+  orig: 46, 45
+  offset: 4, 4
+  index: -1
+shouhuoyuan_20
+  rotate: true
+  xy: 1061, 121
+  size: 17, 18
+  orig: 18, 21
+  offset: 1, 3
+  index: -1
+shouhuoyuan_21
+  rotate: false
+  xy: 564, 112
+  size: 27, 11
+  orig: 27, 12
+  offset: 0, 1
+  index: -1
+shouhuoyuan_22
+  rotate: false
+  xy: 1191, 6
+  size: 38, 39
+  orig: 39, 40
+  offset: 1, 1
+  index: -1
+shouhuoyuan_23
+  rotate: true
+  xy: 122, 3
+  size: 47, 98
+  orig: 47, 98
+  offset: 0, 0
+  index: -1
+shouhuoyuan_24
+  rotate: true
+  xy: 1128, 52
+  size: 34, 55
+  orig: 34, 55
+  offset: 0, 0
+  index: -1
+shouhuoyuan_25
+  rotate: false
+  xy: 921, 2
+  size: 69, 132
+  orig: 69, 133
+  offset: 0, 1
+  index: -1
+shouhuoyuan_26
+  rotate: false
+  xy: 1201, 214
+  size: 37, 56
+  orig: 37, 56
+  offset: 0, 0
+  index: -1
+shouhuoyuan_27
+  rotate: false
+  xy: 222, 4
+  size: 120, 72
+  orig: 121, 74
+  offset: 0, 1
+  index: -1
+shouhuoyuan_28
+  rotate: true
+  xy: 813, 2
+  size: 27, 16
+  orig: 27, 17
+  offset: 0, 0
+  index: -1
+shouhuoyuan_29
+  rotate: true
+  xy: 813, 2
+  size: 27, 16
+  orig: 27, 17
+  offset: 0, 0
+  index: -1
+shouhuoyuan_30
+  rotate: true
+  xy: 813, 2
+  size: 27, 16
+  orig: 27, 17
+  offset: 0, 0
+  index: -1
+shouhuoyuan_31
+  rotate: true
+  xy: 813, 2
+  size: 27, 16
+  orig: 27, 17
+  offset: 0, 0
+  index: -1
+shouhuoyuan_32
+  rotate: true
+  xy: 813, 2
+  size: 27, 16
+  orig: 27, 17
+  offset: 0, 0
+  index: -1
+shouhuoyuan_33
+  rotate: true
+  xy: 813, 2
+  size: 27, 16
+  orig: 27, 17
+  offset: 0, 0
+  index: -1
+shouhuoyuan_2_1
+  rotate: true
+  xy: 1196, 121
+  size: 49, 41
+  orig: 54, 51
+  offset: 0, 10
+  index: -1
+shouhuoyuan_2_2
+  rotate: false
+  xy: 1195, 88
+  size: 41, 31
+  orig: 46, 45
+  offset: 5, 11
+  index: -1
+shouhuoyuan_3
+  rotate: true
+  xy: 546, 111
+  size: 12, 16
+  orig: 13, 17
+  offset: 1, 0
+  index: -1
+shouhuoyuan_34
+  rotate: true
+  xy: 813, 31
+  size: 100, 64
+  orig: 100, 64
+  offset: 0, 0
+  index: -1
+shouhuoyuan_35
+  rotate: true
+  xy: 882, 136
+  size: 134, 92
+  orig: 136, 94
+  offset: 1, 1
+  index: -1
+shouhuoyuan_36
+  rotate: true
+  xy: 1100, 122
+  size: 16, 39
+  orig: 23, 68
+  offset: 5, 1
+  index: -1
+shouhuoyuan_38
+  rotate: false
+  xy: 2, 52
+  size: 181, 218
+  orig: 205, 220
+  offset: 0, 2
+  index: -1
+shouhuoyuan_39
+  rotate: true
+  xy: 831, 4
+  size: 25, 45
+  orig: 31, 45
+  offset: 0, 0
+  index: -1
+shouhuoyuan_4
+  rotate: false
+  xy: 519, 111
+  size: 25, 12
+  orig: 28, 15
+  offset: 1, 1
+  index: -1
+shouhuoyuan_40
+  rotate: false
+  xy: 480, 125
+  size: 133, 145
+  orig: 138, 145
+  offset: 5, 0
+  index: -1
+shouhuoyuan_41
+  rotate: true
+  xy: 185, 57
+  size: 19, 34
+  orig: 22, 34
+  offset: 0, 0
+  index: -1
+shouhuoyuan_42
+  rotate: false
+  xy: 615, 127
+  size: 95, 143
+  orig: 126, 175
+  offset: 0, 32
+  index: -1
+shouhuoyuan_43
+  rotate: true
+  xy: 2, 3
+  size: 47, 118
+  orig: 61, 118
+  offset: 14, 0
+  index: -1
+shouhuoyuan_44
+  rotate: true
+  xy: 1114, 166
+  size: 56, 80
+  orig: 59, 81
+  offset: 3, 0
+  index: -1
+shouhuoyuan_45
+  rotate: false
+  xy: 708, 3
+  size: 51, 122
+  orig: 51, 122
+  offset: 0, 0
+  index: -1
+shouhuoyuan_46
+  rotate: true
+  xy: 335, 109
+  size: 161, 143
+  orig: 161, 143
+  offset: 0, 0
+  index: -1
+shouhuoyuan_47
+  rotate: false
+  xy: 1061, 52
+  size: 65, 67
+  orig: 65, 67
+  offset: 0, 0
+  index: -1
+shouhuoyuan_48
+  rotate: true
+  xy: 1141, 105
+  size: 59, 52
+  orig: 59, 52
+  offset: 0, 0
+  index: -1
+shouhuoyuan_49
+  rotate: false
+  xy: 712, 128
+  size: 59, 142
+  orig: 59, 142
+  offset: 0, 0
+  index: -1
+shouhuoyuan_5
+  rotate: false
+  xy: 992, 2
+  size: 59, 43
+  orig: 59, 44
+  offset: 0, 0
+  index: -1
+shouhuoyuan_50
+  rotate: false
+  xy: 976, 139
+  size: 46, 131
+  orig: 48, 131
+  offset: 1, 0
+  index: -1
+shouhuoyuan_51
+  rotate: false
+  xy: 185, 78
+  size: 148, 192
+  orig: 148, 192
+  offset: 0, 0
+  index: -1
+shouhuoyuan_52
+  rotate: false
+  xy: 879, 33
+  size: 40, 98
+  orig: 40, 98
+  offset: 0, 0
+  index: -1
+shouhuoyuan_53
+  rotate: false
+  xy: 453, 4
+  size: 151, 103
+  orig: 151, 103
+  offset: 0, 0
+  index: -1
+shouhuoyuan_54
+  rotate: false
+  xy: 761, 12
+  size: 50, 114
+  orig: 50, 120
+  offset: 0, 6
+  index: -1
+shouhuoyuan_55
+  rotate: false
+  xy: 878, 4
+  size: 20, 25
+  orig: 22, 26
+  offset: 1, 0
+  index: -1
+shouhuoyuan_56
+  rotate: true
+  xy: 992, 47
+  size: 90, 67
+  orig: 90, 67
+  offset: 0, 0
+  index: -1
+shouhuoyuan_6
+  rotate: true
+  xy: 1053, 3
+  size: 42, 59
+  orig: 43, 61
+  offset: 1, 1
+  index: -1
+shouhuoyuan_7
+  rotate: true
+  xy: 344, 70
+  size: 6, 9
+  orig: 7, 10
+  offset: 1, 0
+  index: -1
+shouhuoyuan_8
+  rotate: true
+  xy: 335, 78
+  size: 29, 18
+  orig: 29, 18
+  offset: 0, 0
+  index: -1
+shouhuoyuan_9
+  rotate: true
+  xy: 1191, 47
+  size: 39, 40
+  orig: 40, 40
+  offset: 0, 0
+  index: -1
+shouhuoyuan_yanzhu1
+  rotate: true
+  xy: 900, 10
+  size: 21, 18
+  orig: 21, 18
+  offset: 0, 0
+  index: -1
+shouhuoyuan_yanzhu2
+  rotate: false
+  xy: 1128, 88
+  size: 16, 15
+  orig: 16, 15
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,216 @@
+
+1250atk.png
+size: 460,460
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+texiao/lieyandao/auw_00024
+  rotate: true
+  xy: 275, 12
+  size: 41, 54
+  orig: 168, 108
+  offset: 1, 3
+  index: -1
+texiao/lieyandao/auw_00025
+  rotate: true
+  xy: 0, 9
+  size: 123, 98
+  orig: 168, 108
+  offset: 18, 2
+  index: -1
+texiao/lieyandao/auw_00027
+  rotate: true
+  xy: 181, 296
+  size: 101, 103
+  orig: 168, 108
+  offset: 49, 2
+  index: -1
+texiao/lieyandao/auw_00029
+  rotate: false
+  xy: 176, 96
+  size: 89, 103
+  orig: 168, 108
+  offset: 61, 2
+  index: -1
+texiao/lieyandao/auw_00030
+  rotate: true
+  xy: 176, 13
+  size: 81, 97
+  orig: 168, 108
+  offset: 74, 1
+  index: -1
+texiao/lieyandao/auw_00032
+  rotate: true
+  xy: 280, 201
+  size: 84, 92
+  orig: 168, 108
+  offset: 74, 1
+  index: -1
+texiao/lieyandao/auw_00035
+  rotate: false
+  xy: 364, 370
+  size: 94, 88
+  orig: 168, 108
+  offset: 73, 1
+  index: -1
+texiao/lieyandao/ihk_00004
+  rotate: false
+  xy: 100, 1
+  size: 74, 21
+  orig: 189, 77
+  offset: 13, 9
+  index: -1
+texiao/lieyandao/ihk_00005
+  rotate: false
+  xy: 0, 320
+  size: 168, 73
+  orig: 189, 77
+  offset: 3, 2
+  index: -1
+texiao/lieyandao/ihk_00007
+  rotate: true
+  xy: 0, 144
+  size: 174, 66
+  orig: 189, 77
+  offset: 1, 4
+  index: -1
+texiao/lieyandao/ihk_00009
+  rotate: false
+  xy: 0, 395
+  size: 179, 63
+  orig: 189, 77
+  offset: 2, 4
+  index: -1
+texiao/lieyandao/ihk_00011
+  rotate: false
+  xy: 181, 399
+  size: 181, 59
+  orig: 189, 77
+  offset: 1, 6
+  index: -1
+texiao/lieyandao/ihk_00013
+  rotate: true
+  xy: 68, 134
+  size: 184, 52
+  orig: 189, 77
+  offset: 1, 10
+  index: -1
+texiao/lieyandao/ihk_00015
+  rotate: true
+  xy: 122, 132
+  size: 186, 52
+  orig: 189, 77
+  offset: 2, 12
+  index: -1
+texiao/lieyandao/xan_00025
+  rotate: true
+  xy: 374, 200
+  size: 85, 73
+  orig: 120, 105
+  offset: 1, 1
+  index: -1
+texiao/lieyandao/xan_00026
+  rotate: true
+  xy: 100, 24
+  size: 106, 74
+  orig: 120, 105
+  offset: 1, 1
+  index: -1
+texiao/lieyandao/xan_00028
+  rotate: false
+  xy: 176, 201
+  size: 102, 93
+  orig: 120, 105
+  offset: 10, 3
+  index: -1
+texiao/lieyandao/xan_00029
+  rotate: true
+  xy: 357, 287
+  size: 81, 93
+  orig: 120, 105
+  offset: 33, 6
+  index: -1
+texiao/lieyandao/xan_00030
+  rotate: false
+  xy: 267, 106
+  size: 78, 93
+  orig: 120, 105
+  offset: 41, 8
+  index: -1
+texiao/lieyandao/xan_00032
+  rotate: false
+  xy: 286, 307
+  size: 69, 90
+  orig: 120, 105
+  offset: 48, 13
+  index: -1
+texiao/lieyandao/xan_00033
+  rotate: true
+  xy: 347, 106
+  size: 42, 46
+  orig: 120, 105
+  offset: 59, 20
+  index: -1
+texiao/lieyandao/xan_09_00000
+  rotate: false
+  xy: 397, 113
+  size: 38, 38
+  orig: 51, 51
+  offset: 7, 7
+  index: -1
+texiao/lieyandao/xan_09_00001
+  rotate: false
+  xy: 331, 8
+  size: 45, 45
+  orig: 51, 51
+  offset: 5, 3
+  index: -1
+texiao/lieyandao/xan_09_00002
+  rotate: false
+  xy: 347, 150
+  size: 48, 48
+  orig: 51, 51
+  offset: 3, 2
+  index: -1
+texiao/lieyandao/xan_09_00003
+  rotate: false
+  xy: 275, 55
+  size: 48, 49
+  orig: 51, 51
+  offset: 2, 1
+  index: -1
+texiao/lieyandao/xan_09_00004
+  rotate: false
+  xy: 325, 55
+  size: 47, 49
+  orig: 51, 51
+  offset: 4, 1
+  index: -1
+texiao/lieyandao/xan_09_00005
+  rotate: false
+  xy: 397, 153
+  size: 46, 45
+  orig: 51, 51
+  offset: 4, 3
+  index: -1
+texiao/lieyandao/xan_09_00006
+  rotate: false
+  xy: 374, 59
+  size: 45, 45
+  orig: 51, 51
+  offset: 4, 4
+  index: -1
+texiao/lieyandao/xan_09_00007
+  rotate: false
+  xy: 378, 14
+  size: 43, 43
+  orig: 51, 51
+  offset: 8, 6
+  index: -1
+texiao/lieyandao/xan_09_00008
+  rotate: true
+  xy: 421, 75
+  size: 36, 22
+  orig: 51, 51
+  offset: 12, 29
+  index: -1

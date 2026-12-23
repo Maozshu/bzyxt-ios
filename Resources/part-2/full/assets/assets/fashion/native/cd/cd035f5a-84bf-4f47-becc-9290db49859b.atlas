@@ -1,0 +1,48 @@
+
+SkinEffect2.png
+size: 284,304
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+SJCB2_F_Lchib1
+  rotate: false
+  xy: 247, 62
+  size: 35, 58
+  orig: 35, 58
+  offset: 0, 0
+  index: -1
+SJCB2_F_Lchib2
+  rotate: false
+  xy: 125, 6
+  size: 120, 114
+  orig: 128, 114
+  offset: 8, 0
+  index: -1
+SJCB2_F_Rchib1
+  rotate: false
+  xy: 247, 2
+  size: 29, 58
+  orig: 29, 58
+  offset: 0, 0
+  index: -1
+SJCB2_F_Rchib2
+  rotate: true
+  xy: 2, 13
+  size: 98, 114
+  orig: 108, 114
+  offset: 0, 0
+  index: -1
+SJCB2_F_light1
+  rotate: false
+  xy: 2, 113
+  size: 121, 189
+  orig: 121, 189
+  offset: 0, 0
+  index: -1
+SJCB2_F_light2
+  rotate: false
+  xy: 125, 122
+  size: 143, 180
+  orig: 143, 189
+  offset: 0, 5
+  index: -1

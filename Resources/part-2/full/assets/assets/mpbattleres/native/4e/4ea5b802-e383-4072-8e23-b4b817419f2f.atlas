@@ -1,0 +1,83 @@
+
+hzcrskill.png
+size: 684,684
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+haidao_dazhangyu_c2
+  rotate: true
+  xy: 243, 502
+  size: 177, 404
+  orig: 177, 416
+  offset: 0, 0
+  index: -1
+haidao_dazhangyu_c4
+  rotate: false
+  xy: 2, 336
+  size: 239, 343
+  orig: 239, 345
+  offset: 0, 2
+  index: -1
+xlbaishe_00
+  rotate: true
+  xy: 551, 353
+  size: 147, 123
+  orig: 315, 151
+  offset: 105, 18
+  index: -1
+xlbaishe_01
+  rotate: true
+  xy: 504, 108
+  size: 196, 79
+  orig: 315, 151
+  offset: 79, 18
+  index: -1
+xlbaishe_02
+  rotate: true
+  xy: 585, 95
+  size: 256, 94
+  orig: 315, 151
+  offset: 54, 17
+  index: -1
+xlbaishe_03
+  rotate: false
+  xy: 243, 306
+  size: 281, 100
+  orig: 315, 151
+  offset: 30, 18
+  index: -1
+xlbaishe_04
+  rotate: false
+  xy: 227, 192
+  size: 275, 112
+  orig: 315, 151
+  offset: 25, 18
+  index: -1
+xlbaishe_05
+  rotate: false
+  xy: 227, 74
+  size: 264, 116
+  orig: 315, 151
+  offset: 33, 10
+  index: -1
+xlbaishe_06
+  rotate: true
+  xy: 112, 52
+  size: 282, 113
+  orig: 315, 151
+  offset: 21, 10
+  index: -1
+xlbaishe_07
+  rotate: true
+  xy: 2, 25
+  size: 309, 108
+  orig: 315, 151
+  offset: 6, 9
+  index: -1
+xlbaishe_08
+  rotate: false
+  xy: 243, 408
+  size: 306, 92
+  orig: 315, 151
+  offset: 6, 8
+  index: -1

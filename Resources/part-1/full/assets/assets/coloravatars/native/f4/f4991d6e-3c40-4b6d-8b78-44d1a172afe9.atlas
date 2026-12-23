@@ -1,0 +1,167 @@
+
+friend_partner4.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+friend_partner4_1
+  rotate: false
+  xy: 114, 188
+  size: 18, 52
+  orig: 18, 52
+  offset: 0, 0
+  index: -1
+friend_partner4_10
+  rotate: true
+  xy: 298, 94
+  size: 56, 129
+  orig: 56, 129
+  offset: 0, 0
+  index: -1
+friend_partner4_11
+  rotate: true
+  xy: 238, 13
+  size: 27, 59
+  orig: 27, 59
+  offset: 0, 0
+  index: -1
+friend_partner4_12
+  rotate: true
+  xy: 387, 46
+  size: 47, 107
+  orig: 47, 107
+  offset: 0, 0
+  index: -1
+friend_partner4_13
+  rotate: 180
+  xy: 400, 12
+  size: 59, 51
+  orig: 59, 51
+  offset: 0, 0
+  index: -1
+friend_partner4_14
+  rotate: 180
+  xy: 91, 122
+  size: 129, 119
+  orig: 129, 121
+  offset: 0, 2
+  index: -1
+friend_partner4_15
+  rotate: true
+  xy: 159, 1
+  size: 26, 44
+  orig: 26, 44
+  offset: 0, 0
+  index: -1
+friend_partner4_16
+  rotate: true
+  xy: 68, 26
+  size: 84, 137
+  orig: 84, 137
+  offset: 0, 0
+  index: -1
+friend_partner4_17
+  rotate: 270
+  xy: 0, 18
+  size: 49, 74
+  orig: 49, 74
+  offset: 0, 0
+  index: -1
+friend_partner4_2
+  rotate: true
+  xy: 196, 11
+  size: 46, 84
+  orig: 46, 84
+  offset: 0, 0
+  index: -1
+friend_partner4_3
+  rotate: false
+  xy: 201, 134
+  size: 102, 107
+  orig: 102, 107
+  offset: 0, 0
+  index: -1
+friend_partner4_4
+  rotate: true
+  xy: 76, 9
+  size: 37, 64
+  orig: 37, 64
+  offset: 0, 0
+  index: -1
+friend_partner4_5
+  rotate: false
+  xy: 133, 87
+  size: 55, 36
+  orig: 55, 36
+  offset: 0, 0
+  index: -1
+friend_partner4_6
+  rotate: 180
+  xy: 430, 129
+  size: 82, 78
+  orig: 83, 78
+  offset: 0, 0
+  index: -1
+friend_partner4_7
+  rotate: true
+  xy: 449, 8
+  size: 20, 63
+  orig: 20, 63
+  offset: 0, 0
+  index: -1
+friend_partner4_8
+  rotate: false
+  xy: 429, 100
+  size: 35, 29
+  orig: 35, 34
+  offset: 0, 0
+  index: -1
+friend_partner4_9
+  rotate: false
+  xy: 461, 48
+  size: 51, 80
+  orig: 51, 80
+  offset: 0, 0
+  index: -1
+partner32jianf_00
+  rotate: false
+  xy: 0, 161
+  size: 112, 79
+  orig: 128, 128
+  offset: 3, 1
+  index: -1
+partner33daog_00
+  rotate: false
+  xy: 0, 75
+  size: 84, 84
+  orig: 128, 128
+  offset: 18, 4
+  index: -1
+partner33daog_01
+  rotate: true
+  xy: 391, 154
+  size: 86, 85
+  orig: 128, 128
+  offset: 17, 6
+  index: -1
+partner33daog_03
+  rotate: false
+  xy: 305, 152
+  size: 84, 88
+  orig: 128, 128
+  offset: 22, 12
+  index: -1
+partner33daog_05
+  rotate: true
+  xy: 206, 58
+  size: 71, 90
+  orig: 128, 128
+  offset: 37, 20
+  index: -1
+partner33daog_07
+  rotate: false
+  xy: 298, 21
+  size: 87, 71
+  orig: 128, 128
+  offset: 21, 49
+  index: -1

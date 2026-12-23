@@ -1,0 +1,118 @@
+
+Sbaodu.png
+size: 36,652
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+baodu_beiji0001
+  rotate: false
+  xy: 2, 633
+  size: 20, 16
+  orig: 52, 40
+  offset: 19, 9
+  index: -1
+baodu_beiji0002
+  rotate: false
+  xy: 2, 611
+  size: 29, 20
+  orig: 52, 40
+  offset: 11, 9
+  index: -1
+baodu_beiji0003
+  rotate: true
+  xy: 2, 576
+  size: 33, 22
+  orig: 52, 40
+  offset: 8, 9
+  index: -1
+baodu_beiji0004
+  rotate: true
+  xy: 2, 464
+  size: 38, 27
+  orig: 52, 40
+  offset: 5, 6
+  index: -1
+baodu_beiji0005
+  rotate: true
+  xy: 2, 421
+  size: 41, 28
+  orig: 52, 40
+  offset: 4, 6
+  index: -1
+baodu_beiji0006
+  rotate: true
+  xy: 2, 378
+  size: 41, 27
+  orig: 52, 40
+  offset: 4, 7
+  index: -1
+baodu_beiji0007
+  rotate: true
+  xy: 2, 333
+  size: 43, 28
+  orig: 52, 40
+  offset: 3, 7
+  index: -1
+baodu_beiji0008
+  rotate: true
+  xy: 2, 242
+  size: 44, 28
+  orig: 52, 40
+  offset: 2, 7
+  index: -1
+baodu_beiji0009
+  rotate: true
+  xy: 2, 149
+  size: 45, 29
+  orig: 52, 40
+  offset: 2, 7
+  index: -1
+baodu_beiji0010
+  rotate: true
+  xy: 2, 52
+  size: 48, 29
+  orig: 52, 40
+  offset: 2, 7
+  index: -1
+baodu_beiji0011
+  rotate: true
+  xy: 2, 2
+  size: 48, 29
+  orig: 52, 40
+  offset: 2, 7
+  index: -1
+baodu_beiji0012
+  rotate: true
+  xy: 2, 102
+  size: 45, 28
+  orig: 52, 40
+  offset: 2, 8
+  index: -1
+baodu_beiji0013
+  rotate: true
+  xy: 2, 196
+  size: 44, 28
+  orig: 52, 40
+  offset: 2, 8
+  index: -1
+baodu_beiji0014
+  rotate: true
+  xy: 2, 288
+  size: 43, 27
+  orig: 52, 40
+  offset: 3, 9
+  index: -1
+baodu_beiji0015
+  rotate: true
+  xy: 2, 540
+  size: 34, 26
+  orig: 52, 40
+  offset: 6, 10
+  index: -1
+baodu_beiji0016
+  rotate: true
+  xy: 2, 504
+  size: 34, 25
+  orig: 52, 40
+  offset: 6, 10
+  index: -1

@@ -1,0 +1,132 @@
+
+friend_partner29.png
+size: 892,324
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+gdfj_zhang_00
+  rotate: false
+  xy: 2, 2
+  size: 182, 139
+  orig: 256, 200
+  offset: 74, 25
+  index: -1
+gdfj_zhang_01
+  rotate: false
+  xy: 679, 143
+  size: 209, 179
+  orig: 256, 200
+  offset: 47, 6
+  index: -1
+gdfj_zhang_02
+  rotate: false
+  xy: 458, 141
+  size: 219, 181
+  orig: 256, 200
+  offset: 27, 6
+  index: -1
+gdfj_zhang_03
+  rotate: false
+  xy: 232, 142
+  size: 224, 180
+  orig: 256, 200
+  offset: 23, 6
+  index: -1
+gdfj_zhang_04
+  rotate: false
+  xy: 2, 143
+  size: 228, 179
+  orig: 256, 200
+  offset: 20, 6
+  index: -1
+partner29_qunzi
+  rotate: false
+  xy: 186, 16
+  size: 76, 76
+  orig: 76, 76
+  offset: 0, 0
+  index: -1
+partner29_shenti
+  rotate: false
+  xy: 255, 5
+  size: 77, 77
+  orig: 77, 77
+  offset: 0, 0
+  index: -1
+partner29_tou
+  rotate: false
+  xy: 337, 5
+  size: 79, 114
+  orig: 79, 114
+  offset: 0, 0
+  index: -1
+partner29_yaodai
+  rotate: false
+  xy: 545, 4
+  size: 17, 39
+  orig: 17, 39
+  offset: 0, 0
+  index: -1
+partner29_youdabi
+  rotate: false
+  xy: 501, 39
+  size: 23, 39
+  orig: 23, 39
+  offset: 0, 0
+  index: -1
+partner29_youjiao01
+  rotate: false
+  xy: 545, 44
+  size: 28, 28
+  orig: 28, 28
+  offset: 0, 0
+  index: -1
+partner29_youjiao02
+  rotate: false
+  xy: 564, 14
+  size: 28, 24
+  orig: 28, 24
+  offset: 0, 0
+  index: -1
+partner29_youxiaobi
+  rotate: false
+  xy: 402, 6
+  size: 42, 48
+  orig: 43, 48
+  offset: 1, 0
+  index: -1
+partner29_zuodabi
+  rotate: false
+  xy: 526, 5
+  size: 17, 40
+  orig: 18, 42
+  offset: 1, 0
+  index: -1
+partner29_zuojiao02
+  rotate: false
+  xy: 473, 6
+  size: 27, 24
+  orig: 28, 24
+  offset: 0, 0
+  index: -1
+partner29_zuoxiaobi
+  rotate: false
+  xy: 430, 17
+  size: 41, 40
+  orig: 41, 40
+  offset: 0, 0
+  index: -1
+partner29_zuoxiaobi02
+  rotate: false
+  xy: 473, 32
+  size: 26, 33
+  orig: 26, 33
+  offset: 0, 0
+  index: -1
+yingzi
+  rotate: false
+  xy: 186, 94
+  size: 155, 46
+  orig: 155, 46
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,27 @@
+
+yongcan.png
+size: 120,92
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fan
+  rotate: false
+  xy: 2, 2
+  size: 83, 64
+  orig: 83, 65
+  offset: 0, 1
+  index: -1
+kuaizi1
+  rotate: false
+  xy: 2, 68
+  size: 88, 21
+  orig: 88, 21
+  offset: 0, 0
+  index: -1
+kuaizi2
+  rotate: true
+  xy: 92, 3
+  size: 86, 26
+  orig: 86, 27
+  offset: 0, 0
+  index: -1

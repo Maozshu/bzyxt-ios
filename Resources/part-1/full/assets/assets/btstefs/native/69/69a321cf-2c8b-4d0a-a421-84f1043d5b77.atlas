@@ -1,0 +1,13 @@
+
+pain_gaze.png
+size: 256,64
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+yanjing
+  rotate: false
+  xy: 0, 0
+  size: 134, 63
+  orig: 153, 75
+  offset: 9, 4
+  index: -1

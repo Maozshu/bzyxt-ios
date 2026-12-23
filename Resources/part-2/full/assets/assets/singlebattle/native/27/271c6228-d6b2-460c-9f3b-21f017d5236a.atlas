@@ -1,0 +1,55 @@
+
+quantyhit.png
+size: 244,296
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+quangedang_sj_00
+  rotate: true
+  xy: 192, 43
+  size: 56, 47
+  orig: 120, 105
+  offset: 23, 25
+  index: -1
+quangedang_sj_01
+  rotate: true
+  xy: 117, 2
+  size: 97, 73
+  orig: 120, 105
+  offset: 9, 19
+  index: -1
+quangedang_sj_02
+  rotate: false
+  xy: 2, 10
+  size: 107, 81
+  orig: 120, 105
+  offset: 6, 15
+  index: -1
+quangedang_sj_03
+  rotate: false
+  xy: 120, 101
+  size: 115, 91
+  orig: 120, 105
+  offset: 3, 9
+  index: -1
+quangedang_sj_04
+  rotate: false
+  xy: 2, 193
+  size: 116, 98
+  orig: 120, 105
+  offset: 3, 3
+  index: -1
+quangedang_sj_05
+  rotate: false
+  xy: 120, 194
+  size: 115, 97
+  orig: 120, 105
+  offset: 3, 3
+  index: -1
+quangedang_sj_06
+  rotate: false
+  xy: 2, 93
+  size: 113, 98
+  orig: 120, 105
+  offset: 4, 2
+  index: -1

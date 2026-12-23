@@ -1,0 +1,69 @@
+
+dayu.png
+size: 940,488
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+shuibo01
+  rotate: false
+  xy: 898, 3
+  size: 34, 11
+  orig: 50, 19
+  offset: 9, 4
+  index: -1
+shuibo03
+  rotate: true
+  xy: 915, 397
+  size: 86, 23
+  orig: 87, 23
+  offset: 1, 0
+  index: -1
+shuobo02
+  rotate: false
+  xy: 840, 2
+  size: 56, 12
+  orig: 71, 23
+  offset: 8, 5
+  index: -1
+yudangban
+  rotate: false
+  xy: 724, 3
+  size: 114, 98
+  orig: 123, 99
+  offset: 9, 0
+  index: -1
+yutou
+  rotate: true
+  xy: 840, 16
+  size: 85, 67
+  orig: 90, 68
+  offset: 5, 0
+  index: -1
+yuyan
+  rotate: false
+  xy: 909, 38
+  size: 9, 9
+  orig: 9, 9
+  offset: 0, 0
+  index: -1
+yuzui
+  rotate: false
+  xy: 909, 49
+  size: 23, 52
+  orig: 23, 52
+  offset: 0, 0
+  index: -1
+池塘
+  rotate: false
+  xy: 2, 3
+  size: 720, 480
+  orig: 720, 480
+  offset: 0, 0
+  index: -1
+鱼竿
+  rotate: false
+  xy: 724, 103
+  size: 189, 380
+  orig: 190, 381
+  offset: 0, 0
+  index: -1

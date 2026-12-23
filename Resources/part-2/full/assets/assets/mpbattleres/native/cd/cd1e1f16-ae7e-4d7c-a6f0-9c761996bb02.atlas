@@ -1,0 +1,62 @@
+
+Tbiaoxunhuan.png
+size: 576,48
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+biao_00
+  rotate: false
+  xy: 2, 5
+  size: 40, 40
+  orig: 62, 62
+  offset: 11, 11
+  index: -1
+ying_00
+  rotate: false
+  xy: 44, 22
+  size: 237, 23
+  orig: 248, 31
+  offset: 0, 3
+  index: -1
+ying_01
+  rotate: false
+  xy: 283, 24
+  size: 226, 21
+  orig: 248, 31
+  offset: 22, 5
+  index: -1
+ying_02
+  rotate: false
+  xy: 283, 2
+  size: 157, 20
+  orig: 248, 31
+  offset: 89, 7
+  index: -1
+ying_03
+  rotate: false
+  xy: 442, 2
+  size: 122, 20
+  orig: 248, 31
+  offset: 121, 6
+  index: -1
+ying_04
+  rotate: false
+  xy: 44, 2
+  size: 103, 18
+  orig: 248, 31
+  offset: 141, 7
+  index: -1
+ying_05
+  rotate: false
+  xy: 149, 3
+  size: 80, 17
+  orig: 248, 31
+  offset: 163, 8
+  index: -1
+ying_06
+  rotate: false
+  xy: 511, 31
+  size: 62, 14
+  orig: 248, 31
+  offset: 182, 11
+  index: -1

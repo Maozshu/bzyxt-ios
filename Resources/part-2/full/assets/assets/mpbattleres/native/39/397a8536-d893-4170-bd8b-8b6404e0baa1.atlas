@@ -1,0 +1,181 @@
+
+Qhuigcbpsl.png
+size: 456,272
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+huigunbpsl0001
+  rotate: false
+  xy: 278, 2
+  size: 22, 15
+  orig: 156, 151
+  offset: 48, 14
+  index: -1
+huigunbpsl0002
+  rotate: false
+  xy: 412, 70
+  size: 38, 24
+  orig: 156, 151
+  offset: 37, 18
+  index: -1
+huigunbpsl0003
+  rotate: false
+  xy: 2, 2
+  size: 64, 51
+  orig: 156, 151
+  offset: 20, 21
+  index: -1
+huigunbpsl0004
+  rotate: true
+  xy: 346, 69
+  size: 97, 64
+  orig: 156, 151
+  offset: 6, 24
+  index: -1
+huigunbpsl0005
+  rotate: true
+  xy: 387, 171
+  size: 99, 66
+  orig: 156, 151
+  offset: 18, 29
+  index: -1
+huigunbpsl0006
+  rotate: false
+  xy: 268, 168
+  size: 117, 102
+  orig: 156, 151
+  offset: 14, 17
+  index: -1
+huigunbpsl0007
+  rotate: false
+  xy: 2, 65
+  size: 118, 106
+  orig: 156, 151
+  offset: 15, 20
+  index: -1
+huigunbpsl0008
+  rotate: true
+  xy: 122, 55
+  size: 116, 104
+  orig: 156, 151
+  offset: 17, 32
+  index: -1
+huigunbpsl0009
+  rotate: false
+  xy: 228, 74
+  size: 116, 92
+  orig: 156, 151
+  offset: 16, 35
+  index: -1
+huigunbpsl0010
+  rotate: false
+  xy: 141, 177
+  size: 125, 93
+  orig: 156, 151
+  offset: 19, 41
+  index: -1
+huigunbpsl0011
+  rotate: false
+  xy: 2, 173
+  size: 137, 97
+  orig: 156, 151
+  offset: 15, 42
+  index: -1
+huigunbpsl0012
+  rotate: false
+  xy: 412, 96
+  size: 27, 73
+  orig: 156, 151
+  offset: 104, 48
+  index: -1
+huigunbpsl0013
+  rotate: true
+  xy: 2, 58
+  size: 5, 30
+  orig: 156, 151
+  offset: 125, 58
+  index: -1
+huigunbpsl0014
+  rotate: true
+  xy: 115, 2
+  size: 4, 23
+  orig: 156, 151
+  offset: 125, 58
+  index: -1
+xz0001
+  rotate: true
+  xy: 432, 38
+  size: 30, 21
+  orig: 68, 75
+  offset: 16, 5
+  index: -1
+xz0002
+  rotate: false
+  xy: 324, 22
+  size: 41, 45
+  orig: 68, 75
+  offset: 12, 4
+  index: -1
+xz0003
+  rotate: false
+  xy: 232, 17
+  size: 44, 55
+  orig: 68, 75
+  offset: 11, 4
+  index: -1
+xz0004
+  rotate: false
+  xy: 68, 5
+  size: 45, 58
+  orig: 68, 75
+  offset: 10, 3
+  index: -1
+xz0005
+  rotate: true
+  xy: 115, 8
+  size: 45, 57
+  orig: 68, 75
+  offset: 10, 4
+  index: -1
+xz0006
+  rotate: true
+  xy: 174, 8
+  size: 45, 56
+  orig: 68, 75
+  offset: 10, 5
+  index: -1
+xz0007
+  rotate: false
+  xy: 278, 19
+  size: 44, 53
+  orig: 68, 75
+  offset: 11, 7
+  index: -1
+xz0008
+  rotate: true
+  xy: 367, 23
+  size: 44, 37
+  orig: 68, 75
+  offset: 11, 23
+  index: -1
+xz0009
+  rotate: true
+  xy: 406, 29
+  size: 38, 24
+  orig: 68, 75
+  offset: 17, 32
+  index: -1
+xz0010
+  rotate: true
+  xy: 441, 144
+  size: 25, 11
+  orig: 68, 75
+  offset: 29, 44
+  index: -1
+xz0011
+  rotate: true
+  xy: 232, 2
+  size: 13, 9
+  orig: 68, 75
+  offset: 41, 46
+  index: -1

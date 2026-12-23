@@ -1,0 +1,90 @@
+
+HandXiuqitx2.png
+size: 360,360
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+quanTX/tx_s39
+  rotate: false
+  xy: 0, 43
+  size: 130, 136
+  orig: 131, 136
+  offset: 0, 0
+  index: -1
+quanTX/tx_s40
+  rotate: false
+  xy: 0, 181
+  size: 99, 179
+  orig: 101, 181
+  offset: 1, 1
+  index: -1
+quanTX/tx_s41
+  rotate: false
+  xy: 238, 114
+  size: 55, 87
+  orig: 56, 88
+  offset: 1, 0
+  index: -1
+quanTX/xiuqizj_12
+  rotate: false
+  xy: 101, 222
+  size: 114, 138
+  orig: 140, 140
+  offset: 19, 0
+  index: -1
+quanTX/xiuqizj_13
+  rotate: true
+  xy: 132, 109
+  size: 111, 104
+  orig: 140, 140
+  offset: 25, 0
+  index: -1
+quanTX/xiuqizj_14
+  rotate: true
+  xy: 132, 5
+  size: 102, 65
+  orig: 140, 140
+  offset: 35, 0
+  index: -1
+quanTX/xiuqizj_15
+  rotate: true
+  xy: 217, 257
+  size: 103, 66
+  orig: 140, 140
+  offset: 35, 0
+  index: -1
+quanTX/xiuqizj_16
+  rotate: true
+  xy: 199, 4
+  size: 103, 54
+  orig: 140, 140
+  offset: 36, 3
+  index: -1
+quanTX/xiuqizj_17
+  rotate: false
+  xy: 238, 203
+  size: 102, 52
+  orig: 140, 140
+  offset: 38, 5
+  index: -1
+quanTX/xiuqizj_18
+  rotate: true
+  xy: 285, 259
+  size: 101, 52
+  orig: 140, 140
+  offset: 39, 5
+  index: -1
+quanTX/xiuqizj_19
+  rotate: false
+  xy: 255, 60
+  size: 75, 52
+  orig: 140, 140
+  offset: 65, 5
+  index: -1
+quanTX/xiuqizj_20
+  rotate: false
+  xy: 0, 0
+  size: 73, 41
+  orig: 140, 140
+  offset: 67, 5
+  index: -1

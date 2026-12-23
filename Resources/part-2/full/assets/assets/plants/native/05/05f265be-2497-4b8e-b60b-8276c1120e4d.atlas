@@ -1,0 +1,13 @@
+
+chengshu_3920.png
+size: 136,136
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+yanshouguo_02
+  rotate: false
+  xy: 2, 2
+  size: 129, 129
+  orig: 150, 150
+  offset: 11, 3
+  index: -1

@@ -1,0 +1,97 @@
+
+zhuniankuaile.png
+size: 392,1036
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+zhuniankuaile_gai1
+  rotate: true
+  xy: 341, 356
+  size: 114, 45
+  orig: 116, 45
+  offset: 2, 0
+  index: -1
+zhuniankuaile_gai2
+  rotate: true
+  xy: 341, 143
+  size: 104, 46
+  orig: 109, 46
+  offset: 2, 0
+  index: -1
+zhuniankuaile_gai3
+  rotate: true
+  xy: 341, 249
+  size: 105, 48
+  orig: 109, 48
+  offset: 2, 0
+  index: -1
+zhuniankuaile_gai4
+  rotate: true
+  xy: 341, 472
+  size: 114, 47
+  orig: 115, 47
+  offset: 0, 0
+  index: -1
+zhuniankuaile_gai5
+  rotate: false
+  xy: 242, 344
+  size: 86, 59
+  orig: 88, 59
+  offset: 2, 0
+  index: -1
+zhuniankuaile_gai6
+  rotate: false
+  xy: 242, 527
+  size: 87, 59
+  orig: 88, 59
+  offset: 1, 0
+  index: -1
+zhuniankuaile_gai7
+  rotate: false
+  xy: 242, 466
+  size: 87, 59
+  orig: 88, 59
+  offset: 1, 0
+  index: -1
+zhuniankuaile_gai8
+  rotate: false
+  xy: 242, 405
+  size: 87, 59
+  orig: 88, 59
+  offset: 1, 0
+  index: -1
+zhuniankuaile_mao
+  rotate: false
+  xy: 242, 284
+  size: 70, 58
+  orig: 70, 58
+  offset: 0, 0
+  index: -1
+zhuniankuaile_tong1
+  rotate: true
+  xy: 242, 588
+  size: 446, 139
+  orig: 480, 240
+  offset: 16, 35
+  index: -1
+zhuniankuaile_tong2
+  rotate: false
+  xy: 2, 2
+  size: 337, 212
+  orig: 480, 240
+  offset: 75, 14
+  index: -1
+zhuniankuaile_tong3
+  rotate: true
+  xy: 2, 626
+  size: 408, 238
+  orig: 480, 240
+  offset: 55, 2
+  index: -1
+zhuniankuaile_tong31
+  rotate: true
+  xy: 2, 216
+  size: 408, 238
+  orig: 480, 240
+  offset: 55, 2
+  index: -1

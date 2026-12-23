@@ -1,0 +1,13 @@
+
+sleep_eff.png
+size: 33,37
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+sleep_eff_f
+  rotate: false
+  xy: 1, 1
+  size: 31, 35
+  orig: 40, 40
+  offset: 5, 3
+  index: -1

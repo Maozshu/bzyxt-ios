@@ -1,0 +1,76 @@
+
+Qhuajie.png
+size: 512,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1036tj_00
+  rotate: true
+  xy: 341, 122
+  size: 87, 165
+  orig: 102, 170
+  offset: 7, 2
+  index: -1
+1036tj_01
+  rotate: true
+  xy: 2, 119
+  size: 91, 170
+  orig: 102, 170
+  offset: 5, 0
+  index: -1
+1036tj_02
+  rotate: false
+  xy: 401, 211
+  size: 94, 170
+  orig: 102, 170
+  offset: 3, 0
+  index: -1
+1036tj_03
+  rotate: false
+  xy: 302, 211
+  size: 97, 170
+  orig: 102, 170
+  offset: 2, 0
+  index: -1
+1036tj_04
+  rotate: false
+  xy: 201, 211
+  size: 99, 170
+  orig: 102, 170
+  offset: 1, 0
+  index: -1
+1036tj_05
+  rotate: true
+  xy: 174, 121
+  size: 88, 165
+  orig: 102, 170
+  offset: 4, 5
+  index: -1
+1036tj_06
+  rotate: true
+  xy: 341, 33
+  size: 87, 164
+  orig: 102, 170
+  offset: 4, 4
+  index: -1
+1036tj_07
+  rotate: true
+  xy: 174, 33
+  size: 86, 161
+  orig: 102, 170
+  offset: 4, 5
+  index: -1
+huajie_ball_00
+  rotate: false
+  xy: 2, 212
+  size: 197, 169
+  orig: 205, 205
+  offset: 4, 31
+  index: -1
+taiji_67_00
+  rotate: true
+  xy: 2, 2
+  size: 115, 116
+  orig: 120, 120
+  offset: 2, 2
+  index: -1

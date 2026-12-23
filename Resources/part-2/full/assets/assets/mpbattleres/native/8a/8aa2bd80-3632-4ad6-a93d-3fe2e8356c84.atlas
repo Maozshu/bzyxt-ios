@@ -1,0 +1,146 @@
+
+Qwqs.png
+size: 88,356
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+wuqs0001
+  rotate: false
+  xy: 49, 116
+  size: 37, 37
+  orig: 127, 162
+  offset: 42, 120
+  index: -1
+wuqs0002
+  rotate: false
+  xy: 2, 155
+  size: 45, 42
+  orig: 127, 162
+  offset: 40, 115
+  index: -1
+wuqs0003
+  rotate: false
+  xy: 2, 199
+  size: 48, 45
+  orig: 127, 162
+  offset: 40, 113
+  index: -1
+wuqs0004
+  rotate: false
+  xy: 2, 308
+  size: 49, 45
+  orig: 127, 162
+  offset: 40, 112
+  index: -1
+wuqs0005
+  rotate: false
+  xy: 2, 113
+  size: 45, 40
+  orig: 127, 162
+  offset: 42, 115
+  index: -1
+wuqs0006
+  rotate: true
+  xy: 49, 155
+  size: 38, 37
+  orig: 127, 162
+  offset: 45, 117
+  index: -1
+wuqs0007
+  rotate: true
+  xy: 53, 316
+  size: 37, 33
+  orig: 127, 162
+  offset: 45, 118
+  index: -1
+wuqs0008
+  rotate: false
+  xy: 53, 266
+  size: 31, 48
+  orig: 127, 162
+  offset: 27, 68
+  index: -1
+wuqs0009
+  rotate: true
+  xy: 2, 246
+  size: 28, 49
+  orig: 127, 162
+  offset: 29, 67
+  index: -1
+wuqs0010
+  rotate: true
+  xy: 2, 276
+  size: 30, 49
+  orig: 127, 162
+  offset: 28, 67
+  index: -1
+wuqs0011
+  rotate: false
+  xy: 52, 195
+  size: 28, 44
+  orig: 127, 162
+  offset: 29, 67
+  index: -1
+wuqs0012
+  rotate: true
+  xy: 46, 42
+  size: 27, 40
+  orig: 127, 162
+  offset: 28, 67
+  index: -1
+wuqs0013
+  rotate: true
+  xy: 46, 13
+  size: 27, 40
+  orig: 127, 162
+  offset: 27, 67
+  index: -1
+wuqs0014
+  rotate: true
+  xy: 2, 55
+  size: 27, 42
+  orig: 127, 162
+  offset: 27, 67
+  index: -1
+wuqs0015
+  rotate: false
+  xy: 49, 71
+  size: 27, 43
+  orig: 127, 162
+  offset: 27, 67
+  index: -1
+wuqs0016
+  rotate: true
+  xy: 2, 84
+  size: 27, 43
+  orig: 127, 162
+  offset: 27, 67
+  index: -1
+wuqs0017
+  rotate: true
+  xy: 2, 26
+  size: 27, 42
+  orig: 127, 162
+  offset: 26, 66
+  index: -1
+wuqs0018
+  rotate: true
+  xy: 53, 241
+  size: 23, 31
+  orig: 127, 162
+  offset: 27, 66
+  index: -1
+wuqs0019
+  rotate: true
+  xy: 26, 2
+  size: 22, 9
+  orig: 127, 162
+  offset: 27, 67
+  index: -1
+wuqs0020
+  rotate: false
+  xy: 2, 15
+  size: 22, 9
+  orig: 127, 162
+  offset: 27, 67
+  index: -1

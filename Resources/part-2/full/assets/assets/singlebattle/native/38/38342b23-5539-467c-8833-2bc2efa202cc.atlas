@@ -1,0 +1,104 @@
+
+Pidaitx2.png
+size: 412,412
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bian_canyin2g
+  rotate: true
+  xy: 139, 68
+  size: 160, 94
+  orig: 184, 94
+  offset: 6, 0
+  index: -1
+bian_common2_00
+  rotate: true
+  xy: 235, 11
+  size: 77, 113
+  orig: 137, 205
+  offset: 28, 46
+  index: -1
+bian_common2_01
+  rotate: false
+  xy: 261, 90
+  size: 109, 152
+  orig: 137, 205
+  offset: 18, 27
+  index: -1
+bian_common2_02
+  rotate: false
+  xy: 133, 230
+  size: 126, 178
+  orig: 137, 205
+  offset: 9, 10
+  index: -1
+bian_common2_03
+  rotate: false
+  xy: 2, 209
+  size: 129, 199
+  orig: 137, 205
+  offset: 6, 1
+  index: -1
+bian_common2_04
+  rotate: false
+  xy: 2, 26
+  size: 135, 181
+  orig: 137, 205
+  offset: 2, 1
+  index: -1
+bian_common2_05
+  rotate: false
+  xy: 261, 244
+  size: 110, 164
+  orig: 137, 205
+  offset: 2, 0
+  index: -1
+bian_tui1
+  rotate: true
+  xy: 373, 281
+  size: 127, 34
+  orig: 129, 34
+  offset: 2, 0
+  index: -1
+bianfx_yan0001
+  rotate: true
+  xy: 192, 9
+  size: 57, 27
+  orig: 84, 48
+  offset: 27, 11
+  index: -1
+bianfx_yan0002
+  rotate: true
+  xy: 373, 216
+  size: 63, 35
+  orig: 84, 48
+  offset: 16, 8
+  index: -1
+bianfx_yan0003
+  rotate: true
+  xy: 372, 48
+  size: 54, 32
+  orig: 84, 48
+  offset: 18, 8
+  index: -1
+bianfx_yan0004
+  rotate: false
+  xy: 139, 14
+  size: 51, 32
+  orig: 84, 48
+  offset: 18, 8
+  index: -1
+bianfx_yan0005
+  rotate: true
+  xy: 372, 104
+  size: 53, 34
+  orig: 84, 48
+  offset: 14, 8
+  index: -1
+bianfx_yan0006
+  rotate: true
+  xy: 372, 159
+  size: 55, 34
+  orig: 84, 48
+  offset: 11, 8
+  index: -1

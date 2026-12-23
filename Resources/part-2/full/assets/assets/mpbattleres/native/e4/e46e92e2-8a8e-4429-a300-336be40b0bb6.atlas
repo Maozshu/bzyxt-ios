@@ -1,0 +1,48 @@
+
+Qzhaokongque.png
+size: 584,92
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+guangquan_00
+  rotate: true
+  xy: 494, 3
+  size: 46, 35
+  orig: 62, 62
+  offset: 9, 12
+  index: -1
+huoyandan_00
+  rotate: false
+  xy: 554, 6
+  size: 27, 84
+  orig: 93, 195
+  offset: 38, 19
+  index: -1
+huoyandan_01
+  rotate: true
+  xy: 370, 2
+  size: 47, 122
+  orig: 93, 195
+  offset: 29, 8
+  index: -1
+huoyandan_02
+  rotate: true
+  xy: 189, 6
+  size: 84, 179
+  orig: 93, 195
+  offset: 3, 0
+  index: -1
+huoyandan_03
+  rotate: true
+  xy: 2, 5
+  size: 85, 185
+  orig: 93, 195
+  offset: 3, 1
+  index: -1
+huoyandan_04
+  rotate: true
+  xy: 370, 51
+  size: 39, 182
+  orig: 93, 195
+  offset: 32, 12
+  index: -1

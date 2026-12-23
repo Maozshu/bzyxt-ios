@@ -1,0 +1,34 @@
+
+water_shuijing.png
+size: 588,236
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+JYshuijing_01
+  rotate: true
+  xy: 304, 15
+  size: 217, 99
+  orig: 217, 99
+  offset: 0, 0
+  index: -1
+JYshuijing_02
+  rotate: true
+  xy: 405, 15
+  size: 217, 90
+  orig: 217, 99
+  offset: 0, 0
+  index: -1
+JYshuijing_03
+  rotate: true
+  xy: 497, 15
+  size: 217, 89
+  orig: 217, 99
+  offset: 0, 2
+  index: -1
+JYshuijing_04
+  rotate: true
+  xy: 2, 2
+  size: 230, 300
+  orig: 230, 300
+  offset: 0, 0
+  index: -1

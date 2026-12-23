@@ -1,0 +1,299 @@
+madboy.png
+size: 960,1032
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+cao001
+  rotate: false
+  xy: 623, 62
+  size: 116, 49
+  orig: 116, 50
+  offset: 0, 1
+  index: -1
+cao002
+  rotate: false
+  xy: 774, 95
+  size: 96, 56
+  orig: 101, 57
+  offset: 4, 1
+  index: -1
+cao003
+  rotate: true
+  xy: 807, 4
+  size: 89, 65
+  orig: 89, 67
+  offset: 0, 2
+  index: -1
+cao004
+  rotate: false
+  xy: 623, 7
+  size: 98, 53
+  orig: 99, 54
+  offset: 0, 1
+  index: -1
+huo001
+  rotate: false
+  xy: 368, 422
+  size: 299, 293
+  orig: 300, 294
+  offset: 1, 0
+  index: -1
+huo002
+  rotate: false
+  xy: 480, 113
+  size: 292, 296
+  orig: 353, 359
+  offset: 61, 21
+  index: -1
+huo003
+  rotate: true
+  xy: 669, 411
+  size: 304, 285
+  orig: 304, 308
+  offset: 0, 0
+  index: -1
+huo004
+  rotate: false
+  xy: 385, 717
+  size: 340, 313
+  orig: 342, 313
+  offset: 2, 0
+  index: -1
+huo005
+  rotate: false
+  xy: 2, 421
+  size: 364, 301
+  orig: 364, 302
+  offset: 0, 0
+  index: -1
+huo006
+  rotate: false
+  xy: 2, 724
+  size: 381, 306
+  orig: 381, 306
+  offset: 0, 0
+  index: -1
+huo007
+  rotate: false
+  xy: 2, 109
+  size: 347, 310
+  orig: 347, 311
+  offset: 0, 0
+  index: -1
+pepol_1
+  rotate: true
+  xy: 727, 791
+  size: 239, 205
+  orig: 287, 242
+  offset: 18, 0
+  index: -1
+pepol_2
+  rotate: true
+  xy: 351, 36
+  size: 383, 127
+  orig: 383, 127
+  offset: 0, 0
+  index: -1
+pi001
+  rotate: false
+  xy: 727, 730
+  size: 141, 59
+  orig: 222, 123
+  offset: 4, 8
+  index: -1
+pi002
+  rotate: false
+  xy: 209, 46
+  size: 134, 61
+  orig: 222, 123
+  offset: 8, 11
+  index: -1
+pi003
+  rotate: false
+  xy: 480, 52
+  size: 141, 59
+  orig: 222, 123
+  offset: 4, 8
+  index: -1
+pi004
+  rotate: false
+  xy: 774, 287
+  size: 134, 61
+  orig: 222, 123
+  offset: 8, 11
+  index: -1
+pi005
+  rotate: false
+  xy: 774, 350
+  size: 141, 59
+  orig: 222, 123
+  offset: 4, 8
+  index: -1
+pi006
+  rotate: false
+  xy: 2, 18
+  size: 205, 89
+  orig: 222, 123
+  offset: 8, 12
+  index: -1
+pi007
+  rotate: true
+  xy: 872, 191
+  size: 94, 64
+  orig: 222, 123
+  offset: 119, 36
+  index: -1
+pi008
+  rotate: true
+  xy: 741, 2
+  size: 91, 64
+  orig: 222, 123
+  offset: 122, 37
+  index: -1
+pi009
+  rotate: true
+  xy: 872, 96
+  size: 93, 63
+  orig: 222, 123
+  offset: 120, 37
+  index: -1
+pi010
+  rotate: false
+  xy: 774, 222
+  size: 96, 63
+  orig: 222, 123
+  offset: 121, 37
+  index: -1
+pi011
+  rotate: false
+  xy: 774, 153
+  size: 92, 67
+  orig: 222, 123
+  offset: 119, 31
+  index: -1
+pi012
+  rotate: false
+  xy: 870, 749
+  size: 66, 40
+  orig: 222, 123
+  offset: 153, 56
+  index: -1
+zui1001
+  rotate: false
+  xy: 209, 2
+  size: 29, 15
+  orig: 36, 21
+  offset: 4, 0
+  index: -1
+zui1002
+  rotate: false
+  xy: 741, 98
+  size: 29, 13
+  orig: 36, 21
+  offset: 4, 0
+  index: -1
+zui2001
+  rotate: false
+  xy: 2, 2
+  size: 29, 14
+  orig: 50, 32
+  offset: 15, 4
+  index: -1
+zui2002
+  rotate: false
+  xy: 870, 735
+  size: 29, 12
+  orig: 50, 32
+  offset: 15, 4
+  index: -1
+zui2003
+  rotate: false
+  xy: 33, 2
+  size: 29, 14
+  orig: 50, 32
+  offset: 15, 4
+  index: -1
+zui2004
+  rotate: true
+  xy: 723, 31
+  size: 29, 13
+  orig: 50, 32
+  offset: 15, 3
+  index: -1
+zui2005
+  rotate: false
+  xy: 64, 2
+  size: 29, 14
+  orig: 50, 32
+  offset: 15, 4
+  index: -1
+zui2006
+  rotate: false
+  xy: 209, 19
+  size: 48, 25
+  orig: 50, 32
+  offset: 0, 7
+  index: -1
+zui2007
+  rotate: false
+  xy: 874, 4
+  size: 48, 25
+  orig: 50, 32
+  offset: 0, 7
+  index: -1
+zui2008
+  rotate: false
+  xy: 259, 19
+  size: 48, 25
+  orig: 50, 32
+  offset: 0, 7
+  index: -1
+zui2009
+  rotate: true
+  xy: 480, 2
+  size: 48, 25
+  orig: 50, 32
+  offset: 0, 7
+  index: -1
+zui2010
+  rotate: true
+  xy: 507, 2
+  size: 48, 25
+  orig: 50, 32
+  offset: 0, 7
+  index: -1
+zui2011
+  rotate: true
+  xy: 534, 2
+  size: 48, 25
+  orig: 50, 32
+  offset: 0, 7
+  index: -1
+zui2012
+  rotate: true
+  xy: 934, 980
+  size: 50, 24
+  orig: 50, 32
+  offset: 0, 7
+  index: -1
+zui2013
+  rotate: false
+  xy: 874, 31
+  size: 50, 29
+  orig: 50, 32
+  offset: 0, 2
+  index: -1
+zui2014
+  rotate: true
+  xy: 917, 359
+  size: 50, 32
+  orig: 50, 32
+  offset: 0, 0
+  index: -1
+zui2015
+  rotate: false
+  xy: 874, 62
+  size: 50, 32
+  orig: 50, 32
+  offset: 0, 0
+  index: -1

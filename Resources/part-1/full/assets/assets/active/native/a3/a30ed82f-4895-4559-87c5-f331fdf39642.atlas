@@ -1,0 +1,181 @@
+
+zhuniankuaile2.png
+size: 148,696
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+S-F_shier1
+  rotate: true
+  xy: 60, 6
+  size: 23, 24
+  orig: 23, 24
+  offset: 0, 0
+  index: -1
+S-F_shier2
+  rotate: true
+  xy: 2, 31
+  size: 28, 32
+  orig: 28, 32
+  offset: 0, 0
+  index: -1
+S-F_shishenti
+  rotate: true
+  xy: 2, 309
+  size: 173, 102
+  orig: 173, 102
+  offset: 0, 0
+  index: -1
+S-F_shitou1
+  rotate: false
+  xy: 2, 571
+  size: 143, 123
+  orig: 143, 123
+  offset: 0, 0
+  index: -1
+S-F_shitou2
+  rotate: false
+  xy: 86, 25
+  size: 52, 51
+  orig: 58, 51
+  offset: 0, 0
+  index: -1
+S-F_shitui1_1
+  rotate: true
+  xy: 106, 448
+  size: 34, 37
+  orig: 34, 37
+  offset: 0, 0
+  index: -1
+S-F_shitui1_2
+  rotate: true
+  xy: 106, 309
+  size: 31, 32
+  orig: 31, 32
+  offset: 0, 0
+  index: -1
+S-F_shitui1_3
+  rotate: true
+  xy: 127, 540
+  size: 29, 19
+  orig: 29, 19
+  offset: 0, 0
+  index: -1
+S-F_shitui2_1
+  rotate: true
+  xy: 106, 411
+  size: 35, 36
+  orig: 35, 36
+  offset: 0, 0
+  index: -1
+S-F_shitui2_2
+  rotate: true
+  xy: 2, 2
+  size: 27, 28
+  orig: 27, 28
+  offset: 0, 0
+  index: -1
+S-F_shitui2_3
+  rotate: false
+  xy: 86, 3
+  size: 24, 20
+  orig: 24, 20
+  offset: 0, 0
+  index: -1
+S-F_shitui3_1
+  rotate: true
+  xy: 106, 342
+  size: 31, 34
+  orig: 31, 34
+  offset: 0, 0
+  index: -1
+S-F_shitui3_2
+  rotate: false
+  xy: 36, 31
+  size: 28, 28
+  orig: 28, 28
+  offset: 0, 0
+  index: -1
+S-F_shitui3_3
+  rotate: true
+  xy: 127, 487
+  size: 26, 16
+  orig: 26, 16
+  offset: 0, 0
+  index: -1
+S-F_shitui4_1
+  rotate: true
+  xy: 106, 375
+  size: 34, 35
+  orig: 34, 35
+  offset: 0, 0
+  index: -1
+S-F_shitui4_2
+  rotate: false
+  xy: 32, 3
+  size: 26, 26
+  orig: 26, 26
+  offset: 0, 0
+  index: -1
+S-F_shitui4_3
+  rotate: true
+  xy: 127, 515
+  size: 23, 19
+  orig: 23, 19
+  offset: 0, 0
+  index: -1
+S-F_shiwei
+  rotate: false
+  xy: 88, 161
+  size: 52, 61
+  orig: 52, 61
+  offset: 0, 0
+  index: -1
+S-F_shiyan1
+  rotate: false
+  xy: 2, 191
+  size: 84, 58
+  orig: 85, 58
+  offset: 0, 0
+  index: -1
+S-F_shiyan2
+  rotate: true
+  xy: 86, 78
+  size: 81, 59
+  orig: 81, 59
+  offset: 0, 0
+  index: -1
+S-F_shiyan3
+  rotate: true
+  xy: 89, 224
+  size: 83, 52
+  orig: 83, 52
+  offset: 0, 0
+  index: -1
+S-F_shiyan4
+  rotate: false
+  xy: 2, 251
+  size: 85, 56
+  orig: 85, 58
+  offset: 0, 1
+  index: -1
+S-F_shiyan5
+  rotate: false
+  xy: 2, 484
+  size: 123, 85
+  orig: 123, 85
+  offset: 0, 0
+  index: -1
+S-F_shizui1
+  rotate: false
+  xy: 2, 124
+  size: 82, 65
+  orig: 82, 65
+  offset: 0, 0
+  index: -1
+S-F_shizui2
+  rotate: false
+  xy: 2, 61
+  size: 82, 61
+  orig: 82, 62
+  offset: 0, 1
+  index: -1

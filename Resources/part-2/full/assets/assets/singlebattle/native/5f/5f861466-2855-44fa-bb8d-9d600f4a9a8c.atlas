@@ -1,0 +1,104 @@
+
+biantyhit.png
+size: 664,664
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bian_common2_00
+  rotate: false
+  xy: 537, 492
+  size: 115, 169
+  orig: 205, 307
+  offset: 43, 69
+  index: -1
+bian_common2_01
+  rotate: false
+  xy: 372, 166
+  size: 163, 227
+  orig: 205, 307
+  offset: 27, 41
+  index: -1
+bian_common2_02
+  rotate: false
+  xy: 197, 395
+  size: 189, 266
+  orig: 205, 307
+  offset: 14, 15
+  index: -1
+bian_common2_03
+  rotate: false
+  xy: 2, 364
+  size: 193, 297
+  orig: 205, 307
+  offset: 9, 2
+  index: -1
+bian_common2_04
+  rotate: false
+  xy: 2, 91
+  size: 201, 271
+  orig: 205, 307
+  offset: 3, 2
+  index: -1
+bian_common2_05
+  rotate: false
+  xy: 205, 149
+  size: 165, 244
+  orig: 205, 307
+  offset: 3, 1
+  index: -1
+biancom_00
+  rotate: false
+  xy: 2, 53
+  size: 35, 36
+  orig: 154, 154
+  offset: 62, 60
+  index: -1
+biancom_01
+  rotate: false
+  xy: 537, 269
+  size: 99, 98
+  orig: 154, 154
+  offset: 26, 26
+  index: -1
+biancom_02
+  rotate: true
+  xy: 537, 369
+  size: 121, 122
+  orig: 154, 154
+  offset: 17, 12
+  index: -1
+biancom_03
+  rotate: false
+  xy: 388, 525
+  size: 138, 136
+  orig: 154, 154
+  offset: 7, 8
+  index: -1
+biancom_04
+  rotate: true
+  xy: 354, 2
+  size: 145, 141
+  orig: 154, 154
+  offset: 5, 6
+  index: -1
+biancom_05
+  rotate: false
+  xy: 205, 5
+  size: 147, 142
+  orig: 154, 154
+  offset: 5, 6
+  index: -1
+biancom_06
+  rotate: true
+  xy: 497, 22
+  size: 142, 138
+  orig: 154, 154
+  offset: 10, 6
+  index: -1
+biancom_07
+  rotate: false
+  xy: 388, 397
+  size: 118, 126
+  orig: 154, 154
+  offset: 14, 15
+  index: -1

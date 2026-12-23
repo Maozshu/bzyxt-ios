@@ -1,0 +1,167 @@
+
+Qduodaojianqi.png
+size: 240,268
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+XHSS_00
+  rotate: false
+  xy: 26, 158
+  size: 10, 10
+  orig: 10, 10
+  offset: 0, 0
+  index: -1
+duyanGG_00
+  rotate: false
+  xy: 26, 170
+  size: 47, 45
+  orig: 58, 59
+  offset: 5, 8
+  index: -1
+duyanGG_01
+  rotate: true
+  xy: 139, 56
+  size: 39, 46
+  orig: 58, 59
+  offset: 10, 9
+  index: -1
+duyanGG_02
+  rotate: false
+  xy: 47, 49
+  size: 40, 48
+  orig: 58, 59
+  offset: 9, 9
+  index: -1
+duyanGG_03
+  rotate: true
+  xy: 89, 35
+  size: 42, 48
+  orig: 58, 59
+  offset: 8, 10
+  index: -1
+duyanGG_04
+  rotate: true
+  xy: 188, 221
+  size: 42, 50
+  orig: 58, 59
+  offset: 8, 9
+  index: -1
+duyanGG_05
+  rotate: true
+  xy: 134, 97
+  size: 42, 44
+  orig: 58, 59
+  offset: 8, 9
+  index: -1
+duyanGG_06
+  rotate: true
+  xy: 178, 146
+  size: 41, 46
+  orig: 58, 59
+  offset: 8, 9
+  index: -1
+duyanGG_07
+  rotate: false
+  xy: 134, 141
+  size: 42, 46
+  orig: 58, 59
+  offset: 8, 10
+  index: -1
+duyanGG_08
+  rotate: false
+  xy: 2, 50
+  size: 43, 47
+  orig: 58, 59
+  offset: 8, 10
+  index: -1
+duyanGG_09
+  rotate: false
+  xy: 2, 5
+  size: 43, 43
+  orig: 58, 59
+  offset: 8, 10
+  index: -1
+duyanGG_10
+  rotate: false
+  xy: 187, 61
+  size: 37, 42
+  orig: 58, 59
+  offset: 13, 9
+  index: -1
+duyanGG_11
+  rotate: false
+  xy: 47, 5
+  size: 40, 42
+  orig: 58, 59
+  offset: 10, 10
+  index: -1
+duyanGG_12
+  rotate: false
+  xy: 198, 14
+  size: 36, 45
+  orig: 58, 59
+  offset: 8, 9
+  index: -1
+duyanGG_13
+  rotate: true
+  xy: 180, 105
+  size: 39, 46
+  orig: 58, 59
+  offset: 6, 9
+  index: -1
+duyanGG_14
+  rotate: true
+  xy: 75, 170
+  size: 45, 46
+  orig: 58, 59
+  offset: 5, 8
+  index: -1
+jianying_00
+  rotate: false
+  xy: 123, 189
+  size: 111, 28
+  orig: 124, 52
+  offset: 5, 12
+  index: -1
+jianying_01
+  rotate: false
+  xy: 89, 2
+  size: 107, 31
+  orig: 124, 52
+  offset: 11, 10
+  index: -1
+jianying_02
+  rotate: true
+  xy: 89, 79
+  size: 89, 43
+  orig: 124, 52
+  offset: 21, 4
+  index: -1
+jianying_03
+  rotate: false
+  xy: 2, 99
+  size: 85, 47
+  orig: 124, 52
+  offset: 25, 2
+  index: -1
+jianying_04
+  rotate: false
+  xy: 26, 217
+  size: 81, 46
+  orig: 124, 52
+  offset: 28, 3
+  index: -1
+jianying_05
+  rotate: false
+  xy: 109, 219
+  size: 77, 44
+  orig: 124, 52
+  offset: 31, 4
+  index: -1
+xuejian_00
+  rotate: false
+  xy: 2, 148
+  size: 22, 115
+  orig: 25, 115
+  offset: 1, 0
+  index: -1

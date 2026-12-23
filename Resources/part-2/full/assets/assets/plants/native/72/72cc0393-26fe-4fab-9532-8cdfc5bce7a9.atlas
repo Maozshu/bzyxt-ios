@@ -1,0 +1,13 @@
+
+chiwan_jun.png
+size: 156,76
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+moguwan
+  rotate: false
+  xy: 2, 2
+  size: 149, 71
+  orig: 166, 150
+  offset: 8, 4
+  index: -1

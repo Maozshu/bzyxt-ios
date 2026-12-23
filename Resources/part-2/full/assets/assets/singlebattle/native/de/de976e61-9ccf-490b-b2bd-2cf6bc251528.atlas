@@ -1,0 +1,104 @@
+
+1050atk.png
+size: 540,540
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+texiao/gangmeng/azw_00023
+  rotate: false
+  xy: 173, 451
+  size: 95, 54
+  orig: 96, 57
+  offset: 0, 2
+  index: -1
+texiao/gangmeng/azw_00027
+  rotate: false
+  xy: 270, 448
+  size: 90, 55
+  orig: 96, 57
+  offset: 5, 2
+  index: -1
+texiao/gangmeng/azw_00031
+  rotate: false
+  xy: 362, 446
+  size: 71, 55
+  orig: 96, 57
+  offset: 24, 2
+  index: -1
+texiao/gangmeng/azw_00035
+  rotate: false
+  xy: 435, 446
+  size: 80, 55
+  orig: 96, 57
+  offset: 15, 2
+  index: -1
+texiao/gangmeng/azw_00039
+  rotate: false
+  xy: 86, 454
+  size: 85, 51
+  orig: 96, 57
+  offset: 10, 2
+  index: -1
+texiao/gangmeng/azw_00043
+  rotate: false
+  xy: 0, 457
+  size: 84, 49
+  orig: 96, 57
+  offset: 11, 2
+  index: -1
+texiao/sududao/yingfeng_01_00001
+  rotate: false
+  xy: 133, 507
+  size: 66, 33
+  orig: 69, 38
+  offset: 2, 2
+  index: -1
+texiao/sududao/yingfeng_01_00005
+  rotate: false
+  xy: 0, 508
+  size: 64, 32
+  orig: 69, 38
+  offset: 3, 2
+  index: -1
+texiao/sududao/yingfeng_01_00009
+  rotate: false
+  xy: 201, 507
+  size: 68, 33
+  orig: 69, 38
+  offset: 1, 1
+  index: -1
+texiao/sududao/yingfeng_01_00013
+  rotate: false
+  xy: 271, 507
+  size: 66, 33
+  orig: 69, 38
+  offset: 3, 1
+  index: -1
+texiao/sududao/yingfeng_01_00017
+  rotate: false
+  xy: 339, 505
+  size: 66, 35
+  orig: 69, 38
+  offset: 3, 0
+  index: -1
+texiao/sududao/yingfeng_01_00021
+  rotate: false
+  xy: 407, 503
+  size: 66, 37
+  orig: 69, 38
+  offset: 1, 0
+  index: -1
+texiao/sududao/yingfeng_01_00025
+  rotate: false
+  xy: 475, 503
+  size: 65, 37
+  orig: 69, 38
+  offset: 3, 1
+  index: -1
+texiao/sududao/yingfeng_01_00029
+  rotate: false
+  xy: 66, 508
+  size: 65, 32
+  orig: 69, 38
+  offset: 2, 3
+  index: -1

@@ -1,0 +1,104 @@
+
+GunBasetx3.png
+size: 576,576
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+texiao/dagougun_jicu/jicugun_00_00001
+  rotate: false
+  xy: 469, 383
+  size: 75, 74
+  orig: 77, 77
+  offset: 2, 1
+  index: -1
+texiao/dagougun_jicu/jicugun_00_00002
+  rotate: false
+  xy: 472, 308
+  size: 71, 73
+  orig: 77, 77
+  offset: 6, 1
+  index: -1
+texiao/dagougun_jicu/jicugun_00_00003
+  rotate: false
+  xy: 472, 234
+  size: 69, 72
+  orig: 77, 77
+  offset: 8, 2
+  index: -1
+texiao/dagougun_jicu/jicugun_00_00004
+  rotate: false
+  xy: 497, 160
+  size: 67, 72
+  orig: 77, 77
+  offset: 10, 2
+  index: -1
+texiao/dagougun_jicu/jicugun_00_00005
+  rotate: false
+  xy: 497, 88
+  size: 61, 70
+  orig: 77, 77
+  offset: 15, 3
+  index: -1
+texiao/dagougun_jicu/jicugun_00_00006
+  rotate: true
+  xy: 430, 2
+  size: 55, 61
+  orig: 77, 77
+  offset: 18, 12
+  index: -1
+texiao/dagougun_jicu/jicugun_069_00063
+  rotate: true
+  xy: 430, 59
+  size: 128, 65
+  orig: 130, 73
+  offset: 0, 4
+  index: -1
+texiao/quangedang_sj_00
+  rotate: true
+  xy: 469, 459
+  size: 112, 96
+  orig: 240, 210
+  offset: 46, 50
+  index: -1
+texiao/quangedang_sj_01
+  rotate: false
+  xy: 234, 40
+  size: 194, 147
+  orig: 240, 210
+  offset: 19, 37
+  index: -1
+texiao/quangedang_sj_02
+  rotate: false
+  xy: 2, 12
+  size: 214, 164
+  orig: 240, 210
+  offset: 12, 29
+  index: -1
+texiao/quangedang_sj_03
+  rotate: false
+  xy: 239, 189
+  size: 231, 184
+  orig: 240, 210
+  offset: 6, 17
+  index: -1
+texiao/quangedang_sj_04
+  rotate: false
+  xy: 2, 374
+  size: 235, 197
+  orig: 240, 210
+  offset: 5, 6
+  index: -1
+texiao/quangedang_sj_05
+  rotate: false
+  xy: 2, 178
+  size: 230, 194
+  orig: 240, 210
+  offset: 7, 6
+  index: -1
+texiao/quangedang_sj_06
+  rotate: false
+  xy: 239, 375
+  size: 228, 196
+  orig: 240, 210
+  offset: 7, 3
+  index: -1

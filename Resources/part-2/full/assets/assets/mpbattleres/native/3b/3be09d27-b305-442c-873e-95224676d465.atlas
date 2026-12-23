@@ -1,0 +1,13 @@
+
+Tdudan.png
+size: 64,32
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+dudan
+  rotate: true
+  xy: 1, 1
+  size: 30, 36
+  orig: 42, 37
+  offset: 6, 0
+  index: -1

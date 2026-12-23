@@ -1,0 +1,118 @@
+
+JianManroutx1.png
+size: 272,272
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+manrou1_00
+  rotate: false
+  xy: 2, 160
+  size: 145, 29
+  orig: 150, 48
+  offset: 3, 10
+  index: -1
+manrou1_01
+  rotate: false
+  xy: 2, 59
+  size: 135, 36
+  orig: 150, 48
+  offset: 13, 6
+  index: -1
+manrou1_02
+  rotate: true
+  xy: 200, 134
+  size: 136, 44
+  orig: 150, 48
+  offset: 12, 1
+  index: -1
+manrou1_03
+  rotate: false
+  xy: 2, 97
+  size: 143, 39
+  orig: 150, 48
+  offset: 4, 5
+  index: -1
+manrou1_04
+  rotate: false
+  xy: 2, 191
+  size: 144, 30
+  orig: 150, 48
+  offset: 4, 10
+  index: -1
+manrou1_05
+  rotate: false
+  xy: 2, 12
+  size: 134, 10
+  orig: 150, 48
+  offset: 14, 19
+  index: -1
+manrou1_06
+  rotate: false
+  xy: 2, 2
+  size: 134, 6
+  orig: 150, 48
+  offset: 13, 21
+  index: -1
+manroujty
+  rotate: true
+  xy: 2, 36
+  size: 21, 122
+  orig: 21, 123
+  offset: 0, 0
+  index: -1
+suduj2_00
+  rotate: false
+  xy: 246, 121
+  size: 17, 149
+  orig: 23, 150
+  offset: 3, 0
+  index: -1
+suduj2_01
+  rotate: false
+  xy: 246, 10
+  size: 13, 109
+  orig: 23, 150
+  offset: 7, 30
+  index: -1
+suduj2_02
+  rotate: false
+  xy: 261, 42
+  size: 8, 77
+  orig: 23, 150
+  offset: 12, 52
+  index: -1
+suduj2_03
+  rotate: false
+  xy: 265, 218
+  size: 4, 52
+  orig: 23, 150
+  offset: 16, 71
+  index: -1
+suduline1_00
+  rotate: false
+  xy: 2, 223
+  size: 145, 47
+  orig: 150, 54
+  offset: 2, 4
+  index: -1
+suduline1_01
+  rotate: true
+  xy: 149, 138
+  size: 132, 49
+  orig: 150, 54
+  offset: 17, 5
+  index: -1
+suduline1_02
+  rotate: true
+  xy: 147, 24
+  size: 112, 49
+  orig: 150, 54
+  offset: 37, 5
+  index: -1
+suduline1_03
+  rotate: true
+  xy: 198, 19
+  size: 113, 46
+  orig: 150, 54
+  offset: 36, 5
+  index: -1

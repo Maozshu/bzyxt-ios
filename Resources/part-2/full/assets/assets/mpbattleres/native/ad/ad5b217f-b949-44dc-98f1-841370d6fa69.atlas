@@ -1,0 +1,104 @@
+
+QjiuyangZQQ.png
+size: 244,180
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+jiuyanghuti_00
+  rotate: true
+  xy: 128, 6
+  size: 44, 55
+  orig: 93, 93
+  offset: 25, 19
+  index: -1
+jiuyanghuti_01
+  rotate: false
+  xy: 121, 120
+  size: 50, 57
+  orig: 93, 93
+  offset: 20, 19
+  index: -1
+jiuyanghuti_02
+  rotate: true
+  xy: 173, 121
+  size: 56, 54
+  orig: 93, 93
+  offset: 19, 21
+  index: -1
+jiuyanghuti_03
+  rotate: false
+  xy: 168, 62
+  size: 55, 56
+  orig: 93, 93
+  offset: 20, 19
+  index: -1
+jiuyanghuti_04
+  rotate: false
+  xy: 185, 5
+  size: 54, 55
+  orig: 93, 93
+  offset: 21, 19
+  index: -1
+jiuyanghuti_05
+  rotate: false
+  xy: 115, 52
+  size: 51, 61
+  orig: 93, 93
+  offset: 21, 17
+  index: -1
+jiuyanghuti_06
+  rotate: false
+  xy: 2, 39
+  size: 41, 67
+  orig: 93, 93
+  offset: 27, 17
+  index: -1
+jiuyanghuti_07
+  rotate: true
+  xy: 68, 3
+  size: 41, 58
+  orig: 93, 93
+  offset: 27, 19
+  index: -1
+jiuyanghuti_08
+  rotate: false
+  xy: 40, 111
+  size: 43, 66
+  orig: 93, 93
+  offset: 26, 19
+  index: -1
+jiuyanghuti_09
+  rotate: false
+  xy: 2, 108
+  size: 36, 69
+  orig: 93, 93
+  offset: 25, 19
+  index: -1
+jiuyanghuti_10
+  rotate: false
+  xy: 85, 115
+  size: 34, 62
+  orig: 93, 93
+  offset: 27, 20
+  index: -1
+jiuyanghuti_11
+  rotate: false
+  xy: 78, 47
+  size: 35, 62
+  orig: 93, 93
+  offset: 25, 21
+  index: -1
+jiuyanghuti_12
+  rotate: false
+  xy: 45, 46
+  size: 31, 63
+  orig: 93, 93
+  offset: 29, 19
+  index: -1
+jiuyanghuti_13
+  rotate: true
+  xy: 2, 2
+  size: 35, 64
+  orig: 93, 93
+  offset: 27, 17
+  index: -1

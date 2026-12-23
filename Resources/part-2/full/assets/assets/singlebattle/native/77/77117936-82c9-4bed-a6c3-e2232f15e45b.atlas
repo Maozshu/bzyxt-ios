@@ -1,0 +1,48 @@
+
+JianXieetx2.png
+size: 224,224
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+xiee_jc_00
+  rotate: false
+  xy: 2, 193
+  size: 215, 27
+  orig: 216, 45
+  offset: 0, 9
+  index: -1
+xiee_jc_01
+  rotate: false
+  xy: 2, 161
+  size: 204, 30
+  orig: 216, 45
+  offset: 12, 7
+  index: -1
+xiee_jc_02
+  rotate: false
+  xy: 2, 117
+  size: 173, 42
+  orig: 216, 45
+  offset: 30, 1
+  index: -1
+xiee_jc_03
+  rotate: false
+  xy: 2, 71
+  size: 163, 44
+  orig: 216, 45
+  offset: 39, 0
+  index: -1
+xiee_jc_04
+  rotate: false
+  xy: 2, 25
+  size: 155, 44
+  orig: 216, 45
+  offset: 45, 0
+  index: -1
+xiee_jc_05
+  rotate: true
+  xy: 177, 9
+  size: 150, 43
+  orig: 216, 45
+  offset: 49, 1
+  index: -1

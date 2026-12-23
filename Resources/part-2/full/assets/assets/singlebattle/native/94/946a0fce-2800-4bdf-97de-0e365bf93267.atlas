@@ -1,0 +1,41 @@
+
+DaoSandaotx3.png
+size: 620,620
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+texiao/sandao/dwq_00084
+  rotate: false
+  xy: 272, 440
+  size: 246, 175
+  orig: 288, 176
+  offset: 2, 0
+  index: -1
+texiao/sandao/dwq_00086
+  rotate: false
+  xy: 2, 446
+  size: 268, 169
+  orig: 288, 176
+  offset: 20, 6
+  index: -1
+texiao/sandao/dwq_00087
+  rotate: false
+  xy: 2, 276
+  size: 256, 168
+  orig: 288, 176
+  offset: 32, 7
+  index: -1
+texiao/sandao/dwq_00088
+  rotate: false
+  xy: 260, 288
+  size: 211, 150
+  orig: 288, 176
+  offset: 60, 23
+  index: -1
+texiao/sandao/dwq_00089
+  rotate: true
+  xy: 473, 271
+  size: 167, 142
+  orig: 288, 176
+  offset: 109, 23
+  index: -1

@@ -1,0 +1,13 @@
+
+star_blue4.png
+size: 32,64
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+pot_c4
+  rotate: false
+  xy: 2, 2
+  size: 27, 35
+  orig: 36, 36
+  offset: 4, 1
+  index: -1

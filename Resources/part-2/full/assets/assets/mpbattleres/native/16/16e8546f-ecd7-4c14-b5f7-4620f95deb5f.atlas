@@ -1,0 +1,76 @@
+
+Qwdhx.png
+size: 116,228
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+she_00
+  rotate: false
+  xy: 2, 2
+  size: 20, 110
+  orig: 47, 124
+  offset: 12, 12
+  index: -1
+she_01
+  rotate: false
+  xy: 28, 114
+  size: 18, 109
+  orig: 47, 124
+  offset: 13, 13
+  index: -1
+she_02
+  rotate: false
+  xy: 24, 3
+  size: 20, 109
+  orig: 47, 124
+  offset: 14, 13
+  index: -1
+she_03
+  rotate: false
+  xy: 2, 114
+  size: 24, 109
+  orig: 47, 124
+  offset: 11, 13
+  index: -1
+she_04
+  rotate: false
+  xy: 71, 7
+  size: 22, 107
+  orig: 47, 124
+  offset: 13, 15
+  index: -1
+she_05
+  rotate: false
+  xy: 94, 117
+  size: 20, 106
+  orig: 47, 124
+  offset: 14, 16
+  index: -1
+she_06
+  rotate: false
+  xy: 95, 8
+  size: 19, 107
+  orig: 47, 124
+  offset: 14, 15
+  index: -1
+she_07
+  rotate: false
+  xy: 48, 115
+  size: 19, 108
+  orig: 47, 124
+  offset: 13, 14
+  index: -1
+she_08
+  rotate: false
+  xy: 69, 116
+  size: 23, 107
+  orig: 47, 124
+  offset: 11, 15
+  index: -1
+she_09
+  rotate: false
+  xy: 46, 4
+  size: 23, 108
+  orig: 47, 124
+  offset: 12, 14
+  index: -1

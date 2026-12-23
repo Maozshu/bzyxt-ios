@@ -1,0 +1,292 @@
+
+mount_1055.png
+size: 1024,940
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1055_liuqg_000
+  rotate: false
+  xy: 2, 915
+  size: 156, 20
+  orig: 200, 75
+  offset: 2, 34
+  index: -1
+1055_liuqg_001
+  rotate: false
+  xy: 160, 912
+  size: 144, 23
+  orig: 200, 75
+  offset: 21, 34
+  index: -1
+1055_liuqg_002
+  rotate: false
+  xy: 306, 897
+  size: 159, 38
+  orig: 200, 75
+  offset: 14, 21
+  index: -1
+1055_liuqg_003
+  rotate: false
+  xy: 467, 895
+  size: 171, 40
+  orig: 200, 75
+  offset: 10, 20
+  index: -1
+1055_liuqg_004
+  rotate: false
+  xy: 640, 894
+  size: 165, 41
+  orig: 200, 75
+  offset: 20, 20
+  index: -1
+1055_liuqg_005
+  rotate: false
+  xy: 807, 893
+  size: 166, 42
+  orig: 200, 75
+  offset: 21, 19
+  index: -1
+1055_liuqg_006
+  rotate: false
+  xy: 2, 864
+  size: 157, 46
+  orig: 200, 75
+  offset: 22, 14
+  index: -1
+SMT_B_hlun1
+  rotate: true
+  xy: 725, 378
+  size: 166, 202
+  orig: 166, 202
+  offset: 0, 0
+  index: -1
+SMT_B_hlun2
+  rotate: true
+  xy: 2, 256
+  size: 166, 202
+  orig: 166, 202
+  offset: 0, 0
+  index: -1
+SMT_B_hlun3
+  rotate: true
+  xy: 206, 252
+  size: 166, 203
+  orig: 166, 203
+  offset: 0, 0
+  index: -1
+SMT_B_ping1
+  rotate: true
+  xy: 809, 815
+  size: 76, 152
+  orig: 76, 152
+  offset: 0, 0
+  index: -1
+SMT_B_ping2
+  rotate: false
+  xy: 861, 690
+  size: 150, 123
+  orig: 150, 123
+  offset: 0, 0
+  index: -1
+SMT_B_ping3
+  rotate: false
+  xy: 491, 2
+  size: 271, 206
+  orig: 271, 206
+  offset: 0, 0
+  index: -1
+SMT_B_qlun1
+  rotate: true
+  xy: 137, 581
+  size: 140, 170
+  orig: 140, 170
+  offset: 0, 0
+  index: -1
+SMT_B_qlun2
+  rotate: true
+  xy: 309, 568
+  size: 140, 170
+  orig: 140, 170
+  offset: 0, 0
+  index: -1
+SMT_B_qlun3
+  rotate: true
+  xy: 481, 564
+  size: 140, 170
+  orig: 140, 170
+  offset: 0, 0
+  index: -1
+SMT_B_shen2
+  rotate: false
+  xy: 96, 756
+  size: 133, 98
+  orig: 133, 98
+  offset: 0, 0
+  index: -1
+SMT_F_hlun1
+  rotate: true
+  xy: 653, 549
+  size: 142, 174
+  orig: 142, 174
+  offset: 0, 0
+  index: -1
+SMT_F_hlun2
+  rotate: true
+  xy: 829, 546
+  size: 142, 173
+  orig: 142, 173
+  offset: 0, 0
+  index: -1
+SMT_F_hlun3
+  rotate: true
+  xy: 2, 437
+  size: 142, 173
+  orig: 142, 173
+  offset: 0, 0
+  index: -1
+SMT_F_ping1
+  rotate: false
+  xy: 197, 33
+  size: 292, 197
+  orig: 292, 197
+  offset: 0, 0
+  index: -1
+SMT_F_ping2
+  rotate: true
+  xy: 161, 856
+  size: 54, 132
+  orig: 54, 132
+  offset: 0, 0
+  index: -1
+SMT_F_ping3
+  rotate: true
+  xy: 231, 723
+  size: 102, 170
+  orig: 102, 170
+  offset: 0, 0
+  index: -1
+SMT_F_qlun1
+  rotate: true
+  xy: 411, 232
+  size: 166, 202
+  orig: 166, 202
+  offset: 0, 0
+  index: -1
+SMT_F_qlun2
+  rotate: true
+  xy: 615, 210
+  size: 166, 202
+  orig: 166, 202
+  offset: 0, 0
+  index: -1
+SMT_F_qlun3
+  rotate: true
+  xy: 819, 210
+  size: 166, 203
+  orig: 166, 203
+  offset: 0, 0
+  index: -1
+SMT_F_shen1
+  rotate: false
+  xy: 403, 710
+  size: 160, 115
+  orig: 160, 115
+  offset: 0, 0
+  index: -1
+SMT_F_shen3
+  rotate: true
+  xy: 2, 628
+  size: 126, 133
+  orig: 126, 133
+  offset: 0, 0
+  index: -1
+SMT_huan1
+  rotate: true
+  xy: 177, 424
+  size: 142, 197
+  orig: 142, 199
+  offset: 0, 0
+  index: -1
+SMT_huan2
+  rotate: true
+  xy: 565, 706
+  size: 119, 166
+  orig: 119, 168
+  offset: 0, 0
+  index: -1
+SMT_huan3
+  rotate: true
+  xy: 376, 420
+  size: 142, 197
+  orig: 142, 199
+  offset: 0, 0
+  index: -1
+SMT_line_glow_00
+  rotate: false
+  xy: 295, 827
+  size: 512, 64
+  orig: 512, 64
+  offset: 0, 0
+  index: -1
+SMT_ping_huan1
+  rotate: false
+  xy: 2, 773
+  size: 92, 89
+  orig: 92, 89
+  offset: 0, 0
+  index: -1
+SMT_ping_huan2
+  rotate: false
+  xy: 575, 400
+  size: 148, 147
+  orig: 148, 147
+  offset: 0, 0
+  index: -1
+SMT_ping_huan3
+  rotate: true
+  xy: 2, 62
+  size: 192, 193
+  orig: 192, 193
+  offset: 0, 0
+  index: -1
+smoke1_00
+  rotate: false
+  xy: 733, 693
+  size: 126, 120
+  orig: 128, 128
+  offset: 2, 2
+  index: -1
+
+mount_10552.png
+size: 976,860
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+SMT_B_shen1
+  rotate: true
+  xy: 340, 2
+  size: 473, 235
+  orig: 473, 235
+  offset: 0, 0
+  index: -1
+SMT_B_shen_glow1_00
+  rotate: true
+  xy: 2, 181
+  size: 677, 336
+  orig: 677, 336
+  offset: 0, 0
+  index: -1
+SMT_F_shen2
+  rotate: true
+  xy: 577, 33
+  size: 442, 266
+  orig: 442, 266
+  offset: 0, 0
+  index: -1
+SMT_F_shen_glow2_00
+  rotate: false
+  xy: 340, 477
+  size: 632, 381
+  orig: 632, 381
+  offset: 0, 0
+  index: -1

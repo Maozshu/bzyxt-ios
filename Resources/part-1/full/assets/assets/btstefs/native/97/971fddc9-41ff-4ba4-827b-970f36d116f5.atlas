@@ -1,0 +1,195 @@
+
+hanyu_eff.png
+size: 504,436
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+db/cr/1887cr_00
+  rotate: true
+  xy: 116, 210
+  size: 221, 56
+  orig: 223, 58
+  offset: 2, 1
+  index: -1
+db/cr/1887cr_01
+  rotate: true
+  xy: 232, 209
+  size: 220, 51
+  orig: 223, 58
+  offset: 2, 1
+  index: -1
+db/cr/1887cr_02
+  rotate: true
+  xy: 174, 210
+  size: 219, 56
+  orig: 223, 58
+  offset: 1, 1
+  index: -1
+db/cr/1887cr_03
+  rotate: false
+  xy: 111, 161
+  size: 196, 46
+  orig: 223, 58
+  offset: 2, 11
+  index: -1
+db/cr/1887cr_04
+  rotate: true
+  xy: 285, 211
+  size: 218, 51
+  orig: 223, 58
+  offset: 4, 6
+  index: -1
+db/cr/1887cr_05
+  rotate: true
+  xy: 338, 247
+  size: 182, 55
+  orig: 223, 58
+  offset: 40, 1
+  index: -1
+db/glow_add/glow_01
+  rotate: false
+  xy: 2, 316
+  size: 112, 115
+  orig: 140, 140
+  offset: 14, 12
+  index: -1
+db/jj_add/jj_05
+  rotate: true
+  xy: 395, 205
+  size: 95, 96
+  orig: 114, 114
+  offset: 8, 14
+  index: -1
+db/kk_add/kk_03
+  rotate: false
+  xy: 236, 138
+  size: 48, 21
+  orig: 79, 86
+  offset: 24, 56
+  index: -1
+db/kk_add/kk_05
+  rotate: true
+  xy: 297, 2
+  size: 55, 64
+  orig: 79, 86
+  offset: 5, 14
+  index: -1
+db/kk_add/kk_07
+  rotate: true
+  xy: 98, 3
+  size: 47, 68
+  orig: 79, 86
+  offset: 5, 10
+  index: -1
+db/kk_add/kk_09
+  rotate: false
+  xy: 443, 36
+  size: 56, 71
+  orig: 79, 86
+  offset: 11, 6
+  index: -1
+db/kk_add/kk_11
+  rotate: true
+  xy: 363, 12
+  size: 45, 62
+  orig: 79, 86
+  offset: 25, 11
+  index: -1
+db/ks_add/ks_05
+  rotate: false
+  xy: 2, 208
+  size: 107, 106
+  orig: 134, 127
+  offset: 13, 11
+  index: -1
+db/xlt_add/xlt_01
+  rotate: false
+  xy: 236, 76
+  size: 107, 52
+  orig: 154, 90
+  offset: 39, 7
+  index: -1
+db/xlt_add/xlt_02
+  rotate: false
+  xy: 105, 109
+  size: 129, 50
+  orig: 154, 90
+  offset: 16, 5
+  index: -1
+db/xlt_add/xlt_03
+  rotate: true
+  xy: 395, 302
+  size: 127, 75
+  orig: 154, 90
+  offset: 11, 6
+  index: -1
+db/xlt_add/xlt_04
+  rotate: false
+  xy: 309, 130
+  size: 116, 73
+  orig: 154, 90
+  offset: 10, 9
+  index: -1
+db/xlt_add/xlt_05
+  rotate: false
+  xy: 2, 137
+  size: 101, 69
+  orig: 154, 90
+  offset: 14, 14
+  index: -1
+db/xlt_add/xlt_06
+  rotate: true
+  xy: 427, 109
+  size: 94, 67
+  orig: 154, 90
+  offset: 22, 14
+  index: -1
+db/xlt_add/xlt_07
+  rotate: false
+  xy: 2, 74
+  size: 97, 61
+  orig: 154, 90
+  offset: 24, 16
+  index: -1
+db/xlt_add/xlt_08
+  rotate: false
+  xy: 101, 52
+  size: 97, 55
+  orig: 154, 90
+  offset: 25, 20
+  index: -1
+db/xlt_add/xlt_09
+  rotate: false
+  xy: 345, 59
+  size: 96, 48
+  orig: 154, 90
+  offset: 25, 25
+  index: -1
+db/xlt_add/xlt_10
+  rotate: false
+  xy: 200, 29
+  size: 95, 45
+  orig: 154, 90
+  offset: 26, 27
+  index: -1
+db/xlt_add/xlt_11
+  rotate: false
+  xy: 2, 29
+  size: 94, 43
+  orig: 154, 90
+  offset: 27, 28
+  index: -1
+db/xlt_add/xlt_12
+  rotate: false
+  xy: 2, 18
+  size: 69, 9
+  orig: 154, 90
+  offset: 51, 61
+  index: -1
+db/xx/lizi_02
+  rotate: false
+  xy: 200, 78
+  size: 29, 29
+  orig: 47, 46
+  offset: 9, 8
+  index: -1

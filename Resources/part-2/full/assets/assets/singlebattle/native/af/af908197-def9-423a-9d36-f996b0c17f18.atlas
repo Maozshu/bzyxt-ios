@@ -1,0 +1,90 @@
+
+DaoManroutx2.png
+size: 332,332
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+texiao/gdfj_zhang_00
+  rotate: true
+  xy: 94, 34
+  size: 91, 70
+  orig: 128, 100
+  offset: 37, 12
+  index: -1
+texiao/gdfj_zhang_01
+  rotate: true
+  xy: 232, 226
+  size: 104, 90
+  orig: 128, 100
+  offset: 24, 3
+  index: -1
+texiao/gdfj_zhang_02
+  rotate: true
+  xy: 2, 14
+  size: 109, 90
+  orig: 128, 100
+  offset: 14, 3
+  index: -1
+texiao/gdfj_zhang_03
+  rotate: false
+  xy: 2, 240
+  size: 112, 90
+  orig: 128, 100
+  offset: 12, 3
+  index: -1
+texiao/gdfj_zhang_04
+  rotate: true
+  xy: 2, 125
+  size: 113, 89
+  orig: 128, 100
+  offset: 11, 3
+  index: -1
+texiao/manroudao/agq_00096
+  rotate: true
+  xy: 93, 127
+  size: 111, 43
+  orig: 128, 128
+  offset: 7, 63
+  index: -1
+texiao/manroudao/agq_00097
+  rotate: false
+  xy: 116, 244
+  size: 114, 86
+  orig: 128, 128
+  offset: 7, 20
+  index: -1
+texiao/manroudao/agq_00098
+  rotate: true
+  xy: 138, 138
+  size: 104, 86
+  orig: 128, 128
+  offset: 18, 20
+  index: -1
+texiao/manroudao/agq_00099
+  rotate: false
+  xy: 226, 138
+  size: 81, 86
+  orig: 128, 128
+  offset: 41, 20
+  index: -1
+texiao/manroudao/agq_00100
+  rotate: false
+  xy: 166, 52
+  size: 58, 84
+  orig: 128, 128
+  offset: 64, 20
+  index: -1
+texiao/manroudao/agq_00101
+  rotate: false
+  xy: 226, 53
+  size: 53, 83
+  orig: 128, 128
+  offset: 69, 20
+  index: -1
+texiao/manroudao/agq_00102
+  rotate: false
+  xy: 281, 54
+  size: 49, 82
+  orig: 128, 128
+  offset: 73, 20
+  index: -1

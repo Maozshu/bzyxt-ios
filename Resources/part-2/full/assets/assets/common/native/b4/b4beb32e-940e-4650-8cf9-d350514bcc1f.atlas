@@ -1,0 +1,34 @@
+
+paoxiuqiu.png
+size: 44,80
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+liqiu_1
+  rotate: true
+  xy: 2, 2
+  size: 25, 29
+  orig: 29, 29
+  offset: 3, 0
+  index: -1
+liqiu_2
+  rotate: false
+  xy: 33, 10
+  size: 3, 17
+  orig: 3, 17
+  offset: 0, 0
+  index: -1
+liqiu_3
+  rotate: false
+  xy: 38, 10
+  size: 3, 17
+  orig: 3, 17
+  offset: 0, 0
+  index: -1
+shou1_42
+  rotate: true
+  xy: 2, 29
+  size: 48, 40
+  orig: 48, 40
+  offset: 0, 0
+  index: -1

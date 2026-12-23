@@ -1,0 +1,48 @@
+
+1052_st.png
+size: 408,408
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+lengfeng01
+  rotate: false
+  xy: 152, 69
+  size: 152, 171
+  orig: 277, 195
+  offset: 119, 23
+  index: -1
+lengfeng011
+  rotate: true
+  xy: 152, 0
+  size: 67, 131
+  orig: 277, 195
+  offset: 210, 64
+  index: -1
+lengfeng02
+  rotate: false
+  xy: 0, 242
+  size: 204, 164
+  orig: 277, 195
+  offset: 40, 3
+  index: -1
+lengfeng022
+  rotate: false
+  xy: 206, 249
+  size: 192, 157
+  orig: 277, 195
+  offset: 67, 9
+  index: -1
+lengfeng03
+  rotate: true
+  xy: 0, 30
+  size: 210, 150
+  orig: 277, 195
+  offset: 0, 0
+  index: -1
+lengfeng033
+  rotate: true
+  xy: 306, 123
+  size: 124, 99
+  orig: 277, 195
+  offset: 33, 8
+  index: -1

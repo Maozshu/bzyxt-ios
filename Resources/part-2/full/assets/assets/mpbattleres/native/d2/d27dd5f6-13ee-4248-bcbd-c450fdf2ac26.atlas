@@ -1,0 +1,97 @@
+
+Qbmbian.png
+size: 764,564
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+texiao/bmbian2_08
+  rotate: true
+  xy: 0, 219
+  size: 345, 279
+  orig: 425, 340
+  offset: 73, 61
+  index: -1
+texiao/bmbian2_09
+  rotate: false
+  xy: 326, 9
+  size: 192, 275
+  orig: 425, 340
+  offset: 52, 33
+  index: -1
+texiao/bmbian2_10
+  rotate: false
+  xy: 527, 240
+  size: 183, 157
+  orig: 425, 340
+  offset: 22, 13
+  index: -1
+texiao/bmbian2_11
+  rotate: false
+  xy: 569, 0
+  size: 107, 150
+  orig: 425, 340
+  offset: 98, 15
+  index: -1
+texiao/bmbian_00
+  rotate: true
+  xy: 281, 286
+  size: 278, 244
+  orig: 350, 275
+  offset: 62, 31
+  index: -1
+texiao/bmbian_01
+  rotate: false
+  xy: 0, 13
+  size: 324, 204
+  orig: 350, 275
+  offset: 25, 19
+  index: -1
+texiao/bmbian_02
+  rotate: false
+  xy: 527, 399
+  size: 228, 165
+  orig: 350, 275
+  offset: 15, 3
+  index: -1
+texiao/bmbian_03
+  rotate: true
+  xy: 520, 152
+  size: 86, 149
+  orig: 350, 275
+  offset: 3, 32
+  index: -1
+texiao/zk_00
+  rotate: false
+  xy: 678, 168
+  size: 28, 70
+  orig: 51, 128
+  offset: 14, 25
+  index: -1
+texiao/zk_01
+  rotate: false
+  xy: 678, 43
+  size: 41, 101
+  orig: 51, 128
+  offset: 6, 11
+  index: -1
+texiao/zk_02
+  rotate: false
+  xy: 520, 23
+  size: 47, 121
+  orig: 51, 128
+  offset: 1, 2
+  index: -1
+texiao/zk_03
+  rotate: false
+  xy: 712, 272
+  size: 49, 125
+  orig: 51, 128
+  offset: 1, 2
+  index: -1
+texiao/zk_04
+  rotate: false
+  xy: 712, 146
+  size: 49, 124
+  orig: 51, 128
+  offset: 1, 2
+  index: -1

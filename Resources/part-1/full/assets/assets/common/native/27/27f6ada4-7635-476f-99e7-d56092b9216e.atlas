@@ -1,0 +1,181 @@
+
+piantou7.png
+size: 1924,1924
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+01
+  rotate: true
+  xy: 1378, 706
+  size: 36, 64
+  orig: 36, 64
+  offset: 0, 0
+  index: -1
+P07_01_01
+  rotate: false
+  xy: 724, 533
+  size: 652, 209
+  orig: 652, 209
+  offset: 0, 0
+  index: -1
+P07_01_02
+  rotate: false
+  xy: 736, 328
+  size: 647, 203
+  orig: 647, 203
+  offset: 0, 0
+  index: -1
+P07_01_02_2
+  rotate: false
+  xy: 1446, 687
+  size: 408, 205
+  orig: 408, 205
+  offset: 0, 0
+  index: -1
+P07_01_03
+  rotate: true
+  xy: 1802, 958
+  size: 199, 106
+  orig: 199, 106
+  offset: 0, 0
+  index: -1
+P07_01_04
+  rotate: true
+  xy: 1768, 469
+  size: 216, 115
+  orig: 216, 115
+  offset: 0, 0
+  index: -1
+P07_02_01
+  rotate: false
+  xy: 939, 85
+  size: 385, 241
+  orig: 385, 241
+  offset: 0, 0
+  index: -1
+P07_02_02
+  rotate: false
+  xy: 1385, 450
+  size: 381, 235
+  orig: 381, 235
+  offset: 0, 0
+  index: -1
+P07_02_03
+  rotate: true
+  xy: 1525, 17
+  size: 222, 112
+  orig: 222, 112
+  offset: 0, 0
+  index: -1
+P07_03_03
+  rotate: true
+  xy: 1446, 894
+  size: 480, 354
+  orig: 720, 354
+  offset: 240, 0
+  index: -1
+P07_03_031
+  rotate: false
+  xy: 2, 1099
+  size: 720, 823
+  orig: 720, 842
+  offset: 0, 19
+  index: -1
+P07_04_01
+  rotate: false
+  xy: 2, 504
+  size: 720, 593
+  orig: 720, 593
+  offset: 0, 0
+  index: -1
+P07_04_02
+  rotate: false
+  xy: 1446, 1376
+  size: 432, 546
+  orig: 432, 546
+  offset: 0, 0
+  index: -1
+P07_04_02_1
+  rotate: true
+  xy: 2, 4
+  size: 498, 732
+  orig: 720, 842
+  offset: 215, 65
+  index: -1
+P07_04_03
+  rotate: false
+  xy: 724, 1334
+  size: 720, 588
+  orig: 720, 588
+  offset: 0, 0
+  index: -1
+P07_04_05
+  rotate: false
+  xy: 724, 744
+  size: 720, 588
+  orig: 720, 588
+  offset: 0, 0
+  index: -1
+P07_04_06
+  rotate: false
+  xy: 1760, 31
+  size: 136, 128
+  orig: 136, 128
+  offset: 0, 0
+  index: -1
+P07_04_07
+  rotate: false
+  xy: 1760, 161
+  size: 136, 141
+  orig: 136, 141
+  offset: 0, 0
+  index: -1
+P07_04_08
+  rotate: true
+  xy: 1714, 304
+  size: 144, 138
+  orig: 144, 138
+  offset: 0, 0
+  index: -1
+P07_04_09
+  rotate: false
+  xy: 1639, 89
+  size: 119, 150
+  orig: 119, 150
+  offset: 0, 0
+  index: -1
+P07_05_01
+  rotate: false
+  xy: 1385, 241
+  size: 327, 207
+  orig: 327, 207
+  offset: 0, 0
+  index: -1
+P07_05_02
+  rotate: false
+  xy: 1326, 2
+  size: 197, 237
+  orig: 197, 237
+  offset: 0, 0
+  index: -1
+P07_05_03
+  rotate: true
+  xy: 736, 2
+  size: 324, 201
+  orig: 324, 201
+  offset: 0, 0
+  index: -1
+P07_05_04
+  rotate: true
+  xy: 1802, 1159
+  size: 215, 111
+  orig: 215, 111
+  offset: 0, 0
+  index: -1
+Pheidi
+  rotate: false
+  xy: 939, 33
+  size: 72, 50
+  orig: 72, 50
+  offset: 0, 0
+  index: -1

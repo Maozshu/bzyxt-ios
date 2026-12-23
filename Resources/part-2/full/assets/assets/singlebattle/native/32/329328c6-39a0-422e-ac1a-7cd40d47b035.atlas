@@ -1,0 +1,41 @@
+
+Fuchentx1.png
+size: 476,476
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+texiao/bianTX_01
+  rotate: true
+  xy: 275, 141
+  size: 263, 199
+  orig: 275, 203
+  offset: 0, 0
+  index: -1
+texiao/bianTX_02
+  rotate: false
+  xy: 2, 207
+  size: 271, 197
+  orig: 275, 203
+  offset: 0, 0
+  index: -1
+texiao/bian_feng0002
+  rotate: false
+  xy: 2, 428
+  size: 124, 46
+  orig: 140, 72
+  offset: 14, 7
+  index: -1
+texiao/bian_feng0003
+  rotate: false
+  xy: 265, 406
+  size: 136, 68
+  orig: 140, 72
+  offset: 2, 4
+  index: -1
+texiao/bian_feng0004
+  rotate: false
+  xy: 128, 416
+  size: 135, 58
+  orig: 140, 72
+  offset: 4, 4
+  index: -1

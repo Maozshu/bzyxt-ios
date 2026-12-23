@@ -1,0 +1,342 @@
+
+friend_partner17.png
+size: 1000,592
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+lianhua_0001
+  rotate: false
+  xy: 386, 12
+  size: 43, 39
+  orig: 81, 58
+  offset: 18, 10
+  index: -1
+lianhua_0013
+  rotate: false
+  xy: 750, 42
+  size: 58, 46
+  orig: 81, 58
+  offset: 10, 7
+  index: -1
+lianhua_0025
+  rotate: false
+  xy: 684, 90
+  size: 71, 51
+  orig: 81, 58
+  offset: 3, 3
+  index: -1
+lianhua_0037
+  rotate: false
+  xy: 609, 32
+  size: 73, 51
+  orig: 81, 58
+  offset: 2, 3
+  index: -1
+lianhua_0049
+  rotate: false
+  xy: 534, 31
+  size: 73, 52
+  orig: 81, 58
+  offset: 2, 2
+  index: -1
+lianhua_0061
+  rotate: false
+  xy: 609, 85
+  size: 73, 52
+  orig: 81, 58
+  offset: 2, 2
+  index: -1
+lianhua_0073
+  rotate: false
+  xy: 684, 39
+  size: 64, 49
+  orig: 81, 58
+  offset: 5, 3
+  index: -1
+lianhua_0079
+  rotate: false
+  xy: 75, 11
+  size: 55, 37
+  orig: 81, 58
+  offset: 9, 7
+  index: -1
+partner17glouyun_00
+  rotate: false
+  xy: 643, 370
+  size: 112, 218
+  orig: 128, 256
+  offset: 5, 12
+  index: -1
+partner17glouyun_01
+  rotate: false
+  xy: 289, 370
+  size: 119, 218
+  orig: 128, 256
+  offset: 3, 15
+  index: -1
+partner17glouyun_02
+  rotate: false
+  xy: 171, 363
+  size: 116, 225
+  orig: 128, 256
+  offset: 6, 20
+  index: -1
+partner17glouyun_03
+  rotate: true
+  xy: 526, 257
+  size: 108, 222
+  orig: 128, 256
+  offset: 6, 23
+  index: -1
+partner17glouyun_04
+  rotate: false
+  xy: 410, 364
+  size: 114, 224
+  orig: 128, 256
+  offset: 7, 21
+  index: -1
+partner17glouyun_05
+  rotate: true
+  xy: 692, 143
+  size: 106, 219
+  orig: 128, 256
+  offset: 9, 23
+  index: -1
+partner17glouyun_06
+  rotate: false
+  xy: 526, 367
+  size: 115, 221
+  orig: 128, 256
+  offset: 8, 23
+  index: -1
+partner17glouyun_07
+  rotate: true
+  xy: 2, 149
+  size: 105, 223
+  orig: 128, 256
+  offset: 8, 21
+  index: -1
+partner17glouyun_08
+  rotate: true
+  xy: 2, 256
+  size: 105, 226
+  orig: 128, 256
+  offset: 7, 19
+  index: -1
+partner17glouyun_09
+  rotate: true
+  xy: 750, 251
+  size: 105, 226
+  orig: 128, 256
+  offset: 7, 18
+  index: -1
+partner17glouyun_10
+  rotate: true
+  xy: 289, 257
+  size: 105, 229
+  orig: 128, 256
+  offset: 6, 12
+  index: -1
+partner17glouyun_11
+  rotate: false
+  xy: 867, 358
+  size: 105, 230
+  orig: 128, 256
+  offset: 6, 12
+  index: -1
+partner17glouyun_12
+  rotate: true
+  xy: 230, 152
+  size: 103, 229
+  orig: 128, 256
+  offset: 7, 13
+  index: -1
+partner17glouyun_13
+  rotate: true
+  xy: 461, 152
+  size: 103, 229
+  orig: 128, 256
+  offset: 7, 14
+  index: -1
+partner17glouyun_14
+  rotate: false
+  xy: 757, 363
+  size: 108, 225
+  orig: 128, 256
+  offset: 7, 12
+  index: -1
+partner17glow_00
+  rotate: false
+  xy: 227, 34
+  size: 124, 116
+  orig: 128, 128
+  offset: 4, 6
+  index: -1
+partner17houfa
+  rotate: true
+  xy: 2, 50
+  size: 97, 147
+  orig: 97, 147
+  offset: 0, 0
+  index: -1
+partner17piaodai01
+  rotate: 270
+  xy: 446, 3
+  size: 45, 77
+  orig: 45, 79
+  offset: 0, 2
+  index: -1
+partner17piaodai02
+  rotate: false
+  xy: 518, 4
+  size: 11, 59
+  orig: 11, 59
+  offset: 0, 0
+  index: -1
+partner17qianfa
+  rotate: 270
+  xy: 2, 11
+  size: 66, 71
+  orig: 66, 71
+  offset: 0, 0
+  index: -1
+partner17qunbai01
+  rotate: false
+  xy: 478, 31
+  size: 117, 94
+  orig: 117, 94
+  offset: 0, 0
+  index: -1
+partner17qunbai02
+  rotate: false
+  xy: 108, 46
+  size: 115, 101
+  orig: 115, 101
+  offset: 0, 0
+  index: -1
+partner17san01
+  rotate: false
+  xy: 2, 419
+  size: 167, 169
+  orig: 173, 176
+  offset: 3, 5
+  index: -1
+partner17san02
+  rotate: 270
+  xy: 777, 46
+  size: 169, 197
+  orig: 169, 197
+  offset: 0, 0
+  index: -1
+partner17sanbing
+  rotate: 270
+  xy: 854, 7
+  size: 71, 142
+  orig: 71, 142
+  offset: 0, 0
+  index: -1
+partner17shenti
+  rotate: 270
+  xy: 155, 8
+  size: 52, 61
+  orig: 52, 61
+  offset: 0, 0
+  index: -1
+partner17tou
+  rotate: true
+  xy: 353, 27
+  size: 123, 136
+  orig: 123, 136
+  offset: 0, 0
+  index: -1
+partner17youdabi
+  rotate: false
+  xy: 866, 21
+  size: 35, 56
+  orig: 35, 56
+  offset: 0, 0
+  index: -1
+partner17youdatui01
+  rotate: true
+  xy: 684, 8
+  size: 29, 57
+  orig: 29, 57
+  offset: 0, 0
+  index: -1
+partner17youxiaobi
+  rotate: false
+  xy: 810, 55
+  size: 89, 69
+  orig: 89, 71
+  offset: 0, 0
+  index: -1
+partner17youxiaotui01
+  rotate: false
+  xy: 201, 62
+  size: 23, 45
+  orig: 23, 45
+  offset: 0, 0
+  index: -1
+partner17zhongbai
+  rotate: false
+  xy: 805, 3
+  size: 26, 58
+  orig: 26, 58
+  offset: 0, 0
+  index: -1
+partner17zuodabi01
+  rotate: false
+  xy: 230, 279
+  size: 48, 82
+  orig: 48, 82
+  offset: 0, 0
+  index: -1
+partner17zuodatui01
+  rotate: true
+  xy: 743, 12
+  size: 25, 60
+  orig: 27, 61
+  offset: 1, 0
+  index: -1
+partner17zuodatui02
+  rotate: false
+  xy: 972, 138
+  size: 21, 61
+  orig: 21, 61
+  offset: 0, 0
+  index: -1
+partner17zuoxiaobi01
+  rotate: false
+  xy: 105, 94
+  size: 33, 42
+  orig: 33, 42
+  offset: 0, 0
+  index: -1
+partner17zuoxiaobi02
+  rotate: false
+  xy: 431, 8
+  size: 35, 40
+  orig: 35, 40
+  offset: 0, 0
+  index: -1
+partner17zuoxiaotui01
+  rotate: false
+  xy: 263, 315
+  size: 19, 46
+  orig: 21, 46
+  offset: 1, 0
+  index: -1
+partner17zuoxiaotui02
+  rotate: true
+  xy: 54, 119
+  size: 28, 51
+  orig: 28, 51
+  offset: 0, 0
+  index: -1
+yingzi
+  rotate: false
+  xy: 2, 371
+  size: 155, 46
+  orig: 155, 46
+  offset: 0, 0
+  index: -1

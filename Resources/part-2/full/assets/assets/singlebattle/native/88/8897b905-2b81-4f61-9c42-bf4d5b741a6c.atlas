@@ -1,0 +1,97 @@
+
+104101001atk.png
+size: 552,1012
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+texiao/1041/1041_taiji_00
+  rotate: false
+  xy: 269, 210
+  size: 263, 265
+  orig: 265, 265
+  offset: 0, 0
+  index: -1
+texiao/1041/1041_taiji_01
+  rotate: false
+  xy: 269, 477
+  size: 264, 265
+  orig: 265, 265
+  offset: 0, 0
+  index: -1
+texiao/1041/1041_taiji_02
+  rotate: false
+  xy: 2, 744
+  size: 265, 265
+  orig: 265, 265
+  offset: 0, 0
+  index: -1
+texiao/1041/1041_taiji_03
+  rotate: false
+  xy: 2, 477
+  size: 265, 265
+  orig: 265, 265
+  offset: 0, 0
+  index: -1
+texiao/1041/1041_taiji_04
+  rotate: false
+  xy: 2, 210
+  size: 265, 265
+  orig: 265, 265
+  offset: 0, 0
+  index: -1
+texiao/1041/1041_taiji_05
+  rotate: false
+  xy: 269, 744
+  size: 265, 265
+  orig: 265, 265
+  offset: 0, 0
+  index: -1
+texiao/1041/1041_taiji_06
+  rotate: false
+  xy: 2, 3
+  size: 259, 205
+  orig: 265, 265
+  offset: 0, 2
+  index: -1
+texiao/1041/1041sj_00
+  rotate: true
+  xy: 263, 2
+  size: 50, 168
+  orig: 50, 250
+  offset: 0, 56
+  index: -1
+texiao/1041/1041sj_01
+  rotate: true
+  xy: 263, 54
+  size: 50, 239
+  orig: 50, 250
+  offset: 0, 9
+  index: -1
+texiao/1041/1041sj_02
+  rotate: true
+  xy: 263, 106
+  size: 50, 244
+  orig: 50, 250
+  offset: 0, 6
+  index: -1
+texiao/1041/1041sj_03
+  rotate: true
+  xy: 263, 158
+  size: 50, 247
+  orig: 50, 250
+  offset: 0, 3
+  index: -1
+texiao/1041/1041sj_04
+  rotate: false
+  xy: 534, 235
+  size: 15, 240
+  orig: 50, 250
+  offset: 12, 10
+  index: -1
+texiao/1041/1041sj_05
+  rotate: false
+  xy: 512, 23
+  size: 7, 185
+  orig: 50, 250
+  offset: 16, 53
+  index: -1

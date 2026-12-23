@@ -1,0 +1,55 @@
+
+chuangjiao.png
+size: 1571,458
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+chuangjiao0001
+  rotate: true
+  xy: 1456, 74
+  size: 173, 95
+  orig: 235, 113
+  offset: 28, 11
+  index: -1
+chuangjiao0002
+  rotate: true
+  xy: 1456, 249
+  size: 207, 113
+  orig: 235, 113
+  offset: 14, 0
+  index: -1
+chuangjiao0003
+  rotate: false
+  xy: 1456, 30
+  size: 77, 42
+  orig: 235, 113
+  offset: 93, 39
+  index: -1
+chuangjiao0004
+  rotate: false
+  xy: 978, 4
+  size: 235, 8
+  orig: 235, 113
+  offset: 0, 60
+  index: -1
+guanji_1
+  rotate: true
+  xy: 491, 8
+  size: 448, 485
+  orig: 448, 485
+  offset: 0, 0
+  index: -1
+guanji_4
+  rotate: true
+  xy: 978, 14
+  size: 442, 476
+  orig: 445, 482
+  offset: 3, 1
+  index: -1
+guanji_5
+  rotate: true
+  xy: 2, 2
+  size: 454, 487
+  orig: 454, 487
+  offset: 0, 0
+  index: -1

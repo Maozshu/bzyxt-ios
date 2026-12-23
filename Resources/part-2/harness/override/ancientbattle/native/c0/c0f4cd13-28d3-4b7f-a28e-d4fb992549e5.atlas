@@ -1,0 +1,55 @@
+
+1198_st.png
+size: 512, 1024
+format: RGBA8888
+filter: Linear, Linear
+repeat: none
+jiuyangkuang_01
+  rotate: true
+  xy:  2, 2
+  size: 197, 257
+  orig: 219, 269
+  offset: 13, 8
+  index: -1
+jiuyangkuang_02
+  rotate: true
+  xy:  2, 201
+  size: 197, 251
+  orig: 219, 269
+  offset: 12, 10
+  index: -1
+jiuyangkuang_03
+  rotate: true
+  xy:  2, 599
+  size: 195, 241
+  orig: 219, 269
+  offset: 12, 20
+  index: -1
+jiuyangkuang_04
+  rotate: true
+  xy:  2, 400
+  size: 197, 245
+  orig: 219, 269
+  offset: 12, 16
+  index: -1
+jiuyangkuang_05
+  rotate: true
+  xy:  249, 404
+  size: 195, 241
+  orig: 219, 269
+  offset: 12, 20
+  index: -1
+jiuyangkuang_06
+  rotate: true
+  xy:  255, 203
+  size: 199, 245
+  orig: 219, 269
+  offset: 11, 16
+  index: -1
+jiuyangkuang_07
+  rotate: true
+  xy:  261, 2
+  size: 199, 245
+  orig: 219, 269
+  offset: 11, 16
+  index: -1

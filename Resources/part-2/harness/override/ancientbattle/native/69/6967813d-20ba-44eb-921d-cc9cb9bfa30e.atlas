@@ -1,0 +1,55 @@
+
+1023_st.png
+size: 512, 1024
+format: RGBA8888
+filter: Linear, Linear
+repeat: none
+blood03_00
+  rotate: false
+  xy:  2, 496
+  size: 316, 90
+  orig: 470, 188
+  offset: 154, 98
+  index: -1
+blood03_01
+  rotate: false
+  xy:  2, 260
+  size: 452, 106
+  orig: 470, 188
+  offset: 15, 76
+  index: -1
+blood03_02
+  rotate: false
+  xy:  2, 368
+  size: 432, 126
+  orig: 470, 188
+  offset: 34, 43
+  index: -1
+blood03_03
+  rotate: false
+  xy:  2, 2
+  size: 456, 132
+  orig: 470, 188
+  offset: 13, 41
+  index: -1
+blood03_04
+  rotate: false
+  xy:  2, 136
+  size: 452, 122
+  orig: 470, 188
+  offset: 14, 58
+  index: -1
+blood03_05
+  rotate: true
+  xy:  320, 496
+  size: 306, 76
+  orig: 470, 188
+  offset: 125, 89
+  index: -1
+blood03_06
+  rotate: false
+  xy:  460, 2
+  size: 40, 38
+  orig: 470, 188
+  offset: 384, 150
+  index: -1

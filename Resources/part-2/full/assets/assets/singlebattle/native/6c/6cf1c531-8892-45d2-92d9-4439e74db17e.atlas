@@ -1,0 +1,62 @@
+
+105901001atk.png
+size: 184,212
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+texiao/dagougun_jdazhao_1/dagougun_juezhao_02_12_00034
+  rotate: false
+  xy: 139, 122
+  size: 42, 89
+  orig: 100, 100
+  offset: 44, 3
+  index: -1
+texiao/dagougun_jdazhao_1/dagougun_juezhao_02_12_00035
+  rotate: false
+  xy: 79, 125
+  size: 58, 86
+  orig: 100, 100
+  offset: 29, 6
+  index: -1
+texiao/dagougun_jdazhao_1/dagougun_juezhao_02_12_00036
+  rotate: false
+  xy: 76, 30
+  size: 71, 86
+  orig: 100, 100
+  offset: 13, 6
+  index: -1
+texiao/dagougun_jdazhao_1/dagougun_juezhao_02_12_00037
+  rotate: false
+  xy: 0, 27
+  size: 74, 89
+  orig: 100, 100
+  offset: 11, 4
+  index: -1
+texiao/dagougun_jdazhao_1/dagougun_juezhao_02_12_00038
+  rotate: false
+  xy: 0, 118
+  size: 77, 93
+  orig: 100, 100
+  offset: 10, 3
+  index: -1
+texiao/dagougun_jdazhao_1/dagougun_juezhao_02_12_00039
+  rotate: true
+  xy: 149, 26
+  size: 46, 28
+  orig: 100, 100
+  offset: 10, 38
+  index: -1
+texiao/dagougun_jdazhao_1/dagougun_juezhao_02_12_00040
+  rotate: true
+  xy: 149, 74
+  size: 46, 32
+  orig: 100, 100
+  offset: 9, 38
+  index: -1
+texiao/dagougun_jdazhao_1/dagougun_juezhao_02_12_00041
+  rotate: true
+  xy: 76, 0
+  size: 28, 35
+  orig: 100, 100
+  offset: 9, 38
+  index: -1

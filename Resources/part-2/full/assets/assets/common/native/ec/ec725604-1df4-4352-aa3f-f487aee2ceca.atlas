@@ -1,0 +1,20 @@
+
+farewell.png
+size: 638,306
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+farewell_1
+  rotate: false
+  xy: 1, 1
+  size: 582, 304
+  orig: 582, 304
+  offset: 0, 0
+  index: -1
+farewell_2
+  rotate: false
+  xy: 585, 1
+  size: 52, 136
+  orig: 52, 136
+  offset: 0, 0
+  index: -1

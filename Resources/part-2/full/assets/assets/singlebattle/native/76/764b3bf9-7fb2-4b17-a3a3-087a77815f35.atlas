@@ -1,0 +1,139 @@
+
+1174atk.png
+size: 1944,628
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+jiugu_yan03_72
+  rotate: false
+  xy: 0, 324
+  size: 601, 303
+  orig: 686, 354
+  offset: 44, 17
+  index: -1
+jiugu_yan03_73
+  rotate: false
+  xy: 603, 354
+  size: 620, 273
+  orig: 686, 354
+  offset: 30, 22
+  index: -1
+jiugu_yan03_74
+  rotate: false
+  xy: 1225, 165
+  size: 569, 261
+  orig: 686, 354
+  offset: 42, 24
+  index: -1
+jiugu_yan03_75
+  rotate: false
+  xy: 603, 137
+  size: 555, 215
+  orig: 686, 354
+  offset: 46, 25
+  index: -1
+jiugu_yan03_76
+  rotate: false
+  xy: 1225, 428
+  size: 579, 199
+  orig: 686, 354
+  offset: 50, 25
+  index: -1
+jiugu_yan03_77
+  rotate: false
+  xy: 0, 128
+  size: 503, 194
+  orig: 686, 354
+  offset: 109, 25
+  index: -1
+jiugu_yan03_78
+  rotate: true
+  xy: 1806, 166
+  size: 461, 138
+  orig: 686, 354
+  offset: 151, 25
+  index: -1
+jiugu_yan03_79
+  rotate: false
+  xy: 505, 0
+  size: 382, 135
+  orig: 686, 354
+  offset: 166, 31
+  index: -1
+qshihuan_81
+  rotate: true
+  xy: 1160, 1
+  size: 162, 323
+  orig: 189, 394
+  offset: 14, 27
+  index: -1
+qshihuan_d_33
+  rotate: false
+  xy: 255, 8
+  size: 125, 118
+  orig: 144, 144
+  offset: 10, 14
+  index: -1
+qshihuan_d_34
+  rotate: false
+  xy: 1017, 17
+  size: 127, 118
+  orig: 144, 144
+  offset: 9, 14
+  index: -1
+qshihuan_d_35
+  rotate: false
+  xy: 889, 16
+  size: 126, 119
+  orig: 144, 144
+  offset: 9, 14
+  index: -1
+qshihuan_d_36
+  rotate: true
+  xy: 382, 2
+  size: 124, 118
+  orig: 144, 144
+  offset: 11, 14
+  index: -1
+qshihuan_d_37
+  rotate: false
+  xy: 126, 8
+  size: 127, 118
+  orig: 144, 144
+  offset: 9, 14
+  index: -1
+qshihuan_d_38
+  rotate: false
+  xy: 505, 204
+  size: 94, 118
+  orig: 144, 144
+  offset: 22, 14
+  index: -1
+qshihuan_d_39
+  rotate: false
+  xy: 1613, 44
+  size: 125, 119
+  orig: 144, 144
+  offset: 9, 13
+  index: -1
+qshihuan_d_40
+  rotate: true
+  xy: 1796, 37
+  size: 127, 119
+  orig: 144, 144
+  offset: 8, 13
+  index: -1
+qshihuan_d_41
+  rotate: false
+  xy: 1485, 44
+  size: 126, 119
+  orig: 144, 144
+  offset: 9, 13
+  index: -1
+qshihuan_d_42
+  rotate: false
+  xy: 0, 7
+  size: 124, 119
+  orig: 144, 144
+  offset: 9, 13
+  index: -1

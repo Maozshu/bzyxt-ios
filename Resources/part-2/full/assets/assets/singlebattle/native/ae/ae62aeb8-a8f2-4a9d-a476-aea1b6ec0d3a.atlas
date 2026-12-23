@@ -1,0 +1,83 @@
+
+162001001atk.png
+size: 508,292
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+mvyanwu_00
+  rotate: true
+  xy: 295, 3
+  size: 79, 124
+  orig: 85, 128
+  offset: 0, 0
+  index: -1
+mvyanwu_02
+  rotate: false
+  xy: 256, 166
+  size: 82, 124
+  orig: 85, 128
+  offset: 0, 0
+  index: -1
+mvyanwu_04
+  rotate: true
+  xy: 340, 84
+  size: 81, 122
+  orig: 85, 128
+  offset: 1, 0
+  index: -1
+mvyanwu_06
+  rotate: false
+  xy: 2, 165
+  size: 83, 125
+  orig: 85, 128
+  offset: 0, 0
+  index: -1
+mvyanwu_08
+  rotate: false
+  xy: 171, 167
+  size: 83, 123
+  orig: 85, 128
+  offset: 0, 0
+  index: -1
+mvyanwu_10
+  rotate: false
+  xy: 87, 165
+  size: 82, 125
+  orig: 85, 128
+  offset: 0, 0
+  index: -1
+mvyanwu_12
+  rotate: false
+  xy: 424, 168
+  size: 82, 122
+  orig: 85, 128
+  offset: 2, 0
+  index: -1
+mvyanwu_14
+  rotate: false
+  xy: 340, 167
+  size: 82, 123
+  orig: 85, 128
+  offset: 2, 0
+  index: -1
+mvyanwu_16
+  rotate: true
+  xy: 171, 83
+  size: 81, 122
+  orig: 85, 128
+  offset: 2, 0
+  index: -1
+mvyanwu_18
+  rotate: true
+  xy: 2, 82
+  size: 81, 122
+  orig: 85, 128
+  offset: 1, 0
+  index: -1
+shuiwen2
+  rotate: false
+  xy: 2, 21
+  size: 59, 59
+  orig: 64, 64
+  offset: 3, 2
+  index: -1

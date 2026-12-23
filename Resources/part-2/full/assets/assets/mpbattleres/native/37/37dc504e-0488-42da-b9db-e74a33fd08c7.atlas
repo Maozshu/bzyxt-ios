@@ -1,0 +1,27 @@
+
+Q125401001.png
+size: 140,208
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+texiao/bian_pugong0101_00017
+  rotate: false
+  xy: 2, 130
+  size: 133, 75
+  orig: 135, 80
+  offset: 2, 3
+  index: -1
+texiao/bian_pugong0101_00019
+  rotate: false
+  xy: 2, 57
+  size: 128, 71
+  orig: 135, 80
+  offset: 7, 7
+  index: -1
+texiao/bian_pugong0101_00021
+  rotate: false
+  xy: 2, 2
+  size: 127, 53
+  orig: 135, 80
+  offset: 6, 25
+  index: -1

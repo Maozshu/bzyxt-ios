@@ -1,0 +1,62 @@
+
+1045atk.png
+size: 680,680
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+texiao/1045/xuanbinghuti_00
+  rotate: true
+  xy: 0, 0
+  size: 210, 228
+  orig: 226, 240
+  offset: 8, 5
+  index: -1
+texiao/1045/xuanbinghuti_02
+  rotate: false
+  xy: 211, 450
+  size: 207, 230
+  orig: 226, 240
+  offset: 8, 5
+  index: -1
+texiao/1045/xuanbinghuti_04
+  rotate: false
+  xy: 0, 212
+  size: 208, 233
+  orig: 226, 240
+  offset: 8, 5
+  index: -1
+texiao/1045/xuanbinghuti_06
+  rotate: false
+  xy: 0, 447
+  size: 209, 233
+  orig: 226, 240
+  offset: 8, 5
+  index: -1
+texiao/1045/xuanbinghuti_08
+  rotate: false
+  xy: 210, 217
+  size: 209, 228
+  orig: 226, 240
+  offset: 8, 6
+  index: -1
+texiao/1045/xuanbinghuti_10
+  rotate: false
+  xy: 420, 452
+  size: 208, 228
+  orig: 226, 240
+  offset: 8, 5
+  index: -1
+texiao/1045/xuanbinghuti_12
+  rotate: false
+  xy: 421, 222
+  size: 208, 228
+  orig: 226, 240
+  offset: 8, 5
+  index: -1
+texiao/1045/xuanbinghuti_14
+  rotate: true
+  xy: 230, 6
+  size: 209, 228
+  orig: 226, 240
+  offset: 8, 5
+  index: -1

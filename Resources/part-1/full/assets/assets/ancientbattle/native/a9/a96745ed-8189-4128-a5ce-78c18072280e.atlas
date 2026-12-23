@@ -1,0 +1,13 @@
+
+1093_st.png
+size: 64, 256
+format: RGBA8888
+filter: Linear, Linear
+repeat: none
+zhuwang
+  rotate: true
+  xy:  2, 2
+  size: 183, 55
+  orig: 183, 55
+  offset: 0, 0
+  index: -1

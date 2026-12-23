@@ -1,0 +1,202 @@
+
+AJNF.png
+size: 488,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+AJNF
+  rotate: false
+  xy: 2, 3
+  size: 254, 251
+  orig: 256, 256
+  offset: 1, 4
+  index: -1
+a_1105_1
+  rotate: false
+  xy: 305, 2
+  size: 88, 49
+  orig: 188, 188
+  offset: 51, 39
+  index: -1
+a_1105_2
+  rotate: false
+  xy: 412, 206
+  size: 52, 48
+  orig: 188, 188
+  offset: 73, 69
+  index: -1
+a_1105_3
+  rotate: false
+  xy: 305, 155
+  size: 105, 99
+  orig: 188, 188
+  offset: 42, 57
+  index: -1
+kongfuboy_gebo11
+  rotate: false
+  xy: 258, 3
+  size: 3, 19
+  orig: 3, 19
+  offset: 0, 0
+  index: -1
+kongfuboy_gebo12
+  rotate: false
+  xy: 258, 3
+  size: 3, 19
+  orig: 3, 19
+  offset: 0, 0
+  index: -1
+kongfuboy_gebo21
+  rotate: false
+  xy: 258, 3
+  size: 3, 19
+  orig: 3, 19
+  offset: 0, 0
+  index: -1
+kongfuboy_gebo22
+  rotate: false
+  xy: 258, 3
+  size: 3, 19
+  orig: 3, 19
+  offset: 0, 0
+  index: -1
+kongfuboy_tui11
+  rotate: false
+  xy: 258, 3
+  size: 3, 19
+  orig: 3, 19
+  offset: 0, 0
+  index: -1
+kongfuboy_tui12
+  rotate: false
+  xy: 258, 3
+  size: 3, 19
+  orig: 3, 19
+  offset: 0, 0
+  index: -1
+kongfuboy_tui21
+  rotate: false
+  xy: 258, 3
+  size: 3, 19
+  orig: 3, 19
+  offset: 0, 0
+  index: -1
+kongfuboy_tui22
+  rotate: false
+  xy: 258, 3
+  size: 3, 19
+  orig: 3, 19
+  offset: 0, 0
+  index: -1
+kongfuboy_jiao1
+  rotate: true
+  xy: 406, 57
+  size: 3, 7
+  orig: 3, 7
+  offset: 0, 0
+  index: -1
+kongfuboy_jiao2
+  rotate: true
+  xy: 406, 57
+  size: 3, 7
+  orig: 3, 7
+  offset: 0, 0
+  index: -1
+kongfuboy_shou1
+  rotate: true
+  xy: 406, 57
+  size: 3, 7
+  orig: 3, 7
+  offset: 0, 0
+  index: -1
+kongfuboy_shou2
+  rotate: true
+  xy: 406, 57
+  size: 3, 7
+  orig: 3, 7
+  offset: 0, 0
+  index: -1
+kongfuboy_yifu1
+  rotate: true
+  xy: 456, 119
+  size: 35, 26
+  orig: 35, 26
+  offset: 0, 0
+  index: -1
+kongfuboy_yifu3
+  rotate: false
+  xy: 395, 4
+  size: 39, 49
+  orig: 41, 49
+  offset: 0, 0
+  index: -1
+kongfuboy_yifu5
+  rotate: false
+  xy: 436, 5
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+tongyongface
+  rotate: false
+  xy: 436, 5
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+kongfugirl_yifu2
+  rotate: true
+  xy: 406, 62
+  size: 37, 49
+  orig: 41, 49
+  offset: 2, 0
+  index: -1
+muzhuang
+  rotate: false
+  xy: 258, 24
+  size: 45, 230
+  orig: 45, 230
+  offset: 0, 0
+  index: -1
+nv_daku02
+  rotate: false
+  xy: 352, 105
+  size: 52, 48
+  orig: 188, 188
+  offset: 73, 69
+  index: -1
+nv_daku03
+  rotate: false
+  xy: 412, 156
+  size: 52, 48
+  orig: 188, 188
+  offset: 73, 69
+  index: -1
+nv_deyi
+  rotate: false
+  xy: 352, 55
+  size: 52, 48
+  orig: 188, 188
+  offset: 73, 69
+  index: -1
+nv_jianxiao
+  rotate: true
+  xy: 406, 101
+  size: 52, 48
+  orig: 188, 188
+  offset: 73, 69
+  index: -1
+nv_xiaozhang
+  rotate: true
+  xy: 436, 8
+  size: 52, 48
+  orig: 188, 188
+  offset: 73, 69
+  index: -1
+upxian
+  rotate: false
+  xy: 305, 53
+  size: 45, 100
+  orig: 56, 118
+  offset: 6, 7
+  index: -1

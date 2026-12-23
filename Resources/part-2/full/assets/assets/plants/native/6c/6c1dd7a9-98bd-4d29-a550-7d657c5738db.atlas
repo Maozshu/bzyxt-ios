@@ -1,0 +1,27 @@
+
+chonghaizz.png
+size: 172,68
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+chongzhongzi
+  rotate: true
+  xy: 132, 4
+  size: 61, 37
+  orig: 166, 150
+  offset: 54, 1
+  index: -1
+yeziyoumiao
+  rotate: false
+  xy: 69, 5
+  size: 61, 60
+  orig: 150, 150
+  offset: 46, 3
+  index: -1
+youmiaochonghai
+  rotate: false
+  xy: 2, 2
+  size: 65, 63
+  orig: 166, 150
+  offset: 52, 3
+  index: -1

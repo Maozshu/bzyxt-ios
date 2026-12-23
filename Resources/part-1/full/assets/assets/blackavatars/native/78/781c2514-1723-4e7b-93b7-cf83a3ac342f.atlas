@@ -1,0 +1,139 @@
+
+friend_partner25.png
+size: 980,132
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+anqi_tongyong
+  rotate: false
+  xy: 2, 83
+  size: 276, 47
+  orig: 276, 47
+  offset: 0, 0
+  index: -1
+anqi_tongyong_00
+  rotate: false
+  xy: 2, 22
+  size: 138, 24
+  orig: 138, 24
+  offset: 0, 0
+  index: -1
+friend_partner25_01
+  rotate: false
+  xy: 666, 3
+  size: 83, 82
+  orig: 83, 82
+  offset: 0, 0
+  index: -1
+friend_partner25_02
+  rotate: false
+  xy: 227, 15
+  size: 10, 18
+  orig: 10, 18
+  offset: 0, 0
+  index: -1
+friend_partner25_03
+  rotate: false
+  xy: 827, 14
+  size: 21, 64
+  orig: 21, 64
+  offset: 0, 0
+  index: -1
+friend_partner25_04
+  rotate: false
+  xy: 793, 31
+  size: 32, 47
+  orig: 32, 47
+  offset: 0, 0
+  index: -1
+friend_partner25_05
+  rotate: false
+  xy: 558, 12
+  size: 64, 25
+  orig: 64, 25
+  offset: 0, 0
+  index: -1
+friend_partner25_06
+  rotate: false
+  xy: 751, 4
+  size: 50, 29
+  orig: 50, 29
+  offset: 0, 0
+  index: -1
+friend_partner25_07
+  rotate: true
+  xy: 251, 7
+  size: 58, 94
+  orig: 58, 94
+  offset: 0, 0
+  index: -1
+friend_partner25_08
+  rotate: false
+  xy: 751, 35
+  size: 40, 43
+  orig: 40, 46
+  offset: 0, 0
+  index: -1
+friend_partner25_09
+  rotate: true
+  xy: 341, 6
+  size: 45, 85
+  orig: 45, 85
+  offset: 0, 0
+  index: -1
+friend_partner25_10
+  rotate: true
+  xy: 473, 6
+  size: 32, 83
+  orig: 33, 83
+  offset: 0, 0
+  index: -1
+friend_partner25_11
+  rotate: true
+  xy: 142, 15
+  size: 32, 83
+  orig: 33, 83
+  offset: 0, 0
+  index: -1
+friend_partner25_12
+  rotate: false
+  xy: 370, 4
+  size: 101, 70
+  orig: 101, 70
+  offset: 0, 0
+  index: -1
+line_00
+  rotate: true
+  xy: 767, 80
+  size: 50, 208
+  orig: 87, 256
+  offset: 18, 47
+  index: -1
+line_01
+  rotate: true
+  xy: 280, 79
+  size: 51, 227
+  orig: 87, 256
+  offset: 19, 0
+  index: -1
+line_02
+  rotate: true
+  xy: 509, 87
+  size: 43, 256
+  orig: 87, 256
+  offset: 24, 0
+  index: -1
+line_03
+  rotate: true
+  xy: 2, 48
+  size: 33, 256
+  orig: 87, 256
+  offset: 29, 0
+  index: -1
+yingzi
+  rotate: false
+  xy: 509, 39
+  size: 155, 46
+  orig: 155, 46
+  offset: 0, 0
+  index: -1

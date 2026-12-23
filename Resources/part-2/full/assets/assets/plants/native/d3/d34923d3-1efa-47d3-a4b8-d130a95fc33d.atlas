@@ -1,0 +1,20 @@
+
+chonghaimgym.png
+size: 120,68
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+moguyoumiao
+  rotate: false
+  xy: 69, 8
+  size: 48, 57
+  orig: 150, 150
+  offset: 53, 3
+  index: -1
+youmiaochonghai
+  rotate: false
+  xy: 2, 2
+  size: 65, 63
+  orig: 166, 150
+  offset: 52, 3
+  index: -1

@@ -1,0 +1,279 @@
+
+QshengboKS.png
+size: 128,944
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+liuguangmm1_00
+  rotate: false
+  xy: 125, 825
+  size: 1, 4
+  orig: 31, 62
+  offset: 9, 9
+  index: -1
+liuguangmm1_01
+  rotate: false
+  xy: 115, 534
+  size: 11, 13
+  orig: 31, 62
+  offset: 9, 6
+  index: -1
+liuguangmm1_02
+  rotate: false
+  xy: 115, 549
+  size: 9, 16
+  orig: 31, 62
+  offset: 9, 6
+  index: -1
+liuguangmm1_03
+  rotate: false
+  xy: 114, 342
+  size: 12, 21
+  orig: 31, 62
+  offset: 9, 4
+  index: -1
+liuguangmm1_04
+  rotate: false
+  xy: 81, 330
+  size: 13, 24
+  orig: 31, 62
+  offset: 9, 4
+  index: -1
+liuguangmm1_05
+  rotate: false
+  xy: 99, 335
+  size: 13, 28
+  orig: 31, 62
+  offset: 9, 3
+  index: -1
+liuguangmm1_06
+  rotate: false
+  xy: 63, 353
+  size: 16, 29
+  orig: 31, 62
+  offset: 6, 5
+  index: -1
+liuguangmm1_07
+  rotate: false
+  xy: 99, 365
+  size: 16, 30
+  orig: 31, 62
+  offset: 6, 4
+  index: -1
+liuguangmm1_08
+  rotate: false
+  xy: 81, 356
+  size: 16, 30
+  orig: 31, 62
+  offset: 6, 5
+  index: -1
+liuguangmm1_09
+  rotate: false
+  xy: 81, 388
+  size: 16, 35
+  orig: 31, 62
+  offset: 6, 3
+  index: -1
+liuguangmm1_10
+  rotate: false
+  xy: 63, 384
+  size: 16, 39
+  orig: 31, 62
+  offset: 6, 3
+  index: -1
+liuguangmm1_11
+  rotate: false
+  xy: 100, 397
+  size: 16, 40
+  orig: 31, 62
+  offset: 6, 5
+  index: -1
+liuguangmm1_12
+  rotate: false
+  xy: 115, 567
+  size: 9, 45
+  orig: 31, 62
+  offset: 13, 4
+  index: -1
+liuguangmm1_13
+  rotate: false
+  xy: 115, 614
+  size: 9, 47
+  orig: 31, 62
+  offset: 13, 5
+  index: -1
+liuguangmm1_14
+  rotate: false
+  xy: 100, 439
+  size: 13, 53
+  orig: 31, 62
+  offset: 9, 3
+  index: -1
+liuguangmm1_15
+  rotate: false
+  xy: 109, 772
+  size: 14, 57
+  orig: 31, 62
+  offset: 8, 2
+  index: -1
+liuguangmm1_16
+  rotate: false
+  xy: 109, 714
+  size: 14, 56
+  orig: 31, 62
+  offset: 8, 4
+  index: -1
+liuguangmm1_17
+  rotate: false
+  xy: 100, 550
+  size: 13, 54
+  orig: 31, 62
+  offset: 8, 6
+  index: -1
+liuguangmm1_18
+  rotate: false
+  xy: 109, 663
+  size: 16, 49
+  orig: 31, 62
+  offset: 8, 5
+  index: -1
+liuguangmm1_19
+  rotate: false
+  xy: 109, 831
+  size: 16, 52
+  orig: 31, 62
+  offset: 8, 3
+  index: -1
+liuguangmm1_20
+  rotate: false
+  xy: 109, 885
+  size: 16, 54
+  orig: 31, 62
+  offset: 8, 4
+  index: -1
+liuguangmm1_21
+  rotate: false
+  xy: 100, 494
+  size: 13, 54
+  orig: 31, 62
+  offset: 8, 5
+  index: -1
+liuguangmm1_22
+  rotate: false
+  xy: 100, 606
+  size: 13, 55
+  orig: 31, 62
+  offset: 8, 4
+  index: -1
+yinbo_00
+  rotate: true
+  xy: 58, 5
+  size: 77, 66
+  orig: 124, 93
+  offset: 24, 3
+  index: -1
+yinbo_01
+  rotate: true
+  xy: 63, 163
+  size: 77, 62
+  orig: 124, 93
+  offset: 24, 8
+  index: -1
+yinbo_02
+  rotate: true
+  xy: 2, 239
+  size: 77, 59
+  orig: 124, 93
+  offset: 24, 12
+  index: -1
+yinbo_03
+  rotate: true
+  xy: 2, 160
+  size: 77, 57
+  orig: 124, 93
+  offset: 24, 16
+  index: -1
+yinbo_04
+  rotate: true
+  xy: 2, 81
+  size: 77, 54
+  orig: 124, 93
+  offset: 24, 20
+  index: -1
+yinbo_05
+  rotate: true
+  xy: 2, 2
+  size: 77, 52
+  orig: 124, 93
+  offset: 24, 24
+  index: -1
+yinbo_06
+  rotate: true
+  xy: 61, 84
+  size: 77, 55
+  orig: 124, 93
+  offset: 24, 22
+  index: -1
+yinbo_07
+  rotate: true
+  xy: 63, 242
+  size: 86, 60
+  orig: 124, 93
+  offset: 19, 18
+  index: -1
+yinbo_08
+  rotate: false
+  xy: 2, 425
+  size: 96, 66
+  orig: 124, 93
+  offset: 14, 14
+  index: -1
+yinbo_09
+  rotate: false
+  xy: 2, 713
+  size: 105, 71
+  orig: 124, 93
+  offset: 10, 10
+  index: -1
+yinbo_10
+  rotate: false
+  xy: 2, 493
+  size: 96, 69
+  orig: 124, 93
+  offset: 14, 14
+  index: -1
+yinbo_11
+  rotate: false
+  xy: 2, 786
+  size: 105, 74
+  orig: 124, 93
+  offset: 10, 10
+  index: -1
+yinbo_12
+  rotate: false
+  xy: 2, 564
+  size: 96, 71
+  orig: 124, 93
+  offset: 14, 14
+  index: -1
+yinbo_13
+  rotate: false
+  xy: 2, 862
+  size: 105, 77
+  orig: 124, 93
+  offset: 10, 10
+  index: -1
+yinbo_14
+  rotate: false
+  xy: 2, 637
+  size: 96, 74
+  orig: 124, 93
+  offset: 14, 14
+  index: -1
+yinbo_15
+  rotate: true
+  xy: 2, 318
+  size: 105, 59
+  orig: 124, 93
+  offset: 10, 10
+  index: -1

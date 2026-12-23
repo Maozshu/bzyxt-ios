@@ -1,0 +1,132 @@
+
+Xiuhuatx1.png
+size: 569,569
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+texiao/anqi_jiantou
+  rotate: false
+  xy: 2, 551
+  size: 200, 16
+  orig: 200, 40
+  offset: 0, 13
+  index: -1
+texiao/anqi_jiantou_19
+  rotate: false
+  xy: 2, 500
+  size: 469, 21
+  orig: 602, 41
+  offset: 64, 11
+  index: -1
+texiao/anqi_jiantou_20
+  rotate: false
+  xy: 2, 477
+  size: 490, 21
+  orig: 602, 41
+  offset: 54, 11
+  index: -1
+texiao/anqi_jiantou_21
+  rotate: false
+  xy: 2, 454
+  size: 512, 21
+  orig: 602, 41
+  offset: 43, 11
+  index: -1
+texiao/anqi_jiantou_22
+  rotate: false
+  xy: 2, 431
+  size: 534, 21
+  orig: 602, 41
+  offset: 32, 11
+  index: -1
+texiao/anqi_jiantou_23
+  rotate: false
+  xy: 2, 408
+  size: 555, 21
+  orig: 602, 41
+  offset: 22, 11
+  index: -1
+texiao/anqiquan_00
+  rotate: true
+  xy: 147, 152
+  size: 113, 156
+  orig: 120, 160
+  offset: 7, 4
+  index: -1
+texiao/anqiquan_01
+  rotate: true
+  xy: 216, 267
+  size: 100, 156
+  orig: 120, 160
+  offset: 20, 4
+  index: -1
+texiao/anqiquan_02
+  rotate: true
+  xy: 2, 222
+  size: 102, 143
+  orig: 120, 160
+  offset: 4, 13
+  index: -1
+texiao/commonline1_14
+  rotate: false
+  xy: 418, 523
+  size: 149, 44
+  orig: 212, 51
+  offset: 38, 4
+  index: -1
+texiao/commonline1_15
+  rotate: false
+  xy: 2, 326
+  size: 212, 41
+  orig: 212, 51
+  offset: 0, 5
+  index: -1
+texiao/commonline1_16
+  rotate: false
+  xy: 2, 369
+  size: 212, 37
+  orig: 212, 51
+  offset: 0, 7
+  index: -1
+texiao/commonline1_17
+  rotate: false
+  xy: 216, 369
+  size: 212, 37
+  orig: 212, 51
+  offset: 0, 7
+  index: -1
+texiao/commonline1_18
+  rotate: false
+  xy: 204, 531
+  size: 212, 36
+  orig: 212, 51
+  offset: 0, 8
+  index: -1
+texiao/xiuhuazhen_beiji0001
+  rotate: false
+  xy: 430, 317
+  size: 98, 89
+  orig: 140, 140
+  offset: 25, 28
+  index: -1
+texiao/xiuhuazhen_beiji0002
+  rotate: false
+  xy: 374, 206
+  size: 116, 109
+  orig: 140, 140
+  offset: 15, 18
+  index: -1
+texiao/xiuhuazhen_beiji0003
+  rotate: false
+  xy: 2, 90
+  size: 134, 130
+  orig: 140, 140
+  offset: 6, 8
+  index: -1
+texiao/xiuhuazhen_beiji0004
+  rotate: false
+  xy: 305, 73
+  size: 135, 131
+  orig: 140, 140
+  offset: 5, 7
+  index: -1

@@ -1,0 +1,90 @@
+
+Sjiyun.png
+size: 120,32
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+jiyunjy0001
+  rotate: false
+  xy: 2, 16
+  size: 38, 12
+  orig: 40, 16
+  offset: 0, 1
+  index: -1
+jiyunjy0002
+  rotate: false
+  xy: 2, 16
+  size: 38, 12
+  orig: 40, 16
+  offset: 0, 1
+  index: -1
+jiyunjy0003
+  rotate: false
+  xy: 81, 15
+  size: 34, 13
+  orig: 40, 16
+  offset: 2, 1
+  index: -1
+jiyunjy0004
+  rotate: false
+  xy: 81, 15
+  size: 34, 13
+  orig: 40, 16
+  offset: 2, 1
+  index: -1
+jiyunjy0005
+  rotate: false
+  xy: 42, 16
+  size: 37, 12
+  orig: 40, 16
+  offset: 1, 2
+  index: -1
+jiyunjy0006
+  rotate: false
+  xy: 42, 16
+  size: 37, 12
+  orig: 40, 16
+  offset: 1, 2
+  index: -1
+jiyunjy0007
+  rotate: false
+  xy: 2, 2
+  size: 38, 12
+  orig: 40, 16
+  offset: 2, 3
+  index: -1
+jiyunjy0008
+  rotate: false
+  xy: 2, 2
+  size: 38, 12
+  orig: 40, 16
+  offset: 2, 3
+  index: -1
+jiyunjy0009
+  rotate: false
+  xy: 42, 2
+  size: 37, 12
+  orig: 40, 16
+  offset: 1, 3
+  index: -1
+jiyunjy0010
+  rotate: false
+  xy: 42, 2
+  size: 37, 12
+  orig: 40, 16
+  offset: 1, 3
+  index: -1
+jiyunjy0012
+  rotate: false
+  xy: 81, 2
+  size: 34, 11
+  orig: 40, 16
+  offset: 1, 3
+  index: -1
+jiyunjy0011
+  rotate: false
+  xy: 81, 2
+  size: 34, 11
+  orig: 40, 16
+  offset: 1, 3
+  index: -1

@@ -1,0 +1,83 @@
+
+1023qg.png
+size: 344,344
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+she_00
+  rotate: false
+  xy: 152, 39
+  size: 31, 176
+  orig: 75, 200
+  offset: 20, 20
+  index: -1
+she_01
+  rotate: false
+  xy: 218, 41
+  size: 28, 174
+  orig: 75, 200
+  offset: 22, 22
+  index: -1
+she_02
+  rotate: false
+  xy: 185, 40
+  size: 31, 175
+  orig: 75, 200
+  offset: 22, 21
+  index: -1
+she_03
+  rotate: false
+  xy: 2, 41
+  size: 36, 174
+  orig: 75, 200
+  offset: 19, 22
+  index: -1
+she_04
+  rotate: false
+  xy: 116, 44
+  size: 34, 171
+  orig: 75, 200
+  offset: 21, 25
+  index: -1
+she_05
+  rotate: false
+  xy: 280, 172
+  size: 31, 170
+  orig: 75, 200
+  offset: 23, 26
+  index: -1
+she_06
+  rotate: false
+  xy: 313, 171
+  size: 29, 171
+  orig: 75, 200
+  offset: 23, 25
+  index: -1
+she_07
+  rotate: false
+  xy: 248, 169
+  size: 30, 173
+  orig: 75, 200
+  offset: 21, 23
+  index: -1
+she_08
+  rotate: false
+  xy: 79, 43
+  size: 35, 172
+  orig: 75, 200
+  offset: 18, 24
+  index: -1
+she_09
+  rotate: false
+  xy: 40, 43
+  size: 37, 172
+  orig: 75, 200
+  offset: 19, 24
+  index: -1
+wudu_00
+  rotate: false
+  xy: 2, 217
+  size: 219, 125
+  orig: 235, 150
+  offset: 15, 8
+  index: -1

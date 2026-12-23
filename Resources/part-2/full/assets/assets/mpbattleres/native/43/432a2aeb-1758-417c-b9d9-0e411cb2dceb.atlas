@@ -1,0 +1,97 @@
+
+Taixin.png
+size: 360,24
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+aixin0001
+  rotate: false
+  xy: 326, 4
+  size: 15, 17
+  orig: 37, 23
+  offset: 20, 3
+  index: -1
+aixin0002
+  rotate: false
+  xy: 201, 4
+  size: 26, 17
+  orig: 37, 23
+  offset: 9, 3
+  index: -1
+aixin0003
+  rotate: false
+  xy: 229, 3
+  size: 26, 18
+  orig: 37, 23
+  offset: 9, 3
+  index: -1
+aixin0004
+  rotate: false
+  xy: 2, 2
+  size: 31, 19
+  orig: 37, 23
+  offset: 4, 2
+  index: -1
+aixin0005
+  rotate: false
+  xy: 135, 4
+  size: 31, 17
+  orig: 37, 23
+  offset: 4, 3
+  index: -1
+aixin0006
+  rotate: false
+  xy: 101, 4
+  size: 32, 17
+  orig: 37, 23
+  offset: 3, 3
+  index: -1
+aixin0007
+  rotate: false
+  xy: 285, 4
+  size: 22, 17
+  orig: 37, 23
+  offset: 13, 3
+  index: -1
+aixin0008
+  rotate: false
+  xy: 257, 4
+  size: 26, 17
+  orig: 37, 23
+  offset: 9, 3
+  index: -1
+aixin0009
+  rotate: false
+  xy: 168, 4
+  size: 31, 17
+  orig: 37, 23
+  offset: 4, 3
+  index: -1
+aixin0010
+  rotate: false
+  xy: 35, 2
+  size: 31, 19
+  orig: 37, 23
+  offset: 4, 2
+  index: -1
+aixin0011
+  rotate: false
+  xy: 68, 2
+  size: 31, 19
+  orig: 37, 23
+  offset: 4, 2
+  index: -1
+aixin0012
+  rotate: false
+  xy: 343, 4
+  size: 15, 17
+  orig: 37, 23
+  offset: 20, 3
+  index: -1
+aixin0013
+  rotate: false
+  xy: 309, 4
+  size: 15, 17
+  orig: 37, 23
+  offset: 20, 3
+  index: -1

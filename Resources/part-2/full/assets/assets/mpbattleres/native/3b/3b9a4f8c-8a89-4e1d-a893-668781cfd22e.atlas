@@ -1,0 +1,20 @@
+
+Szhaxin.png
+size: 24,28
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ffz
+  rotate: true
+  xy: 2, 2
+  size: 3, 18
+  orig: 9, 20
+  offset: 3, 1
+  index: -1
+zax
+  rotate: false
+  xy: 2, 7
+  size: 17, 16
+  orig: 31, 31
+  offset: 7, 8
+  index: -1

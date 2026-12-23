@@ -1,0 +1,104 @@
+
+1801atk.png
+size: 836,184
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ruyi_atktx1_2_04
+  rotate: false
+  xy: 148, 7
+  size: 95, 175
+  orig: 210, 185
+  offset: 115, 0
+  index: -1
+ruyi_atktx1_2_05
+  rotate: false
+  xy: 390, 79
+  size: 95, 103
+  orig: 210, 185
+  offset: 115, 0
+  index: -1
+ruyi_atktx1_2_06
+  rotate: true
+  xy: 742, 37
+  size: 60, 50
+  orig: 210, 185
+  offset: 150, 0
+  index: -1
+ruyi_gunl_01
+  rotate: false
+  xy: 676, 14
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+ruyidi1
+  rotate: false
+  xy: 390, 13
+  size: 137, 65
+  orig: 137, 65
+  offset: 0, 0
+  index: -1
+ruyidi3
+  rotate: true
+  xy: 529, 14
+  size: 168, 46
+  orig: 171, 48
+  offset: 2, 1
+  index: -1
+ruyidi4
+  rotate: false
+  xy: 577, 3
+  size: 87, 29
+  orig: 92, 34
+  offset: 0, 0
+  index: -1
+ruyijingubang
+  rotate: true
+  xy: 323, 7
+  size: 175, 65
+  orig: 177, 66
+  offset: 2, 1
+  index: -1
+ruyijingubang2
+  rotate: true
+  xy: 245, 8
+  size: 174, 76
+  orig: 176, 77
+  offset: 2, 0
+  index: -1
+ruyilan1
+  rotate: false
+  xy: 577, 34
+  size: 118, 148
+  orig: 118, 148
+  offset: 0, 0
+  index: -1
+ruyilan2
+  rotate: false
+  xy: 769, 4
+  size: 61, 92
+  orig: 61, 92
+  offset: 0, 0
+  index: -1
+ruyilan3
+  rotate: false
+  xy: 680, 80
+  size: 88, 100
+  orig: 88, 100
+  offset: 0, 0
+  index: -1
+ruyilan4
+  rotate: false
+  xy: 759, 99
+  size: 56, 79
+  orig: 56, 79
+  offset: 0, 0
+  index: -1
+ruyilan5
+  rotate: false
+  xy: 2, 22
+  size: 145, 161
+  orig: 145, 161
+  offset: 0, 0
+  index: -1

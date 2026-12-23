@@ -1,0 +1,90 @@
+
+friend_partner22.png
+size: 324,188
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+partner22_fadai
+  rotate: 180
+  xy: 226, 13
+  size: 47, 90
+  orig: 47, 90
+  offset: 0, 0
+  index: -1
+partner22_qunzi
+  rotate: true
+  xy: 159, 3
+  size: 74, 67
+  orig: 74, 70
+  offset: 0, 3
+  index: -1
+partner22_shanzi
+  rotate: false
+  xy: 196, 141
+  size: 76, 44
+  orig: 77, 46
+  offset: 1, 0
+  index: -1
+partner22_shenti
+  rotate: true
+  xy: 177, 76
+  size: 69, 66
+  orig: 69, 66
+  offset: 0, 0
+  index: -1
+partner22_tdou
+  rotate: false
+  xy: 2, 57
+  size: 92, 128
+  orig: 92, 128
+  offset: 0, 0
+  index: -1
+partner22_xiuzi
+  rotate: false
+  xy: 258, 105
+  size: 42, 49
+  orig: 42, 49
+  offset: 0, 0
+  index: -1
+partner22_youdabi
+  rotate: true
+  xy: 274, 156
+  size: 23, 46
+  orig: 23, 46
+  offset: 0, 0
+  index: -1
+partner22_zhuangshi
+  rotate: false
+  xy: 304, 4
+  size: 13, 39
+  orig: 13, 39
+  offset: 0, 0
+  index: -1
+partner22_zuodabi
+  rotate: false
+  xy: 279, 64
+  size: 26, 42
+  orig: 26, 42
+  offset: 0, 0
+  index: -1
+partner22_zuoxiaobi
+  rotate: 270
+  xy: 262, 4
+  size: 58, 43
+  orig: 58, 43
+  offset: 0, 0
+  index: -1
+partner32jianf_00
+  rotate: true
+  xy: 96, 73
+  size: 112, 79
+  orig: 128, 128
+  offset: 3, 1
+  index: -1
+yingzi
+  rotate: false
+  xy: 2, 9
+  size: 155, 46
+  orig: 155, 46
+  offset: 0, 0
+  index: -1

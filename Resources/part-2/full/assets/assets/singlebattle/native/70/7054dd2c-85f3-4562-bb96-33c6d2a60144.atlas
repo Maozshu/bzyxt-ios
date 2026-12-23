@@ -1,0 +1,167 @@
+
+127401001atk.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+texiao/qin_bowen0001
+  rotate: false
+  xy: 790, 123
+  size: 54, 20
+  orig: 200, 200
+  offset: 57, 64
+  index: -1
+texiao/qin_bowen0003
+  rotate: true
+  xy: 169, 2
+  size: 150, 151
+  orig: 200, 200
+  offset: 25, 25
+  index: -1
+texiao/qin_bowen0004
+  rotate: false
+  xy: 169, 154
+  size: 164, 165
+  orig: 200, 200
+  offset: 18, 18
+  index: -1
+texiao/qin_bowen0006
+  rotate: false
+  xy: 2, 502
+  size: 196, 195
+  orig: 200, 200
+  offset: 2, 3
+  index: -1
+texiao/qin_bowen0008
+  rotate: false
+  xy: 335, 164
+  size: 167, 156
+  orig: 200, 200
+  offset: 11, 23
+  index: -1
+texiao/qin_bowen0010
+  rotate: true
+  xy: 2, 5
+  size: 142, 153
+  orig: 200, 200
+  offset: 8, 31
+  index: -1
+texiao/qin_bowen0012
+  rotate: false
+  xy: 504, 290
+  size: 31, 30
+  orig: 200, 200
+  offset: 128, 108
+  index: -1
+texiao/wdtg_28
+  rotate: false
+  xy: 790, 112
+  size: 63, 9
+  orig: 64, 14
+  offset: 1, 2
+  index: -1
+texiao/wdtg_29_00000
+  rotate: false
+  xy: 729, 323
+  size: 178, 177
+  orig: 181, 179
+  offset: 3, 0
+  index: -1
+texiao/wdtg_29_00001
+  rotate: false
+  xy: 548, 145
+  size: 179, 176
+  orig: 181, 179
+  offset: 2, 0
+  index: -1
+texiao/wdtg_29_00002
+  rotate: false
+  xy: 368, 322
+  size: 178, 178
+  orig: 181, 179
+  offset: 2, 0
+  index: -1
+texiao/wdtg_29_00003
+  rotate: false
+  xy: 729, 145
+  size: 178, 176
+  orig: 181, 179
+  offset: 2, 0
+  index: -1
+texiao/wdtg_29_00004
+  rotate: false
+  xy: 548, 323
+  size: 179, 177
+  orig: 181, 179
+  offset: 1, 0
+  index: -1
+texiao/wdtg_29_00005
+  rotate: false
+  xy: 185, 322
+  size: 181, 178
+  orig: 181, 179
+  offset: 0, 0
+  index: -1
+texiao/wdtg_29_00006
+  rotate: true
+  xy: 200, 502
+  size: 181, 179
+  orig: 181, 179
+  offset: 0, 0
+  index: -1
+texiao/wdtg_29_00007
+  rotate: true
+  xy: 381, 502
+  size: 181, 179
+  orig: 181, 179
+  offset: 0, 0
+  index: -1
+texiao/wdtg_29_00008
+  rotate: true
+  xy: 562, 502
+  size: 181, 179
+  orig: 181, 179
+  offset: 0, 0
+  index: -1
+texiao/wdtg_29_00009
+  rotate: true
+  xy: 743, 502
+  size: 181, 179
+  orig: 181, 179
+  offset: 0, 0
+  index: -1
+texiao/wdtg_29_00010
+  rotate: false
+  xy: 2, 321
+  size: 181, 179
+  orig: 181, 179
+  offset: 0, 0
+  index: -1
+texiao/wdtg_29_00011
+  rotate: false
+  xy: 2, 149
+  size: 165, 170
+  orig: 181, 179
+  offset: 16, 0
+  index: -1
+texiao/wdtg_29_00012
+  rotate: false
+  xy: 335, 6
+  size: 165, 156
+  orig: 181, 179
+  offset: 16, 7
+  index: -1
+texiao/wdtg_29_00013
+  rotate: false
+  xy: 502, 4
+  size: 142, 139
+  orig: 181, 179
+  offset: 16, 24
+  index: -1
+texiao/wdtg_29_00014
+  rotate: false
+  xy: 646, 4
+  size: 142, 139
+  orig: 181, 179
+  offset: 16, 24
+  index: -1

@@ -1,0 +1,209 @@
+
+pull_list.png
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+paper_a_en
+  rotate: false
+  xy: 1146, 33
+  size: 312, 94
+  orig: 315, 100
+  offset: 1, 0
+  index: -1
+paper_a_z
+  rotate: false
+  xy: 808, 407
+  size: 315, 100
+  orig: 315, 100
+  offset: 0, 0
+  index: -1
+paper_b_en
+  rotate: false
+  xy: 1311, 129
+  size: 303, 94
+  orig: 315, 100
+  offset: 6, 1
+  index: -1
+paper_b_z
+  rotate: false
+  xy: 829, 23
+  size: 315, 100
+  orig: 315, 100
+  offset: 0, 0
+  index: -1
+pull_list_man_hand1_1
+  rotate: false
+  xy: 529, 136
+  size: 193, 402
+  orig: 213, 412
+  offset: 20, 7
+  index: -1
+pull_list_man_hand1_2
+  rotate: false
+  xy: 2, 426
+  size: 68, 155
+  orig: 68, 155
+  offset: 0, 0
+  index: -1
+pull_list_man_hand1_3
+  rotate: false
+  xy: 148, 120
+  size: 68, 144
+  orig: 68, 144
+  offset: 0, 0
+  index: -1
+pull_list_man_hand1_4
+  rotate: false
+  xy: 101, 426
+  size: 57, 156
+  orig: 57, 156
+  offset: 0, 0
+  index: -1
+pull_list_man_hand1_5
+  rotate: false
+  xy: 697, 292
+  size: 44, 119
+  orig: 44, 119
+  offset: 0, 0
+  index: -1
+pull_list_man_hand2
+  rotate: 270
+  xy: 12, 144
+  size: 437, 544
+  orig: 437, 545
+  offset: 0, 1
+  index: -1
+pull_list_man_hand2_Y
+  rotate: true
+  xy: 2, 583
+  size: 437, 542
+  orig: 437, 545
+  offset: 0, 3
+  index: -1
+pull_list_paper_1
+  rotate: true
+  xy: 559, 539
+  size: 501, 695
+  orig: 501, 695
+  offset: 0, 0
+  index: -1
+pull_list_paper_2
+  rotate: true
+  xy: 559, 539
+  size: 501, 695
+  orig: 501, 695
+  offset: 0, 0
+  index: -1
+pull_list_paper_1_Y
+  rotate: false
+  xy: 2, 1022
+  size: 555, 748
+  orig: 555, 748
+  offset: 0, 0
+  index: -1
+pull_list_paper_2_Y
+  rotate: false
+  xy: 1094, 1074
+  size: 501, 695
+  orig: 501, 695
+  offset: 0, 0
+  index: -1
+pull_list_paper_3
+  rotate: true
+  xy: 96, 3
+  size: 533, 730
+  orig: 533, 730
+  offset: 0, 0
+  index: -1
+pull_list_paper_3_2
+  rotate: false
+  xy: 527, 257
+  size: 40, 77
+  orig: 40, 77
+  offset: 0, 0
+  index: -1
+pull_list_paper_3_2_Y
+  rotate: false
+  xy: 2, 156
+  size: 40, 77
+  orig: 40, 77
+  offset: 0, 0
+  index: -1
+pull_list_paper_3_Y
+  rotate: false
+  xy: 559, 1041
+  size: 533, 728
+  orig: 533, 730
+  offset: 0, 0
+  index: -1
+pull_list_paper_zhedang
+  rotate: false
+  xy: 36, 376
+  size: 66, 77
+  orig: 66, 77
+  offset: 0, 0
+  index: -1
+pull_list_paper_zhedang_Y
+  rotate: false
+  xy: 445, 297
+  size: 66, 76
+  orig: 66, 77
+  offset: 0, 1
+  index: -1
+pull_list_woman_hand1_1
+  rotate: false
+  xy: 369, 18
+  size: 147, 278
+  orig: 147, 279
+  offset: 0, 1
+  index: -1
+pull_list_woman_hand1_2
+  rotate: false
+  xy: 487, 171
+  size: 38, 125
+  orig: 38, 125
+  offset: 0, 0
+  index: -1
+pull_list_woman_hand1_3
+  rotate: false
+  xy: 57, 455
+  size: 48, 124
+  orig: 48, 124
+  offset: 0, 0
+  index: -1
+pull_list_woman_hand1_4
+  rotate: false
+  xy: 151, 443
+  size: 50, 131
+  orig: 50, 131
+  offset: 0, 0
+  index: -1
+pull_list_woman_hand1_5
+  rotate: false
+  xy: 216, 69
+  size: 59, 99
+  orig: 59, 99
+  offset: 0, 0
+  index: -1
+pull_list_woman_hand1_6
+  rotate: false
+  xy: 488, 336
+  size: 53, 131
+  orig: 53, 131
+  offset: 0, 0
+  index: -1
+pull_list_woman_hand2
+  rotate: true
+  xy: 950, 126
+  size: 437, 477
+  orig: 457, 478
+  offset: 20, 1
+  index: -1
+pull_list_woman_hand2_Y
+  rotate: false
+  xy: 1256, 564
+  size: 456, 476
+  orig: 457, 478
+  offset: 1, 1
+  index: -1

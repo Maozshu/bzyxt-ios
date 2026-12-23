@@ -1,0 +1,265 @@
+
+105801001atk.png
+size: 1008,212
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+texiao/dagougun_jdazhao_1/dagougun_02pugong_2_00020
+  rotate: false
+  xy: 122, 0
+  size: 31, 10
+  orig: 100, 100
+  offset: 5, 39
+  index: -1
+texiao/dagougun_jdazhao_1/dagougun_02pugong_2_00021
+  rotate: false
+  xy: 76, 21
+  size: 39, 10
+  orig: 100, 100
+  offset: 5, 39
+  index: -1
+texiao/dagougun_jdazhao_1/dagougun_02pugong_2_00022
+  rotate: false
+  xy: 76, 0
+  size: 44, 10
+  orig: 100, 100
+  offset: 5, 39
+  index: -1
+texiao/dagougun_jdazhao_1/dagougun_02pugong_2_00023
+  rotate: false
+  xy: 359, 1
+  size: 58, 11
+  orig: 100, 100
+  offset: 5, 38
+  index: -1
+texiao/dagougun_jdazhao_1/dagougun_02pugong_2_00024
+  rotate: false
+  xy: 699, 0
+  size: 58, 17
+  orig: 100, 100
+  offset: 17, 34
+  index: -1
+texiao/dagougun_jdazhao_1/dagougun_02pugong_2_00025
+  rotate: false
+  xy: 896, 30
+  size: 47, 17
+  orig: 100, 100
+  offset: 28, 34
+  index: -1
+texiao/dagougun_jdazhao_1/dagougun_02pugong_2_00026
+  rotate: false
+  xy: 896, 11
+  size: 46, 17
+  orig: 100, 100
+  offset: 29, 34
+  index: -1
+texiao/dagougun_jdazhao_1/dagougun_02pugong_2_00027
+  rotate: false
+  xy: 618, 0
+  size: 46, 15
+  orig: 100, 100
+  offset: 29, 35
+  index: -1
+texiao/dagougun_jdazhao_1/dagougun_02pugong_2_00032
+  rotate: false
+  xy: 212, 54
+  size: 67, 69
+  orig: 100, 100
+  offset: 14, 16
+  index: -1
+texiao/dagougun_jdazhao_1/dagougun_02pugong_2_00033
+  rotate: true
+  xy: 547, 0
+  size: 58, 69
+  orig: 100, 100
+  offset: 20, 16
+  index: -1
+texiao/dagougun_jdazhao_1/dagougun_02pugong_2_00034
+  rotate: true
+  xy: 289, 2
+  size: 53, 68
+  orig: 100, 100
+  offset: 21, 17
+  index: -1
+texiao/dagougun_jdazhao_1/dagougun_02pugong_2_00035
+  rotate: true
+  xy: 780, 12
+  size: 44, 68
+  orig: 100, 100
+  offset: 20, 17
+  index: -1
+texiao/dagougun_jdazhao_1/goudaopo_1_00000
+  rotate: false
+  xy: 0, 124
+  size: 166, 86
+  orig: 192, 90
+  offset: 9, 4
+  index: -1
+texiao/dagougun_jdazhao_1/goudaopo_1_00001
+  rotate: false
+  xy: 168, 125
+  size: 134, 85
+  orig: 192, 90
+  offset: 41, 5
+  index: -1
+texiao/dagougun_jdazhao_1/goudaopo_1_00002
+  rotate: false
+  xy: 304, 126
+  size: 130, 84
+  orig: 192, 90
+  offset: 45, 6
+  index: -1
+texiao/dagougun_jdazhao_1/goudaopo_1_00003
+  rotate: false
+  xy: 564, 132
+  size: 127, 78
+  orig: 192, 90
+  offset: 48, 12
+  index: -1
+texiao/dagougun_jdazhao_1/goudaopo_1_00004
+  rotate: false
+  xy: 436, 129
+  size: 126, 81
+  orig: 192, 90
+  offset: 49, 9
+  index: -1
+texiao/dagougun_jdazhao_1/goudaopo_1_00005
+  rotate: false
+  xy: 693, 128
+  size: 113, 82
+  orig: 192, 90
+  offset: 63, 8
+  index: -1
+texiao/dagougun_jdazhao_1/goudaopo_1_00006
+  rotate: false
+  xy: 808, 129
+  size: 114, 81
+  orig: 192, 90
+  offset: 62, 9
+  index: -1
+texiao/dagougun_jdazhao_1/goudaopo_1_00007
+  rotate: false
+  xy: 120, 12
+  size: 75, 57
+  orig: 192, 90
+  offset: 101, 31
+  index: -1
+texiao/dagougun_jdazhao_1/goudaopo_1_00008
+  rotate: false
+  xy: 850, 14
+  size: 44, 42
+  orig: 192, 90
+  offset: 134, 42
+  index: -1
+texiao/dagougun_jdazhao_1/zhakai_00001
+  rotate: false
+  xy: 0, 33
+  size: 118, 36
+  orig: 128, 128
+  offset: 9, 32
+  index: -1
+texiao/dagougun_jdazhao_1/zhakai_00002
+  rotate: false
+  xy: 0, 78
+  size: 115, 44
+  orig: 128, 128
+  offset: 7, 32
+  index: -1
+texiao/dagougun_jdazhao_1/zhakai_00003
+  rotate: false
+  xy: 674, 59
+  size: 109, 67
+  orig: 128, 128
+  offset: 10, 32
+  index: -1
+texiao/dagougun_jdazhao_1/zhakai_00004
+  rotate: false
+  xy: 436, 58
+  size: 109, 69
+  orig: 128, 128
+  offset: 10, 32
+  index: -1
+texiao/dagougun_jdazhao_1/zhakai_00005
+  rotate: false
+  xy: 564, 60
+  size: 108, 70
+  orig: 128, 128
+  offset: 12, 31
+  index: -1
+texiao/dagougun_jdazhao_1/zhakai_00006
+  rotate: true
+  xy: 924, 102
+  size: 108, 72
+  orig: 128, 128
+  offset: 12, 31
+  index: -1
+texiao/dagougun_jdazhao_1/zhakai_00007
+  rotate: false
+  xy: 808, 58
+  size: 102, 69
+  orig: 128, 128
+  offset: 11, 34
+  index: -1
+texiao/dagougun_jdazhao_1/zhakai_00008
+  rotate: false
+  xy: 304, 57
+  size: 102, 67
+  orig: 128, 128
+  offset: 11, 34
+  index: -1
+texiao/dagougun_jdazhao_1/zhakai_00009
+  rotate: false
+  xy: 117, 71
+  size: 93, 51
+  orig: 128, 128
+  offset: 19, 36
+  index: -1
+texiao/dagougun_jdazhao_1/zhakai_00010
+  rotate: false
+  xy: 912, 49
+  size: 93, 51
+  orig: 128, 128
+  offset: 19, 36
+  index: -1
+texiao/dagougun_jdazhao_1/zhakai_00011
+  rotate: false
+  xy: 197, 11
+  size: 90, 41
+  orig: 128, 128
+  offset: 22, 36
+  index: -1
+texiao/dagougun_jdazhao_1/zhakai_00012
+  rotate: false
+  xy: 359, 14
+  size: 86, 41
+  orig: 128, 128
+  offset: 22, 36
+  index: -1
+texiao/dagougun_jdazhao_1/zhakai_00013
+  rotate: false
+  xy: 699, 19
+  size: 79, 38
+  orig: 128, 128
+  offset: 28, 36
+  index: -1
+texiao/dagougun_jdazhao_1/zhakai_00014
+  rotate: false
+  xy: 447, 16
+  size: 80, 40
+  orig: 128, 128
+  offset: 28, 35
+  index: -1
+texiao/dagougun_jdazhao_1/zhakai_00015
+  rotate: false
+  xy: 618, 17
+  size: 79, 40
+  orig: 128, 128
+  offset: 28, 36
+  index: -1
+texiao/dagougun_jdazhao_1/zhakai_00016
+  rotate: false
+  xy: 0, 3
+  size: 74, 28
+  orig: 128, 128
+  offset: 31, 47
+  index: -1

@@ -1,0 +1,90 @@
+
+1263atk.png
+size: 436,156
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+texiao/1263/1263jietou_00
+  rotate: true
+  xy: 209, 1
+  size: 36, 33
+  orig: 77, 60
+  offset: 22, 1
+  index: -1
+texiao/1263/1263jietou_01
+  rotate: true
+  xy: 381, 5
+  size: 73, 55
+  orig: 77, 60
+  offset: 4, 1
+  index: -1
+texiao/1263/1263jietou_02
+  rotate: true
+  xy: 381, 80
+  size: 75, 55
+  orig: 77, 60
+  offset: 2, 4
+  index: -1
+texiao/1263/1263jietou_03
+  rotate: true
+  xy: 323, 78
+  size: 77, 54
+  orig: 77, 60
+  offset: 0, 6
+  index: -1
+texiao/1263/1263sj_00
+  rotate: false
+  xy: 269, 67
+  size: 52, 88
+  orig: 77, 154
+  offset: 14, 3
+  index: -1
+texiao/1263/1263sj_01
+  rotate: false
+  xy: 145, 24
+  size: 62, 131
+  orig: 77, 154
+  offset: 9, 6
+  index: -1
+texiao/1263/1263sj_02
+  rotate: false
+  xy: 72, 17
+  size: 71, 138
+  orig: 77, 154
+  offset: 5, 10
+  index: -1
+texiao/1263/1263sj_03
+  rotate: false
+  xy: 0, 15
+  size: 70, 140
+  orig: 77, 154
+  offset: 3, 10
+  index: -1
+texiao/1263/1263sj_04
+  rotate: false
+  xy: 209, 39
+  size: 58, 116
+  orig: 77, 154
+  offset: 7, 21
+  index: -1
+texiao/1263/1263sj_05
+  rotate: true
+  xy: 318, 3
+  size: 62, 61
+  orig: 77, 154
+  offset: 4, 41
+  index: -1
+texiao/1263/1263sj_06
+  rotate: false
+  xy: 269, 2
+  size: 47, 63
+  orig: 77, 154
+  offset: 21, 50
+  index: -1
+texiao/1263/1263sj_07
+  rotate: true
+  xy: 145, 0
+  size: 22, 57
+  orig: 77, 154
+  offset: 45, 53
+  index: -1

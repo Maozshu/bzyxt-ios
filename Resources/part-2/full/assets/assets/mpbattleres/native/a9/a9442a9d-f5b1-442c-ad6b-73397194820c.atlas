@@ -1,0 +1,62 @@
+
+Tzhax.png
+size: 224,24
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/xunhuan_xin0013
+  rotate: true
+  xy: 136, 3
+  size: 18, 31
+  orig: 34, 42
+  offset: 11, 3
+  index: -1
+images/xunhuan_xin0014
+  rotate: true
+  xy: 2, 2
+  size: 19, 31
+  orig: 34, 42
+  offset: 10, 3
+  index: -1
+images/xunhuan_xin0015
+  rotate: true
+  xy: 35, 2
+  size: 19, 31
+  orig: 34, 42
+  offset: 10, 3
+  index: -1
+images/xunhuan_xin0016
+  rotate: true
+  xy: 68, 3
+  size: 18, 32
+  orig: 34, 42
+  offset: 11, 3
+  index: -1
+images/xunhuan_xin0017
+  rotate: true
+  xy: 102, 3
+  size: 18, 32
+  orig: 34, 42
+  offset: 11, 3
+  index: -1
+images/xunhuan_xin0018
+  rotate: false
+  xy: 169, 4
+  size: 17, 17
+  orig: 34, 42
+  offset: 12, 3
+  index: -1
+images/xunhuan_xin0019
+  rotate: false
+  xy: 188, 4
+  size: 17, 17
+  orig: 34, 42
+  offset: 12, 3
+  index: -1
+images/xunhuan_xin0020
+  rotate: true
+  xy: 207, 4
+  size: 17, 15
+  orig: 34, 42
+  offset: 12, 4
+  index: -1

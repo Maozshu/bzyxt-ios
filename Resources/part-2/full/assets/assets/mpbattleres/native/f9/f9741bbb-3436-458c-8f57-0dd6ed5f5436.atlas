@@ -1,0 +1,174 @@
+
+Qzlsdc.png
+size: 112,480
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+qi0001
+  rotate: false
+  xy: 79, 301
+  size: 31, 57
+  orig: 90, 150
+  offset: 44, 77
+  index: -1
+qi0002
+  rotate: true
+  xy: 2, 188
+  size: 36, 53
+  orig: 90, 150
+  offset: 37, 79
+  index: -1
+qi0003
+  rotate: true
+  xy: 2, 152
+  size: 34, 50
+  orig: 90, 150
+  offset: 38, 81
+  index: -1
+qi0004
+  rotate: false
+  xy: 57, 147
+  size: 52, 47
+  orig: 90, 150
+  offset: 32, 83
+  index: -1
+qi0005
+  rotate: false
+  xy: 61, 196
+  size: 48, 44
+  orig: 90, 150
+  offset: 33, 84
+  index: -1
+qi0006
+  rotate: false
+  xy: 2, 109
+  size: 46, 41
+  orig: 90, 150
+  offset: 35, 86
+  index: -1
+qi0007
+  rotate: false
+  xy: 50, 103
+  size: 42, 42
+  orig: 90, 150
+  offset: 37, 86
+  index: -1
+qi0008
+  rotate: false
+  xy: 2, 2
+  size: 36, 33
+  orig: 90, 150
+  offset: 40, 90
+  index: -1
+qi0009
+  rotate: true
+  xy: 80, 66
+  size: 35, 30
+  orig: 90, 150
+  offset: 40, 92
+  index: -1
+qi0010
+  rotate: true
+  xy: 80, 66
+  size: 35, 30
+  orig: 90, 150
+  offset: 40, 92
+  index: -1
+qi0011
+  rotate: false
+  xy: 41, 69
+  size: 37, 32
+  orig: 90, 150
+  offset: 36, 91
+  index: -1
+qi0012
+  rotate: false
+  xy: 2, 37
+  size: 37, 32
+  orig: 90, 150
+  offset: 36, 89
+  index: -1
+qi0013
+  rotate: false
+  xy: 79, 30
+  size: 31, 34
+  orig: 90, 150
+  offset: 39, 86
+  index: -1
+qi0014
+  rotate: false
+  xy: 41, 31
+  size: 36, 36
+  orig: 90, 150
+  offset: 36, 86
+  index: -1
+qi0015
+  rotate: false
+  xy: 41, 31
+  size: 36, 36
+  orig: 90, 150
+  offset: 36, 86
+  index: -1
+qi0016
+  rotate: true
+  xy: 2, 71
+  size: 36, 37
+  orig: 90, 150
+  offset: 37, 86
+  index: -1
+qi0017
+  rotate: false
+  xy: 94, 450
+  size: 13, 25
+  orig: 90, 150
+  offset: 50, 97
+  index: -1
+qi0018
+  rotate: true
+  xy: 2, 226
+  size: 34, 57
+  orig: 90, 150
+  offset: 28, 50
+  index: -1
+qi0019
+  rotate: false
+  xy: 67, 242
+  size: 42, 57
+  orig: 90, 150
+  offset: 21, 41
+  index: -1
+qi0020
+  rotate: true
+  xy: 2, 262
+  size: 43, 63
+  orig: 90, 150
+  offset: 20, 34
+  index: -1
+qi0021
+  rotate: true
+  xy: 2, 307
+  size: 51, 75
+  orig: 90, 150
+  offset: 12, 21
+  index: -1
+qi0022
+  rotate: true
+  xy: 2, 360
+  size: 56, 86
+  orig: 90, 150
+  offset: 7, 10
+  index: -1
+qi0023
+  rotate: true
+  xy: 2, 418
+  size: 57, 90
+  orig: 90, 150
+  offset: 6, 8
+  index: -1
+qi0024
+  rotate: true
+  xy: 90, 378
+  size: 38, 19
+  orig: 90, 150
+  offset: 27, 71
+  index: -1

@@ -1,0 +1,48 @@
+
+Qths.png
+size: 480,88
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+daoguang0001
+  rotate: false
+  xy: 450, 61
+  size: 25, 22
+  orig: 103, 103
+  offset: 10, 78
+  index: -1
+daoguang0002
+  rotate: false
+  xy: 378, 5
+  size: 70, 78
+  orig: 103, 103
+  offset: 29, 12
+  index: -1
+daoguang0003
+  rotate: false
+  xy: 293, 2
+  size: 83, 81
+  orig: 103, 103
+  offset: 18, 9
+  index: -1
+daoguang0004
+  rotate: false
+  xy: 2, 6
+  size: 98, 77
+  orig: 103, 103
+  offset: 2, 10
+  index: -1
+daoguang0005
+  rotate: false
+  xy: 102, 10
+  size: 95, 73
+  orig: 103, 103
+  offset: 2, 9
+  index: -1
+daoguang0006
+  rotate: false
+  xy: 199, 17
+  size: 92, 66
+  orig: 103, 103
+  offset: 3, 10
+  index: -1

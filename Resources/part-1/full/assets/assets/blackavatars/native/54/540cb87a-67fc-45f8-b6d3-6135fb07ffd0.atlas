@@ -1,0 +1,146 @@
+
+friend_partner30.png
+size: 256,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+2130_1_daoguang0002
+  rotate: false
+  xy: 117, 181
+  size: 98, 110
+  orig: 130, 130
+  offset: 6, 15
+  index: -1
+2130_1_daoguang0003
+  rotate: false
+  xy: 0, 400
+  size: 117, 106
+  orig: 130, 130
+  offset: 8, 14
+  index: -1
+2130_1_daoguang0004
+  rotate: false
+  xy: 0, 293
+  size: 117, 105
+  orig: 130, 130
+  offset: 8, 14
+  index: -1
+2130_1_daoguang0005
+  rotate: false
+  xy: 0, 188
+  size: 115, 103
+  orig: 130, 130
+  offset: 8, 15
+  index: -1
+2130_1_daoguang0006
+  rotate: false
+  xy: 0, 90
+  size: 114, 96
+  orig: 130, 130
+  offset: 8, 14
+  index: -1
+partner30_beilou
+  rotate: true
+  xy: 0, 20
+  size: 68, 94
+  orig: 68, 95
+  offset: 0, 0
+  index: -1
+partner30_qunbai
+  rotate: true
+  xy: 189, 15
+  size: 74, 66
+  orig: 74, 66
+  offset: 0, 0
+  index: -1
+partner30_san01
+  rotate: false
+  xy: 119, 407
+  size: 88, 92
+  orig: 88, 92
+  offset: 0, 0
+  index: -1
+partner30_san02
+  rotate: true
+  xy: 96, 0
+  size: 70, 91
+  orig: 70, 91
+  offset: 0, 0
+  index: -1
+partner30_shenti
+  rotate: false
+  xy: 200, 288
+  size: 50, 67
+  orig: 50, 67
+  offset: 0, 0
+  index: -1
+partner30_tou
+  rotate: false
+  xy: 116, 72
+  size: 94, 107
+  orig: 94, 107
+  offset: 0, 0
+  index: -1
+partner30_youdabi
+  rotate: false
+  xy: 209, 457
+  size: 21, 50
+  orig: 21, 52
+  offset: 0, 2
+  index: -1
+partner30_youjiao
+  rotate: false
+  xy: 208, 95
+  size: 28, 41
+  orig: 28, 41
+  offset: 0, 0
+  index: -1
+partner30_zuojiao
+  rotate: false
+  xy: 208, 95
+  size: 28, 41
+  orig: 28, 41
+  offset: 0, 0
+  index: -1
+partner30_youjiao01
+  rotate: false
+  xy: 217, 202
+  size: 32, 36
+  orig: 32, 36
+  offset: 0, 0
+  index: -1
+partner30_youshou
+  rotate: false
+  xy: 189, 14
+  size: 20, 15
+  orig: 20, 16
+  offset: 0, 0
+  index: -1
+partner30_youxiaobi
+  rotate: false
+  xy: 200, 138
+  size: 40, 54
+  orig: 40, 54
+  offset: 0, 0
+  index: -1
+partner30_zuodabi
+  rotate: false
+  xy: 217, 240
+  size: 21, 46
+  orig: 21, 46
+  offset: 0, 0
+  index: -1
+partner30_zuoxiaobi
+  rotate: false
+  xy: 200, 356
+  size: 41, 74
+  orig: 41, 74
+  offset: 0, 0
+  index: -1
+partner32jianf_00
+  rotate: true
+  xy: 119, 293
+  size: 112, 79
+  orig: 128, 128
+  offset: 3, 1
+  index: -1

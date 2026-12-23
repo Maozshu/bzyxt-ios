@@ -1,0 +1,90 @@
+
+Q113101001.png
+size: 512,84
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fsg_00
+  rotate: false
+  xy: 184, 3
+  size: 23, 20
+  orig: 60, 50
+  offset: 19, 10
+  index: -1
+fsg_01
+  rotate: true
+  xy: 463, 34
+  size: 45, 35
+  orig: 60, 50
+  offset: 8, 7
+  index: -1
+fsg_02
+  rotate: true
+  xy: 425, 31
+  size: 48, 36
+  orig: 60, 50
+  offset: 7, 6
+  index: -1
+fsg_03
+  rotate: true
+  xy: 386, 30
+  size: 49, 37
+  orig: 60, 50
+  offset: 6, 6
+  index: -1
+fsg_04
+  rotate: true
+  xy: 266, 28
+  size: 51, 39
+  orig: 60, 50
+  offset: 5, 5
+  index: -1
+fsg_05
+  rotate: true
+  xy: 184, 25
+  size: 54, 39
+  orig: 60, 50
+  offset: 3, 5
+  index: -1
+fsg_06
+  rotate: true
+  xy: 347, 28
+  size: 51, 37
+  orig: 60, 50
+  offset: 4, 7
+  index: -1
+fsg_07
+  rotate: true
+  xy: 307, 27
+  size: 52, 38
+  orig: 60, 50
+  offset: 4, 7
+  index: -1
+fsg_08
+  rotate: true
+  xy: 225, 25
+  size: 54, 39
+  orig: 60, 50
+  offset: 3, 6
+  index: -1
+fsg_09
+  rotate: false
+  xy: 463, 2
+  size: 46, 30
+  orig: 60, 50
+  offset: 4, 16
+  index: -1
+fsg_10
+  rotate: false
+  xy: 386, 2
+  size: 45, 26
+  orig: 60, 50
+  offset: 3, 16
+  index: -1
+qishang
+  rotate: false
+  xy: 2, 4
+  size: 180, 75
+  orig: 225, 150
+  offset: 7, 40
+  index: -1

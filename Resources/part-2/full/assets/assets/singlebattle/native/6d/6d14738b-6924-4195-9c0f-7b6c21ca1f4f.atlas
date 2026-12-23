@@ -1,0 +1,279 @@
+
+1619atk.png
+size: 884,884
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Baijue01
+  rotate: false
+  xy: 647, 39
+  size: 133, 64
+  orig: 223, 148
+  offset: 0, 21
+  index: -1
+Baijue02
+  rotate: false
+  xy: 550, 247
+  size: 145, 86
+  orig: 223, 148
+  offset: 0, 0
+  index: -1
+Baijue03
+  rotate: false
+  xy: 622, 631
+  size: 221, 112
+  orig: 223, 148
+  offset: 0, 11
+  index: -1
+Baijue04
+  rotate: false
+  xy: 622, 745
+  size: 207, 137
+  orig: 223, 148
+  offset: 0, 11
+  index: -1
+Baijue05
+  rotate: false
+  xy: 224, 623
+  size: 227, 88
+  orig: 262, 103
+  offset: 34, 2
+  index: -1
+Baijue06
+  rotate: false
+  xy: 377, 356
+  size: 173, 103
+  orig: 262, 103
+  offset: 0, 0
+  index: -1
+Baijuwe01_18
+  rotate: true
+  xy: 784, 500
+  size: 129, 98
+  orig: 240, 189
+  offset: 16, 0
+  index: -1
+Baijuwe01_19
+  rotate: false
+  xy: 369, 11
+  size: 144, 104
+  orig: 240, 189
+  offset: 16, 1
+  index: -1
+Baijuwe01_20
+  rotate: false
+  xy: 2, 194
+  size: 193, 159
+  orig: 240, 189
+  offset: 16, 3
+  index: -1
+Baijuwe01_21
+  rotate: false
+  xy: 427, 724
+  size: 193, 158
+  orig: 240, 189
+  offset: 16, 4
+  index: -1
+Baijuwe01_22
+  rotate: false
+  xy: 2, 355
+  size: 194, 176
+  orig: 240, 189
+  offset: 4, 10
+  index: -1
+Baijuwe01_23
+  rotate: false
+  xy: 2, 708
+  size: 220, 174
+  orig: 240, 189
+  offset: 4, 12
+  index: -1
+Baijuwe01_24
+  rotate: false
+  xy: 224, 713
+  size: 201, 169
+  orig: 240, 189
+  offset: 28, 5
+  index: -1
+Baijuwe01_25
+  rotate: false
+  xy: 2, 533
+  size: 203, 173
+  orig: 240, 189
+  offset: 28, 5
+  index: -1
+Baijuwe01_26
+  rotate: false
+  xy: 198, 335
+  size: 177, 173
+  orig: 240, 189
+  offset: 53, 5
+  index: -1
+Baijuwe01_27
+  rotate: false
+  xy: 197, 194
+  size: 136, 139
+  orig: 240, 189
+  offset: 63, 6
+  index: -1
+Baijuwe01_28
+  rotate: false
+  xy: 647, 105
+  size: 140, 140
+  orig: 240, 189
+  offset: 60, 6
+  index: -1
+Baijuwe01_29
+  rotate: false
+  xy: 369, 117
+  size: 143, 141
+  orig: 240, 189
+  offset: 60, 5
+  index: -1
+Baijuwe01_30
+  rotate: false
+  xy: 453, 584
+  size: 146, 138
+  orig: 240, 189
+  offset: 59, 2
+  index: -1
+Baijuwe01_31
+  rotate: true
+  xy: 514, 121
+  size: 124, 131
+  orig: 240, 189
+  offset: 82, 1
+  index: -1
+Baijuwe01_32
+  rotate: false
+  xy: 754, 369
+  size: 124, 129
+  orig: 240, 189
+  offset: 82, 1
+  index: -1
+Baijuwe01_33
+  rotate: true
+  xy: 515, 12
+  size: 107, 130
+  orig: 240, 189
+  offset: 89, 0
+  index: -1
+Baimang001
+  rotate: false
+  xy: 725, 264
+  size: 102, 71
+  orig: 160, 86
+  offset: 20, 0
+  index: -1
+Baimang002
+  rotate: true
+  xy: 789, 166
+  size: 96, 54
+  orig: 160, 86
+  offset: 26, 21
+  index: -1
+Baimang003
+  rotate: false
+  xy: 647, 11
+  size: 152, 26
+  orig: 160, 86
+  offset: 8, 54
+  index: -1
+Baimang004
+  rotate: true
+  xy: 831, 752
+  size: 130, 29
+  orig: 160, 86
+  offset: 0, 55
+  index: -1
+Baimang005
+  rotate: false
+  xy: 725, 337
+  size: 121, 30
+  orig: 160, 86
+  offset: 12, 52
+  index: -1
+Baimang006
+  rotate: true
+  xy: 335, 206
+  size: 127, 26
+  orig: 160, 86
+  offset: 6, 58
+  index: -1
+Baitou01
+  rotate: true
+  xy: 725, 370
+  size: 52, 27
+  orig: 52, 27
+  offset: 0, 0
+  index: -1
+Baitou02
+  rotate: false
+  xy: 395, 592
+  size: 35, 29
+  orig: 35, 29
+  offset: 0, 0
+  index: -1
+Bjuwe0_35
+  rotate: false
+  xy: 576, 424
+  size: 176, 82
+  orig: 201, 129
+  offset: 7, 0
+  index: -1
+Bjuwe0_36
+  rotate: true
+  xy: 252, 7
+  size: 185, 115
+  orig: 201, 129
+  offset: 7, 0
+  index: -1
+Bjuwe0_37
+  rotate: true
+  xy: 126, 3
+  size: 189, 124
+  orig: 201, 129
+  offset: 7, 0
+  index: -1
+Bjuwe0_38
+  rotate: true
+  xy: 2, 2
+  size: 190, 122
+  orig: 201, 129
+  offset: 7, 3
+  index: -1
+Bjuwe0_39
+  rotate: false
+  xy: 601, 508
+  size: 181, 121
+  orig: 201, 129
+  offset: 7, 2
+  index: -1
+Bjuwe0_40
+  rotate: false
+  xy: 395, 461
+  size: 179, 121
+  orig: 201, 129
+  offset: 7, 3
+  index: -1
+Bjuwe0_41
+  rotate: false
+  xy: 207, 510
+  size: 186, 111
+  orig: 201, 129
+  offset: 7, 3
+  index: -1
+Bjuwe0_42
+  rotate: false
+  xy: 552, 335
+  size: 171, 87
+  orig: 201, 129
+  offset: 7, 0
+  index: -1
+Bjuwe0_43
+  rotate: false
+  xy: 377, 260
+  size: 171, 94
+  orig: 201, 129
+  offset: 7, 0
+  index: -1

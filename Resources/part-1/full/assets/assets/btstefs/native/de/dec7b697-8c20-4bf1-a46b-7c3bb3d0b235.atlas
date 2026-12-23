@@ -1,0 +1,27 @@
+
+2264_eff.png
+size: 320,948
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Qjgfm_bf2_01
+  rotate: false
+  xy: 2, 630
+  size: 316, 316
+  orig: 325, 325
+  offset: 4, 3
+  index: -1
+Qjgfm_bf3_01
+  rotate: false
+  xy: 2, 2
+  size: 311, 311
+  orig: 325, 325
+  offset: 7, 6
+  index: -1
+Qjgfm_bf_01
+  rotate: false
+  xy: 2, 315
+  size: 316, 313
+  orig: 325, 325
+  offset: 4, 4
+  index: -1

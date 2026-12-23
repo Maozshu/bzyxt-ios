@@ -1,0 +1,13 @@
+
+chengshu_3929.png
+size: 156,152
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+mozhimogu_02
+  rotate: false
+  xy: 2, 2
+  size: 150, 148
+  orig: 150, 150
+  offset: 0, 2
+  index: -1

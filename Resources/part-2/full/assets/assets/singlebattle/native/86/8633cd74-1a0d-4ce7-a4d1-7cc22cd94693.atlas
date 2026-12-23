@@ -1,0 +1,104 @@
+
+GunBasetx2.png
+size: 660,660
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+texiao/gangmenggun/gangmeng_pugong1102_00026
+  rotate: false
+  xy: 363, 55
+  size: 175, 47
+  orig: 390, 102
+  offset: 10, 13
+  index: -1
+texiao/gangmenggun/gangmeng_pugong1102_00027
+  rotate: false
+  xy: 397, 181
+  size: 252, 38
+  orig: 390, 102
+  offset: 14, 19
+  index: -1
+texiao/gangmenggun/gangmeng_pugong1102_00028
+  rotate: false
+  xy: 358, 603
+  size: 298, 53
+  orig: 390, 102
+  offset: 19, 9
+  index: -1
+texiao/gangmenggun/gangmeng_pugong1102_00029
+  rotate: true
+  xy: 86, 26
+  size: 342, 79
+  orig: 390, 102
+  offset: 23, 7
+  index: -1
+texiao/gangmenggun/gangmeng_pugong1102_00030
+  rotate: false
+  xy: 2, 569
+  size: 354, 87
+  orig: 390, 102
+  offset: 29, 5
+  index: -1
+texiao/gangmenggun/gangmeng_pugong1102_00031
+  rotate: true
+  xy: 2, 23
+  size: 345, 82
+  orig: 390, 102
+  offset: 45, 8
+  index: -1
+texiao/gangmenggun/gangmeng_pugong1102_00032
+  rotate: false
+  xy: 397, 104
+  size: 187, 75
+  orig: 390, 102
+  offset: 183, 12
+  index: -1
+texiao/quangedang_sj_00
+  rotate: false
+  xy: 540, 6
+  size: 112, 96
+  orig: 240, 210
+  offset: 46, 50
+  index: -1
+texiao/quangedang_sj_01
+  rotate: false
+  xy: 167, 6
+  size: 194, 147
+  orig: 240, 210
+  offset: 19, 37
+  index: -1
+texiao/quangedang_sj_02
+  rotate: true
+  xy: 239, 353
+  size: 214, 164
+  orig: 240, 210
+  offset: 12, 29
+  index: -1
+texiao/quangedang_sj_03
+  rotate: false
+  xy: 405, 221
+  size: 231, 184
+  orig: 240, 210
+  offset: 6, 17
+  index: -1
+texiao/quangedang_sj_04
+  rotate: false
+  xy: 2, 370
+  size: 235, 197
+  orig: 240, 210
+  offset: 5, 6
+  index: -1
+texiao/quangedang_sj_05
+  rotate: false
+  xy: 405, 407
+  size: 230, 194
+  orig: 240, 210
+  offset: 7, 6
+  index: -1
+texiao/quangedang_sj_06
+  rotate: false
+  xy: 167, 155
+  size: 228, 196
+  orig: 240, 210
+  offset: 7, 3
+  index: -1

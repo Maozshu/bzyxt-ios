@@ -1,0 +1,174 @@
+
+Qqingtianyizhu.png
+size: 512,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+d0001
+  rotate: false
+  xy: 2, 406
+  size: 104, 104
+  orig: 107, 105
+  offset: 1, 0
+  index: -1
+d0002
+  rotate: false
+  xy: 2, 300
+  size: 104, 104
+  orig: 107, 105
+  offset: 1, 0
+  index: -1
+q_0001_2
+  rotate: 180
+  xy: 139, 278
+  size: 68, 101
+  orig: 68, 101
+  offset: 0, 0
+  index: -1
+q_0003_4
+  rotate: true
+  xy: 2, 187
+  size: 111, 94
+  orig: 111, 94
+  offset: 0, 0
+  index: -1
+q_0005_6
+  rotate: false
+  xy: 220, 235
+  size: 54, 82
+  orig: 54, 82
+  offset: 0, 0
+  index: -1
+q_0007_8
+  rotate: true
+  xy: 98, 192
+  size: 106, 64
+  orig: 106, 64
+  offset: 0, 0
+  index: -1
+ruyi_stone_01
+  rotate: true
+  xy: 227, 452
+  size: 58, 44
+  orig: 77, 77
+  offset: 10, 4
+  index: -1
+ruyi_stone_02
+  rotate: false
+  xy: 161, 386
+  size: 60, 56
+  orig: 77, 77
+  offset: 9, 4
+  index: -1
+ruyi_stone_03
+  rotate: true
+  xy: 164, 209
+  size: 67, 63
+  orig: 77, 77
+  offset: 7, 5
+  index: -1
+ruyi_stone_04
+  rotate: false
+  xy: 168, 142
+  size: 64, 65
+  orig: 77, 77
+  offset: 10, 6
+  index: -1
+ruyi_stone_05
+  rotate: false
+  xy: 161, 444
+  size: 64, 66
+  orig: 77, 77
+  offset: 10, 6
+  index: -1
+ruyi_stone_06
+  rotate: false
+  xy: 168, 79
+  size: 64, 61
+  orig: 77, 77
+  offset: 9, 6
+  index: -1
+ruyi_stone_07
+  rotate: true
+  xy: 199, 319
+  size: 65, 51
+  orig: 77, 77
+  offset: 8, 6
+  index: -1
+ruyi_stone_08
+  rotate: true
+  xy: 234, 166
+  size: 67, 38
+  orig: 77, 77
+  offset: 6, 6
+  index: -1
+ruyi_stone_09
+  rotate: true
+  xy: 108, 313
+  size: 66, 23
+  orig: 77, 77
+  offset: 6, 6
+  index: -1
+ruyilan1
+  rotate: false
+  xy: 211, 3
+  size: 71, 89
+  orig: 71, 89
+  offset: 0, 0
+  index: -1
+ruyilan3
+  rotate: false
+  xy: 223, 391
+  size: 53, 60
+  orig: 53, 60
+  offset: 0, 0
+  index: -1
+ruyilan4
+  rotate: false
+  xy: 234, 117
+  size: 33, 47
+  orig: 33, 47
+  offset: 0, 0
+  index: -1
+yanwuzadi_01
+  rotate: false
+  xy: 121, 26
+  size: 111, 35
+  orig: 135, 60
+  offset: 10, 8
+  index: -1
+yanwuzadi_03
+  rotate: true
+  xy: 119, 63
+  size: 127, 47
+  orig: 135, 60
+  offset: 3, 5
+  index: -1
+yanwuzadi_05
+  rotate: true
+  xy: 108, 381
+  size: 129, 51
+  orig: 135, 60
+  offset: 2, 3
+  index: -1
+yanwuzadi_07
+  rotate: true
+  xy: 2, 56
+  size: 129, 56
+  orig: 135, 60
+  offset: 2, 1
+  index: -1
+yanwuzadi_09
+  rotate: true
+  xy: 60, 59
+  size: 126, 57
+  orig: 135, 60
+  offset: 4, 1
+  index: -1
+yanwuzadi_11
+  rotate: false
+  xy: 2, 5
+  size: 117, 49
+  orig: 135, 60
+  offset: 9, 4
+  index: -1

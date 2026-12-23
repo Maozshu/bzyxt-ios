@@ -1,0 +1,20 @@
+
+dongshang_eff.png
+size: 128,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ice_dong_00
+  rotate: false
+  xy: 2, 36
+  size: 98, 75
+  orig: 100, 75
+  offset: 1, 0
+  index: -1
+xuehua_1019
+  rotate: false
+  xy: 2, 2
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: -1

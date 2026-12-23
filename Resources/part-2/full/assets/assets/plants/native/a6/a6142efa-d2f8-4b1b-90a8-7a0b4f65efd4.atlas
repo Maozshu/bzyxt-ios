@@ -1,0 +1,13 @@
+
+chengshu_7311.png
+size: 128,132
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+chengshu_7311
+  rotate: false
+  xy: 2, 2
+  size: 123, 128
+  orig: 128, 256
+  offset: 2, 126
+  index: -1

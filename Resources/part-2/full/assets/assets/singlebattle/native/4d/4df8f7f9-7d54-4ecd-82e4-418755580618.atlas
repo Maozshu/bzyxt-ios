@@ -1,0 +1,132 @@
+
+AnqiBasetx3.png
+size: 520,520
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+texiao/anqiquan_00
+  rotate: false
+  xy: 2, 322
+  size: 141, 196
+  orig: 150, 200
+  offset: 9, 4
+  index: -1
+texiao/anqiquan_01
+  rotate: false
+  xy: 145, 323
+  size: 125, 195
+  orig: 150, 200
+  offset: 25, 5
+  index: -1
+texiao/anqiquan_02
+  rotate: false
+  xy: 272, 333
+  size: 128, 185
+  orig: 150, 200
+  offset: 4, 15
+  index: -1
+texiao/anqiyan_00
+  rotate: true
+  xy: 477, 156
+  size: 225, 36
+  orig: 275, 64
+  offset: 0, 7
+  index: -1
+texiao/anqiyan_01
+  rotate: true
+  xy: 272, 86
+  size: 245, 49
+  orig: 275, 64
+  offset: 22, 7
+  index: -1
+texiao/anqiyan_02
+  rotate: true
+  xy: 375, 93
+  size: 238, 49
+  orig: 275, 64
+  offset: 29, 7
+  index: -1
+texiao/anqiyan_03
+  rotate: true
+  xy: 323, 93
+  size: 238, 50
+  orig: 275, 64
+  offset: 35, 7
+  index: -1
+texiao/anqiyan_04
+  rotate: true
+  xy: 426, 113
+  size: 236, 49
+  orig: 275, 64
+  offset: 38, 7
+  index: -1
+texiao/anqiyan_05
+  rotate: false
+  xy: 2, 6
+  size: 215, 47
+  orig: 275, 64
+  offset: 60, 7
+  index: -1
+texiao/anqiyan_06
+  rotate: true
+  xy: 458, 383
+  size: 135, 29
+  orig: 275, 64
+  offset: 66, 7
+  index: -1
+texiao/anqiyan_07
+  rotate: true
+  xy: 489, 392
+  size: 126, 29
+  orig: 275, 64
+  offset: 75, 7
+  index: -1
+texiao/commonline1_14
+  rotate: false
+  xy: 323, 36
+  size: 186, 55
+  orig: 265, 64
+  offset: 48, 5
+  index: -1
+texiao/commonline1_15
+  rotate: true
+  xy: 75, 55
+  size: 265, 51
+  orig: 265, 64
+  offset: 0, 7
+  index: -1
+texiao/commonline1_16
+  rotate: true
+  xy: 128, 55
+  size: 265, 47
+  orig: 265, 64
+  offset: 0, 9
+  index: -1
+texiao/commonline1_17
+  rotate: true
+  xy: 177, 56
+  size: 265, 46
+  orig: 265, 64
+  offset: 0, 9
+  index: -1
+texiao/commonline1_18
+  rotate: true
+  xy: 225, 56
+  size: 265, 45
+  orig: 265, 64
+  offset: 0, 10
+  index: -1
+texiao/dawqwangza_00068_00027
+  rotate: true
+  xy: 402, 351
+  size: 167, 54
+  orig: 176, 64
+  offset: 5, 5
+  index: -1
+texiao/dgq_00041
+  rotate: true
+  xy: 2, 61
+  size: 259, 71
+  orig: 352, 141
+  offset: 88, 28
+  index: -1

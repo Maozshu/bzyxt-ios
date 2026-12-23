@@ -1,0 +1,167 @@
+
+friend_partner18.png
+size: 256,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+partner18bianzi01
+  rotate: true
+  xy: 100, 206
+  size: 33, 80
+  orig: 34, 80
+  offset: 1, 0
+  index: -1
+partner18bianzi02
+  rotate: 270
+  xy: 23, 70
+  size: 39, 91
+  orig: 39, 91
+  offset: 0, 0
+  index: -1
+partner18bianzi03
+  rotate: 270
+  xy: 2, 53
+  size: 50, 103
+  orig: 50, 103
+  offset: 0, 0
+  index: -1
+partner18gunf
+  rotate: false
+  xy: 2, 269
+  size: 121, 121
+  orig: 128, 128
+  offset: 3, 3
+  index: -1
+partner18houfa
+  rotate: true
+  xy: 2, 95
+  size: 77, 111
+  orig: 78, 112
+  offset: 1, 0
+  index: -1
+partner18piaodai
+  rotate: false
+  xy: 137, 6
+  size: 40, 36
+  orig: 40, 36
+  offset: 0, 0
+  index: -1
+partner18qunzi
+  rotate: false
+  xy: 114, 98
+  size: 66, 36
+  orig: 66, 36
+  offset: 0, 0
+  index: -1
+partner18shenti
+  rotate: true
+  xy: 117, 52
+  size: 46, 52
+  orig: 46, 52
+  offset: 0, 0
+  index: -1
+partner18shou01
+  rotate: true
+  xy: 88, 3
+  size: 14, 17
+  orig: 15, 19
+  offset: 0, 0
+  index: -1
+partner18tou
+  rotate: false
+  xy: 80, 131
+  size: 94, 90
+  orig: 94, 90
+  offset: 0, 0
+  index: -1
+partner18tou02
+  rotate: false
+  xy: 2, 177
+  size: 94, 90
+  orig: 94, 90
+  offset: 0, 0
+  index: -1
+partner18wuqi
+  rotate: false
+  xy: 125, 238
+  size: 48, 152
+  orig: 48, 152
+  offset: 0, 0
+  index: -1
+partner18xiaotuizou
+  rotate: true
+  xy: 38, 36
+  size: 21, 49
+  orig: 22, 72
+  offset: 1, 0
+  index: -1
+partner18youdabi
+  rotate: false
+  xy: 98, 242
+  size: 24, 25
+  orig: 25, 25
+  offset: 1, 0
+  index: -1
+partner18youdatui
+  rotate: true
+  xy: 88, 34
+  size: 17, 36
+  orig: 18, 37
+  offset: 1, 1
+  index: -1
+partner18youxiaobi01
+  rotate: 270
+  xy: 162, 83
+  size: 24, 20
+  orig: 24, 20
+  offset: 0, 0
+  index: -1
+partner18youxiaobizou
+  rotate: true
+  xy: 88, 19
+  size: 13, 27
+  orig: 17, 30
+  offset: 2, 1
+  index: -1
+partner18youxiaotui
+  rotate: true
+  xy: 132, 34
+  size: 22, 48
+  orig: 22, 70
+  offset: 0, 0
+  index: -1
+partner18zuodabi
+  rotate: true
+  xy: 2, 32
+  size: 30, 34
+  orig: 30, 34
+  offset: 0, 0
+  index: -1
+partner18zuodatui01
+  rotate: true
+  xy: 53, 18
+  size: 17, 33
+  orig: 17, 35
+  offset: 0, 0
+  index: -1
+partner18zuoxiaobi01
+  rotate: false
+  xy: 117, 11
+  size: 15, 21
+  orig: 15, 21
+  offset: 0, 0
+  index: -1
+partner18zuoxiaobizou
+  rotate: true
+  xy: 153, 5
+  size: 19, 28
+  orig: 19, 29
+  offset: 0, 1
+  index: -1
+partner18zuoxiaotui02
+  rotate: true
+  xy: 2, 14
+  size: 17, 42
+  orig: 19, 64
+  offset: 2, 0
+  index: -1

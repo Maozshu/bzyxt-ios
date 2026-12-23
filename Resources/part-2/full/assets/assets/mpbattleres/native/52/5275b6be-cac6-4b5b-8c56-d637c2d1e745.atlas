@@ -1,0 +1,76 @@
+
+QyizhiJC.png
+size: 752,132
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+yizhijichu_07
+  rotate: false
+  xy: 571, 5
+  size: 37, 18
+  orig: 155, 155
+  offset: 63, 83
+  index: -1
+yizhijichu_08
+  rotate: true
+  xy: 714, 8
+  size: 59, 25
+  orig: 155, 155
+  offset: 58, 77
+  index: -1
+yizhijichu_09
+  rotate: false
+  xy: 571, 25
+  size: 95, 105
+  orig: 155, 155
+  offset: 56, 0
+  index: -1
+yizhijichu_10
+  rotate: false
+  xy: 143, 2
+  size: 112, 128
+  orig: 155, 155
+  offset: 39, 0
+  index: -1
+yizhijichu_11
+  rotate: true
+  xy: 2, 7
+  size: 123, 139
+  orig: 155, 155
+  offset: 28, 1
+  index: -1
+yizhijichu_12
+  rotate: false
+  xy: 257, 6
+  size: 104, 124
+  orig: 155, 155
+  offset: 46, 2
+  index: -1
+yizhijichu_13
+  rotate: false
+  xy: 363, 7
+  size: 103, 123
+  orig: 155, 155
+  offset: 46, 3
+  index: -1
+yizhijichu_14
+  rotate: false
+  xy: 468, 9
+  size: 101, 121
+  orig: 155, 155
+  offset: 47, 5
+  index: -1
+yizhijichu_15
+  rotate: true
+  xy: 668, 69
+  size: 61, 82
+  orig: 155, 155
+  offset: 50, 44
+  index: -1
+yizhijichu_16
+  rotate: false
+  xy: 668, 7
+  size: 44, 60
+  orig: 155, 155
+  offset: 51, 64
+  index: -1

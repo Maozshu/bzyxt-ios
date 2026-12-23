@@ -1,0 +1,90 @@
+
+friend_partner20.png
+size: 256,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+partner20bianzi
+  rotate: false
+  xy: 192, 97
+  size: 62, 101
+  orig: 62, 101
+  offset: 0, 0
+  index: -1
+partner20duli_02
+  rotate: true
+  xy: 104, 52
+  size: 72, 78
+  orig: 79, 108
+  offset: 7, 7
+  index: -1
+partner20shenti
+  rotate: true
+  xy: 104, 120
+  size: 106, 117
+  orig: 106, 117
+  offset: 0, 0
+  index: -1
+partner20smoke1_00
+  rotate: false
+  xy: 2, 48
+  size: 83, 66
+  orig: 100, 100
+  offset: 9, 4
+  index: -1
+partner20tou
+  rotate: false
+  xy: 2, 116
+  size: 100, 110
+  orig: 100, 110
+  offset: 0, 0
+  index: -1
+partner20tui01
+  rotate: 180
+  xy: 225, 40
+  size: 29, 71
+  orig: 29, 71
+  offset: 0, 0
+  index: -1
+partner20tui02
+  rotate: false
+  xy: 192, 31
+  size: 37, 70
+  orig: 37, 70
+  offset: 0, 0
+  index: -1
+partner20xiezi
+  rotate: true
+  xy: 2, 3
+  size: 44, 45
+  orig: 44, 45
+  offset: 0, 0
+  index: -1
+partner20youdabi
+  rotate: false
+  xy: 213, 195
+  size: 28, 31
+  orig: 28, 32
+  offset: 0, 1
+  index: -1
+partner20youxiaobi
+  rotate: false
+  xy: 123, 10
+  size: 46, 40
+  orig: 46, 40
+  offset: 0, 0
+  index: -1
+partner20zuodabi
+  rotate: true
+  xy: 104, 197
+  size: 29, 39
+  orig: 29, 40
+  offset: 0, 0
+  index: -1
+partner20zuoxiaobi
+  rotate: false
+  xy: 87, 17
+  size: 34, 33
+  orig: 34, 34
+  offset: 0, 1
+  index: -1

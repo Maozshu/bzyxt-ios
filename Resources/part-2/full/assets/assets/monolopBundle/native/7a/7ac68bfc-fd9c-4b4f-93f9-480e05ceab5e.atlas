@@ -1,0 +1,167 @@
+
+shendan_tanguo.png
+size: 1953,889
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+lizi_00
+  rotate: true
+  xy: 1087, 103
+  size: 155, 174
+  orig: 400, 400
+  offset: 140, 110
+  index: -1
+lizi_01
+  rotate: true
+  xy: 1087, 260
+  size: 290, 352
+  orig: 400, 400
+  offset: 86, 21
+  index: -1
+lizi_02
+  rotate: true
+  xy: 1547, 568
+  size: 319, 391
+  orig: 400, 400
+  offset: 62, 9
+  index: -1
+lizi_03
+  rotate: true
+  xy: 372, 556
+  size: 331, 393
+  orig: 400, 400
+  offset: 52, 7
+  index: -1
+lizi_05
+  rotate: true
+  xy: 372, 205
+  size: 349, 375
+  orig: 400, 400
+  offset: 38, 5
+  index: -1
+lizi_07
+  rotate: false
+  xy: 2, 112
+  size: 362, 385
+  orig: 400, 400
+  offset: 28, 3
+  index: -1
+lizi_09
+  rotate: false
+  xy: 2, 499
+  size: 368, 388
+  orig: 400, 400
+  offset: 22, 5
+  index: -1
+lizi_11
+  rotate: true
+  xy: 767, 556
+  size: 331, 390
+  orig: 400, 400
+  offset: 17, 5
+  index: -1
+lizi_13
+  rotate: true
+  xy: 1159, 552
+  size: 335, 386
+  orig: 400, 400
+  offset: 15, 8
+  index: -1
+lizi_15
+  rotate: false
+  xy: 749, 205
+  size: 336, 349
+  orig: 400, 400
+  offset: 14, 10
+  index: -1
+lizi_17
+  rotate: true
+  xy: 1441, 219
+  size: 331, 216
+  orig: 400, 400
+  offset: 15, 140
+  index: -1
+shendan_tanguo_1
+  rotate: false
+  xy: 200, 53
+  size: 59, 57
+  orig: 61, 61
+  offset: 1, 2
+  index: -1
+shendan_tanguo_10
+  rotate: false
+  xy: 1659, 274
+  size: 292, 292
+  orig: 293, 296
+  offset: 0, 2
+  index: -1
+shendan_tanguo_101
+  rotate: true
+  xy: 1659, 3
+  size: 269, 272
+  orig: 293, 296
+  offset: 18, 18
+  index: -1
+shendan_tanguo_11
+  rotate: false
+  xy: 1263, 89
+  size: 169, 169
+  orig: 175, 175
+  offset: 3, 3
+  index: -1
+shendan_tanguo_2
+  rotate: false
+  xy: 261, 53
+  size: 59, 57
+  orig: 61, 67
+  offset: 0, 7
+  index: -1
+shendan_tanguo_3
+  rotate: false
+  xy: 322, 64
+  size: 42, 46
+  orig: 78, 48
+  offset: 15, 1
+  index: -1
+shendan_tanguo_4
+  rotate: false
+  xy: 854, 8
+  size: 57, 30
+  orig: 85, 47
+  offset: 16, 7
+  index: -1
+shendan_tanguo_5
+  rotate: false
+  xy: 854, 40
+  size: 192, 163
+  orig: 222, 167
+  offset: 0, 3
+  index: -1
+shendan_tanguo_6
+  rotate: true
+  xy: 1048, 162
+  size: 41, 25
+  orig: 42, 25
+  offset: 1, 0
+  index: -1
+shendan_tanguo_7
+  rotate: false
+  xy: 2, 13
+  size: 196, 97
+  orig: 198, 97
+  offset: 1, 0
+  index: -1
+shendan_tanguo_8
+  rotate: false
+  xy: 366, 54
+  size: 282, 149
+  orig: 286, 149
+  offset: 4, 0
+  index: -1
+shendan_tanguo_9
+  rotate: false
+  xy: 650, 2
+  size: 202, 201
+  orig: 202, 220
+  offset: 0, 0
+  index: -1

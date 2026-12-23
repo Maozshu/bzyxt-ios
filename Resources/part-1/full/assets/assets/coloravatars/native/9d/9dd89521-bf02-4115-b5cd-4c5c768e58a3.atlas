@@ -1,0 +1,279 @@
+
+mount_1032.png
+size: 932,900
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+xueren_B_maozi
+  rotate: false
+  xy: 779, 437
+  size: 143, 121
+  orig: 143, 121
+  offset: 0, 0
+  index: -1
+xueren_B_tou
+  rotate: true
+  xy: 421, 8
+  size: 219, 156
+  orig: 219, 156
+  offset: 0, 0
+  index: -1
+xueren_B_wa
+  rotate: false
+  xy: 100, 564
+  size: 264, 333
+  orig: 264, 333
+  offset: 0, 0
+  index: -1
+xueren_B_weijin1
+  rotate: false
+  xy: 662, 716
+  size: 264, 82
+  orig: 264, 82
+  offset: 0, 0
+  index: -1
+xueren_B_weijin2
+  rotate: true
+  xy: 821, 70
+  size: 125, 103
+  orig: 125, 103
+  offset: 0, 0
+  index: -1
+xueren_B_yi
+  rotate: true
+  xy: 2, 182
+  size: 356, 229
+  orig: 356, 229
+  offset: 0, 0
+  index: -1
+xueren_B_youshou
+  rotate: false
+  xy: 128, 2
+  size: 123, 178
+  orig: 123, 178
+  offset: 0, 0
+  index: -1
+xueren_B_zuoshou
+  rotate: false
+  xy: 2, 2
+  size: 124, 178
+  orig: 124, 178
+  offset: 0, 0
+  index: -1
+xueren_F_gua1
+  rotate: false
+  xy: 233, 183
+  size: 74, 44
+  orig: 74, 44
+  offset: 0, 0
+  index: -1
+xueren_F_guai
+  rotate: true
+  xy: 839, 280
+  size: 32, 91
+  orig: 32, 91
+  offset: 0, 0
+  index: -1
+xueren_F_han1
+  rotate: true
+  xy: 138, 542
+  size: 20, 58
+  orig: 20, 58
+  offset: 0, 0
+  index: -1
+xueren_F_han2
+  rotate: true
+  xy: 779, 172
+  size: 31, 40
+  orig: 31, 40
+  offset: 0, 0
+  index: -1
+xueren_F_han3
+  rotate: false
+  xy: 309, 183
+  size: 23, 44
+  orig: 23, 44
+  offset: 0, 0
+  index: -1
+xueren_F_han4
+  rotate: true
+  xy: 779, 205
+  size: 33, 54
+  orig: 33, 54
+  offset: 0, 0
+  index: -1
+xueren_F_han5
+  rotate: true
+  xy: 198, 544
+  size: 18, 33
+  orig: 18, 33
+  offset: 0, 0
+  index: -1
+xueren_F_hua
+  rotate: false
+  xy: 662, 446
+  size: 115, 112
+  orig: 115, 112
+  offset: 0, 0
+  index: -1
+xueren_F_ling
+  rotate: false
+  xy: 772, 240
+  size: 65, 72
+  orig: 65, 72
+  offset: 0, 0
+  index: -1
+xueren_F_maozi
+  rotate: false
+  xy: 779, 314
+  size: 143, 121
+  orig: 143, 121
+  offset: 0, 0
+  index: -1
+xueren_F_shen
+  rotate: true
+  xy: 366, 568
+  size: 329, 294
+  orig: 329, 294
+  offset: 0, 0
+  index: -1
+xueren_F_sheng
+  rotate: false
+  xy: 662, 560
+  size: 255, 154
+  orig: 255, 154
+  offset: 0, 0
+  index: -1
+xueren_F_songguo
+  rotate: true
+  xy: 334, 185
+  size: 42, 85
+  orig: 43, 85
+  offset: 0, 0
+  index: -1
+xueren_F_tou
+  rotate: true
+  xy: 499, 233
+  size: 219, 156
+  orig: 219, 156
+  offset: 0, 0
+  index: -1
+xueren_F_wa
+  rotate: false
+  xy: 233, 229
+  size: 264, 333
+  orig: 264, 333
+  offset: 0, 0
+  index: -1
+xueren_F_weijin1
+  rotate: false
+  xy: 662, 800
+  size: 266, 97
+  orig: 266, 97
+  offset: 0, 0
+  index: -1
+xueren_F_weijin2
+  rotate: true
+  xy: 839, 197
+  size: 81, 87
+  orig: 81, 87
+  offset: 0, 0
+  index: -1
+xueren_F_xing1
+  rotate: true
+  xy: 389, 50
+  size: 23, 28
+  orig: 23, 28
+  offset: 0, 0
+  index: -1
+xueren_F_xing2
+  rotate: true
+  xy: 100, 541
+  size: 21, 28
+  orig: 21, 28
+  offset: 0, 0
+  index: -1
+xueren_F_xing3
+  rotate: false
+  xy: 389, 14
+  size: 26, 34
+  orig: 26, 34
+  offset: 0, 0
+  index: -1
+xueren_F_yan
+  rotate: true
+  xy: 389, 75
+  size: 108, 29
+  orig: 108, 29
+  offset: 0, 0
+  index: -1
+xueren_F_yan2
+  rotate: true
+  xy: 779, 22
+  size: 112, 36
+  orig: 112, 36
+  offset: 0, 0
+  index: -1
+xueren_F_yiyou
+  rotate: true
+  xy: 579, 4
+  size: 227, 198
+  orig: 227, 198
+  offset: 0, 0
+  index: -1
+xueren_F_yizuo
+  rotate: false
+  xy: 253, 4
+  size: 134, 177
+  orig: 134, 177
+  offset: 0, 0
+  index: -1
+xueren_F_youshou
+  rotate: true
+  xy: 499, 454
+  size: 112, 161
+  orig: 112, 161
+  offset: 0, 0
+  index: -1
+xueren_F_zui
+  rotate: true
+  xy: 130, 541
+  size: 21, 6
+  orig: 21, 6
+  offset: 0, 0
+  index: -1
+xueren_F_zui2
+  rotate: false
+  xy: 683, 236
+  size: 51, 23
+  orig: 51, 23
+  offset: 0, 0
+  index: -1
+xueren_F_zuoshou
+  rotate: false
+  xy: 657, 261
+  size: 113, 183
+  orig: 113, 183
+  offset: 0, 0
+  index: -1
+xueren_tx1
+  rotate: true
+  xy: 2, 540
+  size: 357, 96
+  orig: 357, 96
+  offset: 0, 0
+  index: -1
+xueren_tx2
+  rotate: false
+  xy: 657, 233
+  size: 24, 26
+  orig: 24, 26
+  offset: 0, 0
+  index: -1
+xueren_tx3
+  rotate: true
+  xy: 779, 136
+  size: 34, 39
+  orig: 34, 39
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,83 @@
+
+Dao_buff.png
+size: 2048,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+daofooj_21
+  rotate: false
+  xy: 1001, 6
+  size: 129, 104
+  orig: 164, 130
+  offset: 19, 9
+  index: -1
+daofooj_22
+  rotate: false
+  xy: 0, 0
+  size: 148, 110
+  orig: 164, 130
+  offset: 10, 5
+  index: -1
+daofooj_23
+  rotate: false
+  xy: 150, 0
+  size: 148, 110
+  orig: 164, 130
+  offset: 10, 5
+  index: -1
+daofooj_24
+  rotate: false
+  xy: 300, 1
+  size: 145, 109
+  orig: 164, 130
+  offset: 14, 6
+  index: -1
+daofooj_25
+  rotate: false
+  xy: 585, 0
+  size: 134, 110
+  orig: 164, 130
+  offset: 17, 5
+  index: -1
+daofooj_26
+  rotate: false
+  xy: 447, 0
+  size: 136, 110
+  orig: 164, 130
+  offset: 17, 5
+  index: -1
+daofooj_27
+  rotate: false
+  xy: 721, 7
+  size: 140, 103
+  orig: 164, 130
+  offset: 14, 6
+  index: -1
+daofooj_28
+  rotate: false
+  xy: 863, 13
+  size: 136, 97
+  orig: 164, 130
+  offset: 14, 6
+  index: -1
+daofooj_29
+  rotate: false
+  xy: 1132, 17
+  size: 124, 93
+  orig: 164, 130
+  offset: 21, 10
+  index: -1
+daofooj_30
+  rotate: false
+  xy: 1258, 18
+  size: 121, 92
+  orig: 164, 130
+  offset: 23, 11
+  index: -1
+daofooj_31
+  rotate: false
+  xy: 1381, 19
+  size: 119, 91
+  orig: 164, 130
+  offset: 24, 13
+  index: -1

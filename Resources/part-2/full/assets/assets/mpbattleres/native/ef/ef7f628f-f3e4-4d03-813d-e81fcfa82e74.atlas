@@ -1,0 +1,139 @@
+
+Qbeidoujian.png
+size: 640,272
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+00000
+  rotate: false
+  xy: 489, 140
+  size: 121, 130
+  orig: 248, 248
+  offset: 59, 65
+  index: -1
+00001
+  rotate: true
+  xy: 350, 132
+  size: 138, 137
+  orig: 248, 248
+  offset: 52, 56
+  index: -1
+00002
+  rotate: true
+  xy: 100, 84
+  size: 186, 116
+  orig: 248, 248
+  offset: 29, 66
+  index: -1
+00003
+  rotate: true
+  xy: 2, 60
+  size: 210, 96
+  orig: 248, 248
+  offset: 14, 76
+  index: -1
+00004
+  rotate: true
+  xy: 218, 85
+  size: 185, 74
+  orig: 248, 248
+  offset: 21, 91
+  index: -1
+a1
+  rotate: true
+  xy: 294, 86
+  size: 24, 66
+  orig: 27, 69
+  offset: 2, 2
+  index: -1
+a2
+  rotate: false
+  xy: 88, 25
+  size: 19, 33
+  orig: 19, 35
+  offset: 0, 0
+  index: -1
+a3
+  rotate: true
+  xy: 88, 7
+  size: 16, 30
+  orig: 16, 32
+  offset: 0, 1
+  index: -1
+jianqi_00
+  rotate: true
+  xy: 319, 117
+  size: 153, 29
+  orig: 164, 31
+  offset: 9, 1
+  index: -1
+jianqi_01
+  rotate: true
+  xy: 294, 112
+  size: 158, 23
+  orig: 164, 31
+  offset: 5, 4
+  index: -1
+jianqi_02
+  rotate: false
+  xy: 272, 2
+  size: 111, 13
+  orig: 164, 31
+  offset: 29, 9
+  index: -1
+jianqi_03
+  rotate: false
+  xy: 385, 7
+  size: 91, 11
+  orig: 164, 31
+  offset: 39, 10
+  index: -1
+renying_01
+  rotate: true
+  xy: 272, 17
+  size: 66, 92
+  orig: 93, 124
+  offset: 15, 16
+  index: -1
+renying_02
+  rotate: true
+  xy: 2, 9
+  size: 49, 84
+  orig: 62, 93
+  offset: 7, 5
+  index: -1
+renying_03
+  rotate: true
+  xy: 454, 26
+  size: 104, 96
+  orig: 109, 99
+  offset: 4, 1
+  index: -1
+renying_04
+  rotate: false
+  xy: 120, 2
+  size: 67, 80
+  orig: 78, 93
+  offset: 9, 6
+  index: -1
+renying_05
+  rotate: true
+  xy: 552, 49
+  size: 89, 85
+  orig: 93, 93
+  offset: 1, 5
+  index: -1
+renying_06
+  rotate: false
+  xy: 189, 5
+  size: 81, 77
+  orig: 87, 81
+  offset: 2, 2
+  index: -1
+renying_07
+  rotate: false
+  xy: 366, 20
+  size: 86, 110
+  orig: 90, 110
+  offset: 1, 0
+  index: -1

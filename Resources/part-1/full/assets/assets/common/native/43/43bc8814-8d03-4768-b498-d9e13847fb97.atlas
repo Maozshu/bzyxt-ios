@@ -1,0 +1,48 @@
+
+caiji.png
+size: 104,96
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+shou0
+  rotate: false
+  xy: 58, 45
+  size: 42, 46
+  orig: 42, 46
+  offset: 0, 0
+  index: -1
+shou1
+  rotate: true
+  xy: 2, 33
+  size: 58, 35
+  orig: 58, 35
+  offset: 0, 0
+  index: -1
+shou2
+  rotate: false
+  xy: 39, 44
+  size: 17, 47
+  orig: 18, 47
+  offset: 0, 0
+  index: -1
+shou3
+  rotate: true
+  xy: 28, 6
+  size: 25, 44
+  orig: 25, 46
+  offset: 0, 2
+  index: -1
+shou4
+  rotate: false
+  xy: 74, 3
+  size: 25, 40
+  orig: 25, 44
+  offset: 0, 4
+  index: -1
+shou5
+  rotate: false
+  xy: 2, 2
+  size: 24, 29
+  orig: 24, 30
+  offset: 0, 0
+  index: -1

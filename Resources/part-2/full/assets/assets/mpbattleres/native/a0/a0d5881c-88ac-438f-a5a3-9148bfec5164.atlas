@@ -1,0 +1,41 @@
+
+Qxuezhua.png
+size: 132,20
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+xuezhua_00
+  rotate: false
+  xy: 2, 5
+  size: 17, 12
+  orig: 31, 31
+  offset: 12, 17
+  index: -1
+xuezhua_01
+  rotate: true
+  xy: 76, 2
+  size: 15, 25
+  orig: 31, 31
+  offset: 8, 3
+  index: -1
+xuezhua_02
+  rotate: true
+  xy: 103, 2
+  size: 15, 25
+  orig: 31, 31
+  offset: 8, 4
+  index: -1
+xuezhua_03
+  rotate: true
+  xy: 48, 3
+  size: 14, 26
+  orig: 31, 31
+  offset: 9, 2
+  index: -1
+xuezhua_04
+  rotate: true
+  xy: 21, 3
+  size: 14, 25
+  orig: 31, 31
+  offset: 9, 3
+  index: -1

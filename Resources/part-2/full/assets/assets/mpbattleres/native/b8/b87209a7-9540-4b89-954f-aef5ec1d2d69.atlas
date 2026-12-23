@@ -1,0 +1,90 @@
+
+SyanjingBS.png
+size: 156,144
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+baoshan 1_00
+  rotate: false
+  xy: 2, 2
+  size: 25, 9
+  orig: 71, 71
+  offset: 23, 27
+  index: -1
+baoshan 1_01
+  rotate: false
+  xy: 29, 2
+  size: 25, 9
+  orig: 71, 71
+  offset: 23, 27
+  index: -1
+baoshan 1_02
+  rotate: true
+  xy: 136, 45
+  size: 25, 10
+  orig: 71, 71
+  offset: 23, 27
+  index: -1
+baoshan 1_03
+  rotate: false
+  xy: 2, 13
+  size: 63, 61
+  orig: 71, 71
+  offset: 7, 8
+  index: -1
+baoshan 1_04
+  rotate: false
+  xy: 2, 76
+  size: 65, 66
+  orig: 71, 71
+  offset: 6, 4
+  index: -1
+baoshan 1_05
+  rotate: false
+  xy: 69, 78
+  size: 48, 64
+  orig: 71, 71
+  offset: 6, 5
+  index: -1
+baoshan 1_06
+  rotate: false
+  xy: 67, 37
+  size: 34, 37
+  orig: 71, 71
+  offset: 18, 15
+  index: -1
+baoshan 1_07
+  rotate: false
+  xy: 119, 107
+  size: 35, 35
+  orig: 71, 71
+  offset: 16, 16
+  index: -1
+baoshan 1_08
+  rotate: false
+  xy: 119, 72
+  size: 35, 33
+  orig: 71, 71
+  offset: 15, 18
+  index: -1
+baoshan 1_09
+  rotate: false
+  xy: 103, 39
+  size: 31, 31
+  orig: 71, 71
+  offset: 20, 19
+  index: -1
+baoshan 1_10
+  rotate: false
+  xy: 100, 4
+  size: 31, 31
+  orig: 71, 71
+  offset: 20, 19
+  index: -1
+baoshan 1_11
+  rotate: false
+  xy: 67, 4
+  size: 31, 31
+  orig: 71, 71
+  offset: 20, 19
+  index: -1

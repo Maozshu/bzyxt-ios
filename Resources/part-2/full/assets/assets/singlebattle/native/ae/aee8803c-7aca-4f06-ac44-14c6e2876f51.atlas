@@ -1,0 +1,97 @@
+
+1153atk.png
+size: 604,604
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1153_gd2_18
+  rotate: false
+  xy: 0, 182
+  size: 217, 141
+  orig: 228, 152
+  offset: 0, 0
+  index: -1
+1153_gd2_19
+  rotate: false
+  xy: 0, 463
+  size: 224, 140
+  orig: 228, 152
+  offset: 0, 1
+  index: -1
+1153_gd2_20
+  rotate: false
+  xy: 0, 325
+  size: 223, 136
+  orig: 228, 152
+  offset: 4, 6
+  index: -1
+1153_gd2_21
+  rotate: false
+  xy: 226, 467
+  size: 198, 136
+  orig: 228, 152
+  offset: 29, 6
+  index: -1
+1153_gd2_22
+  rotate: true
+  xy: 163, 27
+  size: 153, 127
+  orig: 228, 152
+  offset: 74, 12
+  index: -1
+1153_gd2_23
+  rotate: true
+  xy: 454, 10
+  size: 142, 116
+  orig: 228, 152
+  offset: 80, 17
+  index: -1
+1153_gd2_24
+  rotate: false
+  xy: 219, 201
+  size: 144, 116
+  orig: 228, 152
+  offset: 83, 17
+  index: -1
+1153_gd_01
+  rotate: false
+  xy: 292, 0
+  size: 160, 152
+  orig: 180, 165
+  offset: 5, 6
+  index: -1
+1153_gd_02
+  rotate: false
+  xy: 0, 28
+  size: 161, 152
+  orig: 180, 165
+  offset: 5, 6
+  index: -1
+1153_gd_04
+  rotate: false
+  xy: 365, 154
+  size: 162, 148
+  orig: 180, 165
+  offset: 8, 9
+  index: -1
+1153_gd_05
+  rotate: false
+  xy: 226, 319
+  size: 163, 146
+  orig: 180, 165
+  offset: 7, 12
+  index: -1
+1153_gd_07
+  rotate: false
+  xy: 391, 304
+  size: 163, 148
+  orig: 180, 165
+  offset: 7, 9
+  index: -1
+1153_gd_08
+  rotate: false
+  xy: 426, 454
+  size: 164, 149
+  orig: 180, 165
+  offset: 6, 9
+  index: -1

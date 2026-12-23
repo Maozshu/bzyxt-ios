@@ -1,0 +1,41 @@
+
+chengshu_9543.png
+size: 156,452
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+chengshu_9543
+  rotate: true
+  xy: 2, 154
+  size: 118, 142
+  orig: 150, 150
+  offset: 12, 1
+  index: -1
+chengshu_9543_guang
+  rotate: false
+  xy: 2, 2
+  size: 150, 150
+  orig: 150, 150
+  offset: 0, 0
+  index: -1
+chengshu_9543_guangdian
+  rotate: false
+  xy: 2, 274
+  size: 132, 114
+  orig: 150, 150
+  offset: 9, 24
+  index: -1
+chengshu_dot_00
+  rotate: false
+  xy: 2, 431
+  size: 18, 18
+  orig: 20, 20
+  offset: 1, 1
+  index: -1
+chengshu_glow_00
+  rotate: true
+  xy: 22, 390
+  size: 59, 60
+  orig: 64, 64
+  offset: 2, 2
+  index: -1

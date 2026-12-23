@@ -1,0 +1,69 @@
+
+shenlongshazi_3.png
+size: 436,60
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+K1
+  rotate: true
+  xy: 402, 21
+  size: 37, 32
+  orig: 49, 58
+  offset: 8, 5
+  index: -1
+K2
+  rotate: true
+  xy: 402, 21
+  size: 37, 32
+  orig: 49, 58
+  offset: 8, 5
+  index: -1
+K3
+  rotate: true
+  xy: 402, 21
+  size: 37, 32
+  orig: 49, 58
+  offset: 8, 5
+  index: -1
+N1
+  rotate: true
+  xy: 2, 2
+  size: 56, 65
+  orig: 56, 66
+  offset: 0, 1
+  index: -1
+N2
+  rotate: true
+  xy: 270, 2
+  size: 56, 64
+  orig: 56, 64
+  offset: 0, 0
+  index: -1
+N3
+  rotate: true
+  xy: 69, 2
+  size: 56, 65
+  orig: 56, 66
+  offset: 0, 1
+  index: -1
+N4
+  rotate: true
+  xy: 136, 2
+  size: 56, 65
+  orig: 56, 66
+  offset: 0, 1
+  index: -1
+N5
+  rotate: true
+  xy: 336, 2
+  size: 56, 64
+  orig: 56, 64
+  offset: 0, 0
+  index: -1
+N6
+  rotate: true
+  xy: 203, 2
+  size: 56, 65
+  orig: 56, 65
+  offset: 0, 0
+  index: -1

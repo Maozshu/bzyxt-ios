@@ -1,0 +1,62 @@
+
+BianBasetx3.png
+size: 308,308
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+texiao/bian_beijidimian0001
+  rotate: false
+  xy: 259, 78
+  size: 44, 68
+  orig: 155, 90
+  offset: 80, 18
+  index: -1
+texiao/bian_beijidimian0002
+  rotate: false
+  xy: 2, 2
+  size: 107, 81
+  orig: 155, 90
+  offset: 27, 8
+  index: -1
+texiao/bian_beijidimian0003
+  rotate: true
+  xy: 172, 10
+  size: 136, 85
+  orig: 155, 90
+  offset: 9, 5
+  index: -1
+texiao/bian_beijidimian0004
+  rotate: true
+  xy: 175, 148
+  size: 155, 88
+  orig: 155, 90
+  offset: 0, 2
+  index: -1
+texiao/bian_beijidimian0005
+  rotate: true
+  xy: 265, 196
+  size: 107, 24
+  orig: 155, 90
+  offset: 27, 8
+  index: -1
+texiao/bian_feng0002
+  rotate: false
+  xy: 2, 85
+  size: 154, 57
+  orig: 175, 90
+  offset: 18, 9
+  index: -1
+texiao/bian_feng0003
+  rotate: false
+  xy: 2, 218
+  size: 171, 85
+  orig: 175, 90
+  offset: 2, 5
+  index: -1
+texiao/bian_feng0004
+  rotate: false
+  xy: 2, 144
+  size: 168, 72
+  orig: 175, 90
+  offset: 5, 5
+  index: -1

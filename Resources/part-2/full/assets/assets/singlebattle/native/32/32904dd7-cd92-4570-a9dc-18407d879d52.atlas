@@ -1,0 +1,62 @@
+
+GunDogtx2.png
+size: 620,620
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+texiao/dagougun_jdazhao_1/dagougun_pugong085_00021
+  rotate: true
+  xy: 502, 294
+  size: 324, 116
+  orig: 377, 135
+  offset: 53, 0
+  index: -1
+texiao/dagougun_jdazhao_1/dagougun_pugong085_00022
+  rotate: false
+  xy: 2, 494
+  size: 369, 124
+  orig: 377, 135
+  offset: 8, 0
+  index: -1
+texiao/dagougun_jdazhao_1/dagougun_pugong085_00023
+  rotate: true
+  xy: 252, 153
+  size: 339, 117
+  orig: 377, 135
+  offset: 36, 7
+  index: -1
+texiao/dagougun_jdazhao_1/dagougun_pugong085_00024
+  rotate: false
+  xy: 2, 25
+  size: 334, 122
+  orig: 377, 135
+  offset: 35, 7
+  index: -1
+texiao/dagougun_jdazhao_1/dagougun_pugong085_00026
+  rotate: true
+  xy: 127, 161
+  size: 331, 123
+  orig: 377, 135
+  offset: 11, 6
+  index: -1
+texiao/dagougun_jdazhao_1/dagougun_pugong085_00027
+  rotate: true
+  xy: 2, 149
+  size: 343, 123
+  orig: 377, 135
+  offset: 0, 6
+  index: -1
+texiao/dagougun_jdazhao_1/dagougun_pugong085_00028
+  rotate: true
+  xy: 373, 275
+  size: 343, 127
+  orig: 377, 135
+  offset: 0, 6
+  index: -1
+texiao/dagougun_jdazhao_1/dagougun_pugong085_00029
+  rotate: true
+  xy: 371, 21
+  size: 252, 120
+  orig: 377, 135
+  offset: 28, 7
+  index: -1

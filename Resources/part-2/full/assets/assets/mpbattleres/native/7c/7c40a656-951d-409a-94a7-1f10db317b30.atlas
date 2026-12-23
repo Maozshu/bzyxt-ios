@@ -1,0 +1,20 @@
+
+Txhlcw.png
+size: 152,360
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1044_bingjian_00
+  rotate: false
+  xy: 2, 2
+  size: 84, 354
+  orig: 90, 360
+  offset: 3, 3
+  index: -1
+1044_bingjian_glow_00
+  rotate: false
+  xy: 88, 162
+  size: 60, 194
+  orig: 60, 198
+  offset: 0, 2
+  index: -1

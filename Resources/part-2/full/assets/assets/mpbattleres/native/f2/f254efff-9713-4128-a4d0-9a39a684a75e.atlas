@@ -1,0 +1,83 @@
+
+Sheiguangshouji.png
+size: 240,76
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+heiguangA_00
+  rotate: false
+  xy: 108, 10
+  size: 49, 15
+  orig: 78, 47
+  offset: 13, 18
+  index: -1
+heiguangA_01
+  rotate: false
+  xy: 2, 4
+  size: 44, 17
+  orig: 78, 47
+  offset: 16, 16
+  index: -1
+heiguangA_02
+  rotate: true
+  xy: 203, 6
+  size: 68, 34
+  orig: 78, 47
+  offset: 5, 5
+  index: -1
+heiguangA_03
+  rotate: false
+  xy: 57, 2
+  size: 43, 21
+  orig: 78, 47
+  offset: 18, 7
+  index: -1
+heiguangA_04
+  rotate: false
+  xy: 160, 16
+  size: 32, 15
+  orig: 78, 47
+  offset: 24, 9
+  index: -1
+heiguangA_05
+  rotate: false
+  xy: 159, 3
+  size: 23, 11
+  orig: 78, 47
+  offset: 29, 11
+  index: -1
+heiguangA_06
+  rotate: false
+  xy: 184, 6
+  size: 15, 8
+  orig: 78, 47
+  offset: 32, 12
+  index: -1
+heiguangshouji_00
+  rotate: false
+  xy: 160, 33
+  size: 41, 41
+  orig: 155, 93
+  offset: 57, 26
+  index: -1
+heiguangshouji_01
+  rotate: false
+  xy: 57, 25
+  size: 49, 49
+  orig: 155, 93
+  offset: 53, 22
+  index: -1
+heiguangshouji_02
+  rotate: true
+  xy: 2, 23
+  size: 51, 53
+  orig: 155, 93
+  offset: 52, 20
+  index: -1
+heiguangshouji_03
+  rotate: false
+  xy: 108, 27
+  size: 50, 47
+  orig: 155, 93
+  offset: 50, 26
+  index: -1

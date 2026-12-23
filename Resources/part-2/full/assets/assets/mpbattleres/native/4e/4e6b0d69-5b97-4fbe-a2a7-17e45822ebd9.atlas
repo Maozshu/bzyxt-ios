@@ -1,0 +1,20 @@
+
+QJShualong.png
+size: 76,44
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/JShualong_01
+  rotate: false
+  xy: 2, 22
+  size: 70, 17
+  orig: 73, 18
+  offset: 2, 0
+  index: -1
+images/JShualong_02
+  rotate: false
+  xy: 2, 2
+  size: 69, 18
+  orig: 73, 18
+  offset: 2, 0
+  index: -1

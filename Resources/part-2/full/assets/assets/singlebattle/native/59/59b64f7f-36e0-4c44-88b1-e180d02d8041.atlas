@@ -1,0 +1,125 @@
+
+1917qg.png
+size: 496,420
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+shuishangpiao_00
+  rotate: false
+  xy: 88, 10
+  size: 102, 46
+  orig: 240, 240
+  offset: 68, 102
+  index: -1
+shuishangpiao_01
+  rotate: false
+  xy: 240, 32
+  size: 122, 54
+  orig: 240, 240
+  offset: 56, 97
+  index: -1
+shuishangpiao_02
+  rotate: false
+  xy: 281, 88
+  size: 147, 67
+  orig: 240, 240
+  offset: 44, 89
+  index: -1
+shuishangpiao_03
+  rotate: false
+  xy: 2, 152
+  size: 153, 70
+  orig: 240, 240
+  offset: 42, 84
+  index: -1
+shuishangpiao_04
+  rotate: false
+  xy: 319, 157
+  size: 168, 75
+  orig: 240, 240
+  offset: 32, 81
+  index: -1
+shuishangpiao_05
+  rotate: true
+  xy: 409, 240
+  size: 176, 84
+  orig: 240, 240
+  offset: 32, 74
+  index: -1
+shuishangpiao_06
+  rotate: true
+  xy: 319, 234
+  size: 182, 88
+  orig: 240, 240
+  offset: 24, 72
+  index: -1
+shuishangpiao_07
+  rotate: true
+  xy: 224, 223
+  size: 193, 93
+  orig: 240, 240
+  offset: 20, 70
+  index: -1
+shuishangpiao_08
+  rotate: false
+  xy: 2, 224
+  size: 205, 90
+  orig: 240, 240
+  offset: 13, 70
+  index: -1
+shuishangpiao_09
+  rotate: false
+  xy: 2, 316
+  size: 220, 100
+  orig: 240, 240
+  offset: 4, 63
+  index: -1
+shuishangpiao_10
+  rotate: false
+  xy: 364, 5
+  size: 59, 32
+  orig: 240, 240
+  offset: 32, 85
+  index: -1
+shuisp_00
+  rotate: false
+  xy: 364, 39
+  size: 59, 47
+  orig: 136, 104
+  offset: 32, 7
+  index: -1
+shuisp_02
+  rotate: false
+  xy: 2, 2
+  size: 84, 72
+  orig: 136, 104
+  offset: 18, 5
+  index: -1
+shuisp_04
+  rotate: false
+  xy: 125, 58
+  size: 113, 78
+  orig: 136, 104
+  offset: 6, 1
+  index: -1
+shuisp_06
+  rotate: false
+  xy: 157, 138
+  size: 122, 83
+  orig: 136, 104
+  offset: 1, 2
+  index: -1
+shuisp_08
+  rotate: false
+  xy: 2, 76
+  size: 121, 74
+  orig: 136, 104
+  offset: 5, 4
+  index: -1
+shuisp_10
+  rotate: true
+  xy: 430, 32
+  size: 123, 61
+  orig: 136, 104
+  offset: 3, 2
+  index: -1

@@ -1,0 +1,55 @@
+
+Qjinghong1136.png
+size: 428,296
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+127301001quanuqan
+  rotate: false
+  xy: 2, 133
+  size: 175, 161
+  orig: 182, 182
+  offset: 5, 12
+  index: -1
+jinghong_qilang_02
+  rotate: true
+  xy: 179, 147
+  size: 147, 146
+  orig: 163, 159
+  offset: 10, 3
+  index: -1
+jinghong_quan2_02
+  rotate: true
+  xy: 179, 52
+  size: 93, 97
+  orig: 103, 106
+  offset: 6, 5
+  index: -1
+jinghong_quan2_06
+  rotate: true
+  xy: 2, 38
+  size: 93, 95
+  orig: 103, 106
+  offset: 6, 6
+  index: -1
+jinghong_quan2_10
+  rotate: false
+  xy: 327, 191
+  size: 93, 103
+  orig: 103, 106
+  offset: 6, 2
+  index: -1
+jinghong_quan2_14
+  rotate: false
+  xy: 278, 2
+  size: 93, 92
+  orig: 103, 106
+  offset: 6, 7
+  index: -1
+jinghong_quan2_18
+  rotate: true
+  xy: 327, 96
+  size: 93, 99
+  orig: 103, 106
+  offset: 6, 4
+  index: -1

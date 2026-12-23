@@ -1,0 +1,27 @@
+
+QuanYongchuntx2.png
+size: 156,156
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+quanTX/yongchun26_00000
+  rotate: true
+  xy: 79, 55
+  size: 98, 18
+  orig: 101, 33
+  offset: 3, 9
+  index: -1
+quanTX/yongchun26_00003
+  rotate: false
+  xy: 0, 0
+  size: 74, 74
+  orig: 77, 77
+  offset: 3, 2
+  index: -1
+quanTX/yongchun26_00004_00000
+  rotate: false
+  xy: 0, 76
+  size: 77, 77
+  orig: 77, 77
+  offset: 0, 0
+  index: -1

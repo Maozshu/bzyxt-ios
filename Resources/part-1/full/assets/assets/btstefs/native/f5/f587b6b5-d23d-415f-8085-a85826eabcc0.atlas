@@ -1,0 +1,111 @@
+
+hunmi_eff.png
+size: 256,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ty_xuanyun_00
+  rotate: false
+  xy: 0, 214
+  size: 70, 35
+  orig: 80, 48
+  offset: 4, 5
+  index: -1
+ty_xuanyun_01
+  rotate: false
+  xy: 0, 136
+  size: 60, 34
+  orig: 80, 48
+  offset: 6, 6
+  index: -1
+ty_xuanyun_02
+  rotate: false
+  xy: 143, 174
+  size: 63, 38
+  orig: 80, 48
+  offset: 5, 5
+  index: -1
+ty_xuanyun_03
+  rotate: false
+  xy: 0, 172
+  size: 65, 40
+  orig: 80, 48
+  offset: 8, 4
+  index: -1
+ty_xuanyun_04
+  rotate: false
+  xy: 130, 134
+  size: 56, 38
+  orig: 80, 48
+  offset: 10, 5
+  index: -1
+ty_xuanyun_05
+  rotate: false
+  xy: 62, 101
+  size: 56, 35
+  orig: 80, 48
+  offset: 8, 7
+  index: -1
+ty_xuanyun_06
+  rotate: false
+  xy: 62, 101
+  size: 56, 35
+  orig: 80, 48
+  offset: 8, 7
+  index: -1
+ty_xuanyun_07
+  rotate: false
+  xy: 72, 213
+  size: 69, 36
+  orig: 80, 48
+  offset: 0, 7
+  index: -1
+ty_xuanyun_08
+  rotate: false
+  xy: 67, 176
+  size: 62, 35
+  orig: 80, 48
+  offset: 5, 7
+  index: -1
+ty_xuanyun_09
+  rotate: false
+  xy: 67, 138
+  size: 61, 36
+  orig: 80, 48
+  offset: 5, 3
+  index: -1
+ty_xuanyun_10
+  rotate: true
+  xy: 210, 188
+  size: 61, 39
+  orig: 80, 48
+  offset: 7, 1
+  index: -1
+ty_xuanyun_11
+  rotate: true
+  xy: 208, 129
+  size: 57, 38
+  orig: 80, 48
+  offset: 10, 2
+  index: -1
+ty_xuanyun_12
+  rotate: true
+  xy: 208, 129
+  size: 57, 38
+  orig: 80, 48
+  offset: 10, 2
+  index: -1
+ty_xuanyun_13
+  rotate: false
+  xy: 0, 100
+  size: 55, 34
+  orig: 80, 48
+  offset: 8, 4
+  index: -1
+ty_xuanyun_14
+  rotate: false
+  xy: 143, 214
+  size: 65, 35
+  orig: 80, 48
+  offset: 7, 5
+  index: -1

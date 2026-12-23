@@ -1,0 +1,27 @@
+
+QyingZ.png
+size: 228,80
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+yingzhuagong_00
+  rotate: true
+  xy: 2, 4
+  size: 74, 83
+  orig: 159, 159
+  offset: 35, 39
+  index: -1
+yingzhuagong_01
+  rotate: true
+  xy: 87, 4
+  size: 74, 76
+  orig: 159, 159
+  offset: 35, 42
+  index: -1
+yingzhuagong_02
+  rotate: true
+  xy: 165, 2
+  size: 76, 58
+  orig: 159, 159
+  offset: 35, 49
+  index: -1

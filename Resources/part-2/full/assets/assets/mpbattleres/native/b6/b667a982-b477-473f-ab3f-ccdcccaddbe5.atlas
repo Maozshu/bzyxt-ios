@@ -1,0 +1,132 @@
+
+Qbamendunjia.png
+size: 2048,64
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bamendunjia_00
+  rotate: true
+  xy: 2, 31
+  size: 12, 30
+  orig: 51, 85
+  offset: 19, 13
+  index: -1
+bamendunjia_01
+  rotate: true
+  xy: 34, 26
+  size: 17, 34
+  orig: 51, 85
+  offset: 17, 11
+  index: -1
+bamendunjia_02
+  rotate: true
+  xy: 70, 12
+  size: 31, 44
+  orig: 51, 85
+  offset: 9, 4
+  index: -1
+bamendunjia_03
+  rotate: true
+  xy: 506, 5
+  size: 38, 62
+  orig: 51, 85
+  offset: 7, 2
+  index: -1
+bamendunjia_04
+  rotate: true
+  xy: 570, 5
+  size: 38, 63
+  orig: 51, 85
+  offset: 7, 1
+  index: -1
+bamendunjia_05
+  rotate: true
+  xy: 936, 3
+  size: 40, 62
+  orig: 51, 85
+  offset: 5, 2
+  index: -1
+bamendunjia_06
+  rotate: true
+  xy: 1000, 3
+  size: 40, 68
+  orig: 51, 85
+  offset: 5, 2
+  index: -1
+bamendunjia_07
+  rotate: true
+  xy: 1070, 3
+  size: 40, 70
+  orig: 51, 85
+  offset: 5, 3
+  index: -1
+bamendunjia_08
+  rotate: true
+  xy: 716, 4
+  size: 39, 71
+  orig: 51, 85
+  offset: 5, 2
+  index: -1
+bamendunjia_09
+  rotate: true
+  xy: 1142, 2
+  size: 41, 70
+  orig: 51, 85
+  offset: 5, 3
+  index: -1
+bamendunjia_10
+  rotate: true
+  xy: 789, 4
+  size: 39, 70
+  orig: 51, 85
+  offset: 6, 4
+  index: -1
+bamendunjia_11
+  rotate: true
+  xy: 861, 4
+  size: 39, 73
+  orig: 51, 85
+  offset: 6, 4
+  index: -1
+bamendunjia_12
+  rotate: true
+  xy: 635, 5
+  size: 38, 79
+  orig: 51, 85
+  offset: 7, 2
+  index: -1
+bamendunjia_13
+  rotate: true
+  xy: 426, 7
+  size: 36, 78
+  orig: 51, 85
+  offset: 9, 3
+  index: -1
+bamendunjia_14
+  rotate: true
+  xy: 116, 9
+  size: 34, 78
+  orig: 51, 85
+  offset: 10, 3
+  index: -1
+bamendunjia_15
+  rotate: true
+  xy: 263, 8
+  size: 35, 79
+  orig: 51, 85
+  offset: 10, 3
+  index: -1
+bamendunjia_16
+  rotate: true
+  xy: 344, 8
+  size: 35, 80
+  orig: 51, 85
+  offset: 9, 3
+  index: -1
+bamendunjia_17
+  rotate: true
+  xy: 196, 8
+  size: 35, 65
+  orig: 51, 85
+  offset: 10, 4
+  index: -1

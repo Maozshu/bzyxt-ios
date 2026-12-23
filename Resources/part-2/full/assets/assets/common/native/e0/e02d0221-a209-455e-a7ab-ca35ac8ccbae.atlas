@@ -1,0 +1,97 @@
+
+qipao.png
+size: 38,30
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+qipao10001
+  rotate: true
+  xy: 21, 20
+  size: 8, 5
+  orig: 15, 10
+  offset: 3, 3
+  index: -1
+qipao10003
+  rotate: true
+  xy: 12, 4
+  size: 10, 8
+  orig: 15, 10
+  offset: 2, 2
+  index: -1
+qipao10005
+  rotate: true
+  xy: 2, 16
+  size: 12, 8
+  orig: 15, 10
+  offset: 1, 2
+  index: -1
+qipao10006
+  rotate: true
+  xy: 12, 16
+  size: 12, 7
+  orig: 15, 10
+  offset: 1, 2
+  index: -1
+qipao10007
+  rotate: true
+  xy: 2, 2
+  size: 12, 8
+  orig: 15, 10
+  offset: 1, 1
+  index: -1
+qipao20001
+  rotate: true
+  xy: 22, 12
+  size: 6, 3
+  orig: 6, 3
+  offset: 0, 0
+  index: -1
+qipao20002
+  rotate: true
+  xy: 22, 4
+  size: 6, 3
+  orig: 6, 3
+  offset: 0, 0
+  index: -1
+qipao20003
+  rotate: true
+  xy: 27, 12
+  size: 6, 3
+  orig: 6, 3
+  offset: 0, 0
+  index: -1
+qipao20004
+  rotate: true
+  xy: 28, 22
+  size: 6, 3
+  orig: 6, 3
+  offset: 0, 0
+  index: -1
+qipao20005
+  rotate: true
+  xy: 27, 4
+  size: 6, 3
+  orig: 6, 3
+  offset: 0, 0
+  index: -1
+qipao20006
+  rotate: true
+  xy: 32, 14
+  size: 6, 3
+  orig: 6, 3
+  offset: 0, 0
+  index: -1
+qipao20007
+  rotate: true
+  xy: 33, 22
+  size: 6, 3
+  orig: 6, 3
+  offset: 0, 0
+  index: -1
+qipao20008
+  rotate: true
+  xy: 32, 6
+  size: 6, 3
+  orig: 6, 3
+  offset: 0, 0
+  index: -1

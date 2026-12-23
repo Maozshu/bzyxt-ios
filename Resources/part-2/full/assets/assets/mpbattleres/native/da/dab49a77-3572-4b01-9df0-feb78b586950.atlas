@@ -1,0 +1,139 @@
+
+QdaliJGZ+.png
+size: 1516,72
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fenghen
+  rotate: true
+  xy: 123, 3
+  size: 67, 104
+  orig: 89, 138
+  offset: 14, 15
+  index: -1
+qiazhi_00
+  rotate: true
+  xy: 1376, 6
+  size: 17, 26
+  orig: 25, 31
+  offset: 3, 2
+  index: -1
+skill_hit_00
+  rotate: true
+  xy: 1424, 27
+  size: 43, 45
+  orig: 56, 56
+  offset: 10, 6
+  index: -1
+skill_hit_01
+  rotate: false
+  xy: 1376, 25
+  size: 46, 45
+  orig: 56, 56
+  offset: 5, 7
+  index: -1
+skill_hit_02
+  rotate: false
+  xy: 1326, 23
+  size: 48, 47
+  orig: 56, 56
+  offset: 3, 6
+  index: -1
+skill_hit_03
+  rotate: true
+  xy: 1224, 23
+  size: 47, 49
+  orig: 56, 56
+  offset: 3, 5
+  index: -1
+skill_hit_04
+  rotate: true
+  xy: 1275, 23
+  size: 47, 49
+  orig: 56, 56
+  offset: 3, 5
+  index: -1
+skill_hit_05
+  rotate: false
+  xy: 1471, 22
+  size: 41, 48
+  orig: 56, 56
+  offset: 6, 5
+  index: -1
+zhangA_00
+  rotate: true
+  xy: 1424, 5
+  size: 20, 45
+  orig: 25, 47
+  offset: 3, 1
+  index: -1
+zhangdali_00
+  rotate: true
+  xy: 1114, 8
+  size: 62, 108
+  orig: 68, 124
+  offset: 4, 4
+  index: -1
+zhangdali_01
+  rotate: true
+  xy: 806, 6
+  size: 64, 103
+  orig: 68, 124
+  offset: 2, 5
+  index: -1
+zhangdali_02
+  rotate: true
+  xy: 350, 4
+  size: 66, 116
+  orig: 68, 124
+  offset: 1, 0
+  index: -1
+zhangdali_03
+  rotate: true
+  xy: 2, 2
+  size: 68, 119
+  orig: 68, 124
+  offset: 0, 0
+  index: -1
+zhangdali_04
+  rotate: true
+  xy: 577, 6
+  size: 64, 121
+  orig: 68, 124
+  offset: 4, 1
+  index: -1
+zhangdali_05
+  rotate: true
+  xy: 229, 4
+  size: 66, 119
+  orig: 68, 124
+  offset: 2, 4
+  index: -1
+zhangdali_06
+  rotate: true
+  xy: 700, 6
+  size: 64, 104
+  orig: 68, 124
+  offset: 4, 4
+  index: -1
+zhangdali_07
+  rotate: true
+  xy: 468, 4
+  size: 66, 107
+  orig: 68, 124
+  offset: 1, 0
+  index: -1
+zhangdali_08
+  rotate: true
+  xy: 911, 6
+  size: 64, 100
+  orig: 68, 124
+  offset: 2, 1
+  index: -1
+zhangdali_09
+  rotate: true
+  xy: 1013, 7
+  size: 63, 99
+  orig: 68, 124
+  offset: 3, 2
+  index: -1

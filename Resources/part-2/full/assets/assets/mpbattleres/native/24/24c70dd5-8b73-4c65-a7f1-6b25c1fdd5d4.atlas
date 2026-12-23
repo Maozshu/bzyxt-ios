@@ -1,0 +1,167 @@
+
+Tluohoushenzhen.png
+size: 912,712
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1905atk_chuanci2_00
+  rotate: true
+  xy: 377, 71
+  size: 93, 136
+  orig: 205, 256
+  offset: 60, 0
+  index: -1
+1905atk_chuanci2_01
+  rotate: false
+  xy: 763, 224
+  size: 129, 212
+  orig: 205, 256
+  offset: 39, 5
+  index: -1
+1905atk_chuanci2_02
+  rotate: false
+  xy: 744, 438
+  size: 162, 225
+  orig: 205, 256
+  offset: 15, 12
+  index: -1
+1905atk_chuanci2_03
+  rotate: false
+  xy: 355, 399
+  size: 180, 239
+  orig: 205, 256
+  offset: 8, 13
+  index: -1
+1905atk_chuanci2_04
+  rotate: false
+  xy: 153, 158
+  size: 197, 240
+  orig: 205, 256
+  offset: 1, 16
+  index: -1
+1905atk_chuanci2_05
+  rotate: false
+  xy: 153, 400
+  size: 200, 238
+  orig: 205, 256
+  offset: 0, 18
+  index: -1
+1905atk_chuanci2_06
+  rotate: false
+  xy: 352, 166
+  size: 202, 231
+  orig: 205, 256
+  offset: 0, 20
+  index: -1
+1905atk_chuanci2_07
+  rotate: false
+  xy: 537, 434
+  size: 205, 229
+  orig: 205, 256
+  offset: 0, 21
+  index: -1
+1905atk_chuanci2_08
+  rotate: false
+  xy: 556, 217
+  size: 205, 215
+  orig: 205, 256
+  offset: 0, 33
+  index: -1
+1905atk_chuanci2_09
+  rotate: true
+  xy: 777, 29
+  size: 193, 133
+  orig: 205, 256
+  offset: 12, 37
+  index: -1
+1905atk_chuanci_00
+  rotate: false
+  xy: 500, 665
+  size: 382, 42
+  orig: 512, 86
+  offset: 59, 23
+  index: -1
+1905atk_chuanci_01
+  rotate: true
+  xy: 46, 173
+  size: 465, 75
+  orig: 512, 86
+  offset: 20, 5
+  index: -1
+1905atk_chuanci_02
+  rotate: false
+  xy: 2, 640
+  size: 496, 67
+  orig: 512, 86
+  offset: 10, 12
+  index: -1
+1905atk_chuanci_03
+  rotate: true
+  xy: 2, 130
+  size: 508, 42
+  orig: 512, 86
+  offset: 2, 26
+  index: -1
+1905atk_chuanci_04
+  rotate: true
+  xy: 123, 132
+  size: 506, 14
+  orig: 512, 86
+  offset: 3, 37
+  index: -1
+1905atk_chuanci_05
+  rotate: true
+  xy: 139, 129
+  size: 509, 12
+  orig: 512, 86
+  offset: 2, 38
+  index: -1
+Tangmen_atk_line_00
+  rotate: true
+  xy: 2, 9
+  size: 119, 32
+  orig: 128, 32
+  offset: 4, 0
+  index: -1
+Tangmen_hit2_00
+  rotate: true
+  xy: 252, 34
+  size: 35, 174
+  orig: 86, 256
+  offset: 25, 2
+  index: -1
+Tangmen_hit2_01
+  rotate: true
+  xy: 556, 154
+  size: 61, 219
+  orig: 86, 256
+  offset: 10, 4
+  index: -1
+Tangmen_hit2_02
+  rotate: true
+  xy: 153, 85
+  size: 71, 222
+  orig: 86, 256
+  offset: 10, 14
+  index: -1
+Tangmen_hit2_03
+  rotate: true
+  xy: 515, 75
+  size: 77, 220
+  orig: 86, 256
+  offset: 6, 25
+  index: -1
+Tangmen_hit2_04
+  rotate: true
+  xy: 36, 5
+  size: 78, 214
+  orig: 86, 256
+  offset: 5, 35
+  index: -1
+Tangmen_hit2_05
+  rotate: true
+  xy: 515, 2
+  size: 71, 192
+  orig: 86, 256
+  offset: 5, 59
+  index: -1

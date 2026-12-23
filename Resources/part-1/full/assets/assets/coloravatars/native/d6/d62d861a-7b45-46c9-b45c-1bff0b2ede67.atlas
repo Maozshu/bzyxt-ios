@@ -1,0 +1,174 @@
+
+friend_partner21.png
+size: 256,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+helper_tx_lh_00
+  rotate: false
+  xy: 0, 51
+  size: 36, 36
+  orig: 40, 40
+  offset: 2, 1
+  index: -1
+partner21_aixin
+  rotate: false
+  xy: 74, 127
+  size: 13, 12
+  orig: 13, 12
+  offset: 0, 0
+  index: -1
+partner21_bai
+  rotate: false
+  xy: 182, 68
+  size: 24, 19
+  orig: 24, 19
+  offset: 0, 0
+  index: -1
+partner21_bai2
+  rotate: 180
+  xy: 200, 33
+  size: 49, 30
+  orig: 51, 30
+  offset: 0, 0
+  index: -1
+partner21_baofu
+  rotate: false
+  xy: 74, 100
+  size: 102, 69
+  orig: 102, 69
+  offset: 0, 0
+  index: -1
+partner21_bianzi
+  rotate: 180
+  xy: 173, 96
+  size: 56, 73
+  orig: 56, 73
+  offset: 0, 0
+  index: -1
+partner21_dabi
+  rotate: true
+  xy: 17, 1
+  size: 27, 33
+  orig: 27, 33
+  offset: 0, 0
+  index: -1
+partner21_datui
+  rotate: 180
+  xy: 106, 37
+  size: 36, 50
+  orig: 36, 52
+  offset: 0, 2
+  index: -1
+partner21_datui2
+  rotate: false
+  xy: 74, 52
+  size: 30, 48
+  orig: 30, 48
+  offset: 0, 0
+  index: -1
+partner21_datui3
+  rotate: false
+  xy: 74, 52
+  size: 30, 48
+  orig: 30, 48
+  offset: 0, 0
+  index: -1
+partner21_liughai2
+  rotate: true
+  xy: 0, 28
+  size: 21, 53
+  orig: 21, 53
+  offset: 0, 0
+  index: -1
+partner21_liuhai1
+  rotate: true
+  xy: 138, 47
+  size: 57, 69
+  orig: 57, 69
+  offset: 0, 0
+  index: -1
+partner21_qugan
+  rotate: false
+  xy: 204, 66
+  size: 51, 48
+  orig: 51, 48
+  offset: 0, 0
+  index: -1
+partner21_shou2
+  rotate: false
+  xy: 198, 7
+  size: 25, 24
+  orig: 25, 24
+  offset: 0, 0
+  index: -1
+partner21_shoubi2
+  rotate: false
+  xy: 38, 46
+  size: 29, 41
+  orig: 29, 41
+  offset: 0, 0
+  index: -1
+partner21_tou
+  rotate: false
+  xy: 0, 89
+  size: 72, 80
+  orig: 72, 80
+  offset: 0, 0
+  index: -1
+partner21_xiaobi
+  rotate: false
+  xy: 74, 136
+  size: 30, 16
+  orig: 30, 16
+  offset: 0, 0
+  index: -1
+partner21_xiaobi2
+  rotate: true
+  xy: 137, 10
+  size: 15, 32
+  orig: 15, 32
+  offset: 0, 0
+  index: -1
+partner21_xiaotui
+  rotate: true
+  xy: 54, 22
+  size: 29, 53
+  orig: 33, 59
+  offset: 0, 0
+  index: -1
+partner21_xiaotui2
+  rotate: true
+  xy: 143, 27
+  size: 19, 53
+  orig: 19, 53
+  offset: 0, 0
+  index: -1
+partner21_xiaotui3
+  rotate: false
+  xy: 231, 114
+  size: 22, 55
+  orig: 23, 55
+  offset: 0, 0
+  index: -1
+partner21_yuanbao
+  rotate: false
+  xy: 225, 7
+  size: 23, 24
+  orig: 24, 24
+  offset: 1, 0
+  index: -1
+partner21_zhanyan
+  rotate: false
+  xy: 74, 154
+  size: 40, 15
+  orig: 40, 15
+  offset: 0, 0
+  index: -1
+partner21_zhenyan
+  rotate: false
+  xy: 90, 16
+  size: 45, 17
+  orig: 45, 18
+  offset: 0, 1
+  index: -1

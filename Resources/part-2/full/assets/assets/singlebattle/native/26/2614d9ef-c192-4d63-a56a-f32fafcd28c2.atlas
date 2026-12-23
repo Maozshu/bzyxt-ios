@@ -1,0 +1,97 @@
+
+JianSudutx1.png
+size: 264,264
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+suduj1_00
+  rotate: false
+  xy: 2, 215
+  size: 74, 26
+  orig: 78, 30
+  offset: 2, 2
+  index: -1
+suduj2_00
+  rotate: true
+  xy: 113, 235
+  size: 17, 149
+  orig: 23, 150
+  offset: 3, 0
+  index: -1
+suduj2_01
+  rotate: true
+  xy: 2, 243
+  size: 13, 109
+  orig: 23, 150
+  offset: 7, 30
+  index: -1
+suduj2_02
+  rotate: true
+  xy: 155, 254
+  size: 8, 77
+  orig: 23, 150
+  offset: 12, 52
+  index: -1
+suduj2_03
+  rotate: true
+  xy: 101, 258
+  size: 4, 52
+  orig: 23, 150
+  offset: 16, 71
+  index: -1
+sudujsj1_00
+  rotate: false
+  xy: 78, 202
+  size: 92, 31
+  orig: 135, 38
+  offset: 23, 5
+  index: -1
+sudujsj1_01
+  rotate: false
+  xy: 2, 167
+  size: 122, 33
+  orig: 135, 38
+  offset: 6, 3
+  index: -1
+sudujsj1_02
+  rotate: false
+  xy: 2, 167
+  size: 122, 33
+  orig: 135, 38
+  offset: 6, 3
+  index: -1
+sudujsj1_03
+  rotate: false
+  xy: 2, 260
+  size: 97, 2
+  orig: 135, 38
+  offset: 21, 18
+  index: -1
+suduline1_00
+  rotate: false
+  xy: 116, 105
+  size: 145, 47
+  orig: 150, 54
+  offset: 2, 4
+  index: -1
+suduline1_01
+  rotate: false
+  xy: 2, 54
+  size: 132, 49
+  orig: 150, 54
+  offset: 17, 5
+  index: -1
+suduline1_02
+  rotate: false
+  xy: 2, 116
+  size: 112, 49
+  orig: 150, 54
+  offset: 37, 5
+  index: -1
+suduline1_03
+  rotate: false
+  xy: 126, 154
+  size: 113, 46
+  orig: 150, 54
+  offset: 36, 5
+  index: -1

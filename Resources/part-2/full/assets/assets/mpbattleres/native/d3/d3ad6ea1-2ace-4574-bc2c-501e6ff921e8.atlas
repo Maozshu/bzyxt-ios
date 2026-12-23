@@ -1,0 +1,13 @@
+
+4820_eff.png
+size: 144,260
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+dayanbuff1_00
+  rotate: false
+  xy: 2, 2
+  size: 140, 254
+  orig: 150, 256
+  offset: 8, 1
+  index: -1

@@ -1,0 +1,27 @@
+
+Txhlcx.png
+size: 120,132
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+g2
+  rotate: true
+  xy: 96, 29
+  size: 101, 17
+  orig: 110, 23
+  offset: 6, 3
+  index: -1
+xue_00
+  rotate: false
+  xy: 2, 26
+  size: 92, 104
+  orig: 109, 109
+  offset: 9, 1
+  index: -1
+xuejian_00
+  rotate: true
+  xy: 2, 2
+  size: 22, 115
+  orig: 25, 115
+  offset: 1, 0
+  index: -1

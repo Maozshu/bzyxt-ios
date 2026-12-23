@@ -1,0 +1,118 @@
+
+Sgubao.png
+size: 496,64
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1727-10
+  rotate: true
+  xy: 54, 3
+  size: 59, 50
+  orig: 63, 54
+  offset: 2, 2
+  index: -1
+1727-11
+  rotate: true
+  xy: 106, 3
+  size: 59, 49
+  orig: 63, 53
+  offset: 2, 2
+  index: -1
+1727-2
+  rotate: true
+  xy: 447, 17
+  size: 45, 44
+  orig: 47, 44
+  offset: 1, 0
+  index: -1
+1727-3
+  rotate: true
+  xy: 403, 14
+  size: 48, 42
+  orig: 51, 44
+  offset: 1, 1
+  index: -1
+1727-4
+  rotate: true
+  xy: 356, 10
+  size: 52, 45
+  orig: 55, 46
+  offset: 1, 0
+  index: -1
+1727-5
+  rotate: true
+  xy: 308, 7
+  size: 55, 46
+  orig: 59, 48
+  offset: 2, 0
+  index: -1
+1727-6
+  rotate: true
+  xy: 258, 5
+  size: 57, 48
+  orig: 61, 51
+  offset: 2, 2
+  index: -1
+1727-7
+  rotate: true
+  xy: 157, 4
+  size: 58, 49
+  orig: 61, 52
+  offset: 1, 2
+  index: -1
+1727-8
+  rotate: true
+  xy: 208, 3
+  size: 59, 48
+  orig: 62, 52
+  offset: 2, 2
+  index: -1
+1727-9
+  rotate: true
+  xy: 2, 3
+  size: 59, 50
+  orig: 62, 52
+  offset: 2, 1
+  index: -1
+gusuipian_01
+  rotate: false
+  xy: 458, 2
+  size: 15, 13
+  orig: 15, 13
+  offset: 0, 0
+  index: -1
+gusuipian_02
+  rotate: false
+  xy: 425, 3
+  size: 16, 9
+  orig: 16, 10
+  offset: 0, 1
+  index: -1
+gusuipian_03
+  rotate: true
+  xy: 475, 2
+  size: 13, 15
+  orig: 13, 15
+  offset: 0, 0
+  index: -1
+gusuipian_04
+  rotate: false
+  xy: 443, 2
+  size: 13, 10
+  orig: 13, 11
+  offset: 0, 1
+  index: -1
+gusuipian_05
+  rotate: false
+  xy: 356, 4
+  size: 11, 4
+  orig: 13, 5
+  offset: 1, 1
+  index: -1
+gusuipian_06
+  rotate: false
+  xy: 403, 2
+  size: 20, 10
+  orig: 21, 10
+  offset: 1, 0
+  index: -1

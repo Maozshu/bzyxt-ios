@@ -1,0 +1,27 @@
+
+2286_eff.png
+size: 316,468
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+2286_fanwen01
+  rotate: true
+  xy: 2, 2
+  size: 34, 152
+  orig: 37, 160
+  offset: 2, 6
+  index: -1
+2286_fanwen02
+  rotate: true
+  xy: 2, 38
+  size: 42, 280
+  orig: 51, 280
+  offset: 3, 0
+  index: -1
+2286_foshen_01
+  rotate: false
+  xy: 2, 82
+  size: 309, 383
+  orig: 320, 400
+  offset: 7, 12
+  index: -1

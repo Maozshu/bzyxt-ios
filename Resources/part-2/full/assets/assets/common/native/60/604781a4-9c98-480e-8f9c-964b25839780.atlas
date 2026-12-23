@@ -1,0 +1,69 @@
+
+blcg_0.png
+size: 1732,804
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+blcg_0
+  rotate: false
+  xy: 1398, 390
+  size: 261, 412
+  orig: 261, 412
+  offset: 0, 0
+  index: -1
+blcg_shou
+  rotate: false
+  xy: 1602, 228
+  size: 125, 160
+  orig: 127, 160
+  offset: 0, 0
+  index: -1
+huo001
+  rotate: false
+  xy: 841, 29
+  size: 382, 374
+  orig: 540, 453
+  offset: 75, 25
+  index: -1
+huo002
+  rotate: false
+  xy: 1225, 22
+  size: 375, 366
+  orig: 540, 453
+  offset: 85, 27
+  index: -1
+huo003
+  rotate: false
+  xy: 453, 10
+  size: 386, 394
+  orig: 540, 453
+  offset: 79, 28
+  index: -1
+huo004
+  rotate: false
+  xy: 967, 405
+  size: 429, 397
+  orig: 540, 453
+  offset: 51, 38
+  index: -1
+huo005
+  rotate: false
+  xy: 498, 424
+  size: 467, 378
+  orig: 540, 453
+  offset: 37, 38
+  index: -1
+huo006
+  rotate: false
+  xy: 2, 406
+  size: 494, 396
+  orig: 540, 453
+  offset: 19, 24
+  index: -1
+huo007
+  rotate: false
+  xy: 2, 2
+  size: 449, 402
+  orig: 540, 453
+  offset: 68, 33
+  index: -1

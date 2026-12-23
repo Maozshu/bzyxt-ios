@@ -1,0 +1,13 @@
+
+kw002.png
+size: 156,100
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+kw002_1
+  rotate: false
+  xy: 2, 2
+  size: 150, 95
+  orig: 150, 150
+  offset: 0, 15
+  index: -1

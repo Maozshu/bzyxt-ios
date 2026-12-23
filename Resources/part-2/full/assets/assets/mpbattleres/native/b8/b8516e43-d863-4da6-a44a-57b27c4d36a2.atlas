@@ -1,0 +1,55 @@
+
+Shoubeibaopo.png
+size: 100,408
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+baopo_00
+  rotate: true
+  xy: 81, 2
+  size: 18, 14
+  orig: 124, 124
+  offset: 86, 56
+  index: -1
+baopo_01
+  rotate: true
+  xy: 2, 19
+  size: 99, 77
+  orig: 124, 124
+  offset: 15, 26
+  index: -1
+baopo_02
+  rotate: true
+  xy: 2, 211
+  size: 100, 84
+  orig: 124, 124
+  offset: 15, 19
+  index: -1
+baopo_03
+  rotate: true
+  xy: 2, 120
+  size: 89, 92
+  orig: 124, 124
+  offset: 15, 11
+  index: -1
+baopo_04
+  rotate: false
+  xy: 2, 313
+  size: 93, 93
+  orig: 124, 124
+  offset: 11, 9
+  index: -1
+baopo_05
+  rotate: true
+  xy: 81, 22
+  size: 96, 12
+  orig: 124, 124
+  offset: 8, 57
+  index: -1
+baopo_06
+  rotate: true
+  xy: 88, 216
+  size: 95, 4
+  orig: 124, 124
+  offset: 9, 61
+  index: -1

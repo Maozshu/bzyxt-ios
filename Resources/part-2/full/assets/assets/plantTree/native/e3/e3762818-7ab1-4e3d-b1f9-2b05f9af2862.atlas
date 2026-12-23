@@ -1,0 +1,139 @@
+
+jiaoshui.png
+size: 2048,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fx/jiaoshui/fx-shui-0001
+  rotate: false
+  xy: 2, 2
+  size: 227, 371
+  orig: 247, 378
+  offset: 20, 3
+  index: -1
+fx/jiaoshui/fx-shui-0002
+  rotate: false
+  xy: 2, 2
+  size: 227, 371
+  orig: 247, 378
+  offset: 20, 3
+  index: -1
+fx/jiaoshui/fx-shui-0013
+  rotate: false
+  xy: 2, 2
+  size: 227, 371
+  orig: 247, 378
+  offset: 20, 3
+  index: -1
+fx/jiaoshui/fx-shui-0014
+  rotate: false
+  xy: 2, 2
+  size: 227, 371
+  orig: 247, 378
+  offset: 20, 3
+  index: -1
+fx/jiaoshui/fx-shui-0003
+  rotate: false
+  xy: 890, 20
+  size: 220, 353
+  orig: 247, 378
+  offset: 27, 21
+  index: -1
+fx/jiaoshui/fx-shui-0004
+  rotate: false
+  xy: 890, 20
+  size: 220, 353
+  orig: 247, 378
+  offset: 27, 21
+  index: -1
+fx/jiaoshui/fx-shui-0005
+  rotate: false
+  xy: 231, 9
+  size: 217, 364
+  orig: 247, 378
+  offset: 30, 10
+  index: -1
+fx/jiaoshui/fx-shui-0006
+  rotate: false
+  xy: 231, 9
+  size: 217, 364
+  orig: 247, 378
+  offset: 30, 10
+  index: -1
+fx/jiaoshui/fx-shui-0007
+  rotate: false
+  xy: 1112, 4
+  size: 209, 369
+  orig: 247, 378
+  offset: 37, 5
+  index: -1
+fx/jiaoshui/fx-shui-0008
+  rotate: false
+  xy: 1112, 4
+  size: 209, 369
+  orig: 247, 378
+  offset: 37, 5
+  index: -1
+fx/jiaoshui/fx-shui-0009
+  rotate: false
+  xy: 450, 9
+  size: 216, 364
+  orig: 247, 378
+  offset: 30, 11
+  index: -1
+fx/jiaoshui/fx-shui-0010
+  rotate: false
+  xy: 450, 9
+  size: 216, 364
+  orig: 247, 378
+  offset: 30, 11
+  index: -1
+fx/jiaoshui/fx-shui-0011
+  rotate: false
+  xy: 668, 19
+  size: 220, 354
+  orig: 247, 378
+  offset: 26, 21
+  index: -1
+fx/jiaoshui/fx-shui-0012
+  rotate: false
+  xy: 668, 19
+  size: 220, 354
+  orig: 247, 378
+  offset: 26, 21
+  index: -1
+fx/jiaoshui/fx-shui2-0001
+  rotate: true
+  xy: 1464, 60
+  size: 46, 237
+  orig: 200, 285
+  offset: 152, 48
+  index: -1
+fx/jiaoshui/fx-shui2-0002
+  rotate: true
+  xy: 1323, 9
+  size: 97, 139
+  orig: 200, 285
+  offset: 100, 133
+  index: -1
+fx/jiaoshui/fx-shui2-0003
+  rotate: false
+  xy: 1692, 125
+  size: 158, 175
+  orig: 200, 285
+  offset: 38, 61
+  index: -1
+fx/jiaoshui/fx-shui2-0004
+  rotate: false
+  xy: 1323, 108
+  size: 200, 265
+  orig: 200, 285
+  offset: 0, 0
+  index: -1
+jiaoshui
+  rotate: true
+  xy: 1525, 108
+  size: 192, 165
+  orig: 192, 192
+  offset: 0, 13
+  index: -1

@@ -1,0 +1,13 @@
+
+shengzhang_3928.png
+size: 104,120
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+jianxue_01
+  rotate: false
+  xy: 2, 2
+  size: 99, 114
+  orig: 150, 150
+  offset: 23, 5
+  index: -1

@@ -1,0 +1,146 @@
+
+1044atk.png
+size: 460,460
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/1043_jian_00
+  rotate: false
+  xy: 164, 50
+  size: 35, 217
+  orig: 43, 220
+  offset: 4, 2
+  index: -1
+images/g2
+  rotate: false
+  xy: 217, 343
+  size: 164, 29
+  orig: 178, 38
+  offset: 9, 5
+  index: -1
+images/jianxhci_00
+  rotate: false
+  xy: 408, 171
+  size: 33, 89
+  orig: 75, 113
+  offset: 20, 13
+  index: -1
+images/jianxhci_01
+  rotate: false
+  xy: 261, 38
+  size: 62, 97
+  orig: 75, 113
+  offset: 5, 10
+  index: -1
+images/jianxhci_02
+  rotate: false
+  xy: 325, 34
+  size: 66, 109
+  orig: 75, 113
+  offset: 4, 3
+  index: -1
+images/jianxhci_03
+  rotate: false
+  xy: 383, 262
+  size: 65, 110
+  orig: 75, 113
+  offset: 4, 2
+  index: -1
+images/xuehua_00
+  rotate: false
+  xy: 393, 23
+  size: 42, 43
+  orig: 43, 43
+  offset: 0, 0
+  index: -1
+images/xuejian_00
+  rotate: true
+  xy: 393, 68
+  size: 76, 27
+  orig: 160, 64
+  offset: 5, 6
+  index: -1
+images/xuejian_01
+  rotate: false
+  xy: 130, 0
+  size: 122, 48
+  orig: 160, 64
+  offset: 6, 5
+  index: -1
+images/xuejian_02
+  rotate: false
+  xy: 0, 0
+  size: 128, 55
+  orig: 160, 64
+  offset: 8, 3
+  index: -1
+images/xuejian_03
+  rotate: true
+  xy: 317, 145
+  size: 139, 56
+  orig: 160, 64
+  offset: 10, 3
+  index: -1
+images/xuejian_04
+  rotate: false
+  xy: 211, 286
+  size: 146, 55
+  orig: 160, 64
+  offset: 9, 4
+  index: -1
+images/xuejian_05
+  rotate: true
+  xy: 261, 137
+  size: 147, 54
+  orig: 160, 64
+  offset: 10, 5
+  index: -1
+images/yanwuzadi_00
+  rotate: true
+  xy: 375, 146
+  size: 114, 31
+  orig: 225, 100
+  offset: 48, 15
+  index: -1
+images/yanwuzadi_02
+  rotate: true
+  xy: 201, 83
+  size: 184, 58
+  orig: 225, 100
+  offset: 17, 14
+  index: -1
+images/yanwuzadi_04
+  rotate: true
+  xy: 0, 57
+  size: 210, 78
+  orig: 225, 100
+  offset: 6, 8
+  index: -1
+images/yanwuzadi_06
+  rotate: false
+  xy: 217, 374
+  size: 215, 84
+  orig: 225, 100
+  offset: 4, 6
+  index: -1
+images/yanwuzadi_08
+  rotate: false
+  xy: 0, 365
+  size: 215, 93
+  orig: 225, 100
+  offset: 4, 2
+  index: -1
+images/yanwuzadi_10
+  rotate: false
+  xy: 0, 269
+  size: 209, 94
+  orig: 225, 100
+  offset: 7, 2
+  index: -1
+images/yanwuzadi_12
+  rotate: true
+  xy: 80, 72
+  size: 195, 82
+  orig: 225, 100
+  offset: 15, 6
+  index: -1

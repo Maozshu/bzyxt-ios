@@ -1,0 +1,160 @@
+
+Tyinbhhgj.png
+size: 128,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+tzybo0001
+  rotate: false
+  xy: 65, 11
+  size: 25, 27
+  orig: 40, 44
+  offset: 8, 9
+  index: -1
+tzybo0002
+  rotate: false
+  xy: 34, 37
+  size: 29, 31
+  orig: 40, 44
+  offset: 6, 7
+  index: -1
+tzybo0003
+  rotate: false
+  xy: 75, 166
+  size: 31, 35
+  orig: 40, 44
+  offset: 5, 5
+  index: -1
+tzybo0004
+  rotate: false
+  xy: 40, 203
+  size: 35, 39
+  orig: 40, 44
+  offset: 3, 3
+  index: -1
+tzybo0005
+  rotate: false
+  xy: 1, 200
+  size: 37, 42
+  orig: 40, 44
+  offset: 2, 2
+  index: -1
+tzybo0006
+  rotate: false
+  xy: 65, 40
+  size: 25, 29
+  orig: 40, 44
+  offset: 8, 8
+  index: -1
+tzybo0007
+  rotate: true
+  xy: 40, 131
+  size: 29, 33
+  orig: 40, 44
+  offset: 6, 6
+  index: -1
+tzybo0008
+  rotate: false
+  xy: 1, 38
+  size: 31, 35
+  orig: 40, 44
+  offset: 5, 5
+  index: -1
+tzybo0009
+  rotate: false
+  xy: 40, 162
+  size: 33, 39
+  orig: 40, 44
+  offset: 4, 3
+  index: -1
+tzybo0010
+  rotate: true
+  xy: 73, 104
+  size: 23, 32
+  orig: 40, 44
+  offset: 10, 6
+  index: -1
+tzybo0011
+  rotate: true
+  xy: 38, 104
+  size: 25, 33
+  orig: 40, 44
+  offset: 8, 6
+  index: -1
+tzybo0012
+  rotate: false
+  xy: 34, 4
+  size: 29, 31
+  orig: 40, 44
+  offset: 6, 7
+  index: -1
+tzybo0013
+  rotate: false
+  xy: 1, 1
+  size: 31, 35
+  orig: 40, 44
+  offset: 5, 5
+  index: -1
+tzybo0014
+  rotate: false
+  xy: 1, 115
+  size: 35, 39
+  orig: 40, 44
+  offset: 3, 3
+  index: -1
+tzybo0015
+  rotate: false
+  xy: 1, 156
+  size: 37, 42
+  orig: 40, 44
+  offset: 2, 2
+  index: -1
+tzybo0016
+  rotate: false
+  xy: 65, 71
+  size: 25, 31
+  orig: 40, 44
+  offset: 8, 8
+  index: -1
+tzybo0017
+  rotate: false
+  xy: 75, 129
+  size: 29, 35
+  orig: 40, 44
+  offset: 6, 6
+  index: -1
+tzybo0018
+  rotate: false
+  xy: 1, 75
+  size: 31, 38
+  orig: 40, 44
+  offset: 5, 5
+  index: -1
+tzybo0019
+  rotate: false
+  xy: 77, 203
+  size: 33, 39
+  orig: 40, 44
+  offset: 4, 3
+  index: -1
+tzybo0020
+  rotate: false
+  xy: 92, 47
+  size: 23, 26
+  orig: 40, 44
+  offset: 9, 9
+  index: -1
+tzybo0021
+  rotate: false
+  xy: 92, 75
+  size: 25, 27
+  orig: 40, 44
+  offset: 8, 9
+  index: -1
+tzybo0022
+  rotate: false
+  xy: 34, 70
+  size: 29, 32
+  orig: 40, 44
+  offset: 6, 6
+  index: -1

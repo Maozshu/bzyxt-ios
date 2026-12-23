@@ -1,0 +1,48 @@
+
+JianXiuqi2tx2.png
+size: 336,336
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Jianxiuqi2jg2_00
+  rotate: false
+  xy: 2, 259
+  size: 120, 37
+  orig: 120, 45
+  offset: 0, 5
+  index: -1
+Jianxiuqi2jg2_01
+  rotate: false
+  xy: 218, 251
+  size: 112, 42
+  orig: 120, 45
+  offset: 6, 1
+  index: -1
+Jianxiuqi2jg2_02
+  rotate: false
+  xy: 124, 255
+  size: 92, 41
+  orig: 120, 45
+  offset: 28, 1
+  index: -1
+Jianxiuqi2jg2_03
+  rotate: false
+  xy: 232, 295
+  size: 101, 38
+  orig: 120, 45
+  offset: 19, 2
+  index: -1
+Jianxiuqi2jg2_04
+  rotate: false
+  xy: 113, 298
+  size: 117, 35
+  orig: 120, 45
+  offset: 1, 2
+  index: -1
+Jianxiuqi2jg2_05
+  rotate: false
+  xy: 2, 299
+  size: 109, 34
+  orig: 120, 45
+  offset: 3, 3
+  index: -1

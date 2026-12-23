@@ -1,0 +1,13 @@
+
+143201001atk.png
+size: 240,248
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+juhua_00
+  rotate: false
+  xy: 0, 0
+  size: 237, 246
+  orig: 256, 256
+  offset: 14, 3
+  index: -1

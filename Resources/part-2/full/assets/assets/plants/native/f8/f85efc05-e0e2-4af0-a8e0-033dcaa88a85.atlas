@@ -1,0 +1,27 @@
+
+guanghuan_6.png
+size: 404,164
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+zhongguanghuan_01
+  rotate: true
+  xy: 273, 2
+  size: 158, 126
+  orig: 165, 150
+  offset: 3, 24
+  index: -1
+zhongguanghuan_02
+  rotate: true
+  xy: 140, 6
+  size: 154, 131
+  orig: 165, 150
+  offset: 4, 19
+  index: -1
+zhongguanghuan_03
+  rotate: true
+  xy: 2, 2
+  size: 158, 136
+  orig: 165, 150
+  offset: 3, 13
+  index: -1

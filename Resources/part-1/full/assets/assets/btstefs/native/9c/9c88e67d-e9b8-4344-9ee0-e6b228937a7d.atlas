@@ -1,0 +1,13 @@
+
+blackfog.png
+size: 256,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+blackfog_smoke1
+  rotate: false
+  xy: 0, 0
+  size: 248, 238
+  orig: 256, 256
+  offset: 8, 4
+  index: -1

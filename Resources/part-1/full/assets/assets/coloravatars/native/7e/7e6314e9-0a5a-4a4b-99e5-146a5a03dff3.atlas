@@ -1,0 +1,146 @@
+
+mount_1044.png
+size: 1413,496
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+she_B1_jing
+  rotate: true
+  xy: 862, 5
+  size: 86, 193
+  orig: 86, 193
+  offset: 0, 0
+  index: -1
+she_B1_shen1
+  rotate: false
+  xy: 1057, 63
+  size: 176, 126
+  orig: 176, 133
+  offset: 0, 0
+  index: -1
+she_B1_shen2
+  rotate: false
+  xy: 861, 269
+  size: 213, 92
+  orig: 213, 97
+  offset: 0, 5
+  index: -1
+she_B1_tou
+  rotate: true
+  xy: 1348, 413
+  size: 81, 62
+  orig: 81, 62
+  offset: 0, 0
+  index: -1
+she_B1_tou2
+  rotate: false
+  xy: 1057, 15
+  size: 92, 46
+  orig: 92, 46
+  offset: 0, 0
+  index: -1
+she_B1_wei
+  rotate: true
+  xy: 1271, 202
+  size: 128, 140
+  orig: 128, 140
+  offset: 0, 0
+  index: -1
+she_B1_xiatou
+  rotate: true
+  xy: 1301, 370
+  size: 51, 44
+  orig: 51, 44
+  offset: 0, 0
+  index: -1
+she_B2_jing
+  rotate: false
+  xy: 862, 93
+  size: 169, 174
+  orig: 169, 174
+  offset: 0, 0
+  index: -1
+she_B2_ti
+  rotate: false
+  xy: 2, 248
+  size: 857, 246
+  orig: 857, 246
+  offset: 0, 0
+  index: -1
+she_F1_guang1
+  rotate: true
+  xy: 1033, 221
+  size: 46, 40
+  orig: 48, 40
+  offset: 0, 0
+  index: -1
+she_F1_jing
+  rotate: true
+  xy: 1076, 191
+  size: 139, 193
+  orig: 139, 193
+  offset: 0, 0
+  index: -1
+she_F1_shen
+  rotate: false
+  xy: 861, 363
+  size: 225, 131
+  orig: 225, 138
+  offset: 0, 7
+  index: -1
+she_F1_shet
+  rotate: false
+  xy: 1301, 337
+  size: 35, 31
+  orig: 35, 31
+  offset: 0, 0
+  index: -1
+she_F1_tou
+  rotate: true
+  xy: 1235, 119
+  size: 70, 64
+  orig: 70, 64
+  offset: 0, 0
+  index: -1
+she_F1_tou2
+  rotate: false
+  xy: 1151, 5
+  size: 80, 56
+  orig: 80, 56
+  offset: 0, 0
+  index: -1
+she_F1_wei
+  rotate: false
+  xy: 1088, 423
+  size: 258, 71
+  orig: 258, 71
+  offset: 0, 0
+  index: -1
+she_F1_xiatou
+  rotate: true
+  xy: 1235, 68
+  size: 49, 58
+  orig: 49, 58
+  offset: 0, 0
+  index: -1
+she_F2_jing
+  rotate: false
+  xy: 1088, 332
+  size: 211, 89
+  orig: 216, 89
+  offset: 0, 0
+  index: -1
+she_F2_shen
+  rotate: false
+  xy: 2, 2
+  size: 858, 244
+  orig: 860, 244
+  offset: 2, 0
+  index: -1
+she_yun
+  rotate: false
+  xy: 1076, 351
+  size: 10, 10
+  orig: 10, 10
+  offset: 0, 0
+  index: -1

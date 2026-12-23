@@ -1,0 +1,195 @@
+
+QbaoyulihuaS.png
+size: 964,204
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1905atk_shine2_00
+  rotate: true
+  xy: 385, 7
+  size: 15, 40
+  orig: 64, 128
+  offset: 24, 45
+  index: -1
+1905atk_shine2_02
+  rotate: true
+  xy: 735, 9
+  size: 45, 88
+  orig: 64, 128
+  offset: 8, 20
+  index: -1
+1905atk_shine2_04
+  rotate: false
+  xy: 342, 93
+  size: 59, 109
+  orig: 64, 128
+  offset: 1, 12
+  index: -1
+1905atk_shine2_06
+  rotate: false
+  xy: 854, 88
+  size: 62, 114
+  orig: 64, 128
+  offset: 0, 9
+  index: -1
+1906atk_shine_01
+  rotate: false
+  xy: 427, 4
+  size: 29, 22
+  orig: 64, 64
+  offset: 20, 1
+  index: -1
+1906atk_shine_02
+  rotate: false
+  xy: 561, 3
+  size: 47, 35
+  orig: 64, 64
+  offset: 8, 7
+  index: -1
+1906atk_shine_03
+  rotate: true
+  xy: 825, 2
+  size: 52, 47
+  orig: 64, 64
+  offset: 4, 11
+  index: -1
+1906atk_shine_04
+  rotate: true
+  xy: 874, 34
+  size: 52, 46
+  orig: 64, 64
+  offset: 4, 13
+  index: -1
+1906atk_shine_05
+  rotate: false
+  xy: 342, 49
+  size: 59, 42
+  orig: 64, 64
+  offset: 2, 19
+  index: -1
+1906atk_shine_06
+  rotate: true
+  xy: 918, 143
+  size: 59, 39
+  orig: 64, 64
+  offset: 2, 22
+  index: -1
+1906atk_shine_07
+  rotate: false
+  xy: 279, 6
+  size: 54, 16
+  orig: 64, 64
+  offset: 7, 36
+  index: -1
+1906atk_shine_08
+  rotate: false
+  xy: 335, 6
+  size: 48, 16
+  orig: 64, 64
+  offset: 7, 37
+  index: -1
+1906atk_zhasmoke_01
+  rotate: false
+  xy: 458, 14
+  size: 28, 12
+  orig: 50, 50
+  offset: 11, 7
+  index: -1
+1906atk_zhasmoke_02
+  rotate: true
+  xy: 694, 3
+  size: 35, 39
+  orig: 50, 50
+  offset: 7, 3
+  index: -1
+1906atk_zhasmoke_03
+  rotate: false
+  xy: 610, 3
+  size: 40, 35
+  orig: 50, 50
+  offset: 4, 5
+  index: -1
+1906atk_zhasmoke_04
+  rotate: false
+  xy: 652, 3
+  size: 40, 35
+  orig: 50, 50
+  offset: 4, 5
+  index: -1
+1906atk_zhasmoke_05
+  rotate: false
+  xy: 918, 104
+  size: 40, 37
+  orig: 50, 50
+  offset: 4, 5
+  index: -1
+1906atk_zhasmoke_06
+  rotate: false
+  xy: 922, 65
+  size: 38, 37
+  orig: 50, 50
+  offset: 5, 6
+  index: -1
+1906atk_zhasmoke_07
+  rotate: false
+  xy: 922, 26
+  size: 38, 37
+  orig: 50, 50
+  offset: 5, 6
+  index: -1
+1906atk_zhasmoke_08
+  rotate: false
+  xy: 342, 39
+  size: 7, 8
+  orig: 50, 50
+  offset: 17, 33
+  index: -1
+1906atk_zhen2_00
+  rotate: true
+  xy: 176, 8
+  size: 26, 101
+  orig: 26, 110
+  offset: 0, 6
+  index: -1
+1906atk_zhen_00
+  rotate: true
+  xy: 279, 24
+  size: 10, 124
+  orig: 16, 128
+  offset: 3, 2
+  index: -1
+bian_fucheng_hit0001
+  rotate: false
+  xy: 722, 56
+  size: 130, 146
+  orig: 200, 200
+  offset: 26, 31
+  index: -1
+bian_fucheng_hit0002
+  rotate: true
+  xy: 405, 28
+  size: 174, 154
+  orig: 200, 200
+  offset: 0, 27
+  index: -1
+bian_fucheng_hit0003
+  rotate: false
+  xy: 561, 40
+  size: 159, 162
+  orig: 200, 200
+  offset: 23, 23
+  index: -1
+bian_fucheng_hit0004
+  rotate: true
+  xy: 2, 2
+  size: 200, 172
+  orig: 200, 200
+  offset: 0, 18
+  index: -1
+bian_fucheng_hit0005
+  rotate: false
+  xy: 176, 36
+  size: 164, 166
+  orig: 200, 200
+  offset: 26, 26
+  index: -1

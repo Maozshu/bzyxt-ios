@@ -1,0 +1,181 @@
+
+134401001atk.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+texiao/beidoujianyishouji1_00
+  rotate: true
+  xy: 766, 505
+  size: 242, 249
+  orig: 280, 280
+  offset: 5, 0
+  index: -1
+texiao/beidoujianyishouji1_01
+  rotate: false
+  xy: 2, 737
+  size: 270, 280
+  orig: 280, 280
+  offset: 0, 0
+  index: -1
+texiao/beidoujianyishouji1_02
+  rotate: false
+  xy: 274, 737
+  size: 244, 280
+  orig: 280, 280
+  offset: 13, 0
+  index: -1
+texiao/beidoujianyishouji1_03
+  rotate: false
+  xy: 520, 740
+  size: 244, 277
+  orig: 280, 280
+  offset: 16, 0
+  index: -1
+texiao/beidoujianyishouji1_04
+  rotate: false
+  xy: 766, 749
+  size: 250, 268
+  orig: 280, 280
+  offset: 13, 1
+  index: -1
+texiao/beidoujianyishouji1_05
+  rotate: true
+  xy: 711, 350
+  size: 153, 233
+  orig: 280, 280
+  offset: 59, 23
+  index: -1
+texiao/beidoujianyishouji2_06
+  rotate: false
+  xy: 2, 239
+  size: 434, 75
+  orig: 443, 105
+  offset: 0, 18
+  index: -1
+texiao/beidoujianyishouji2_07
+  rotate: false
+  xy: 2, 167
+  size: 435, 70
+  orig: 443, 105
+  offset: 2, 21
+  index: -1
+texiao/beidoujianyishouji2_08
+  rotate: false
+  xy: 2, 113
+  size: 398, 52
+  orig: 443, 105
+  offset: 32, 30
+  index: -1
+texiao/beidoujianyishouji2_09
+  rotate: false
+  xy: 2, 69
+  size: 329, 42
+  orig: 443, 105
+  offset: 114, 32
+  index: -1
+texiao/beidoujianyishouji2_10
+  rotate: true
+  xy: 218, 326
+  size: 201, 37
+  orig: 443, 105
+  offset: 240, 31
+  index: -1
+texiao/beidoujianyishouji2_11
+  rotate: true
+  xy: 917, 109
+  size: 192, 30
+  orig: 443, 105
+  offset: 251, 35
+  index: -1
+texiao/beidoujianyishouji2_12
+  rotate: true
+  xy: 949, 143
+  size: 158, 31
+  orig: 443, 105
+  offset: 285, 35
+  index: -1
+texiao/beidoujianyishouji2_13
+  rotate: false
+  xy: 2, 322
+  size: 98, 17
+  orig: 443, 105
+  offset: 345, 46
+  index: -1
+texiao/canying1_00
+  rotate: true
+  xy: 479, 358
+  size: 161, 230
+  orig: 175, 238
+  offset: 8, 5
+  index: -1
+texiao/canying1_01
+  rotate: true
+  xy: 479, 199
+  size: 157, 227
+  orig: 175, 238
+  offset: 10, 6
+  index: -1
+texiao/canying1_02
+  rotate: true
+  xy: 708, 208
+  size: 140, 207
+  orig: 175, 238
+  offset: 18, 15
+  index: -1
+texiao/canying2
+  rotate: false
+  xy: 258, 530
+  size: 251, 205
+  orig: 272, 272
+  offset: 16, 33
+  index: -1
+texiao/canying3
+  rotate: true
+  xy: 2, 341
+  size: 186, 214
+  orig: 272, 272
+  offset: 41, 27
+  index: -1
+texiao/canying4
+  rotate: false
+  xy: 520, 521
+  size: 217, 217
+  orig: 272, 272
+  offset: 3, 24
+  index: -1
+texiao/canying6
+  rotate: true
+  xy: 2, 529
+  size: 206, 254
+  orig: 272, 272
+  offset: 26, 16
+  index: -1
+texiao/canying7
+  rotate: true
+  xy: 258, 316
+  size: 212, 219
+  orig: 272, 272
+  offset: 10, 17
+  index: -1
+texiao/canying9_07
+  rotate: false
+  xy: 439, 69
+  size: 129, 128
+  orig: 154, 200
+  offset: 17, 46
+  index: -1
+texiao/canying9_08
+  rotate: true
+  xy: 708, 63
+  size: 143, 200
+  orig: 154, 200
+  offset: 10, 0
+  index: -1
+texiao/canying9_09
+  rotate: false
+  xy: 946, 303
+  size: 71, 200
+  orig: 154, 200
+  offset: 44, 0
+  index: -1

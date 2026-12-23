@@ -1,0 +1,139 @@
+
+gaizao.png
+size: 1936,728
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+GZ_banshou
+  rotate: false
+  xy: 1223, 193
+  size: 52, 171
+  orig: 52, 171
+  offset: 0, 0
+  index: -1
+GZ_beijing
+  rotate: false
+  xy: 1612, 11
+  size: 118, 34
+  orig: 118, 34
+  offset: 0, 0
+  index: -1
+GZ_chuang
+  rotate: true
+  xy: 1068, 4
+  size: 360, 153
+  orig: 360, 155
+  offset: 0, 2
+  index: -1
+GZ_guangying
+  rotate: true
+  xy: 2, 4
+  size: 360, 579
+  orig: 360, 640
+  offset: 0, 57
+  index: -1
+GZ_guangying2
+  rotate: false
+  xy: 1286, 90
+  size: 360, 636
+  orig: 360, 640
+  offset: 0, 0
+  index: -1
+GZ_jiao
+  rotate: false
+  xy: 1494, 46
+  size: 116, 42
+  orig: 116, 42
+  offset: 0, 0
+  index: -1
+GZ_renti
+  rotate: true
+  xy: 1661, 151
+  size: 219, 140
+  orig: 219, 140
+  offset: 0, 0
+  index: -1
+GZ_rentou
+  rotate: true
+  xy: 1648, 532
+  size: 194, 154
+  orig: 194, 156
+  offset: 0, 2
+  index: -1
+GZ_rentui
+  rotate: true
+  xy: 1803, 151
+  size: 219, 129
+  orig: 222, 129
+  offset: 0, 0
+  index: -1
+GZ_shenti
+  rotate: false
+  xy: 1732, 2
+  size: 169, 147
+  orig: 169, 147
+  offset: 0, 0
+  index: -1
+GZ_tou
+  rotate: true
+  xy: 1648, 372
+  size: 158, 154
+  orig: 158, 154
+  offset: 0, 0
+  index: -1
+GZ_wenzhang
+  rotate: true
+  xy: 583, 4
+  size: 360, 483
+  orig: 360, 640
+  offset: 0, 153
+  index: -1
+GZ_youbi
+  rotate: false
+  xy: 1804, 629
+  size: 88, 97
+  orig: 88, 97
+  offset: 0, 0
+  index: -1
+GZ_zhuguang
+  rotate: true
+  xy: 2, 366
+  size: 360, 640
+  orig: 360, 640
+  offset: 0, 0
+  index: -1
+GZ_zhuguang2
+  rotate: true
+  xy: 644, 366
+  size: 360, 640
+  orig: 360, 640
+  offset: 0, 0
+  index: -1
+GZ_zujian
+  rotate: true
+  xy: 1223, 18
+  size: 70, 139
+  orig: 70, 139
+  offset: 0, 0
+  index: -1
+GZ_zujian2
+  rotate: true
+  xy: 1364, 40
+  size: 48, 128
+  orig: 48, 128
+  offset: 0, 0
+  index: -1
+GZ_zujian3
+  rotate: false
+  xy: 1612, 47
+  size: 47, 41
+  orig: 47, 41
+  offset: 0, 0
+  index: -1
+GZ_zuobi
+  rotate: true
+  xy: 1223, 97
+  size: 94, 49
+  orig: 94, 49
+  offset: 0, 0
+  index: -1

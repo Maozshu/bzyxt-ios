@@ -1,0 +1,34 @@
+
+Tyanmu.png
+size: 180,24
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+shouji0001
+  rotate: false
+  xy: 135, 3
+  size: 40, 16
+  orig: 56, 31
+  offset: 10, 7
+  index: -1
+shouji0002
+  rotate: false
+  xy: 92, 2
+  size: 41, 17
+  orig: 56, 31
+  offset: 10, 7
+  index: -1
+shouji0003
+  rotate: false
+  xy: 2, 2
+  size: 44, 17
+  orig: 56, 31
+  offset: 8, 7
+  index: -1
+shouji0004
+  rotate: false
+  xy: 48, 2
+  size: 42, 17
+  orig: 56, 31
+  offset: 10, 7
+  index: -1

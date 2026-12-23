@@ -1,0 +1,76 @@
+
+Xiuhuatx2.png
+size: 360,360
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+texiao/anqi_jiantou
+  rotate: false
+  xy: 102, 24
+  size: 200, 16
+  orig: 200, 40
+  offset: 0, 13
+  index: -1
+texiao/commonline1_14
+  rotate: false
+  xy: 102, 42
+  size: 149, 44
+  orig: 212, 51
+  offset: 38, 4
+  index: -1
+texiao/commonline1_15
+  rotate: false
+  xy: 139, 315
+  size: 212, 41
+  orig: 212, 51
+  offset: 0, 5
+  index: -1
+texiao/commonline1_16
+  rotate: false
+  xy: 139, 276
+  size: 212, 37
+  orig: 212, 51
+  offset: 0, 7
+  index: -1
+texiao/commonline1_17
+  rotate: false
+  xy: 139, 237
+  size: 212, 37
+  orig: 212, 51
+  offset: 0, 7
+  index: -1
+texiao/commonline1_18
+  rotate: false
+  xy: 139, 199
+  size: 212, 36
+  orig: 212, 51
+  offset: 0, 8
+  index: -1
+texiao/xiuhuazhen_beiji0001
+  rotate: false
+  xy: 2, 2
+  size: 98, 89
+  orig: 140, 140
+  offset: 25, 28
+  index: -1
+texiao/xiuhuazhen_beiji0002
+  rotate: false
+  xy: 138, 88
+  size: 116, 109
+  orig: 140, 140
+  offset: 15, 18
+  index: -1
+texiao/xiuhuazhen_beiji0003
+  rotate: false
+  xy: 2, 93
+  size: 134, 130
+  orig: 140, 140
+  offset: 6, 8
+  index: -1
+texiao/xiuhuazhen_beiji0004
+  rotate: false
+  xy: 2, 225
+  size: 135, 131
+  orig: 140, 140
+  offset: 5, 7
+  index: -1

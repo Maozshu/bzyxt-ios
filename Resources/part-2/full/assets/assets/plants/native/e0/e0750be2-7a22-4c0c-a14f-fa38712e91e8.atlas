@@ -1,0 +1,13 @@
+
+shengzhang_3920.png
+size: 104,112
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+yanshouguo_01
+  rotate: false
+  xy: 2, 2
+  size: 97, 106
+  orig: 150, 150
+  offset: 29, 3
+  index: -1

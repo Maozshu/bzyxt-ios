@@ -1,0 +1,111 @@
+
+Qcijgjianling.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+3029jianling05
+  rotate: false
+  xy: 2, 284
+  size: 552, 281
+  orig: 577, 281
+  offset: 9, 0
+  index: -1
+cijian_00
+  rotate: false
+  xy: 727, 114
+  size: 40, 113
+  orig: 100, 256
+  offset: 42, 1
+  index: -1
+cijian_01
+  rotate: true
+  xy: 225, 284
+  size: 53, 162
+  orig: 100, 256
+  offset: 26, 4
+  index: -1
+cijian_02
+  rotate: true
+  xy: 333, 420
+  size: 62, 202
+  orig: 100, 256
+  offset: 19, 5
+  index: -1
+cijian_03
+  rotate: false
+  xy: 482, 139
+  size: 69, 221
+  orig: 100, 256
+  offset: 13, 12
+  index: -1
+cijian_04
+  rotate: true
+  xy: 344, 484
+  size: 69, 172
+  orig: 100, 256
+  offset: 13, 67
+  index: -1
+jichujianfa_00
+  rotate: false
+  xy: 653, 21
+  size: 72, 544
+  orig: 147, 659
+  offset: 46, 85
+  index: -1
+jichujianfa_01
+  rotate: true
+  xy: 2, 9
+  size: 71, 579
+  orig: 147, 659
+  offset: 44, 49
+  index: -1
+jichujianfa_02
+  rotate: true
+  xy: 2, 91
+  size: 63, 445
+  orig: 147, 659
+  offset: 44, 38
+  index: -1
+jichujianfa_03
+  rotate: false
+  xy: 727, 229
+  size: 51, 336
+  orig: 147, 659
+  offset: 45, 35
+  index: -1
+jichujianfa_04
+  rotate: true
+  xy: 583, 2
+  size: 17, 180
+  orig: 147, 659
+  offset: 60, 37
+  index: -1
+manrou1_03
+  rotate: false
+  xy: 2, 156
+  size: 478, 126
+  orig: 500, 160
+  offset: 11, 19
+  index: -1
+manrou1_04
+  rotate: true
+  xy: 555, 82
+  size: 483, 96
+  orig: 500, 160
+  offset: 9, 35
+  index: -1
+manrou1_05
+  rotate: true
+  xy: 780, 115
+  size: 450, 29
+  orig: 500, 160
+  offset: 43, 66
+  index: -1
+manrou1_06
+  rotate: true
+  xy: 811, 112
+  size: 453, 15
+  orig: 500, 160
+  offset: 39, 72
+  index: -1

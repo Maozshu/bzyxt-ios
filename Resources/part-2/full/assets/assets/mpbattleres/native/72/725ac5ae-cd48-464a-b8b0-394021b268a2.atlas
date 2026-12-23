@@ -1,0 +1,153 @@
+
+QdaliJGZ.png
+size: 208,656
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fenghen
+  rotate: true
+  xy: 2, 113
+  size: 67, 104
+  orig: 89, 138
+  offset: 14, 15
+  index: -1
+jingang_01_00_00
+  rotate: true
+  xy: 2, 351
+  size: 148, 154
+  orig: 155, 155
+  offset: 3, 1
+  index: -1
+jingang_02
+  rotate: true
+  xy: 2, 501
+  size: 153, 155
+  orig: 155, 155
+  offset: 2, 0
+  index: -1
+qiazhi_00
+  rotate: true
+  xy: 119, 332
+  size: 17, 26
+  orig: 25, 31
+  offset: 3, 2
+  index: -1
+skill_hit_00
+  rotate: true
+  xy: 158, 369
+  size: 43, 45
+  orig: 56, 56
+  offset: 10, 6
+  index: -1
+skill_hit_01
+  rotate: false
+  xy: 159, 457
+  size: 46, 45
+  orig: 56, 56
+  offset: 5, 7
+  index: -1
+skill_hit_02
+  rotate: true
+  xy: 159, 504
+  size: 48, 47
+  orig: 56, 56
+  offset: 3, 6
+  index: -1
+skill_hit_03
+  rotate: false
+  xy: 159, 605
+  size: 47, 49
+  orig: 56, 56
+  offset: 3, 5
+  index: -1
+skill_hit_04
+  rotate: false
+  xy: 159, 554
+  size: 47, 49
+  orig: 56, 56
+  offset: 3, 5
+  index: -1
+skill_hit_05
+  rotate: true
+  xy: 158, 414
+  size: 41, 48
+  orig: 56, 56
+  offset: 6, 5
+  index: -1
+yan_00
+  rotate: true
+  xy: 110, 178
+  size: 53, 94
+  orig: 78, 124
+  offset: 14, 8
+  index: -1
+yan_01
+  rotate: true
+  xy: 108, 123
+  size: 53, 93
+  orig: 78, 124
+  offset: 15, 7
+  index: -1
+yan_02
+  rotate: true
+  xy: 106, 14
+  size: 55, 99
+  orig: 78, 124
+  offset: 15, 7
+  index: -1
+yan_03
+  rotate: true
+  xy: 2, 56
+  size: 55, 102
+  orig: 78, 124
+  offset: 16, 9
+  index: -1
+yan_04
+  rotate: true
+  xy: 2, 182
+  size: 55, 106
+  orig: 78, 124
+  offset: 16, 11
+  index: -1
+yan_05
+  rotate: false
+  xy: 147, 233
+  size: 56, 112
+  orig: 78, 124
+  offset: 15, 9
+  index: -1
+yan_06
+  rotate: true
+  xy: 2, 295
+  size: 54, 115
+  orig: 78, 124
+  offset: 14, 9
+  index: -1
+yan_07
+  rotate: true
+  xy: 2, 239
+  size: 54, 107
+  orig: 78, 124
+  offset: 14, 2
+  index: -1
+yan_08
+  rotate: true
+  xy: 2, 2
+  size: 52, 91
+  orig: 78, 124
+  offset: 15, 3
+  index: -1
+yan_09
+  rotate: true
+  xy: 108, 71
+  size: 50, 92
+  orig: 78, 124
+  offset: 16, 6
+  index: -1
+zhangA_00
+  rotate: true
+  xy: 158, 347
+  size: 20, 45
+  orig: 25, 47
+  offset: 3, 1
+  index: -1

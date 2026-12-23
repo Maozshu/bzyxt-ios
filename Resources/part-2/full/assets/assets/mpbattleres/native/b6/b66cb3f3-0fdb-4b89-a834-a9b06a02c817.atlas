@@ -1,0 +1,153 @@
+
+Qedlz.png
+size: 1016,588
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+zhuag_00
+  rotate: false
+  xy: 692, 191
+  size: 166, 157
+  orig: 200, 175
+  offset: 10, 4
+  index: -1
+zhuag_01
+  rotate: false
+  xy: 2, 284
+  size: 175, 165
+  orig: 200, 175
+  offset: 8, 4
+  index: -1
+zhuag_02
+  rotate: false
+  xy: 516, 285
+  size: 174, 164
+  orig: 200, 175
+  offset: 10, 5
+  index: -1
+zhuag_03
+  rotate: false
+  xy: 179, 171
+  size: 167, 156
+  orig: 200, 175
+  offset: 14, 10
+  index: -1
+zhuag_04
+  rotate: true
+  xy: 860, 192
+  size: 156, 153
+  orig: 200, 175
+  offset: 23, 12
+  index: -1
+zhuag_05
+  rotate: false
+  xy: 2, 135
+  size: 145, 147
+  orig: 200, 175
+  offset: 29, 16
+  index: -1
+zhuag_hit00
+  rotate: false
+  xy: 865, 2
+  size: 135, 114
+  orig: 306, 185
+  offset: 54, 32
+  index: -1
+zhuag_hit01
+  rotate: false
+  xy: 265, 329
+  size: 249, 124
+  orig: 306, 185
+  offset: 0, 27
+  index: -1
+zhuag_hit02
+  rotate: false
+  xy: 265, 455
+  size: 264, 128
+  orig: 306, 185
+  offset: 0, 24
+  index: -1
+zhuag_hit03
+  rotate: false
+  xy: 2, 451
+  size: 261, 132
+  orig: 306, 185
+  offset: 5, 22
+  index: -1
+zhuag_hit04
+  rotate: false
+  xy: 531, 451
+  size: 249, 132
+  orig: 306, 185
+  offset: 22, 21
+  index: -1
+zhuag_hit05
+  rotate: true
+  xy: 782, 350
+  size: 233, 126
+  orig: 306, 185
+  offset: 40, 24
+  index: -1
+zhuag_hit06
+  rotate: true
+  xy: 910, 421
+  size: 162, 68
+  orig: 306, 185
+  offset: 113, 59
+  index: -1
+zhuag_smoke_00
+  rotate: false
+  xy: 650, 118
+  size: 300, 71
+  orig: 300, 100
+  offset: 0, 14
+  index: -1
+zhuag_smoke_01
+  rotate: false
+  xy: 348, 135
+  size: 300, 72
+  orig: 300, 100
+  offset: 0, 16
+  index: -1
+zhuag_smoke_02
+  rotate: false
+  xy: 348, 209
+  size: 298, 74
+  orig: 300, 100
+  offset: 2, 18
+  index: -1
+zhuag_smoke_03
+  rotate: false
+  xy: 2, 69
+  size: 280, 64
+  orig: 300, 100
+  offset: 20, 20
+  index: -1
+zhuag_smoke_04
+  rotate: false
+  xy: 2, 7
+  size: 287, 60
+  orig: 300, 100
+  offset: 13, 23
+  index: -1
+zhuag_smoke_05
+  rotate: false
+  xy: 572, 56
+  size: 291, 60
+  orig: 300, 100
+  offset: 9, 22
+  index: -1
+zhuag_smoke_06
+  rotate: false
+  xy: 284, 71
+  size: 286, 62
+  orig: 300, 100
+  offset: 14, 20
+  index: -1
+zhuag_smoke_07
+  rotate: false
+  xy: 291, 10
+  size: 268, 59
+  orig: 300, 100
+  offset: 29, 20
+  index: -1

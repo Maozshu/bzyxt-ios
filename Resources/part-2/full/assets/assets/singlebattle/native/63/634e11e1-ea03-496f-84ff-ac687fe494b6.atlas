@@ -1,0 +1,90 @@
+
+GunFiretx2.png
+size: 584,584
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+texiao/huoyan/huodao_jineng03_00078
+  rotate: true
+  xy: 2, 53
+  size: 153, 64
+  orig: 383, 128
+  offset: 190, 59
+  index: -1
+texiao/huoyan/huodao_jineng03_00079
+  rotate: false
+  xy: 2, 210
+  size: 312, 99
+  orig: 383, 128
+  offset: 23, 29
+  index: -1
+texiao/huoyan/huodao_jineng03_00080
+  rotate: false
+  xy: 2, 311
+  size: 336, 88
+  orig: 383, 128
+  offset: 21, 29
+  index: -1
+texiao/huoyan/huodao_jineng03_00081
+  rotate: false
+  xy: 2, 492
+  size: 348, 90
+  orig: 383, 128
+  offset: 20, 29
+  index: -1
+texiao/huoyan/huodao_jineng03_00082
+  rotate: false
+  xy: 2, 401
+  size: 347, 89
+  orig: 383, 128
+  offset: 26, 30
+  index: -1
+texiao/huoyan/huodao_jineng03_00083
+  rotate: false
+  xy: 316, 208
+  size: 265, 83
+  orig: 383, 128
+  offset: 112, 34
+  index: -1
+texiao/huoyan/huogunxuanzhuan_pugong05_00000
+  rotate: false
+  xy: 351, 395
+  size: 212, 91
+  orig: 247, 100
+  offset: 27, 6
+  index: -1
+texiao/huoyan/huogunxuanzhuan_pugong05_00001
+  rotate: false
+  xy: 340, 293
+  size: 242, 100
+  orig: 247, 100
+  offset: 5, 0
+  index: -1
+texiao/huoyan/huogunxuanzhuan_pugong05_00002
+  rotate: false
+  xy: 68, 124
+  size: 237, 84
+  orig: 247, 100
+  offset: 0, 7
+  index: -1
+texiao/huoyan/huogunxuanzhuan_pugong05_00003
+  rotate: false
+  xy: 68, 31
+  size: 236, 91
+  orig: 247, 100
+  offset: 0, 4
+  index: -1
+texiao/huoyan/huogunxuanzhuan_pugong05_00004
+  rotate: false
+  xy: 352, 488
+  size: 218, 94
+  orig: 247, 100
+  offset: 16, 3
+  index: -1
+texiao/huoyan/huogunxuanzhuan_pugong05_00005
+  rotate: false
+  xy: 306, 33
+  size: 235, 89
+  orig: 247, 100
+  offset: 5, 8
+  index: -1

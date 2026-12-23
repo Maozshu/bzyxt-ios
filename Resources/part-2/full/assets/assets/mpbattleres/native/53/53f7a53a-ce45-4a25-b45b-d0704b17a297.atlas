@@ -1,0 +1,132 @@
+
+QgundangBF.png
+size: 424,300
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+banyue_16
+  rotate: true
+  xy: 2, 193
+  size: 104, 72
+  orig: 109, 78
+  offset: 3, 1
+  index: -1
+banyue_17
+  rotate: true
+  xy: 2, 87
+  size: 104, 72
+  orig: 109, 78
+  offset: 3, 1
+  index: -1
+banyue_18
+  rotate: true
+  xy: 76, 193
+  size: 104, 72
+  orig: 109, 78
+  offset: 3, 1
+  index: -1
+banyue_19
+  rotate: true
+  xy: 76, 87
+  size: 104, 72
+  orig: 109, 78
+  offset: 3, 1
+  index: -1
+banyue_20
+  rotate: false
+  xy: 227, 225
+  size: 104, 72
+  orig: 109, 78
+  offset: 3, 1
+  index: -1
+banyue_21
+  rotate: false
+  xy: 227, 151
+  size: 104, 72
+  orig: 109, 78
+  offset: 3, 1
+  index: -1
+banyue_22
+  rotate: true
+  xy: 150, 193
+  size: 104, 72
+  orig: 109, 78
+  offset: 3, 1
+  index: -1
+banyue_23
+  rotate: true
+  xy: 150, 87
+  size: 104, 72
+  orig: 109, 78
+  offset: 3, 1
+  index: -1
+banyue_24
+  rotate: true
+  xy: 333, 112
+  size: 104, 72
+  orig: 109, 78
+  offset: 3, 1
+  index: -1
+banyue_25
+  rotate: true
+  xy: 263, 6
+  size: 104, 72
+  orig: 109, 78
+  offset: 3, 1
+  index: -1
+banyue_26
+  rotate: true
+  xy: 337, 6
+  size: 104, 72
+  orig: 109, 78
+  offset: 3, 1
+  index: -1
+gunyan_15
+  rotate: true
+  xy: 2, 2
+  size: 83, 79
+  orig: 109, 93
+  offset: 12, 7
+  index: -1
+gunyan_16
+  rotate: false
+  xy: 333, 218
+  size: 87, 79
+  orig: 109, 93
+  offset: 11, 6
+  index: -1
+gunyan_17
+  rotate: false
+  xy: 133, 6
+  size: 92, 79
+  orig: 109, 93
+  offset: 8, 4
+  index: -1
+gunyan_18
+  rotate: true
+  xy: 83, 4
+  size: 81, 48
+  orig: 109, 93
+  offset: 20, 4
+  index: -1
+xuancanying_01
+  rotate: true
+  xy: 263, 112
+  size: 37, 54
+  orig: 39, 55
+  offset: 2, 0
+  index: -1
+xuancanying_02
+  rotate: false
+  xy: 227, 38
+  size: 32, 54
+  orig: 39, 55
+  offset: 6, 1
+  index: -1
+xuancanying_03
+  rotate: false
+  xy: 224, 94
+  size: 37, 55
+  orig: 39, 55
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,20 @@
+
+1028_st.png
+size: 256, 512
+format: RGBA8888
+filter: Linear, Linear
+repeat: none
+jinguangcs
+  rotate: false
+  xy:  2, 2
+  size: 242, 211
+  orig: 244, 235
+  offset: 1, 24
+  index: -1
+jinzhongcs
+  rotate: true
+  xy:  2, 215
+  size: 175, 213
+  orig: 175, 213
+  offset: 0, 0
+  index: -1

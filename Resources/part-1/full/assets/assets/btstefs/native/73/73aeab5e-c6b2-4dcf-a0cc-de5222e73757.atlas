@@ -1,0 +1,13 @@
+
+lock_eff.png
+size: 100,32
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+lock_wang_00
+  rotate: false
+  xy: 1, 1
+  size: 98, 30
+  orig: 98, 30
+  offset: 0, 0
+  index: -1

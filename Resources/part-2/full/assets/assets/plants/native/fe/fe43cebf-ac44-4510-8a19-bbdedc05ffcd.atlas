@@ -1,0 +1,13 @@
+
+chengshu_3902.png
+size: 104,104
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+gancaoqi_02
+  rotate: false
+  xy: 2, 2
+  size: 98, 100
+  orig: 150, 150
+  offset: 26, 6
+  index: -1

@@ -1,0 +1,48 @@
+
+Qfumozheng02.png
+size: 148,920
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+texiao/suojingang
+  rotate: false
+  xy: 2, 205
+  size: 61, 712
+  orig: 61, 712
+  offset: 0, 0
+  index: -1
+texiao/zk_00
+  rotate: false
+  xy: 64, 242
+  size: 46, 112
+  orig: 82, 205
+  offset: 22, 40
+  index: -1
+texiao/zk_01
+  rotate: false
+  xy: 64, 356
+  size: 66, 162
+  orig: 82, 205
+  offset: 9, 17
+  index: -1
+texiao/zk_02
+  rotate: false
+  xy: 64, 520
+  size: 76, 194
+  orig: 82, 205
+  offset: 2, 3
+  index: -1
+texiao/zk_03
+  rotate: false
+  xy: 2, 2
+  size: 79, 201
+  orig: 82, 205
+  offset: 2, 3
+  index: -1
+texiao/zk_04
+  rotate: false
+  xy: 64, 716
+  size: 79, 201
+  orig: 82, 205
+  offset: 1, 3
+  index: -1

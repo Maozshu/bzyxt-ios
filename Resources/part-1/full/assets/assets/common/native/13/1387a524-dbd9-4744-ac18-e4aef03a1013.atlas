@@ -1,0 +1,62 @@
+
+Sceneconversion1.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Scc_sion_01
+  rotate: false
+  xy: 252, 362
+  size: 157, 166
+  orig: 157, 166
+  offset: 0, 0
+  index: -1
+Scc_sion_02
+  rotate: true
+  xy: 2, 328
+  size: 200, 248
+  orig: 200, 248
+  offset: 0, 0
+  index: -1
+Scc_sion_03
+  rotate: true
+  xy: 2, 108
+  size: 218, 144
+  orig: 218, 144
+  offset: 0, 0
+  index: -1
+Scc_sion_04
+  rotate: false
+  xy: 2, 530
+  size: 570, 456
+  orig: 570, 456
+  offset: 0, 0
+  index: -1
+Scc_sion_05
+  rotate: true
+  xy: 574, 166
+  size: 403, 367
+  orig: 403, 367
+  offset: 0, 0
+  index: -1
+Scc_sion_06
+  rotate: true
+  xy: 574, 571
+  size: 415, 412
+  orig: 415, 412
+  offset: 0, 0
+  index: -1
+Scc_sion_bj
+  rotate: false
+  xy: 148, 316
+  size: 10, 10
+  orig: 10, 10
+  offset: 0, 0
+  index: -1
+Scc_sion_yan01
+  rotate: false
+  xy: 252, 206
+  size: 150, 154
+  orig: 150, 154
+  offset: 0, 0
+  index: -1

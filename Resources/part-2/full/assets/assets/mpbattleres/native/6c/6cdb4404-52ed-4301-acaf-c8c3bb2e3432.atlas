@@ -1,0 +1,265 @@
+
+Qbiaozhi.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1985atk_bying_00
+  rotate: false
+  xy: 479, 60
+  size: 121, 69
+  orig: 122, 72
+  offset: 1, 2
+  index: -1
+1985atk_bying_01
+  rotate: false
+  xy: 602, 64
+  size: 115, 65
+  orig: 122, 72
+  offset: 7, 6
+  index: -1
+1985atk_bying_02
+  rotate: false
+  xy: 719, 69
+  size: 115, 47
+  orig: 122, 72
+  offset: 5, 23
+  index: -1
+216401_hit1_00
+  rotate: true
+  xy: 360, 158
+  size: 130, 133
+  orig: 248, 293
+  offset: 118, 78
+  index: -1
+216401_hit1_01
+  rotate: true
+  xy: 531, 446
+  size: 198, 229
+  orig: 248, 293
+  offset: 43, 31
+  index: -1
+216401_hit1_02
+  rotate: true
+  xy: 279, 425
+  size: 219, 250
+  orig: 248, 293
+  offset: 24, 21
+  index: -1
+216401_hit1_03
+  rotate: false
+  xy: 717, 652
+  size: 236, 268
+  orig: 248, 293
+  offset: 9, 12
+  index: -1
+216401_hit1_04
+  rotate: false
+  xy: 2, 646
+  size: 242, 274
+  orig: 248, 293
+  offset: 4, 9
+  index: -1
+216401_hit1_05
+  rotate: false
+  xy: 246, 647
+  size: 236, 273
+  orig: 248, 293
+  offset: 9, 7
+  index: -1
+216401_hit1_06
+  rotate: false
+  xy: 484, 646
+  size: 231, 274
+  orig: 248, 293
+  offset: 11, 4
+  index: -1
+216401_hit1_07
+  rotate: true
+  xy: 2, 428
+  size: 216, 275
+  orig: 248, 293
+  offset: 14, 2
+  index: -1
+216401_hit2_tx_11
+  rotate: false
+  xy: 360, 290
+  size: 165, 133
+  orig: 237, 227
+  offset: 55, 54
+  index: -1
+216401_hit2_tx_12
+  rotate: false
+  xy: 2, 265
+  size: 181, 161
+  orig: 237, 227
+  offset: 38, 29
+  index: -1
+216401_hit2_tx_13
+  rotate: true
+  xy: 740, 238
+  size: 194, 202
+  orig: 237, 227
+  offset: 31, 5
+  index: -1
+216401_hit2_tx_14
+  rotate: true
+  xy: 531, 252
+  size: 192, 207
+  orig: 237, 227
+  offset: 32, 2
+  index: -1
+216401_hit2_tx_15
+  rotate: false
+  xy: 762, 434
+  size: 191, 210
+  orig: 237, 227
+  offset: 30, 2
+  index: -1
+216401_hit2_tx_16
+  rotate: false
+  xy: 185, 170
+  size: 172, 115
+  orig: 237, 227
+  offset: 46, 79
+  index: -1
+216401_hit2_tx_17
+  rotate: false
+  xy: 185, 287
+  size: 173, 136
+  orig: 237, 227
+  offset: 43, 53
+  index: -1
+216402_hitquan_01
+  rotate: true
+  xy: 2, 47
+  size: 95, 96
+  orig: 128, 129
+  offset: 17, 19
+  index: -1
+216402_hitquan_02
+  rotate: true
+  xy: 2, 144
+  size: 119, 122
+  orig: 128, 129
+  offset: 4, 3
+  index: -1
+216402_hitquan_03
+  rotate: true
+  xy: 126, 55
+  size: 113, 114
+  orig: 128, 129
+  offset: 7, 10
+  index: -1
+216402_hitquan_05
+  rotate: false
+  xy: 859, 121
+  size: 114, 115
+  orig: 128, 129
+  offset: 6, 10
+  index: -1
+216402_hitquan_07
+  rotate: true
+  xy: 738, 118
+  size: 118, 119
+  orig: 128, 129
+  offset: 4, 8
+  index: -1
+216402_hitquan_09
+  rotate: false
+  xy: 495, 131
+  size: 120, 119
+  orig: 128, 129
+  offset: 4, 8
+  index: -1
+216402_hitquan_11
+  rotate: false
+  xy: 617, 131
+  size: 119, 119
+  orig: 128, 129
+  offset: 4, 8
+  index: -1
+216402_hitquan_13
+  rotate: false
+  xy: 361, 64
+  size: 116, 92
+  orig: 128, 129
+  offset: 7, 17
+  index: -1
+216402_hitquan_15
+  rotate: false
+  xy: 242, 64
+  size: 117, 92
+  orig: 128, 129
+  offset: 6, 16
+  index: -1
+xue01_01
+  rotate: false
+  xy: 2, 11
+  size: 49, 34
+  orig: 113, 85
+  offset: 7, 19
+  index: -1
+xue01_03
+  rotate: false
+  xy: 242, 3
+  size: 64, 59
+  orig: 113, 85
+  offset: 13, 2
+  index: -1
+xue01_05
+  rotate: true
+  xy: 719, 6
+  size: 61, 62
+  orig: 113, 85
+  offset: 20, 6
+  index: -1
+xue01_07
+  rotate: false
+  xy: 372, 5
+  size: 59, 57
+  orig: 113, 85
+  offset: 25, 14
+  index: -1
+xue01_09
+  rotate: true
+  xy: 308, 2
+  size: 60, 62
+  orig: 113, 85
+  offset: 26, 12
+  index: -1
+xue01_11
+  rotate: false
+  xy: 912, 52
+  size: 63, 67
+  orig: 113, 85
+  offset: 27, 7
+  index: -1
+xue01_13
+  rotate: true
+  xy: 836, 52
+  size: 64, 74
+  orig: 113, 85
+  offset: 29, 0
+  index: -1
+xue01_15
+  rotate: true
+  xy: 433, 6
+  size: 52, 64
+  orig: 113, 85
+  offset: 43, 9
+  index: -1
+xue01_17
+  rotate: false
+  xy: 126, 197
+  size: 53, 66
+  orig: 113, 85
+  offset: 47, 6
+  index: -1
+xue01_19
+  rotate: false
+  xy: 126, 194
+  size: 2, 1
+  orig: 113, 85
+  offset: 96, 66
+  index: -1

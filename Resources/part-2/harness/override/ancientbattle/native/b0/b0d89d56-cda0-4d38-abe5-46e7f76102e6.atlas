@@ -1,0 +1,76 @@
+
+2025_st_1.png
+size: 160,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+suixing_liuxingxl_01
+  rotate: false
+  xy: 2, 358
+  size: 50, 150
+  orig: 50, 150
+  offset: 0, 0
+  index: -1
+suixing_liuxingxl_03
+  rotate: false
+  xy: 2, 206
+  size: 50, 150
+  orig: 50, 150
+  offset: 0, 0
+  index: -1
+suixing_liuxingxl_05
+  rotate: false
+  xy: 2, 54
+  size: 50, 150
+  orig: 50, 150
+  offset: 0, 0
+  index: -1
+suixing_liuxingxl_07
+  rotate: false
+  xy: 54, 358
+  size: 50, 150
+  orig: 50, 150
+  offset: 0, 0
+  index: -1
+suixing_liuxingxl_09
+  rotate: false
+  xy: 54, 206
+  size: 50, 150
+  orig: 50, 150
+  offset: 0, 0
+  index: -1
+suixing_liuxingxl_11
+  rotate: false
+  xy: 54, 54
+  size: 50, 150
+  orig: 50, 150
+  offset: 0, 0
+  index: -1
+suixing_liuxingxl_13
+  rotate: false
+  xy: 106, 358
+  size: 50, 150
+  orig: 50, 150
+  offset: 0, 0
+  index: -1
+suixing_liuxingxl_15
+  rotate: false
+  xy: 106, 206
+  size: 50, 150
+  orig: 50, 150
+  offset: 0, 0
+  index: -1
+suixing_liuxingxl_17
+  rotate: false
+  xy: 106, 54
+  size: 50, 150
+  orig: 50, 150
+  offset: 0, 0
+  index: -1
+suixing_liuxingxl_19
+  rotate: true
+  xy: 2, 2
+  size: 50, 150
+  orig: 50, 150
+  offset: 0, 0
+  index: -1

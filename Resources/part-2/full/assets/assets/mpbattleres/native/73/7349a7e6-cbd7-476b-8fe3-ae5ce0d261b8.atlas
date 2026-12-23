@@ -1,0 +1,223 @@
+
+Qdangjianshi.png
+size: 800,800
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+jianxiao_00
+  rotate: true
+  xy: 391, 721
+  size: 76, 86
+  orig: 84, 93
+  offset: 0, 3
+  index: -1
+jianxiao_01
+  rotate: true
+  xy: 479, 721
+  size: 76, 86
+  orig: 84, 93
+  offset: 0, 5
+  index: -1
+jianxiao_02
+  rotate: true
+  xy: 315, 724
+  size: 73, 74
+  orig: 84, 93
+  offset: 2, 6
+  index: -1
+jianxiao_03
+  rotate: true
+  xy: 243, 736
+  size: 61, 70
+  orig: 84, 93
+  offset: 11, 5
+  index: -1
+jianxiao_04
+  rotate: false
+  xy: 2, 748
+  size: 57, 49
+  orig: 84, 93
+  offset: 17, 28
+  index: -1
+jiugu_fei01_00
+  rotate: false
+  xy: 272, 350
+  size: 145, 134
+  orig: 175, 171
+  offset: 13, 19
+  index: -1
+jiugu_fei01_01
+  rotate: false
+  xy: 419, 341
+  size: 147, 134
+  orig: 175, 171
+  offset: 14, 19
+  index: -1
+jiugu_fei01_02
+  rotate: false
+  xy: 568, 337
+  size: 145, 134
+  orig: 175, 171
+  offset: 14, 19
+  index: -1
+jiugu_fei01_03
+  rotate: true
+  xy: 138, 368
+  size: 143, 132
+  orig: 175, 171
+  offset: 15, 21
+  index: -1
+jiugu_fei01_04
+  rotate: true
+  xy: 2, 389
+  size: 141, 134
+  orig: 175, 171
+  offset: 17, 22
+  index: -1
+jiugu_fei01_05
+  rotate: false
+  xy: 612, 473
+  size: 142, 129
+  orig: 175, 171
+  offset: 17, 28
+  index: -1
+jiugu_fei01_06
+  rotate: false
+  xy: 570, 604
+  size: 144, 114
+  orig: 175, 171
+  offset: 19, 38
+  index: -1
+jiugu_fei01_07
+  rotate: true
+  xy: 2, 233
+  size: 154, 134
+  orig: 175, 171
+  offset: 13, 19
+  index: -1
+jiugu_fei02_48
+  rotate: true
+  xy: 610, 173
+  size: 162, 180
+  orig: 202, 202
+  offset: 19, 8
+  index: -1
+jiugu_fei02_49
+  rotate: false
+  xy: 250, 27
+  size: 176, 163
+  orig: 202, 202
+  offset: 21, 22
+  index: -1
+jiugu_fei02_50
+  rotate: false
+  xy: 597, 2
+  size: 189, 169
+  orig: 202, 202
+  offset: 0, 33
+  index: -1
+jiugu_fei02_51
+  rotate: false
+  xy: 428, 6
+  size: 167, 184
+  orig: 202, 202
+  offset: 4, 10
+  index: -1
+jiugu_fei02_52
+  rotate: true
+  xy: 277, 486
+  size: 125, 140
+  orig: 202, 202
+  offset: 13, 12
+  index: -1
+jiugu_fei02_53
+  rotate: true
+  xy: 192, 631
+  size: 103, 118
+  orig: 202, 202
+  offset: 14, 12
+  index: -1
+jiugu_fei03_81
+  rotate: false
+  xy: 419, 477
+  size: 191, 125
+  orig: 247, 181
+  offset: 38, 39
+  index: -1
+jiugu_fei03_83
+  rotate: false
+  xy: 387, 192
+  size: 221, 143
+  orig: 247, 181
+  offset: 22, 28
+  index: -1
+jiugu_fei03_84
+  rotate: false
+  xy: 2, 57
+  size: 246, 149
+  orig: 247, 181
+  offset: 0, 24
+  index: -1
+jiugu_fei03_85
+  rotate: false
+  xy: 138, 208
+  size: 247, 140
+  orig: 247, 181
+  offset: 0, 28
+  index: -1
+jiugu_fei03_86
+  rotate: false
+  xy: 567, 720
+  size: 211, 77
+  orig: 247, 181
+  offset: 12, 28
+  index: -1
+jiugu_fei03_87
+  rotate: false
+  xy: 61, 737
+  size: 180, 60
+  orig: 247, 181
+  offset: 13, 32
+  index: -1
+jiugu_fei07_03
+  rotate: false
+  xy: 440, 607
+  size: 128, 111
+  orig: 151, 140
+  offset: 21, 18
+  index: -1
+jiugu_fei07_04
+  rotate: false
+  xy: 141, 513
+  size: 134, 116
+  orig: 151, 140
+  offset: 14, 14
+  index: -1
+jiugu_fei07_05
+  rotate: false
+  xy: 2, 532
+  size: 137, 115
+  orig: 151, 140
+  offset: 11, 14
+  index: -1
+jiugu_fei07_06
+  rotate: false
+  xy: 312, 613
+  size: 126, 106
+  orig: 151, 140
+  offset: 9, 17
+  index: -1
+jiugu_fei07_07
+  rotate: true
+  xy: 93, 649
+  size: 86, 97
+  orig: 151, 140
+  offset: 11, 21
+  index: -1
+jiugu_fei07_08
+  rotate: true
+  xy: 2, 655
+  size: 80, 89
+  orig: 151, 140
+  offset: 12, 24
+  index: -1

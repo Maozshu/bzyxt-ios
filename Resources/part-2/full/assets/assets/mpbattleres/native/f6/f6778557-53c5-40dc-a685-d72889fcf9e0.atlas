@@ -1,0 +1,118 @@
+
+Qnlbf.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+neili_bz_00
+  rotate: false
+  xy: 402, 2
+  size: 171, 175
+  orig: 230, 230
+  offset: 32, 35
+  index: -1
+neili_bz_01
+  rotate: false
+  xy: 680, 186
+  size: 223, 201
+  orig: 230, 230
+  offset: 0, 22
+  index: -1
+neili_bz_02
+  rotate: true
+  xy: 680, 606
+  size: 228, 211
+  orig: 230, 230
+  offset: 0, 11
+  index: -1
+neili_bz_03
+  rotate: false
+  xy: 0, 193
+  size: 214, 181
+  orig: 230, 230
+  offset: 9, 25
+  index: -1
+neili_bz_04
+  rotate: false
+  xy: 0, 27
+  size: 212, 164
+  orig: 230, 230
+  offset: 2, 41
+  index: -1
+neili_bz_05
+  rotate: true
+  xy: 893, 690
+  size: 144, 126
+  orig: 230, 230
+  offset: 37, 43
+  index: -1
+nl_quanbf_00
+  rotate: false
+  xy: 0, 376
+  size: 457, 458
+  orig: 461, 461
+  offset: 2, 2
+  index: -1
+nl_smbz_00
+  rotate: false
+  xy: 893, 601
+  size: 99, 87
+  orig: 230, 230
+  offset: 42, 37
+  index: -1
+nl_smbz_02
+  rotate: false
+  xy: 864, 23
+  size: 152, 161
+  orig: 230, 230
+  offset: 25, 6
+  index: -1
+nl_smbz_04
+  rotate: false
+  xy: 677, 0
+  size: 185, 184
+  orig: 230, 230
+  offset: 11, 3
+  index: -1
+nl_smbz_06
+  rotate: false
+  xy: 216, 182
+  size: 201, 192
+  orig: 230, 230
+  offset: 4, 6
+  index: -1
+nl_smbz_08
+  rotate: true
+  xy: 680, 389
+  size: 215, 210
+  orig: 230, 230
+  offset: 0, 1
+  index: -1
+nl_smbz_10
+  rotate: false
+  xy: 459, 386
+  size: 219, 218
+  orig: 230, 230
+  offset: 2, 6
+  index: -1
+nl_smbz_12
+  rotate: false
+  xy: 459, 611
+  size: 219, 223
+  orig: 230, 230
+  offset: 4, 2
+  index: -1
+nl_smbz_14
+  rotate: true
+  xy: 459, 179
+  size: 205, 216
+  orig: 230, 230
+  offset: 2, 9
+  index: -1
+nl_smbz_16
+  rotate: true
+  xy: 214, 9
+  size: 171, 186
+  orig: 230, 230
+  offset: 19, 13
+  index: -1

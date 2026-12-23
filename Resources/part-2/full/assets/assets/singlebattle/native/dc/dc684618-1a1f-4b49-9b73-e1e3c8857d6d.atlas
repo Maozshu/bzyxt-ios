@@ -1,0 +1,153 @@
+
+117301002atk.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+117301daxiang1
+  rotate: false
+  xy: 2, 436
+  size: 592, 460
+  orig: 594, 462
+  offset: 1, 1
+  index: -1
+117301liangzi
+  rotate: false
+  xy: 2, 190
+  size: 268, 116
+  orig: 269, 117
+  offset: 0, 1
+  index: -1
+117301xiangshen
+  rotate: 180
+  xy: 496, 175
+  size: 437, 381
+  orig: 437, 381
+  offset: 0, 0
+  index: -1
+117301xiangtou
+  rotate: false
+  xy: 596, 557
+  size: 322, 339
+  orig: 322, 341
+  offset: 0, 2
+  index: -1
+117301xiangtui01
+  rotate: 270
+  xy: 746, 3
+  size: 120, 137
+  orig: 120, 137
+  offset: 0, 0
+  index: -1
+117301xiangtui02
+  rotate: false
+  xy: 585, 39
+  size: 178, 146
+  orig: 178, 155
+  offset: 0, 9
+  index: -1
+12660shitou
+  rotate: true
+  xy: 334, 181
+  size: 253, 102
+  orig: 253, 103
+  offset: 0, 0
+  index: -1
+12660shitou00
+  rotate: false
+  xy: 2, 308
+  size: 330, 126
+  orig: 335, 126
+  offset: 5, 0
+  index: -1
+12660shitou01
+  rotate: false
+  xy: 825, 108
+  size: 128, 150
+  orig: 128, 150
+  offset: 0, 0
+  index: -1
+12660shitou02
+  rotate: false
+  xy: 247, 53
+  size: 125, 126
+  orig: 125, 126
+  offset: 0, 0
+  index: -1
+12660shitou03
+  rotate: false
+  xy: 2, 23
+  size: 154, 96
+  orig: 154, 97
+  offset: 0, 0
+  index: -1
+12660shitou04
+  rotate: true
+  xy: 496, 3
+  size: 105, 87
+  orig: 105, 87
+  offset: 0, 0
+  index: -1
+12660shitou05
+  rotate: false
+  xy: 374, 31
+  size: 120, 77
+  orig: 120, 78
+  offset: 0, 0
+  index: -1
+12660shitou06
+  rotate: true
+  xy: 158, 11
+  size: 108, 61
+  orig: 108, 61
+  offset: 0, 0
+  index: -1
+12660shitou07
+  rotate: false
+  xy: 787, 511
+  size: 98, 44
+  orig: 98, 44
+  offset: 0, 0
+  index: -1
+12660shitou08
+  rotate: false
+  xy: 438, 372
+  size: 114, 62
+  orig: 118, 62
+  offset: 0, 0
+  index: -1
+12660shitou09
+  rotate: false
+  xy: 272, 289
+  size: 24, 17
+  orig: 26, 19
+  offset: 2, 2
+  index: -1
+12660shitou10
+  rotate: false
+  xy: 678, 27
+  size: 66, 39
+  orig: 66, 39
+  offset: 0, 0
+  index: -1
+12660shitou11
+  rotate: false
+  xy: 221, 17
+  size: 97, 34
+  orig: 97, 34
+  offset: 0, 0
+  index: -1
+132701001baiping
+  rotate: false
+  xy: 438, 110
+  size: 153, 126
+  orig: 153, 126
+  offset: 0, 0
+  index: -1
+bengshi0001
+  rotate: false
+  xy: 2, 121
+  size: 243, 67
+  orig: 266, 160
+  offset: 14, 13
+  index: -1

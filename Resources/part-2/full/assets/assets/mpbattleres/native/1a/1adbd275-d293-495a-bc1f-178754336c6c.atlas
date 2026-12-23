@@ -1,0 +1,41 @@
+
+Theiwdtz.png
+size: 92,40
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+anqi-hewutouzhi0001
+  rotate: true
+  xy: 53, 21
+  size: 17, 34
+  orig: 28, 40
+  offset: 5, 2
+  index: -1
+anqi-hewutouzhi0002
+  rotate: true
+  xy: 53, 3
+  size: 16, 34
+  orig: 28, 40
+  offset: 6, 2
+  index: -1
+anqi-hewutouzhi0003
+  rotate: false
+  xy: 36, 3
+  size: 15, 35
+  orig: 28, 40
+  offset: 6, 2
+  index: -1
+anqi-hewutouzhi0004
+  rotate: false
+  xy: 2, 2
+  size: 15, 36
+  orig: 28, 40
+  offset: 6, 2
+  index: -1
+anqi-hewutouzhi0005
+  rotate: false
+  xy: 19, 2
+  size: 15, 36
+  orig: 28, 40
+  offset: 6, 2
+  index: -1

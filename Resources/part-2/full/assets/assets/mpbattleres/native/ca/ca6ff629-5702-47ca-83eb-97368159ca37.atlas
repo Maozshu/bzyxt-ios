@@ -1,0 +1,83 @@
+
+yuwang.png
+size: 280,280
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/hzyuwang_00
+  rotate: false
+  xy: 2, 18
+  size: 27, 20
+  orig: 160, 80
+  offset: 68, 28
+  index: -1
+images/hzyuwang_01
+  rotate: false
+  xy: 227, 231
+  size: 46, 46
+  orig: 160, 80
+  offset: 56, 16
+  index: -1
+images/hzyuwang_02
+  rotate: false
+  xy: 155, 216
+  size: 70, 61
+  orig: 160, 80
+  offset: 44, 8
+  index: -1
+images/hzyuwang_03
+  rotate: false
+  xy: 2, 103
+  size: 129, 62
+  orig: 160, 80
+  offset: 20, 7
+  index: -1
+images/hzyuwang_04
+  rotate: false
+  xy: 2, 224
+  size: 151, 53
+  orig: 160, 80
+  offset: 4, 16
+  index: -1
+images/hzyuwang_05
+  rotate: false
+  xy: 2, 167
+  size: 146, 55
+  orig: 160, 80
+  offset: 4, 13
+  index: -1
+images/hzyuwang_06
+  rotate: false
+  xy: 133, 103
+  size: 138, 50
+  orig: 160, 80
+  offset: 9, 13
+  index: -1
+images/hzyuwang_07
+  rotate: false
+  xy: 130, 55
+  size: 134, 46
+  orig: 160, 80
+  offset: 8, 17
+  index: -1
+images/hzyuwang_08
+  rotate: false
+  xy: 130, 3
+  size: 130, 50
+  orig: 160, 80
+  offset: 9, 12
+  index: -1
+images/hzyuwang_09
+  rotate: false
+  xy: 150, 155
+  size: 127, 59
+  orig: 160, 80
+  offset: 14, 7
+  index: -1
+images/hzyuwang_10
+  rotate: false
+  xy: 2, 40
+  size: 126, 61
+  orig: 160, 80
+  offset: 18, 9
+  index: -1

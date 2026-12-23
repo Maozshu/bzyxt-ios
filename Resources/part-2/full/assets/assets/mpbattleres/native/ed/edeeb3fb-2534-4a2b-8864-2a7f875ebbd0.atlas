@@ -1,0 +1,216 @@
+
+QxuanfengQJ.png
+size: 1512,304
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/121212-10001
+  rotate: true
+  xy: 1369, 23
+  size: 67, 25
+  orig: 116, 52
+  offset: 24, 15
+  index: -1
+images/121212-10002
+  rotate: true
+  xy: 1344, 18
+  size: 72, 23
+  orig: 116, 52
+  offset: 19, 13
+  index: -1
+images/121212-10003
+  rotate: false
+  xy: 1369, 2
+  size: 67, 19
+  orig: 116, 52
+  offset: 26, 17
+  index: -1
+images/121212-10004
+  rotate: true
+  xy: 1396, 33
+  size: 59, 17
+  orig: 116, 52
+  offset: 31, 18
+  index: -1
+images/121212-10005
+  rotate: true
+  xy: 1320, 3
+  size: 87, 22
+  orig: 116, 52
+  offset: 13, 14
+  index: -1
+images/xuanfeng0021
+  rotate: false
+  xy: 1379, 94
+  size: 122, 90
+  orig: 186, 166
+  offset: 40, 7
+  index: -1
+images/xuanfeng0022
+  rotate: false
+  xy: 1379, 186
+  size: 124, 116
+  orig: 186, 166
+  offset: 41, 4
+  index: -1
+images/xuanfeng0023
+  rotate: true
+  xy: 141, 5
+  size: 132, 131
+  orig: 186, 166
+  offset: 33, 0
+  index: -1
+images/xuanfeng0024
+  rotate: true
+  xy: 1246, 170
+  size: 132, 131
+  orig: 186, 166
+  offset: 33, 1
+  index: -1
+images/xuanfeng0025
+  rotate: false
+  xy: 2, 3
+  size: 137, 132
+  orig: 186, 166
+  offset: 28, 2
+  index: -1
+images/xuanfeng0026
+  rotate: false
+  xy: 664, 149
+  size: 144, 153
+  orig: 186, 166
+  offset: 26, 3
+  index: -1
+images/xuanfeng0027
+  rotate: false
+  xy: 882, 2
+  size: 146, 146
+  orig: 186, 166
+  offset: 27, 2
+  index: -1
+images/xuanfeng0028
+  rotate: true
+  xy: 513, 149
+  size: 153, 149
+  orig: 186, 166
+  offset: 21, 3
+  index: -1
+images/xuanfeng0029
+  rotate: true
+  xy: 732, 2
+  size: 145, 148
+  orig: 186, 166
+  offset: 31, 2
+  index: -1
+images/xuanfeng0030
+  rotate: false
+  xy: 958, 153
+  size: 147, 149
+  orig: 186, 166
+  offset: 26, 3
+  index: -1
+images/xuanfeng0031
+  rotate: true
+  xy: 580, 2
+  size: 145, 150
+  orig: 186, 166
+  offset: 23, 3
+  index: -1
+images/xuanfeng0032
+  rotate: false
+  xy: 1173, 7
+  size: 145, 146
+  orig: 186, 166
+  offset: 21, 4
+  index: -1
+images/xuanfeng0033
+  rotate: false
+  xy: 1107, 155
+  size: 137, 147
+  orig: 186, 166
+  offset: 33, 2
+  index: -1
+images/xuanfeng0034
+  rotate: true
+  xy: 810, 150
+  size: 152, 146
+  orig: 186, 166
+  offset: 25, 3
+  index: -1
+images/xuanfeng0035
+  rotate: true
+  xy: 274, 2
+  size: 138, 148
+  orig: 186, 166
+  offset: 23, 2
+  index: -1
+images/xuanfeng0036
+  rotate: false
+  xy: 1030, 3
+  size: 141, 148
+  orig: 186, 166
+  offset: 23, 3
+  index: -1
+images/xuanfeng0037
+  rotate: false
+  xy: 424, 3
+  size: 154, 142
+  orig: 186, 166
+  offset: 13, 5
+  index: -1
+images/xuanfeng0038
+  rotate: true
+  xy: 2, 137
+  size: 165, 136
+  orig: 186, 166
+  offset: 4, 11
+  index: -1
+images/xuanfeng0039
+  rotate: true
+  xy: 384, 147
+  size: 155, 127
+  orig: 186, 166
+  offset: 12, 22
+  index: -1
+images/xuanfeng0040
+  rotate: true
+  xy: 140, 139
+  size: 163, 124
+  orig: 186, 166
+  offset: 9, 23
+  index: -1
+images/xuanfeng0041
+  rotate: true
+  xy: 266, 142
+  size: 160, 116
+  orig: 186, 166
+  offset: 9, 22
+  index: -1
+images/xuanfeng0042
+  rotate: false
+  xy: 1415, 54
+  size: 95, 38
+  orig: 186, 166
+  offset: 54, 22
+  index: -1
+images/xuanzhuancanying_01
+  rotate: true
+  xy: 1320, 92
+  size: 37, 54
+  orig: 39, 55
+  offset: 2, 0
+  index: -1
+images/xuanzhuancanying_02
+  rotate: true
+  xy: 1438, 20
+  size: 32, 54
+  orig: 39, 55
+  offset: 6, 1
+  index: -1
+images/xuanzhuancanying_03
+  rotate: true
+  xy: 1320, 131
+  size: 37, 55
+  orig: 39, 55
+  offset: 0, 0
+  index: -1

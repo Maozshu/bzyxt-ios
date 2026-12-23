@@ -1,0 +1,237 @@
+
+shenlong_jin.png
+size: 2013,988
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+kongfu_1
+  rotate: true
+  xy: 678, 341
+  size: 257, 147
+  orig: 257, 147
+  offset: 0, 0
+  index: -1
+kongfu_10
+  rotate: true
+  xy: 1953, 316
+  size: 165, 58
+  orig: 165, 59
+  offset: 0, 0
+  index: -1
+kongfu_11
+  rotate: true
+  xy: 827, 423
+  size: 62, 34
+  orig: 64, 34
+  offset: 1, 0
+  index: -1
+kongfu_12
+  rotate: false
+  xy: 1778, 625
+  size: 212, 110
+  orig: 213, 110
+  offset: 1, 0
+  index: -1
+kongfu_13
+  rotate: true
+  xy: 1839, 90
+  size: 120, 89
+  orig: 120, 89
+  offset: 0, 0
+  index: -1
+kongfu_14
+  rotate: false
+  xy: 1778, 863
+  size: 223, 123
+  orig: 224, 123
+  offset: 0, 0
+  index: -1
+kongfu_15
+  rotate: true
+  xy: 1953, 166
+  size: 148, 58
+  orig: 148, 58
+  offset: 0, 0
+  index: -1
+kongfu_16
+  rotate: true
+  xy: 1774, 12
+  size: 152, 63
+  orig: 153, 63
+  offset: 1, 0
+  index: -1
+kongfu_17
+  rotate: true
+  xy: 1583, 166
+  size: 194, 170
+  orig: 194, 170
+  offset: 0, 0
+  index: -1
+kongfu_18
+  rotate: false
+  xy: 1756, 303
+  size: 195, 178
+  orig: 195, 178
+  offset: 0, 0
+  index: -1
+kongfu_19
+  rotate: false
+  xy: 1755, 187
+  size: 67, 114
+  orig: 67, 114
+  offset: 0, 0
+  index: -1
+kongfu_2
+  rotate: false
+  xy: 1511, 566
+  size: 249, 105
+  orig: 249, 116
+  offset: 0, 0
+  index: -1
+kongfu_20
+  rotate: false
+  xy: 1679, 452
+  size: 75, 112
+  orig: 75, 112
+  offset: 0, 0
+  index: -1
+kongfu_21
+  rotate: true
+  xy: 1762, 483
+  size: 140, 196
+  orig: 140, 196
+  offset: 0, 0
+  index: -1
+kongfu_22
+  rotate: false
+  xy: 1511, 362
+  size: 166, 202
+  orig: 166, 202
+  offset: 0, 0
+  index: -1
+kongfu_23
+  rotate: false
+  xy: 2, 310
+  size: 674, 676
+  orig: 674, 676
+  offset: 0, 0
+  index: -1
+kongfu_3
+  rotate: false
+  xy: 678, 313
+  size: 53, 26
+  orig: 86, 30
+  offset: 16, 2
+  index: -1
+kongfu_4
+  rotate: true
+  xy: 678, 600
+  size: 386, 134
+  orig: 386, 134
+  offset: 0, 0
+  index: -1
+kongfu_5
+  rotate: true
+  xy: 1839, 212
+  size: 89, 98
+  orig: 89, 98
+  offset: 0, 0
+  index: -1
+kongfu_6
+  rotate: true
+  xy: 1583, 3
+  size: 161, 189
+  orig: 161, 189
+  offset: 0, 0
+  index: -1
+kongfu_7
+  rotate: true
+  xy: 827, 487
+  size: 122, 53
+  orig: 122, 53
+  offset: 0, 0
+  index: -1
+kongfu_8
+  rotate: false
+  xy: 814, 611
+  size: 66, 35
+  orig: 67, 35
+  offset: 0, 0
+  index: -1
+kongfu_9
+  rotate: false
+  xy: 1778, 737
+  size: 220, 124
+  orig: 220, 124
+  offset: 0, 0
+  index: -1
+long_fg1_03
+  rotate: true
+  xy: 814, 648
+  size: 338, 330
+  orig: 350, 350
+  offset: 9, 7
+  index: -1
+long_fg_xh_00
+  rotate: false
+  xy: 882, 325
+  size: 313, 321
+  orig: 350, 350
+  offset: 23, 16
+  index: -1
+long_fg_xh_04
+  rotate: false
+  xy: 322, 2
+  size: 317, 306
+  orig: 350, 350
+  offset: 21, 19
+  index: -1
+long_fg_xh_09
+  rotate: true
+  xy: 1197, 352
+  size: 314, 312
+  orig: 350, 350
+  offset: 23, 20
+  index: -1
+long_fg_xh_13
+  rotate: true
+  xy: 1146, 668
+  size: 318, 316
+  orig: 350, 350
+  offset: 21, 20
+  index: -1
+long_fg_xh_18
+  rotate: false
+  xy: 641, 3
+  size: 314, 305
+  orig: 350, 350
+  offset: 24, 23
+  index: -1
+long_fg_xh_23
+  rotate: false
+  xy: 957, 2
+  size: 312, 321
+  orig: 350, 350
+  offset: 24, 18
+  index: -1
+long_fg_xh_28
+  rotate: false
+  xy: 2, 2
+  size: 318, 306
+  orig: 350, 350
+  offset: 20, 19
+  index: -1
+long_fg_xh_33
+  rotate: true
+  xy: 1464, 673
+  size: 313, 312
+  orig: 350, 350
+  offset: 25, 16
+  index: -1
+long_fg_xh_38
+  rotate: true
+  xy: 1271, 39
+  size: 311, 310
+  orig: 350, 350
+  offset: 24, 22
+  index: -1

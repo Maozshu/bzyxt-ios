@@ -1,0 +1,27 @@
+
+Qjinshen.png
+size: 260,212
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+guang_00000
+  rotate: true
+  xy: 2, 2
+  size: 205, 206
+  orig: 217, 217
+  offset: 7, 9
+  index: -1
+luohan_00
+  rotate: false
+  xy: 210, 109
+  size: 47, 98
+  orig: 53, 99
+  offset: 3, 1
+  index: -1
+luohan_01
+  rotate: false
+  xy: 210, 11
+  size: 45, 96
+  orig: 53, 99
+  offset: 4, 1
+  index: -1

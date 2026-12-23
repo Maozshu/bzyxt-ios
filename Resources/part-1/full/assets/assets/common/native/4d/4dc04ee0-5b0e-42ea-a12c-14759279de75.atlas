@@ -1,0 +1,13 @@
+
+y_rectangle.png
+size: 128,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ju_yl
+  rotate: false
+  xy: 0, 0
+  size: 112, 258
+  orig: 112, 258
+  offset: 0, 0
+  index: -1

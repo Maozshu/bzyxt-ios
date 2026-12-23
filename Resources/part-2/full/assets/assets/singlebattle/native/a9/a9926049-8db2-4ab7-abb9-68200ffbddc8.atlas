@@ -1,0 +1,97 @@
+
+1069atk.png
+size: 568,568
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+texiao/dagougun_jdazhao_1/kol_00
+  rotate: true
+  xy: 419, 443
+  size: 125, 126
+  orig: 128, 128
+  offset: 1, 1
+  index: -1
+texiao/gangmenggun/gangmengdilie0005_00000
+  rotate: false
+  xy: 176, 2
+  size: 192, 155
+  orig: 215, 215
+  offset: 17, 33
+  index: -1
+texiao/gangmenggun/gangmengdilie0005_00001
+  rotate: true
+  xy: 0, 173
+  size: 154, 160
+  orig: 215, 215
+  offset: 58, 33
+  index: -1
+texiao/gangmenggun/gangmengdilie0005_00002
+  rotate: true
+  xy: 370, 0
+  size: 157, 162
+  orig: 215, 215
+  offset: 58, 34
+  index: -1
+texiao/gangmenggun/gangmengdilie0005_00003
+  rotate: false
+  xy: 344, 302
+  size: 171, 139
+  orig: 215, 215
+  offset: 43, 56
+  index: -1
+texiao/gangmenggun/gangmengdilie0005_00004
+  rotate: false
+  xy: 0, 329
+  size: 163, 129
+  orig: 215, 215
+  offset: 38, 72
+  index: -1
+texiao/gangmenggun/gangmengdilie0005_00005
+  rotate: false
+  xy: 232, 444
+  size: 185, 124
+  orig: 215, 215
+  offset: 23, 77
+  index: -1
+texiao/gangmenggun/gangmengdilie0005_00006
+  rotate: false
+  xy: 165, 312
+  size: 177, 130
+  orig: 215, 215
+  offset: 11, 70
+  index: -1
+texiao/gangmenggun/gangmengdilie0005_00007
+  rotate: false
+  xy: 0, 20
+  size: 174, 145
+  orig: 215, 215
+  offset: 11, 56
+  index: -1
+texiao/gangmenggun/gangmengdilie0005_00008
+  rotate: false
+  xy: 162, 167
+  size: 167, 143
+  orig: 215, 215
+  offset: 22, 43
+  index: -1
+texiao/gangmenggun/gangmengdilie0005_00009
+  rotate: false
+  xy: 331, 159
+  size: 186, 141
+  orig: 215, 215
+  offset: 14, 33
+  index: -1
+texiao/gangmenggun/gangmengdilie02_00067_00
+  rotate: true
+  xy: 117, 460
+  size: 108, 113
+  orig: 128, 128
+  offset: 11, 7
+  index: -1
+texiao/gangmenggun/jinzhong
+  rotate: true
+  xy: 0, 473
+  size: 95, 115
+  orig: 95, 115
+  offset: 0, 0
+  index: -1

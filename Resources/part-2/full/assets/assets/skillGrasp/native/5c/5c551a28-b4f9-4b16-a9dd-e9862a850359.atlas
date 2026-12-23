@@ -1,0 +1,27 @@
+
+quality_5.png
+size: 356,220
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+baoxiang_ty_glow2
+  rotate: false
+  xy: 225, 90
+  size: 126, 126
+  orig: 128, 128
+  offset: 1, 1
+  index: -1
+baoxiang_ty_glow_0000
+  rotate: false
+  xy: 2, 2
+  size: 221, 214
+  orig: 253, 253
+  offset: 17, 19
+  index: -1
+baoxiang_ty_glowyuan1
+  rotate: false
+  xy: 225, 40
+  size: 48, 48
+  orig: 64, 64
+  offset: 8, 8
+  index: -1

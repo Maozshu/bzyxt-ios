@@ -1,0 +1,76 @@
+
+JianManrou2tx3.png
+size: 300,300
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1052cha_00
+  rotate: false
+  xy: 112, 195
+  size: 102, 102
+  orig: 119, 116
+  offset: 12, 10
+  index: -1
+1052cha_01
+  rotate: false
+  xy: 2, 77
+  size: 107, 108
+  orig: 119, 116
+  offset: 7, 7
+  index: -1
+1052cha_02
+  rotate: false
+  xy: 2, 187
+  size: 108, 110
+  orig: 119, 116
+  offset: 6, 6
+  index: -1
+1052cha_03
+  rotate: true
+  xy: 200, 53
+  size: 65, 43
+  orig: 119, 116
+  offset: 25, 30
+  index: -1
+manrou2sd1_00
+  rotate: true
+  xy: 112, 120
+  size: 73, 92
+  orig: 81, 96
+  offset: 6, 3
+  index: -1
+manrou2sd1_01
+  rotate: true
+  xy: 2, 2
+  size: 73, 94
+  orig: 81, 96
+  offset: 5, 0
+  index: -1
+manrou2sd1_02
+  rotate: false
+  xy: 216, 204
+  size: 74, 93
+  orig: 81, 96
+  offset: 2, 1
+  index: -1
+manrou2sd1_03
+  rotate: true
+  xy: 111, 48
+  size: 70, 87
+  orig: 81, 96
+  offset: 4, 3
+  index: -1
+manrou2sd1_04
+  rotate: false
+  xy: 216, 121
+  size: 75, 81
+  orig: 81, 96
+  offset: 0, 4
+  index: -1
+manrou2sd1_05
+  rotate: false
+  xy: 98, 5
+  size: 74, 41
+  orig: 81, 96
+  offset: 0, 6
+  index: -1

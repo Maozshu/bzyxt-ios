@@ -1,0 +1,34 @@
+
+JianBasetx2.png
+size: 324,324
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+jianbasejg2_00
+  rotate: false
+  xy: 2, 212
+  size: 107, 108
+  orig: 116, 116
+  offset: 2, 2
+  index: -1
+jianbasejg2_01
+  rotate: true
+  xy: 2, 103
+  size: 107, 94
+  orig: 116, 116
+  offset: 2, 16
+  index: -1
+jianbasejg2_02
+  rotate: true
+  xy: 2, 2
+  size: 99, 79
+  orig: 116, 116
+  offset: 9, 31
+  index: -1
+jianbasejg2_03
+  rotate: true
+  xy: 83, 7
+  size: 94, 31
+  orig: 116, 116
+  offset: 11, 76
+  index: -1

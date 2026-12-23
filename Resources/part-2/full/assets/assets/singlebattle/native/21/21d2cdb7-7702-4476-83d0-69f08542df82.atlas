@@ -1,0 +1,167 @@
+
+114901001atk.png
+size: 1024,812
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+texiao/gangmeng/azw_00023
+  rotate: false
+  xy: 339, 79
+  size: 127, 72
+  orig: 128, 76
+  offset: 0, 3
+  index: -1
+texiao/gangmeng/azw_00027
+  rotate: true
+  xy: 936, 295
+  size: 121, 73
+  orig: 128, 76
+  offset: 6, 3
+  index: -1
+texiao/gangmeng/azw_00031
+  rotate: false
+  xy: 584, 78
+  size: 107, 73
+  orig: 128, 76
+  offset: 19, 3
+  index: -1
+texiao/gangmeng/azw_00035
+  rotate: false
+  xy: 899, 34
+  size: 107, 73
+  orig: 128, 76
+  offset: 20, 3
+  index: -1
+texiao/gangmeng/azw_00039
+  rotate: false
+  xy: 468, 81
+  size: 114, 70
+  orig: 128, 76
+  offset: 13, 2
+  index: -1
+texiao/gangmeng/azw_00043
+  rotate: false
+  xy: 468, 13
+  size: 112, 66
+  orig: 128, 76
+  offset: 15, 2
+  index: -1
+texiao/gangmeng/azw_00047
+  rotate: false
+  xy: 262, 13
+  size: 103, 64
+  orig: 128, 76
+  offset: 24, 2
+  index: -1
+texiao/gangmeng/hanbingjuezdao_0023
+  rotate: true
+  xy: 782, 418
+  size: 392, 205
+  orig: 425, 268
+  offset: 24, 28
+  index: -1
+texiao/gangmeng/hanbingjuezdao_0024
+  rotate: false
+  xy: 388, 380
+  size: 388, 215
+  orig: 425, 268
+  offset: 27, 20
+  index: -1
+texiao/gangmeng/hanbingjuezdao_0025
+  rotate: false
+  xy: 388, 597
+  size: 392, 213
+  orig: 425, 268
+  offset: 21, 20
+  index: -1
+texiao/gangmeng/hanbingjuezdao_0026
+  rotate: false
+  xy: 2, 591
+  size: 384, 219
+  orig: 425, 268
+  offset: 28, 21
+  index: -1
+texiao/gangmeng/hanbingjuezdao_0027
+  rotate: false
+  xy: 2, 371
+  size: 374, 218
+  orig: 425, 268
+  offset: 41, 21
+  index: -1
+texiao/gangmeng/hanbingjuezdao_0028
+  rotate: false
+  xy: 378, 153
+  size: 349, 225
+  orig: 425, 268
+  offset: 67, 14
+  index: -1
+texiao/gangmeng/hanbingjuezdao_0029
+  rotate: false
+  xy: 2, 185
+  size: 312, 184
+  orig: 425, 268
+  offset: 105, 14
+  index: -1
+texiao/gangmeng/hanbingjuezdao_0030
+  rotate: true
+  xy: 778, 197
+  size: 219, 156
+  orig: 425, 268
+  offset: 199, 20
+  index: -1
+texiao/gangmeng/hanbingjuezdao_0031
+  rotate: false
+  xy: 2, 33
+  size: 165, 150
+  orig: 425, 268
+  offset: 253, 39
+  index: -1
+texiao/gangmeng/hanbingjuezdao_0032
+  rotate: false
+  xy: 729, 41
+  size: 168, 154
+  orig: 425, 268
+  offset: 251, 41
+  index: -1
+texiao/gangmeng/luodonj_00024
+  rotate: false
+  xy: 169, 87
+  size: 168, 96
+  orig: 172, 96
+  offset: 1, 0
+  index: -1
+texiao/sududao/afy_00013
+  rotate: false
+  xy: 582, 14
+  size: 64, 62
+  orig: 112, 112
+  offset: 18, 16
+  index: -1
+texiao/sududao/afy_00014
+  rotate: true
+  xy: 936, 201
+  size: 92, 83
+  orig: 112, 112
+  offset: 6, 16
+  index: -1
+texiao/sududao/afy_00015
+  rotate: false
+  xy: 169, 2
+  size: 91, 83
+  orig: 112, 112
+  offset: 8, 17
+  index: -1
+texiao/sududao/afy_00017
+  rotate: false
+  xy: 899, 109
+  size: 96, 86
+  orig: 112, 112
+  offset: 5, 14
+  index: -1
+texiao/sududao/afy_00019
+  rotate: false
+  xy: 367, 19
+  size: 78, 58
+  orig: 112, 112
+  offset: 17, 13
+  index: -1

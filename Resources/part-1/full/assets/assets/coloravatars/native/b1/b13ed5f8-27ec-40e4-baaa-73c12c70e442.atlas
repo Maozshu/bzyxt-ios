@@ -1,0 +1,83 @@
+
+friend_partner7.png
+size: 256,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+friend_partner7_01
+  rotate: true
+  xy: 208, 22
+  size: 42, 35
+  orig: 42, 35
+  offset: 0, 0
+  index: -1
+friend_partner7_02
+  rotate: true
+  xy: 8, 5
+  size: 32, 38
+  orig: 32, 38
+  offset: 0, 0
+  index: -1
+friend_partner7_03
+  rotate: false
+  xy: 190, 159
+  size: 41, 73
+  orig: 41, 73
+  offset: 0, 0
+  index: -1
+friend_partner7_04
+  rotate: false
+  xy: 182, 9
+  size: 26, 90
+  orig: 26, 90
+  offset: 0, 0
+  index: -1
+friend_partner7_05
+  rotate: false
+  xy: 101, 66
+  size: 87, 92
+  orig: 87, 92
+  offset: 0, 0
+  index: -1
+friend_partner7_06
+  rotate: false
+  xy: 190, 93
+  size: 52, 65
+  orig: 52, 65
+  offset: 0, 0
+  index: -1
+friend_partner7_07
+  rotate: true
+  xy: 208, 65
+  size: 26, 38
+  orig: 27, 38
+  offset: 1, 0
+  index: -1
+friend_partner7_08
+  rotate: true
+  xy: 49, 21
+  size: 20, 41
+  orig: 20, 41
+  offset: 0, 0
+  index: -1
+friend_partner7_09
+  rotate: false
+  xy: 89, 1
+  size: 96, 64
+  orig: 96, 64
+  offset: 0, 0
+  index: -1
+friend_partner7_10
+  rotate: 180
+  xy: 0, 35
+  size: 100, 123
+  orig: 101, 123
+  offset: 1, 0
+  index: -1
+friend_partner7_11
+  rotate: false
+  xy: 0, 160
+  size: 175, 72
+  orig: 175, 72
+  offset: 0, 0
+  index: -1

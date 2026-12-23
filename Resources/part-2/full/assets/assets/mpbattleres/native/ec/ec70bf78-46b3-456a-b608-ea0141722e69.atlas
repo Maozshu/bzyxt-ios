@@ -1,0 +1,265 @@
+
+Q127601001.png
+size: 488,400
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+quanTX/bing
+  rotate: false
+  xy: 0, 283
+  size: 136, 117
+  orig: 140, 140
+  offset: 0, 12
+  index: -1
+quanTX/bing_00
+  rotate: false
+  xy: 184, 27
+  size: 61, 56
+  orig: 68, 68
+  offset: 2, 6
+  index: -1
+quanTX/bing_01
+  rotate: false
+  xy: 0, 0
+  size: 18, 17
+  orig: 68, 68
+  offset: 25, 24
+  index: -1
+quanTX/bing_02
+  rotate: false
+  xy: 388, 23
+  size: 48, 38
+  orig: 68, 68
+  offset: 12, 13
+  index: -1
+quanTX/bing_03
+  rotate: false
+  xy: 149, 30
+  size: 23, 29
+  orig: 68, 68
+  offset: 22, 20
+  index: -1
+quanTX/bing_04
+  rotate: false
+  xy: 91, 0
+  size: 39, 36
+  orig: 68, 68
+  offset: 12, 13
+  index: -1
+quanTX/bing_05
+  rotate: false
+  xy: 296, 41
+  size: 51, 42
+  orig: 68, 68
+  offset: 9, 17
+  index: -1
+quanTX/bing_06
+  rotate: true
+  xy: 247, 0
+  size: 32, 33
+  orig: 68, 68
+  offset: 15, 11
+  index: -1
+quanTX/bing_07
+  rotate: false
+  xy: 132, 0
+  size: 55, 25
+  orig: 68, 68
+  offset: 9, 22
+  index: -1
+quanTX/bing_08
+  rotate: false
+  xy: 247, 34
+  size: 47, 49
+  orig: 68, 68
+  offset: 10, 8
+  index: -1
+quanTX/ds_01
+  rotate: true
+  xy: 0, 19
+  size: 17, 89
+  orig: 26, 205
+  offset: 5, 0
+  index: -1
+quanTX/ds_02
+  rotate: true
+  xy: 0, 38
+  size: 21, 147
+  orig: 26, 205
+  offset: 2, 0
+  index: -1
+quanTX/ds_03
+  rotate: true
+  xy: 200, 85
+  size: 25, 194
+  orig: 26, 205
+  offset: 1, 1
+  index: -1
+quanTX/ds_04
+  rotate: true
+  xy: 0, 88
+  size: 25, 198
+  orig: 26, 205
+  offset: 1, 4
+  index: -1
+quanTX/ds_05
+  rotate: false
+  xy: 434, 196
+  size: 25, 204
+  orig: 26, 205
+  offset: 1, 0
+  index: -1
+quanTX/ds_06
+  rotate: false
+  xy: 461, 204
+  size: 26, 196
+  orig: 26, 205
+  offset: 0, 9
+  index: -1
+quanTX/ds_07
+  rotate: true
+  xy: 0, 61
+  size: 25, 182
+  orig: 26, 205
+  offset: 1, 23
+  index: -1
+quanTX/gb_00
+  rotate: false
+  xy: 138, 204
+  size: 94, 94
+  orig: 102, 102
+  offset: 4, 4
+  index: -1
+quanTX/gb_01
+  rotate: true
+  xy: 234, 112
+  size: 92, 96
+  orig: 102, 102
+  offset: 6, 2
+  index: -1
+quanTX/gb_02
+  rotate: false
+  xy: 337, 206
+  size: 95, 94
+  orig: 102, 102
+  offset: 3, 4
+  index: -1
+quanTX/gb_03
+  rotate: true
+  xy: 238, 206
+  size: 94, 97
+  orig: 102, 102
+  offset: 4, 5
+  index: -1
+quanTX/gb_04
+  rotate: false
+  xy: 238, 304
+  size: 96, 96
+  orig: 102, 102
+  offset: 2, 1
+  index: -1
+quanTX/gb_05
+  rotate: false
+  xy: 0, 187
+  size: 94, 94
+  orig: 102, 102
+  offset: 4, 3
+  index: -1
+quanTX/gb_06
+  rotate: true
+  xy: 336, 302
+  size: 98, 94
+  orig: 102, 102
+  offset: 0, 4
+  index: -1
+quanTX/gb_07
+  rotate: false
+  xy: 138, 300
+  size: 98, 100
+  orig: 102, 102
+  offset: 4, 2
+  index: -1
+quanTX/qt_00
+  rotate: true
+  xy: 0, 129
+  size: 56, 81
+  orig: 82, 136
+  offset: 9, 3
+  index: -1
+quanTX/qt_02
+  rotate: true
+  xy: 399, 63
+  size: 55, 82
+  orig: 82, 136
+  offset: 10, 7
+  index: -1
+quanTX/qt_04
+  rotate: false
+  xy: 161, 115
+  size: 61, 87
+  orig: 82, 136
+  offset: 7, 11
+  index: -1
+quanTX/qt_06
+  rotate: false
+  xy: 332, 113
+  size: 65, 91
+  orig: 82, 136
+  offset: 6, 16
+  index: -1
+quanTX/qt_08
+  rotate: false
+  xy: 96, 117
+  size: 63, 85
+  orig: 82, 136
+  offset: 9, 30
+  index: -1
+quanTX/qt_10
+  rotate: false
+  xy: 399, 120
+  size: 64, 74
+  orig: 82, 136
+  offset: 10, 49
+  index: -1
+quanTX/qt_12
+  rotate: false
+  xy: 296, 3
+  size: 45, 36
+  orig: 82, 136
+  offset: 20, 93
+  index: -1
+quanTX/qt_14
+  rotate: false
+  xy: 122, 208
+  size: 13, 20
+  orig: 82, 136
+  offset: 44, 111
+  index: -1
+quanTX/z_00
+  rotate: false
+  xy: 96, 206
+  size: 24, 22
+  orig: 51, 51
+  offset: 15, 6
+  index: -1
+quanTX/z_01
+  rotate: false
+  xy: 438, 24
+  size: 48, 37
+  orig: 51, 51
+  offset: 3, 6
+  index: -1
+quanTX/z_02
+  rotate: true
+  xy: 349, 33
+  size: 50, 37
+  orig: 51, 51
+  offset: 1, 8
+  index: -1
+quanTX/z_03
+  rotate: true
+  xy: 96, 230
+  size: 51, 37
+  orig: 51, 51
+  offset: 0, 9
+  index: -1

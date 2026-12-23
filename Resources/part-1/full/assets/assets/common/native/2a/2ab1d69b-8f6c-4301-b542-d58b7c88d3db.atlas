@@ -1,0 +1,62 @@
+
+YJyuejia.png
+size: 1812,416
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+YJpingmu
+  rotate: false
+  xy: 690, 16
+  size: 444, 396
+  orig: 444, 397
+  offset: 0, 0
+  index: -1
+YJwenzi
+  rotate: false
+  xy: 1136, 2
+  size: 117, 86
+  orig: 144, 111
+  offset: 15, 16
+  index: -1
+YJxianshiqi01
+  rotate: true
+  xy: 1136, 90
+  size: 322, 223
+  orig: 322, 223
+  offset: 0, 0
+  index: -1
+YJxianshiqi02
+  rotate: true
+  xy: 1361, 92
+  size: 320, 223
+  orig: 320, 223
+  offset: 0, 0
+  index: -1
+YJxianshiqi03
+  rotate: true
+  xy: 1586, 92
+  size: 320, 223
+  orig: 320, 223
+  offset: 0, 0
+  index: -1
+YJzhizhang
+  rotate: true
+  xy: 2, 26
+  size: 386, 686
+  orig: 387, 687
+  offset: 0, 1
+  index: -1
+YJzhizheng_01
+  rotate: true
+  xy: 1255, 23
+  size: 65, 64
+  orig: 80, 77
+  offset: 1, 5
+  index: -1
+YJzhizheng_02
+  rotate: true
+  xy: 1321, 23
+  size: 65, 64
+  orig: 74, 77
+  offset: 8, 5
+  index: -1

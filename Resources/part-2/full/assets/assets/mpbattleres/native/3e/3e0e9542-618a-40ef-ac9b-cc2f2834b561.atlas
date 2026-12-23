@@ -1,0 +1,153 @@
+
+Sshizixiu.png
+size: 256,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bhittt0001
+  rotate: true
+  xy: 232, 215
+  size: 53, 10
+  orig: 53, 10
+  offset: 0, 0
+  index: -1
+bhittt0002
+  rotate: false
+  xy: 2, 8
+  size: 87, 8
+  orig: 87, 8
+  offset: 0, 0
+  index: -1
+bhittt0003
+  rotate: true
+  xy: 229, 74
+  size: 83, 15
+  orig: 83, 15
+  offset: 0, 0
+  index: -1
+bhittt0006
+  rotate: false
+  xy: 116, 33
+  size: 54, 16
+  orig: 59, 16
+  offset: 5, 0
+  index: -1
+bhittt0007
+  rotate: false
+  xy: 205, 18
+  size: 39, 15
+  orig: 39, 15
+  offset: 0, 0
+  index: -1
+blood03_00
+  rotate: false
+  xy: 2, 109
+  size: 167, 48
+  orig: 167, 48
+  offset: 0, 0
+  index: -1
+blood03_01
+  rotate: false
+  xy: 2, 159
+  size: 239, 54
+  orig: 240, 56
+  offset: 0, 2
+  index: -1
+blood03_02
+  rotate: false
+  xy: 2, 215
+  size: 228, 66
+  orig: 229, 67
+  offset: 0, 1
+  index: -1
+blood03_03
+  rotate: false
+  xy: 2, 350
+  size: 242, 70
+  orig: 242, 70
+  offset: 0, 0
+  index: -1
+blood03_04
+  rotate: false
+  xy: 2, 283
+  size: 240, 65
+  orig: 241, 65
+  offset: 0, 0
+  index: -1
+blood03_05
+  rotate: false
+  xy: 2, 68
+  size: 162, 39
+  orig: 162, 40
+  offset: 0, 0
+  index: -1
+xiuhuaxian19
+  rotate: false
+  xy: 2, 51
+  size: 189, 16
+  orig: 189, 16
+  offset: 0, 0
+  index: -1
+zhenSSS
+  rotate: false
+  xy: 116, 17
+  size: 51, 14
+  orig: 56, 16
+  offset: 2, 1
+  index: -1
+zixue2_01
+  rotate: true
+  xy: 172, 5
+  size: 28, 31
+  orig: 75, 75
+  offset: 18, 18
+  index: -1
+zixue2_02
+  rotate: false
+  xy: 171, 111
+  size: 34, 40
+  orig: 75, 75
+  offset: 22, 20
+  index: -1
+zixue2_03
+  rotate: false
+  xy: 192, 68
+  size: 35, 41
+  orig: 75, 75
+  offset: 26, 21
+  index: -1
+zixue2_04
+  rotate: true
+  xy: 192, 35
+  size: 31, 40
+  orig: 75, 75
+  offset: 32, 23
+  index: -1
+zixue2_05
+  rotate: true
+  xy: 2, 19
+  size: 30, 39
+  orig: 75, 75
+  offset: 34, 23
+  index: -1
+zixue2_06
+  rotate: true
+  xy: 43, 18
+  size: 31, 35
+  orig: 75, 75
+  offset: 34, 27
+  index: -1
+zixue2_07
+  rotate: true
+  xy: 80, 18
+  size: 31, 34
+  orig: 75, 75
+  offset: 35, 27
+  index: -1
+zixue2_08
+  rotate: true
+  xy: 205, 2
+  size: 14, 28
+  orig: 75, 75
+  offset: 47, 33
+  index: -1

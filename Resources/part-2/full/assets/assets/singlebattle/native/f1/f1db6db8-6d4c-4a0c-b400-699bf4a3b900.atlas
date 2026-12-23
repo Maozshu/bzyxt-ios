@@ -1,0 +1,55 @@
+
+113901001atk.png
+size: 384,920
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+texiao/jianjuexhuihun_0
+  rotate: false
+  xy: 201, 227
+  size: 111, 19
+  orig: 120, 25
+  offset: 8, 2
+  index: -1
+texiao/jianjuexuezhuihun_00048
+  rotate: false
+  xy: 2, 682
+  size: 197, 233
+  orig: 233, 293
+  offset: 22, 28
+  index: -1
+texiao/jianjuexuezhuihun_00049
+  rotate: false
+  xy: 2, 227
+  size: 197, 226
+  orig: 233, 293
+  offset: 21, 32
+  index: -1
+texiao/jianjuexuezhuihun_00050
+  rotate: false
+  xy: 2, 455
+  size: 203, 225
+  orig: 233, 293
+  offset: 14, 33
+  index: -1
+texiao/jianjuexuezhuihun_00051
+  rotate: false
+  xy: 2, 2
+  size: 191, 223
+  orig: 233, 293
+  offset: 25, 34
+  index: -1
+texiao/jianjuexuezhuihun_00052
+  rotate: false
+  xy: 195, 12
+  size: 185, 213
+  orig: 233, 293
+  offset: 26, 39
+  index: -1
+texiao/jianjuexuezhuihun_00053
+  rotate: false
+  xy: 201, 711
+  size: 176, 204
+  orig: 233, 293
+  offset: 30, 44
+  index: -1

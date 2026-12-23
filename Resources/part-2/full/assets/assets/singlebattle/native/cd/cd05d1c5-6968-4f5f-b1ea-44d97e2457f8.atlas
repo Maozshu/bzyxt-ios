@@ -1,0 +1,188 @@
+
+1992atk.png
+size: 1020,200
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1992_lhsf_01
+  rotate: true
+  xy: 867, 96
+  size: 99, 47
+  orig: 119, 187
+  offset: 11, 8
+  index: -1
+1992_lhsf_02
+  rotate: true
+  xy: 439, 98
+  size: 97, 91
+  orig: 119, 187
+  offset: 12, 12
+  index: -1
+1992_lhsf_03
+  rotate: false
+  xy: 349, 70
+  size: 88, 125
+  orig: 119, 187
+  offset: 17, 9
+  index: -1
+1992_lhsf_04
+  rotate: false
+  xy: 269, 48
+  size: 78, 147
+  orig: 119, 187
+  offset: 17, 7
+  index: -1
+1992_lhsf_05
+  rotate: false
+  xy: 186, 43
+  size: 81, 152
+  orig: 119, 187
+  offset: 17, 6
+  index: -1
+1992_lhsf_06
+  rotate: false
+  xy: 97, 38
+  size: 87, 157
+  orig: 119, 187
+  offset: 15, 6
+  index: -1
+1992_lhsf_07
+  rotate: false
+  xy: 2, 37
+  size: 93, 158
+  orig: 119, 187
+  offset: 12, 6
+  index: -1
+1992_lhsf_08
+  rotate: true
+  xy: 783, 109
+  size: 86, 82
+  orig: 119, 187
+  offset: 17, 7
+  index: -1
+1992_lhsf_09
+  rotate: true
+  xy: 613, 102
+  size: 93, 86
+  orig: 119, 187
+  offset: 14, 6
+  index: -1
+1992_lhsf_10
+  rotate: true
+  xy: 701, 97
+  size: 98, 80
+  orig: 119, 187
+  offset: 11, 5
+  index: -1
+1992_lhsf_11
+  rotate: true
+  xy: 532, 93
+  size: 102, 79
+  orig: 119, 187
+  offset: 9, 5
+  index: -1
+1992_lhsf_12
+  rotate: true
+  xy: 970, 93
+  size: 102, 36
+  orig: 119, 187
+  offset: 8, 4
+  index: -1
+1992_lianhua_01
+  rotate: false
+  xy: 911, 6
+  size: 43, 39
+  orig: 81, 58
+  offset: 18, 10
+  index: -1
+1992_lianhua_02
+  rotate: false
+  xy: 269, 2
+  size: 52, 44
+  orig: 81, 58
+  offset: 13, 8
+  index: -1
+1992_lianhua_03
+  rotate: false
+  xy: 763, 7
+  size: 58, 46
+  orig: 81, 58
+  offset: 10, 7
+  index: -1
+1992_lianhua_04
+  rotate: true
+  xy: 970, 24
+  size: 67, 48
+  orig: 81, 58
+  offset: 5, 6
+  index: -1
+1992_lianhua_05
+  rotate: true
+  xy: 858, 23
+  size: 71, 51
+  orig: 81, 58
+  offset: 3, 3
+  index: -1
+1992_lianhua_06
+  rotate: false
+  xy: 514, 40
+  size: 72, 51
+  orig: 81, 58
+  offset: 2, 3
+  index: -1
+1992_lianhua_07
+  rotate: false
+  xy: 688, 44
+  size: 73, 51
+  orig: 81, 58
+  offset: 2, 3
+  index: -1
+1992_lianhua_08
+  rotate: true
+  xy: 916, 122
+  size: 73, 52
+  orig: 81, 58
+  offset: 2, 2
+  index: -1
+1992_lianhua_09
+  rotate: true
+  xy: 916, 47
+  size: 73, 52
+  orig: 81, 58
+  offset: 2, 2
+  index: -1
+1992_lianhua_10
+  rotate: false
+  xy: 783, 55
+  size: 73, 52
+  orig: 81, 58
+  offset: 2, 2
+  index: -1
+1992_lianhua_11
+  rotate: false
+  xy: 613, 48
+  size: 73, 52
+  orig: 81, 58
+  offset: 2, 2
+  index: -1
+1992_lianhua_12
+  rotate: false
+  xy: 439, 44
+  size: 73, 52
+  orig: 81, 58
+  offset: 2, 2
+  index: -1
+1992_lianhua_13
+  rotate: false
+  xy: 349, 19
+  size: 64, 49
+  orig: 81, 58
+  offset: 5, 3
+  index: -1
+1992_lianhua_14
+  rotate: false
+  xy: 588, 9
+  size: 55, 37
+  orig: 81, 58
+  offset: 9, 7
+  index: -1

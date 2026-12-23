@@ -1,0 +1,13 @@
+
+red_circle.png
+size: 128,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+quan_red
+  rotate: false
+  xy: 0, 0
+  size: 117, 65
+  orig: 118, 65
+  offset: 0, 0
+  index: -1

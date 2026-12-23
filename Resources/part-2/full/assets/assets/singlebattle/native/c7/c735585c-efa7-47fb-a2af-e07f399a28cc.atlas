@@ -1,0 +1,104 @@
+
+Qinnatx3.png
+size: 240,240
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+quanTX/70612-13_00000_00000
+  rotate: true
+  xy: 149, 150
+  size: 20, 13
+  orig: 38, 38
+  offset: 8, 7
+  index: -1
+quanTX/70612-13_00000_00001
+  rotate: false
+  xy: 219, 67
+  size: 20, 12
+  orig: 38, 38
+  offset: 11, 8
+  index: -1
+quanTX/70612-13_00000_00004
+  rotate: false
+  xy: 78, 42
+  size: 11, 13
+  orig: 38, 38
+  offset: 20, 13
+  index: -1
+quanTX/70612-13_00000_00005
+  rotate: false
+  xy: 219, 53
+  size: 15, 12
+  orig: 38, 38
+  offset: 16, 14
+  index: -1
+quanTX/qinnapugong_03_00031
+  rotate: false
+  xy: 0, 9
+  size: 76, 46
+  orig: 101, 77
+  offset: 14, 15
+  index: -1
+quanTX/qinnapugong_03_00032
+  rotate: false
+  xy: 0, 57
+  size: 89, 55
+  orig: 101, 77
+  offset: 7, 11
+  index: -1
+quanTX/qinnapugong_03_00033
+  rotate: false
+  xy: 0, 114
+  size: 90, 56
+  orig: 101, 77
+  offset: 7, 11
+  index: -1
+quanTX/qinnapugong_03_00034
+  rotate: true
+  xy: 92, 79
+  size: 91, 55
+  orig: 101, 77
+  offset: 6, 11
+  index: -1
+quanTX/zhakai_06_00000
+  rotate: true
+  xy: 156, 6
+  size: 73, 61
+  orig: 102, 77
+  offset: 16, 6
+  index: -1
+quanTX/zhakai_06_00001
+  rotate: true
+  xy: 91, 0
+  size: 77, 63
+  orig: 102, 77
+  offset: 12, 7
+  index: -1
+quanTX/zhakai_06_00002
+  rotate: false
+  xy: 0, 172
+  size: 83, 68
+  orig: 102, 77
+  offset: 9, 5
+  index: -1
+quanTX/zhakai_06_00003
+  rotate: false
+  xy: 85, 172
+  size: 79, 68
+  orig: 102, 77
+  offset: 12, 5
+  index: -1
+quanTX/zhakai_06_00004
+  rotate: true
+  xy: 166, 161
+  size: 79, 65
+  orig: 102, 77
+  offset: 10, 6
+  index: -1
+quanTX/zhakai_06_00005
+  rotate: false
+  xy: 149, 81
+  size: 70, 67
+  orig: 102, 77
+  offset: 9, 5
+  index: -1

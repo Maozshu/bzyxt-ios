@@ -1,0 +1,48 @@
+
+Sdianxue.png
+size: 144,140
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+SSF_01
+  rotate: false
+  xy: 2, 70
+  size: 71, 67
+  orig: 71, 67
+  offset: 0, 0
+  index: -1
+SSF_02
+  rotate: false
+  xy: 2, 4
+  size: 70, 64
+  orig: 71, 67
+  offset: 0, 2
+  index: -1
+SSF_03
+  rotate: false
+  xy: 75, 79
+  size: 65, 58
+  orig: 71, 67
+  offset: 2, 5
+  index: -1
+SSF_04
+  rotate: false
+  xy: 75, 38
+  size: 49, 39
+  orig: 71, 67
+  offset: 5, 14
+  index: -1
+SSF_05
+  rotate: false
+  xy: 112, 7
+  size: 29, 29
+  orig: 71, 67
+  offset: 20, 22
+  index: -1
+sanhuaA
+  rotate: false
+  xy: 74, 2
+  size: 36, 34
+  orig: 41, 41
+  offset: 3, 3
+  index: -1

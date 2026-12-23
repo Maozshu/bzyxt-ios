@@ -1,0 +1,125 @@
+
+plantaction_1118.png
+size: 1000,1028
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+HSfeng_01
+  rotate: false
+  xy: 735, 337
+  size: 178, 145
+  orig: 1440, 424
+  offset: 0, 189
+  index: -1
+HSfeng_02
+  rotate: true
+  xy: 471, 46
+  size: 436, 262
+  orig: 1440, 424
+  offset: 0, 77
+  index: -1
+HSfeng_03
+  rotate: true
+  xy: 2, 3
+  size: 847, 314
+  orig: 1440, 424
+  offset: 0, 23
+  index: -1
+HSfeng_04
+  rotate: false
+  xy: 2, 852
+  size: 905, 174
+  orig: 1440, 424
+  offset: 168, 16
+  index: -1
+HSfeng_05
+  rotate: true
+  xy: 318, 64
+  size: 564, 151
+  orig: 1440, 424
+  offset: 491, 16
+  index: -1
+HSfeng_06
+  rotate: true
+  xy: 735, 2
+  size: 333, 151
+  orig: 1440, 424
+  offset: 765, 16
+  index: -1
+HSfeng_07
+  rotate: false
+  xy: 471, 484
+  size: 513, 144
+  orig: 1440, 424
+  offset: 814, 23
+  index: -1
+HSfeng_08
+  rotate: false
+  xy: 318, 630
+  size: 627, 119
+  orig: 1440, 424
+  offset: 813, 47
+  index: -1
+HSfeng_09
+  rotate: false
+  xy: 318, 751
+  size: 632, 99
+  orig: 1440, 424
+  offset: 808, 50
+  index: -1
+HSfeng_10
+  rotate: true
+  xy: 888, 19
+  size: 316, 95
+  orig: 1440, 424
+  offset: 1124, 56
+  index: -1
+HSpai_01
+  rotate: false
+  xy: 990, 978
+  size: 7, 48
+  orig: 7, 48
+  offset: 0, 0
+  index: -1
+HSpai_02
+  rotate: true
+  xy: 944, 967
+  size: 11, 29
+  orig: 11, 29
+  offset: 0, 0
+  index: -1
+HSpai_03
+  rotate: false
+  xy: 975, 958
+  size: 4, 14
+  orig: 4, 15
+  offset: 0, 0
+  index: -1
+HSpai_04
+  rotate: false
+  xy: 990, 960
+  size: 4, 16
+  orig: 5, 16
+  offset: 0, 0
+  index: -1
+HSpai_05
+  rotate: true
+  xy: 975, 974
+  size: 4, 13
+  orig: 4, 13
+  offset: 0, 0
+  index: -1
+HSpai_06
+  rotate: true
+  xy: 909, 967
+  size: 11, 33
+  orig: 11, 33
+  offset: 0, 0
+  index: -1
+HSyezi
+  rotate: false
+  xy: 909, 980
+  size: 79, 46
+  orig: 82, 47
+  offset: 3, 1
+  index: -1

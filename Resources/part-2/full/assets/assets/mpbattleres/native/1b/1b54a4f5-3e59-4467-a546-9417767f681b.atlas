@@ -1,0 +1,76 @@
+
+Tduyan.png
+size: 260,36
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/touzhiah_00
+  rotate: false
+  xy: 2, 20
+  size: 29, 11
+  orig: 93, 31
+  offset: 8, 8
+  index: -1
+images/touzhiah_01
+  rotate: false
+  xy: 65, 19
+  size: 41, 12
+  orig: 93, 31
+  offset: 17, 8
+  index: -1
+images/touzhiah_02
+  rotate: false
+  xy: 2, 3
+  size: 62, 14
+  orig: 93, 31
+  offset: 9, 8
+  index: -1
+images/touzhiah_03
+  rotate: false
+  xy: 122, 2
+  size: 78, 14
+  orig: 93, 31
+  offset: 7, 7
+  index: -1
+images/touzhiah_04
+  rotate: false
+  xy: 142, 18
+  size: 76, 13
+  orig: 93, 31
+  offset: 13, 8
+  index: -1
+images/touzhiah_05
+  rotate: false
+  xy: 66, 3
+  size: 54, 14
+  orig: 93, 31
+  offset: 35, 7
+  index: -1
+images/touzhiah_06
+  rotate: false
+  xy: 202, 2
+  size: 42, 14
+  orig: 93, 31
+  offset: 46, 8
+  index: -1
+images/touzhiah_07
+  rotate: false
+  xy: 220, 18
+  size: 35, 13
+  orig: 93, 31
+  offset: 53, 8
+  index: -1
+images/touzhiah_08
+  rotate: false
+  xy: 108, 19
+  size: 32, 12
+  orig: 93, 31
+  offset: 55, 9
+  index: -1
+images/touzhiah_09
+  rotate: false
+  xy: 33, 19
+  size: 30, 12
+  orig: 93, 31
+  offset: 57, 9
+  index: -1

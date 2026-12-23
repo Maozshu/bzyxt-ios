@@ -1,0 +1,111 @@
+
+TZgongnengyao.png
+size: 612,160
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+jindan_00
+  rotate: false
+  xy: 532, 82
+  size: 75, 73
+  orig: 93, 93
+  offset: 8, 12
+  index: -1
+jindan_01
+  rotate: false
+  xy: 2, 84
+  size: 75, 71
+  orig: 93, 93
+  offset: 8, 13
+  index: -1
+jindan_02
+  rotate: false
+  xy: 79, 84
+  size: 74, 71
+  orig: 93, 93
+  offset: 9, 13
+  index: -1
+jindan_03
+  rotate: false
+  xy: 155, 84
+  size: 73, 71
+  orig: 93, 93
+  offset: 9, 13
+  index: -1
+jindan_04
+  rotate: false
+  xy: 230, 83
+  size: 73, 72
+  orig: 93, 93
+  offset: 9, 12
+  index: -1
+jindan_05
+  rotate: false
+  xy: 305, 83
+  size: 72, 72
+  orig: 93, 93
+  offset: 9, 11
+  index: -1
+jindan_06
+  rotate: true
+  xy: 379, 83
+  size: 72, 74
+  orig: 93, 93
+  offset: 9, 10
+  index: -1
+jindan_07
+  rotate: true
+  xy: 2, 9
+  size: 73, 75
+  orig: 93, 93
+  offset: 9, 9
+  index: -1
+jindan_08
+  rotate: true
+  xy: 79, 8
+  size: 74, 78
+  orig: 93, 93
+  offset: 10, 7
+  index: -1
+jindan_09
+  rotate: true
+  xy: 332, 5
+  size: 76, 81
+  orig: 93, 93
+  offset: 9, 5
+  index: -1
+jindan_10
+  rotate: true
+  xy: 415, 2
+  size: 78, 82
+  orig: 93, 93
+  offset: 8, 4
+  index: -1
+jindan_11
+  rotate: true
+  xy: 499, 2
+  size: 78, 84
+  orig: 93, 93
+  offset: 8, 3
+  index: -1
+jindan_12
+  rotate: true
+  xy: 159, 7
+  size: 74, 85
+  orig: 93, 93
+  offset: 9, 2
+  index: -1
+jindan_13
+  rotate: true
+  xy: 246, 7
+  size: 74, 84
+  orig: 93, 93
+  offset: 9, 2
+  index: -1
+jindan_14
+  rotate: false
+  xy: 455, 82
+  size: 75, 73
+  orig: 93, 93
+  offset: 8, 12
+  index: -1

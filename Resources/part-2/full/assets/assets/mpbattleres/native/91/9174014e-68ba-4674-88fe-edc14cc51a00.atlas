@@ -1,0 +1,83 @@
+
+QjiaoxiaSB.png
+size: 432,148
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+shuishangpiao_00
+  rotate: false
+  xy: 185, 2
+  size: 63, 28
+  orig: 150, 150
+  offset: 43, 64
+  index: -1
+shuishangpiao_01
+  rotate: true
+  xy: 395, 21
+  size: 76, 33
+  orig: 150, 150
+  offset: 35, 61
+  index: -1
+shuishangpiao_02
+  rotate: false
+  xy: 297, 10
+  size: 91, 42
+  orig: 150, 150
+  offset: 28, 55
+  index: -1
+shuishangpiao_03
+  rotate: false
+  xy: 297, 54
+  size: 96, 43
+  orig: 150, 150
+  offset: 26, 53
+  index: -1
+shuishangpiao_04
+  rotate: false
+  xy: 297, 99
+  size: 105, 47
+  orig: 150, 150
+  offset: 20, 51
+  index: -1
+shuishangpiao_05
+  rotate: true
+  xy: 242, 36
+  size: 110, 53
+  orig: 150, 150
+  offset: 20, 46
+  index: -1
+shuishangpiao_06
+  rotate: true
+  xy: 185, 32
+  size: 114, 55
+  orig: 150, 150
+  offset: 15, 45
+  index: -1
+shuishangpiao_07
+  rotate: true
+  xy: 125, 25
+  size: 121, 58
+  orig: 150, 150
+  offset: 12, 44
+  index: -1
+shuishangpiao_08
+  rotate: true
+  xy: 67, 18
+  size: 128, 56
+  orig: 150, 150
+  offset: 8, 44
+  index: -1
+shuishangpiao_09
+  rotate: true
+  xy: 2, 9
+  size: 137, 63
+  orig: 150, 150
+  offset: 3, 39
+  index: -1
+shuishangpiao_10
+  rotate: false
+  xy: 125, 3
+  size: 37, 20
+  orig: 150, 150
+  offset: 20, 53
+  index: -1

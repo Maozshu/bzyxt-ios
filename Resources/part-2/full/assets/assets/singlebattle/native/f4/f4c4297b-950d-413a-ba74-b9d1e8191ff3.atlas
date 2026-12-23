@@ -1,0 +1,111 @@
+
+1052atk.png
+size: 252,252
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+texiao/luoxiayan_00086
+  rotate: false
+  xy: 130, 13
+  size: 61, 34
+  orig: 92, 46
+  offset: 16, 0
+  index: -1
+texiao/luoxiayan_00088
+  rotate: false
+  xy: 55, 12
+  size: 73, 43
+  orig: 92, 46
+  offset: 10, 0
+  index: -1
+texiao/luoxiayan_00090
+  rotate: false
+  xy: 150, 49
+  size: 80, 46
+  orig: 92, 46
+  offset: 7, 0
+  index: -1
+texiao/luoxiayan_00092
+  rotate: false
+  xy: 152, 201
+  size: 85, 46
+  orig: 92, 46
+  offset: 4, 0
+  index: -1
+texiao/luoxiayan_00094
+  rotate: false
+  xy: 2, 201
+  size: 87, 46
+  orig: 92, 46
+  offset: 3, 0
+  index: -1
+texiao/luoxiayan_00096
+  rotate: false
+  xy: 62, 131
+  size: 87, 40
+  orig: 92, 46
+  offset: 3, 1
+  index: -1
+texiao/luoxiayan_00098
+  rotate: true
+  xy: 209, 114
+  size: 85, 30
+  orig: 92, 46
+  offset: 5, 1
+  index: -1
+texiao/luoxiayan_00100
+  rotate: true
+  xy: 120, 70
+  size: 59, 28
+  orig: 92, 46
+  offset: 18, 0
+  index: -1
+texiao/shuangjianhep01_00
+  rotate: false
+  xy: 2, 2
+  size: 51, 63
+  orig: 77, 77
+  offset: 12, 6
+  index: -1
+texiao/shuangjianhep01_01
+  rotate: false
+  xy: 2, 128
+  size: 58, 71
+  orig: 77, 77
+  offset: 9, 3
+  index: -1
+texiao/shuangjianhep01_02
+  rotate: false
+  xy: 91, 173
+  size: 59, 74
+  orig: 77, 77
+  offset: 10, 2
+  index: -1
+texiao/shuangjianhep01_03
+  rotate: false
+  xy: 151, 97
+  size: 56, 74
+  orig: 77, 77
+  offset: 14, 2
+  index: -1
+texiao/shuangjianhep01_04
+  rotate: false
+  xy: 62, 57
+  size: 56, 72
+  orig: 77, 77
+  offset: 14, 3
+  index: -1
+texiao/shuangjianhep01_05
+  rotate: false
+  xy: 2, 67
+  size: 53, 59
+  orig: 77, 77
+  offset: 15, 8
+  index: -1
+texiao/shuangjianhep01_06
+  rotate: true
+  xy: 193, 13
+  size: 34, 50
+  orig: 77, 77
+  offset: 21, 15
+  index: -1

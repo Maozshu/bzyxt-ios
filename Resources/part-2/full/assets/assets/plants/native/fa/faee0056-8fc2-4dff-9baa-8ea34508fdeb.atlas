@@ -1,0 +1,13 @@
+
+mogu_ym.png
+size: 52,64
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+moguyoumiao
+  rotate: false
+  xy: 2, 2
+  size: 48, 57
+  orig: 150, 150
+  offset: 53, 3
+  index: -1

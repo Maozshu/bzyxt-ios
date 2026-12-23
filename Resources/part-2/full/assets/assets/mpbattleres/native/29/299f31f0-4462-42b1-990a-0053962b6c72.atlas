@@ -1,0 +1,62 @@
+
+Sliuxsj.png
+size: 92,140
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+lxsj0001
+  rotate: true
+  xy: 73, 98
+  size: 40, 13
+  orig: 58, 45
+  offset: 11, 6
+  index: -1
+lxsj0002
+  rotate: true
+  xy: 47, 96
+  size: 42, 24
+  orig: 58, 45
+  offset: 10, 0
+  index: -1
+lxsj0003
+  rotate: true
+  xy: 46, 46
+  size: 46, 32
+  orig: 58, 45
+  offset: 3, 0
+  index: -1
+lxsj0004
+  rotate: false
+  xy: 47, 3
+  size: 40, 41
+  orig: 58, 45
+  offset: 8, 0
+  index: -1
+lxsj0005
+  rotate: false
+  xy: 2, 94
+  size: 43, 44
+  orig: 58, 45
+  offset: 7, 0
+  index: -1
+lxsj0006
+  rotate: true
+  xy: 2, 46
+  size: 46, 42
+  orig: 58, 45
+  offset: 6, 3
+  index: -1
+lxsj0007
+  rotate: false
+  xy: 2, 2
+  size: 43, 42
+  orig: 58, 45
+  offset: 8, 3
+  index: -1
+lxsj0008
+  rotate: true
+  xy: 80, 68
+  size: 28, 9
+  orig: 58, 45
+  offset: 14, 8
+  index: -1

@@ -1,0 +1,223 @@
+
+Yueyingtx2.png
+size: 512,308
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+fq_00038
+  rotate: false
+  xy: 243, 35
+  size: 81, 43
+  orig: 86, 50
+  offset: 4, 2
+  index: -1
+fq_00040
+  rotate: false
+  xy: 422, 23
+  size: 78, 43
+  orig: 86, 50
+  offset: 4, 2
+  index: -1
+fq_00042
+  rotate: false
+  xy: 326, 9
+  size: 67, 35
+  orig: 86, 50
+  offset: 15, 5
+  index: -1
+fq_00044
+  rotate: false
+  xy: 226, 2
+  size: 70, 31
+  orig: 86, 50
+  offset: 9, 3
+  index: -1
+fq_00046
+  rotate: false
+  xy: 2, 88
+  size: 55, 18
+  orig: 86, 50
+  offset: 9, 2
+  index: -1
+yueyingatk2_a2_0
+  rotate: true
+  xy: 433, 68
+  size: 79, 62
+  orig: 128, 128
+  offset: 27, 50
+  index: -1
+yueyingatk2_a2_1
+  rotate: false
+  xy: 253, 80
+  size: 82, 69
+  orig: 128, 128
+  offset: 27, 44
+  index: -1
+yueyingatk2_a2_2
+  rotate: true
+  xy: 67, 74
+  size: 76, 90
+  orig: 128, 128
+  offset: 33, 22
+  index: -1
+yueyingatk2_a2_3
+  rotate: true
+  xy: 159, 85
+  size: 64, 92
+  orig: 128, 128
+  offset: 45, 20
+  index: -1
+yueyingatk2_a2_4
+  rotate: true
+  xy: 337, 92
+  size: 55, 94
+  orig: 128, 128
+  offset: 54, 17
+  index: -1
+yueyingatk2_a2_5
+  rotate: false
+  xy: 474, 212
+  size: 34, 93
+  orig: 128, 128
+  offset: 74, 14
+  index: -1
+yueyingatk2_hit_0
+  rotate: true
+  xy: 2, 108
+  size: 116, 63
+  orig: 124, 90
+  offset: 3, 4
+  index: -1
+yueyingatk2_hit_1
+  rotate: false
+  xy: 120, 152
+  size: 116, 73
+  orig: 124, 90
+  offset: 3, 4
+  index: -1
+yueyingatk2_hit_2
+  rotate: false
+  xy: 356, 228
+  size: 116, 77
+  orig: 124, 90
+  offset: 3, 4
+  index: -1
+yueyingatk2_hit_3
+  rotate: false
+  xy: 120, 227
+  size: 116, 78
+  orig: 124, 90
+  offset: 3, 4
+  index: -1
+yueyingatk2_hit_4
+  rotate: false
+  xy: 238, 227
+  size: 116, 78
+  orig: 124, 90
+  offset: 3, 5
+  index: -1
+yueyingatk2_hit_5
+  rotate: false
+  xy: 2, 226
+  size: 116, 79
+  orig: 124, 90
+  offset: 3, 5
+  index: -1
+yueyingatk2_hit_6
+  rotate: false
+  xy: 356, 149
+  size: 114, 77
+  orig: 124, 90
+  offset: 4, 5
+  index: -1
+yueyingatk2_hit_7
+  rotate: false
+  xy: 238, 151
+  size: 111, 74
+  orig: 124, 90
+  offset: 5, 7
+  index: -1
+yueyingatk2_hit_8
+  rotate: false
+  xy: 83, 27
+  size: 68, 45
+  orig: 124, 90
+  offset: 33, 8
+  index: -1
+yueyingbian_atk_01
+  rotate: false
+  xy: 337, 46
+  size: 83, 44
+  orig: 86, 50
+  offset: 3, 2
+  index: -1
+yueyingbian_atk_02
+  rotate: false
+  xy: 159, 39
+  size: 82, 44
+  orig: 86, 50
+  offset: 4, 2
+  index: -1
+yueyingbian_atk_03
+  rotate: false
+  xy: 2, 29
+  size: 79, 43
+  orig: 86, 50
+  offset: 4, 2
+  index: -1
+yueyingbian_atk_04
+  rotate: true
+  xy: 67, 156
+  size: 68, 36
+  orig: 86, 50
+  offset: 15, 4
+  index: -1
+yueyingbian_atk_05
+  rotate: false
+  xy: 153, 5
+  size: 71, 32
+  orig: 86, 50
+  offset: 8, 3
+  index: -1
+yueyingbian_atk_06
+  rotate: false
+  xy: 2, 8
+  size: 63, 19
+  orig: 86, 50
+  offset: 9, 1
+  index: -1
+yueyinghit2_0
+  rotate: false
+  xy: 472, 180
+  size: 3, 30
+  orig: 8, 88
+  offset: 3, 54
+  index: -1
+yueyinghit2_1
+  rotate: false
+  xy: 105, 154
+  size: 6, 70
+  orig: 8, 88
+  offset: 1, 17
+  index: -1
+yueyinghit2_2
+  rotate: false
+  xy: 113, 154
+  size: 4, 70
+  orig: 8, 88
+  offset: 2, 17
+  index: -1
+yueyinghit2_3
+  rotate: false
+  xy: 497, 130
+  size: 4, 80
+  orig: 8, 88
+  offset: 2, 8
+  index: -1
+yueyinghit2_4
+  rotate: false
+  xy: 503, 122
+  size: 2, 88
+  orig: 8, 88
+  offset: 3, 0
+  index: -1

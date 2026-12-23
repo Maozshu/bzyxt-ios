@@ -1,0 +1,13 @@
+
+target.png
+size: 256,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+target_mz
+  rotate: false
+  xy: 0, 0
+  size: 157, 157
+  orig: 157, 157
+  offset: 0, 0
+  index: -1

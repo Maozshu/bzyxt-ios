@@ -1,0 +1,55 @@
+
+Sdilie.png
+size: 220,84
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+diliea_00
+  rotate: false
+  xy: 2, 44
+  size: 97, 36
+  orig: 109, 47
+  offset: 8, 3
+  index: -1
+shouji_00
+  rotate: false
+  xy: 64, 10
+  size: 35, 32
+  orig: 62, 47
+  offset: 12, 10
+  index: -1
+shouji_01
+  rotate: false
+  xy: 101, 5
+  size: 58, 34
+  orig: 62, 47
+  offset: 1, 9
+  index: -1
+shouji_02
+  rotate: false
+  xy: 2, 2
+  size: 60, 40
+  orig: 62, 47
+  offset: 0, 5
+  index: -1
+shouji_03
+  rotate: false
+  xy: 101, 41
+  size: 58, 39
+  orig: 62, 47
+  offset: 1, 4
+  index: -1
+shouji_04
+  rotate: false
+  xy: 161, 2
+  size: 56, 38
+  orig: 62, 47
+  offset: 3, 3
+  index: -1
+shouji_05
+  rotate: false
+  xy: 161, 42
+  size: 57, 38
+  orig: 62, 47
+  offset: 2, 2
+  index: -1

@@ -1,0 +1,111 @@
+
+1169atk.png
+size: 296,604
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+quanTX/1169/1169_cy_00
+  rotate: false
+  xy: 0, 262
+  size: 173, 71
+  orig: 173, 77
+  offset: 0, 3
+  index: -1
+quanTX/1169/1169_cy_01
+  rotate: false
+  xy: 0, 125
+  size: 159, 74
+  orig: 173, 77
+  offset: 0, 3
+  index: -1
+quanTX/1169/1169_cy_02
+  rotate: false
+  xy: 0, 52
+  size: 139, 71
+  orig: 173, 77
+  offset: 0, 3
+  index: -1
+quanTX/1169/1169_cy_03
+  rotate: false
+  xy: 161, 142
+  size: 117, 53
+  orig: 173, 77
+  offset: 10, 14
+  index: -1
+quanTX/1169/1169ci_31
+  rotate: false
+  xy: 170, 197
+  size: 122, 58
+  orig: 195, 135
+  offset: 36, 45
+  index: -1
+quanTX/1169/1169ci_32
+  rotate: false
+  xy: 0, 201
+  size: 168, 59
+  orig: 195, 135
+  offset: 10, 42
+  index: -1
+quanTX/1169/1169ci_33
+  rotate: false
+  xy: 0, 335
+  size: 179, 69
+  orig: 195, 135
+  offset: 10, 38
+  index: -1
+quanTX/1169/1169ci_34
+  rotate: false
+  xy: 0, 508
+  size: 183, 93
+  orig: 195, 135
+  offset: 12, 27
+  index: -1
+quanTX/1169/1169ci_35
+  rotate: false
+  xy: 0, 406
+  size: 182, 100
+  orig: 195, 135
+  offset: 10, 23
+  index: -1
+quanTX/1169/1169ci_36
+  rotate: true
+  xy: 161, 0
+  size: 140, 104
+  orig: 195, 135
+  offset: 9, 16
+  index: -1
+quanTX/1169/1169ci_37
+  rotate: true
+  xy: 181, 257
+  size: 142, 114
+  orig: 195, 135
+  offset: 13, 4
+  index: -1
+quanTX/1169/1169ci_38
+  rotate: false
+  xy: 185, 498
+  size: 109, 103
+  orig: 195, 135
+  offset: 15, 15
+  index: -1
+quanTX/1169/1169ci_39
+  rotate: true
+  xy: 184, 401
+  size: 95, 106
+  orig: 195, 135
+  offset: 19, 7
+  index: -1
+quanTX/1169/1169ci_40
+  rotate: true
+  xy: 82, 6
+  size: 44, 75
+  orig: 195, 135
+  offset: 20, 24
+  index: -1
+quanTX/1169/1169ci_41
+  rotate: true
+  xy: 0, 3
+  size: 47, 80
+  orig: 195, 135
+  offset: 20, 14
+  index: -1

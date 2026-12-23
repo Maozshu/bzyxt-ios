@@ -1,0 +1,132 @@
+
+1251atk.png
+size: 568,568
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+texiao/1251xxdao_00
+  rotate: false
+  xy: 266, 19
+  size: 72, 48
+  orig: 261, 112
+  offset: 175, 48
+  index: -1
+texiao/1251xxdao_01
+  rotate: false
+  xy: 0, 492
+  size: 219, 74
+  orig: 261, 112
+  offset: 28, 25
+  index: -1
+texiao/1251xxdao_02
+  rotate: false
+  xy: 221, 496
+  size: 219, 70
+  orig: 261, 112
+  offset: 28, 25
+  index: -1
+texiao/1251xxdao_03
+  rotate: false
+  xy: 221, 434
+  size: 219, 60
+  orig: 261, 112
+  offset: 28, 25
+  index: -1
+texiao/1251xxdao_04
+  rotate: false
+  xy: 0, 431
+  size: 219, 59
+  orig: 261, 112
+  offset: 28, 25
+  index: -1
+texiao/1251xxdao_05
+  rotate: false
+  xy: 221, 374
+  size: 215, 58
+  orig: 261, 112
+  offset: 28, 25
+  index: -1
+texiao/1251xxdao_06
+  rotate: true
+  xy: 0, 7
+  size: 188, 57
+  orig: 261, 112
+  offset: 28, 25
+  index: -1
+texiao/gangmeng/liuhe_00036
+  rotate: false
+  xy: 157, 44
+  size: 107, 151
+  orig: 240, 180
+  offset: 7, 3
+  index: -1
+texiao/gangmeng/liuhe_00037
+  rotate: false
+  xy: 418, 105
+  size: 146, 114
+  orig: 240, 180
+  offset: 43, 56
+  index: -1
+texiao/gangmeng/liuhe_00038
+  rotate: false
+  xy: 214, 235
+  size: 210, 137
+  orig: 240, 180
+  offset: 9, 36
+  index: -1
+texiao/gangmeng/liuhe_00039
+  rotate: false
+  xy: 0, 197
+  size: 194, 81
+  orig: 240, 180
+  offset: 19, 62
+  index: -1
+texiao/gangmeng/liuhe_00040
+  rotate: false
+  xy: 0, 280
+  size: 212, 149
+  orig: 240, 180
+  offset: 7, 15
+  index: -1
+texiao/gangmeng/liuhe_00041
+  rotate: true
+  xy: 442, 306
+  size: 184, 118
+  orig: 240, 180
+  offset: 24, 62
+  index: -1
+texiao/gangmeng/liuhe_00042
+  rotate: false
+  xy: 266, 126
+  size: 150, 107
+  orig: 240, 180
+  offset: 76, 64
+  index: -1
+texiao/gangmeng/liuhe_00043
+  rotate: true
+  xy: 59, 40
+  size: 155, 96
+  orig: 240, 180
+  offset: 84, 66
+  index: -1
+texiao/gangmeng/liuhe_00044
+  rotate: false
+  xy: 426, 221
+  size: 140, 83
+  orig: 240, 180
+  offset: 100, 68
+  index: -1
+texiao/gangmeng/liuhe_00045
+  rotate: false
+  xy: 442, 492
+  size: 123, 74
+  orig: 240, 180
+  offset: 101, 76
+  index: -1
+texiao/gangmeng/liuhe_00046
+  rotate: false
+  xy: 266, 69
+  size: 128, 55
+  orig: 240, 180
+  offset: 100, 82
+  index: -1

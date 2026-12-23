@@ -1,0 +1,20 @@
+
+QheibaiZF.png
+size: 108,228
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+baizhangfeng
+  rotate: false
+  xy: 2, 2
+  size: 51, 221
+  orig: 93, 248
+  offset: 24, 6
+  index: -1
+heizhangfeng_00
+  rotate: false
+  xy: 55, 2
+  size: 51, 221
+  orig: 93, 248
+  offset: 24, 6
+  index: -1

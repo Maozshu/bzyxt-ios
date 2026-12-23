@@ -1,0 +1,27 @@
+
+shengqi.png
+size: 64,44
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+lei
+  rotate: true
+  xy: 2, 2
+  size: 40, 45
+  orig: 40, 46
+  offset: 0, 0
+  index: -1
+leil
+  rotate: false
+  xy: 49, 26
+  size: 8, 16
+  orig: 8, 19
+  offset: 0, 2
+  index: -1
+leir
+  rotate: false
+  xy: 49, 14
+  size: 10, 10
+  orig: 10, 11
+  offset: 0, 1
+  index: -1

@@ -1,0 +1,104 @@
+
+JianFeixuetx1.png
+size: 164,164
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+feixuejc1_00
+  rotate: false
+  xy: 2, 33
+  size: 127, 16
+  orig: 129, 21
+  offset: 2, 3
+  index: -1
+feixuejc2_00
+  rotate: false
+  xy: 80, 111
+  size: 39, 11
+  orig: 60, 15
+  offset: 10, 1
+  index: -1
+feixuejc2_01
+  rotate: false
+  xy: 96, 4
+  size: 50, 12
+  orig: 60, 15
+  offset: 3, 1
+  index: -1
+feixuejc2_02
+  rotate: false
+  xy: 88, 18
+  size: 54, 13
+  orig: 60, 15
+  offset: 2, 1
+  index: -1
+feixuejc2_03
+  rotate: true
+  xy: 144, 20
+  size: 50, 12
+  orig: 60, 15
+  offset: 2, 1
+  index: -1
+feixuejc2_04
+  rotate: true
+  xy: 80, 86
+  size: 23, 11
+  orig: 60, 15
+  offset: 2, 1
+  index: -1
+feixuejxh_00
+  rotate: false
+  xy: 2, 86
+  size: 76, 76
+  orig: 77, 77
+  offset: 1, 0
+  index: -1
+feixuelz1_32
+  rotate: false
+  xy: 2, 11
+  size: 84, 20
+  orig: 90, 24
+  offset: 3, 1
+  index: -1
+xuehuaj2_00
+  rotate: false
+  xy: 80, 124
+  size: 43, 38
+  orig: 120, 45
+  offset: 36, 3
+  index: -1
+xuehuaj2_01
+  rotate: false
+  xy: 93, 87
+  size: 22, 22
+  orig: 120, 45
+  offset: 46, 12
+  index: -1
+xuehuaj2_02
+  rotate: true
+  xy: 131, 72
+  size: 90, 31
+  orig: 120, 45
+  offset: 11, 5
+  index: -1
+xuehuaj2_03
+  rotate: false
+  xy: 2, 51
+  size: 115, 33
+  orig: 120, 45
+  offset: 3, 5
+  index: -1
+xuehuaj2_04
+  rotate: false
+  xy: 2, 51
+  size: 115, 33
+  orig: 120, 45
+  offset: 3, 5
+  index: -1
+xuehuaj2_05
+  rotate: false
+  xy: 2, 7
+  size: 92, 2
+  orig: 120, 45
+  offset: 11, 21
+  index: -1

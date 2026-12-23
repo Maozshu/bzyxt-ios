@@ -1,0 +1,160 @@
+
+chuan_13014.png
+size: 536,272
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+chuan_jiang
+  rotate: true
+  xy: 46, 2
+  size: 20, 28
+  orig: 20, 28
+  offset: 0, 0
+  index: -1
+hailang1
+  rotate: false
+  xy: 347, 7
+  size: 39, 41
+  orig: 170, 170
+  offset: 117, 11
+  index: -1
+hailang1_1
+  rotate: true
+  xy: 2, 6
+  size: 138, 42
+  orig: 170, 170
+  offset: 18, 11
+  index: -1
+hailang1_2
+  rotate: true
+  xy: 132, 9
+  size: 138, 56
+  orig: 170, 170
+  offset: 14, 17
+  index: -1
+hailang1_3
+  rotate: true
+  xy: 190, 15
+  size: 132, 66
+  orig: 170, 170
+  offset: 20, 22
+  index: -1
+hailang1_4
+  rotate: true
+  xy: 389, 8
+  size: 162, 93
+  orig: 170, 170
+  offset: 4, 13
+  index: -1
+hailang1_5
+  rotate: false
+  xy: 261, 213
+  size: 167, 57
+  orig: 170, 170
+  offset: 3, 15
+  index: -1
+hailang1_6
+  rotate: true
+  xy: 338, 50
+  size: 161, 49
+  orig: 170, 170
+  offset: 5, 12
+  index: -1
+hailang1_7
+  rotate: true
+  xy: 289, 47
+  size: 164, 47
+  orig: 170, 170
+  offset: 4, 3
+  index: -1
+hailang1_8
+  rotate: true
+  xy: 261, 41
+  size: 170, 26
+  orig: 170, 170
+  offset: 0, 4
+  index: -1
+hailang2
+  rotate: false
+  xy: 484, 115
+  size: 47, 55
+  orig: 170, 170
+  offset: 105, 18
+  index: -1
+hailang3
+  rotate: true
+  xy: 46, 24
+  size: 53, 66
+  orig: 170, 170
+  offset: 99, 22
+  index: -1
+hailang4
+  rotate: false
+  xy: 430, 172
+  size: 96, 98
+  orig: 170, 170
+  offset: 70, 8
+  index: -1
+hailang5
+  rotate: true
+  xy: 46, 79
+  size: 65, 56
+  orig: 170, 170
+  offset: 105, 16
+  index: -1
+hailang6
+  rotate: true
+  xy: 484, 53
+  size: 60, 40
+  orig: 170, 170
+  offset: 106, 13
+  index: -1
+hailang7
+  rotate: false
+  xy: 289, 2
+  size: 56, 43
+  orig: 170, 170
+  offset: 112, 7
+  index: -1
+hailang8
+  rotate: true
+  xy: 104, 95
+  size: 49, 26
+  orig: 170, 170
+  offset: 121, 4
+  index: -1
+shuibo01
+  rotate: true
+  xy: 114, 10
+  size: 23, 6
+  orig: 33, 13
+  offset: 6, 3
+  index: -1
+shuibo03
+  rotate: true
+  xy: 114, 35
+  size: 58, 15
+  orig: 58, 15
+  offset: 0, 0
+  index: -1
+shuobo02
+  rotate: true
+  xy: 258, 2
+  size: 37, 8
+  orig: 47, 15
+  offset: 5, 3
+  index: -1
+zhongpao
+  rotate: true
+  xy: 132, 149
+  size: 121, 127
+  orig: 133, 133
+  offset: 5, 5
+  index: -1
+zhongpao_B
+  rotate: true
+  xy: 2, 146
+  size: 124, 128
+  orig: 133, 133
+  offset: 1, 4
+  index: -1

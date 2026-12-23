@@ -1,0 +1,13 @@
+
+yezi_zz.png
+size: 52,40
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+zhongzi1
+  rotate: false
+  xy: 2, 2
+  size: 47, 35
+  orig: 150, 150
+  offset: 57, 1
+  index: -1

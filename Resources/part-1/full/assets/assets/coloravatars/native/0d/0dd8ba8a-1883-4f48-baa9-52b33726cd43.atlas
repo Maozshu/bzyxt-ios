@@ -1,0 +1,104 @@
+
+mount_1003.png
+size: 332,136
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bfweiba
+  rotate: true
+  xy: 248, 39
+  size: 30, 15
+  orig: 32, 15
+  offset: 2, 0
+  index: -1
+chi
+  rotate: false
+  xy: 49, 7
+  size: 76, 47
+  orig: 76, 49
+  offset: 0, 2
+  index: -1
+chi-2
+  rotate: false
+  xy: 267, 56
+  size: 62, 36
+  orig: 62, 37
+  offset: 0, 0
+  index: -1
+fchi-1
+  rotate: false
+  xy: 2, 2
+  size: 1, 1
+  orig: 1, 1
+  offset: 0, 0
+  index: -1
+fchi-2
+  rotate: false
+  xy: 127, 7
+  size: 76, 47
+  orig: 76, 49
+  offset: 0, 2
+  index: -1
+fnaer2-1
+  rotate: false
+  xy: 2, 5
+  size: 45, 49
+  orig: 45, 49
+  offset: 0, 0
+  index: -1
+fnaer2-2
+  rotate: false
+  xy: 248, 2
+  size: 35, 35
+  orig: 35, 35
+  offset: 0, 0
+  index: -1
+fnatou
+  rotate: true
+  xy: 2, 56
+  size: 78, 71
+  orig: 78, 71
+  offset: 0, 0
+  index: -1
+fshenti
+  rotate: true
+  xy: 225, 71
+  size: 63, 40
+  orig: 63, 40
+  offset: 0, 0
+  index: -1
+naer2-1
+  rotate: true
+  xy: 285, 32
+  size: 22, 33
+  orig: 22, 33
+  offset: 0, 0
+  index: -1
+naer2-2
+  rotate: false
+  xy: 205, 11
+  size: 41, 45
+  orig: 43, 47
+  offset: 0, 2
+  index: -1
+natou
+  rotate: true
+  xy: 75, 56
+  size: 78, 71
+  orig: 78, 71
+  offset: 0, 0
+  index: -1
+natou2
+  rotate: true
+  xy: 148, 58
+  size: 76, 75
+  orig: 76, 75
+  offset: 0, 0
+  index: -1
+shenti
+  rotate: false
+  xy: 267, 94
+  size: 63, 40
+  orig: 63, 40
+  offset: 0, 0
+  index: -1

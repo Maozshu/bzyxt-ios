@@ -1,0 +1,132 @@
+
+Qlingboxiaoyaobu.png
+size: 768,380
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+compose_line30001
+  rotate: false
+  xy: 500, 47
+  size: 175, 7
+  orig: 175, 8
+  offset: 0, 1
+  index: -1
+compose_line30002
+  rotate: false
+  xy: 566, 112
+  size: 175, 7
+  orig: 175, 8
+  offset: 0, 1
+  index: -1
+compose_line30003
+  rotate: false
+  xy: 566, 103
+  size: 175, 7
+  orig: 175, 8
+  offset: 0, 1
+  index: -1
+compose_line30004
+  rotate: false
+  xy: 566, 94
+  size: 175, 7
+  orig: 175, 8
+  offset: 0, 1
+  index: -1
+compose_line30005
+  rotate: false
+  xy: 566, 85
+  size: 175, 7
+  orig: 175, 8
+  offset: 0, 1
+  index: -1
+compose_line30006
+  rotate: false
+  xy: 566, 76
+  size: 175, 7
+  orig: 175, 8
+  offset: 0, 1
+  index: -1
+compose_line30007
+  rotate: false
+  xy: 566, 67
+  size: 175, 7
+  orig: 175, 8
+  offset: 0, 1
+  index: -1
+compose_line30008
+  rotate: false
+  xy: 566, 58
+  size: 175, 7
+  orig: 175, 8
+  offset: 0, 1
+  index: -1
+compose_line30009
+  rotate: false
+  xy: 500, 38
+  size: 175, 7
+  orig: 175, 8
+  offset: 0, 1
+  index: -1
+compose_line30010
+  rotate: false
+  xy: 500, 29
+  size: 175, 7
+  orig: 175, 8
+  offset: 0, 1
+  index: -1
+compose_line30011
+  rotate: false
+  xy: 500, 20
+  size: 175, 7
+  orig: 175, 8
+  offset: 0, 1
+  index: -1
+compose_line30012
+  rotate: false
+  xy: 500, 11
+  size: 175, 7
+  orig: 175, 8
+  offset: 0, 1
+  index: -1
+compose_line30013
+  rotate: false
+  xy: 500, 2
+  size: 175, 7
+  orig: 175, 8
+  offset: 0, 1
+  index: -1
+compose_line30014
+  rotate: true
+  xy: 756, 202
+  size: 175, 7
+  orig: 175, 8
+  offset: 0, 1
+  index: -1
+di1mian
+  rotate: true
+  xy: 500, 121
+  size: 256, 254
+  orig: 256, 254
+  offset: 0, 0
+  index: -1
+qg_lanying
+  rotate: true
+  xy: 2, 3
+  size: 374, 496
+  orig: 374, 496
+  offset: 0, 0
+  index: -1
+star
+  rotate: true
+  xy: 677, 12
+  size: 44, 48
+  orig: 44, 48
+  offset: 0, 0
+  index: -1
+xingxing2
+  rotate: false
+  xy: 500, 56
+  size: 64, 63
+  orig: 64, 63
+  offset: 0, 0
+  index: -1

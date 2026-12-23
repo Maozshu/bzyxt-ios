@@ -1,0 +1,153 @@
+
+zhuayaling.png
+size: 1104,252
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+JGL_baijian
+  rotate: false
+  xy: 2, 8
+  size: 360, 241
+  orig: 360, 246
+  offset: 0, 5
+  index: -1
+JGL_bandeng
+  rotate: true
+  xy: 1013, 58
+  size: 68, 30
+  orig: 68, 30
+  offset: 0, 0
+  index: -1
+JGL_bangdai
+  rotate: true
+  xy: 1068, 121
+  size: 69, 30
+  orig: 69, 30
+  offset: 0, 0
+  index: -1
+JGL_dabiy
+  rotate: true
+  xy: 1076, 204
+  size: 45, 26
+  orig: 45, 26
+  offset: 0, 0
+  index: -1
+JGL_dabiz
+  rotate: false
+  xy: 1013, 128
+  size: 53, 49
+  orig: 53, 49
+  offset: 0, 0
+  index: -1
+JGL_datuiy
+  rotate: false
+  xy: 953, 9
+  size: 45, 35
+  orig: 45, 35
+  offset: 0, 0
+  index: -1
+JGL_datuiz
+  rotate: false
+  xy: 953, 46
+  size: 51, 32
+  orig: 51, 32
+  offset: 0, 0
+  index: -1
+JGL_f1
+  rotate: true
+  xy: 863, 168
+  size: 81, 58
+  orig: 81, 58
+  offset: 0, 0
+  index: -1
+JGL_f2
+  rotate: false
+  xy: 863, 108
+  size: 81, 58
+  orig: 81, 58
+  offset: 0, 0
+  index: -1
+JGL_f3
+  rotate: true
+  xy: 923, 173
+  size: 76, 57
+  orig: 81, 58
+  offset: 0, 1
+  index: -1
+JGL_han
+  rotate: true
+  xy: 914, 11
+  size: 95, 37
+  orig: 95, 37
+  offset: 0, 0
+  index: -1
+JGL_shangshen
+  rotate: true
+  xy: 850, 8
+  size: 83, 62
+  orig: 83, 62
+  offset: 0, 0
+  index: -1
+JGL_tou
+  rotate: true
+  xy: 728, 93
+  size: 156, 133
+  orig: 156, 133
+  offset: 0, 0
+  index: -1
+JGL_xiaobiy
+  rotate: true
+  xy: 953, 80
+  size: 35, 54
+  orig: 35, 54
+  offset: 0, 0
+  index: -1
+JGL_xiaobiz
+  rotate: true
+  xy: 1006, 2
+  size: 54, 30
+  orig: 54, 30
+  offset: 0, 0
+  index: -1
+JGL_xiaotuiy
+  rotate: true
+  xy: 946, 117
+  size: 54, 65
+  orig: 54, 65
+  offset: 0, 0
+  index: -1
+JGL_xiaotuiz
+  rotate: false
+  xy: 1030, 192
+  size: 44, 57
+  orig: 44, 57
+  offset: 0, 0
+  index: -1
+JGL_xiashen
+  rotate: true
+  xy: 982, 179
+  size: 70, 46
+  orig: 70, 46
+  offset: 0, 0
+  index: -1
+JGL_yaling
+  rotate: false
+  xy: 728, 2
+  size: 120, 89
+  orig: 120, 89
+  offset: 0, 0
+  index: -1
+XZ_qiang
+  rotate: true
+  xy: 1038, 20
+  size: 36, 24
+  orig: 36, 24
+  offset: 0, 0
+  index: -1
+{393E4F24-D389-4D81-824B-06B2606D6919}
+  rotate: false
+  xy: 364, 10
+  size: 362, 239
+  orig: 362, 239
+  offset: 0, 0
+  index: -1

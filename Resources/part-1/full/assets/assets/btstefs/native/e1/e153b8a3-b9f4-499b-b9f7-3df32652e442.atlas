@@ -1,0 +1,76 @@
+
+suixing_atk.png
+size: 412,488
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+suixing_liuxingxl_01
+  rotate: false
+  xy: 2, 244
+  size: 80, 240
+  orig: 80, 240
+  offset: 0, 0
+  index: -1
+suixing_liuxingxl_03
+  rotate: false
+  xy: 2, 2
+  size: 80, 240
+  orig: 80, 240
+  offset: 0, 0
+  index: -1
+suixing_liuxingxl_05
+  rotate: false
+  xy: 84, 244
+  size: 80, 240
+  orig: 80, 240
+  offset: 0, 0
+  index: -1
+suixing_liuxingxl_07
+  rotate: false
+  xy: 84, 2
+  size: 80, 240
+  orig: 80, 240
+  offset: 0, 0
+  index: -1
+suixing_liuxingxl_09
+  rotate: false
+  xy: 166, 244
+  size: 80, 240
+  orig: 80, 240
+  offset: 0, 0
+  index: -1
+suixing_liuxingxl_11
+  rotate: false
+  xy: 166, 2
+  size: 80, 240
+  orig: 80, 240
+  offset: 0, 0
+  index: -1
+suixing_liuxingxl_13
+  rotate: false
+  xy: 248, 244
+  size: 80, 240
+  orig: 80, 240
+  offset: 0, 0
+  index: -1
+suixing_liuxingxl_15
+  rotate: false
+  xy: 248, 2
+  size: 80, 240
+  orig: 80, 240
+  offset: 0, 0
+  index: -1
+suixing_liuxingxl_17
+  rotate: false
+  xy: 330, 244
+  size: 80, 240
+  orig: 80, 240
+  offset: 0, 0
+  index: -1
+suixing_liuxingxl_19
+  rotate: false
+  xy: 330, 2
+  size: 80, 240
+  orig: 80, 240
+  offset: 0, 0
+  index: -1

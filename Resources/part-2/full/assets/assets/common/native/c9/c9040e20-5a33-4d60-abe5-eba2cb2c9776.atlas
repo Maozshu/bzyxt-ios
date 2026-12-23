@@ -1,0 +1,167 @@
+
+rw_nlbp_normal.png
+size: 792,388
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+dazuo_y_00
+  rotate: true
+  xy: 136, 204
+  size: 91, 137
+  orig: 110, 150
+  offset: 10, 5
+  index: -1
+dazuo_y_01
+  rotate: true
+  xy: 281, 297
+  size: 89, 134
+  orig: 110, 150
+  offset: 11, 5
+  index: -1
+dazuo_y_02
+  rotate: true
+  xy: 417, 297
+  size: 89, 138
+  orig: 110, 150
+  offset: 11, 3
+  index: -1
+dazuo_y_03
+  rotate: true
+  xy: 2, 298
+  size: 88, 140
+  orig: 110, 150
+  offset: 11, 3
+  index: -1
+dazuo_y_04
+  rotate: true
+  xy: 557, 297
+  size: 89, 140
+  orig: 110, 150
+  offset: 9, 4
+  index: -1
+dazuo_y_05
+  rotate: true
+  xy: 275, 204
+  size: 91, 137
+  orig: 110, 150
+  offset: 6, 6
+  index: -1
+dazuo_y_06
+  rotate: true
+  xy: 414, 203
+  size: 92, 134
+  orig: 110, 150
+  offset: 5, 7
+  index: -1
+dazuo_y_07
+  rotate: true
+  xy: 129, 109
+  size: 93, 134
+  orig: 110, 150
+  offset: 4, 8
+  index: -1
+dazuo_y_08
+  rotate: true
+  xy: 265, 109
+  size: 93, 136
+  orig: 110, 150
+  offset: 4, 4
+  index: -1
+dazuo_y_09
+  rotate: true
+  xy: 403, 107
+  size: 94, 137
+  orig: 110, 150
+  offset: 4, 3
+  index: -1
+dazuo_y_10
+  rotate: true
+  xy: 2, 11
+  size: 96, 136
+  orig: 110, 150
+  offset: 4, 5
+  index: -1
+dazuo_y_11
+  rotate: true
+  xy: 140, 10
+  size: 97, 134
+  orig: 110, 150
+  offset: 4, 7
+  index: -1
+dazuo_y_12
+  rotate: true
+  xy: 542, 103
+  size: 98, 128
+  orig: 110, 150
+  offset: 5, 11
+  index: -1
+dazuo_y_13
+  rotate: true
+  xy: 532, 2
+  size: 99, 127
+  orig: 110, 150
+  offset: 6, 9
+  index: -1
+dazuo_y_14
+  rotate: false
+  xy: 672, 5
+  size: 99, 126
+  orig: 110, 150
+  offset: 7, 10
+  index: -1
+dazuo_y_15
+  rotate: true
+  xy: 276, 8
+  size: 99, 125
+  orig: 110, 150
+  offset: 8, 10
+  index: -1
+dazuo_y_16
+  rotate: true
+  xy: 403, 7
+  size: 98, 127
+  orig: 110, 150
+  offset: 9, 11
+  index: -1
+dazuo_y_17
+  rotate: true
+  xy: 2, 110
+  size: 95, 125
+  orig: 110, 150
+  offset: 11, 13
+  index: -1
+dazuo_y_18
+  rotate: false
+  xy: 677, 133
+  size: 94, 123
+  orig: 110, 150
+  offset: 11, 12
+  index: -1
+dazuo_y_19
+  rotate: true
+  xy: 550, 203
+  size: 92, 125
+  orig: 110, 150
+  offset: 11, 11
+  index: -1
+dazuo_y_20
+  rotate: false
+  xy: 699, 258
+  size: 91, 128
+  orig: 110, 150
+  offset: 10, 10
+  index: -1
+dazuo_y_21
+  rotate: true
+  xy: 2, 207
+  size: 89, 132
+  orig: 110, 150
+  offset: 10, 8
+  index: -1
+dazuo_y_22
+  rotate: true
+  xy: 144, 297
+  size: 89, 135
+  orig: 110, 150
+  offset: 10, 5
+  index: -1

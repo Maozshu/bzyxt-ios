@@ -1,0 +1,125 @@
+
+JianManroutx2.png
+size: 512,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+manroujg2_00
+  rotate: true
+  xy: 2, 8
+  size: 157, 91
+  orig: 210, 105
+  offset: 1, 5
+  index: -1
+manroujg2_01
+  rotate: false
+  xy: 188, 92
+  size: 181, 96
+  orig: 210, 105
+  offset: 0, 3
+  index: -1
+manroujg2_02
+  rotate: false
+  xy: 254, 268
+  size: 194, 96
+  orig: 210, 105
+  offset: 11, 2
+  index: -1
+manroujg2_03
+  rotate: false
+  xy: 254, 366
+  size: 195, 100
+  orig: 210, 105
+  offset: 15, 1
+  index: -1
+manroujg2_04
+  rotate: true
+  xy: 95, 43
+  size: 130, 91
+  orig: 210, 105
+  offset: 80, 9
+  index: -1
+manroujg2_05
+  rotate: false
+  xy: 371, 146
+  size: 43, 42
+  orig: 210, 105
+  offset: 167, 40
+  index: -1
+suduline1_00
+  rotate: false
+  xy: 2, 434
+  size: 248, 76
+  orig: 250, 90
+  offset: 2, 8
+  index: -1
+suduline1_01
+  rotate: true
+  xy: 117, 212
+  size: 220, 82
+  orig: 250, 90
+  offset: 27, 8
+  index: -1
+suduline1_02
+  rotate: false
+  xy: 188, 8
+  size: 187, 82
+  orig: 250, 90
+  offset: 61, 8
+  index: -1
+suduline1_03
+  rotate: false
+  xy: 254, 190
+  size: 189, 76
+  orig: 250, 90
+  offset: 60, 8
+  index: -1
+yanchen0011
+  rotate: true
+  xy: 490, 216
+  size: 56, 20
+  orig: 300, 75
+  offset: 34, 7
+  index: -1
+yanchen0013
+  rotate: true
+  xy: 451, 274
+  size: 192, 46
+  orig: 300, 75
+  offset: 33, 6
+  index: -1
+yanchen0015
+  rotate: true
+  xy: 201, 200
+  size: 232, 51
+  orig: 300, 75
+  offset: 28, 8
+  index: -1
+yanchen0017
+  rotate: true
+  xy: 61, 175
+  size: 257, 54
+  orig: 300, 75
+  offset: 14, 8
+  index: -1
+yanchen0019
+  rotate: true
+  xy: 2, 167
+  size: 265, 57
+  orig: 300, 75
+  offset: 16, 7
+  index: -1
+yanchen0021
+  rotate: false
+  xy: 252, 468
+  size: 258, 42
+  orig: 300, 75
+  offset: 28, 8
+  index: -1
+yanchen0023
+  rotate: true
+  xy: 445, 32
+  size: 234, 43
+  orig: 300, 75
+  offset: 46, 8
+  index: -1

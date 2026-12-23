@@ -1,0 +1,76 @@
+
+friend_partner24.png
+size: 256,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+partner24_pai
+  rotate: false
+  xy: 104, 78
+  size: 18, 23
+  orig: 18, 23
+  offset: 0, 0
+  index: -1
+partner24_qiaokeli
+  rotate: false
+  xy: 98, 131
+  size: 18, 17
+  orig: 18, 17
+  offset: 0, 0
+  index: -1
+partner24_shoubi
+  rotate: 180
+  xy: 211, 7
+  size: 42, 47
+  orig: 42, 47
+  offset: 0, 0
+  index: -1
+partner24_suixie
+  rotate: false
+  xy: 2, 137
+  size: 7, 11
+  orig: 7, 11
+  offset: 0, 0
+  index: -1
+partner24_tou
+  rotate: false
+  xy: 124, 63
+  size: 79, 85
+  orig: 79, 87
+  offset: 0, 2
+  index: -1
+partner24_waitao
+  rotate: false
+  xy: 2, 32
+  size: 120, 116
+  orig: 120, 116
+  offset: 0, 0
+  index: -1
+partner24_youtui
+  rotate: 270
+  xy: 8, 4
+  size: 29, 73
+  orig: 29, 73
+  offset: 0, 0
+  index: -1
+partner24_youxiu
+  rotate: true
+  xy: 205, 74
+  size: 74, 46
+  orig: 74, 46
+  offset: 0, 0
+  index: -1
+partner24_zuotui
+  rotate: true
+  xy: 137, 29
+  size: 50, 86
+  orig: 50, 86
+  offset: 0, 0
+  index: -1
+partner24_zuoxiu
+  rotate: 270
+  xy: 80, 7
+  size: 62, 67
+  orig: 62, 67
+  offset: 0, 0
+  index: -1

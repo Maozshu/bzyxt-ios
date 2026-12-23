@@ -1,0 +1,76 @@
+
+1399atk.png
+size: 284,284
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1399_ct_00
+  rotate: false
+  xy: 264, 268
+  size: 18, 14
+  orig: 26, 30
+  offset: 7, 0
+  index: -1
+1399_ct_01
+  rotate: true
+  xy: 54, 9
+  size: 21, 23
+  orig: 26, 30
+  offset: 4, 0
+  index: -1
+1399_ct_03
+  rotate: false
+  xy: 54, 32
+  size: 23, 28
+  orig: 26, 30
+  offset: 2, 0
+  index: -1
+1399_ct_05
+  rotate: false
+  xy: 79, 35
+  size: 25, 25
+  orig: 26, 30
+  offset: 0, 4
+  index: -1
+1399_cy1
+  rotate: false
+  xy: 129, 106
+  size: 138, 82
+  orig: 166, 105
+  offset: 15, 13
+  index: -1
+1399_cy2
+  rotate: false
+  xy: 129, 190
+  size: 133, 92
+  orig: 166, 105
+  offset: 17, 5
+  index: -1
+1399_cy3
+  rotate: false
+  xy: 126, 24
+  size: 142, 80
+  orig: 166, 105
+  offset: 7, 15
+  index: -1
+cehudie_01
+  rotate: false
+  xy: 2, 62
+  size: 122, 104
+  orig: 135, 186
+  offset: 0, 82
+  index: -1
+cehudie_02
+  rotate: false
+  xy: 2, 168
+  size: 125, 114
+  orig: 135, 186
+  offset: 10, 0
+  index: -1
+hudie1
+  rotate: false
+  xy: 2, 24
+  size: 50, 36
+  orig: 51, 36
+  offset: 0, 0
+  index: -1

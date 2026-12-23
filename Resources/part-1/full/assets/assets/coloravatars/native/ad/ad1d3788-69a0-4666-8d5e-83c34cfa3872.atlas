@@ -1,0 +1,132 @@
+
+friend_partner5.png
+size: 256,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+partner35glowquan2_00
+  rotate: false
+  xy: 0, 107
+  size: 134, 134
+  orig: 137, 137
+  offset: 2, 0
+  index: -1
+partner35glowquan_00
+  rotate: false
+  xy: 0, 51
+  size: 54, 54
+  orig: 64, 64
+  offset: 5, 5
+  index: -1
+partner5_baijian01
+  rotate: false
+  xy: 227, 153
+  size: 26, 56
+  orig: 26, 56
+  offset: 0, 0
+  index: -1
+partner5_baijian02
+  rotate: false
+  xy: 38, 4
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+partner5_fa01
+  rotate: false
+  xy: 116, 76
+  size: 16, 29
+  orig: 16, 29
+  offset: 0, 0
+  index: -1
+partner5_fa02
+  rotate: 270
+  xy: 180, 6
+  size: 42, 75
+  orig: 42, 75
+  offset: 0, 0
+  index: -1
+partner5_pifenhou
+  rotate: false
+  xy: 56, 55
+  size: 58, 50
+  orig: 58, 50
+  offset: 0, 0
+  index: -1
+partner5_qing
+  rotate: true
+  xy: 136, 54
+  size: 86, 91
+  orig: 86, 91
+  offset: 0, 0
+  index: -1
+partner5_qunzi
+  rotate: true
+  xy: 229, 116
+  size: 36, 26
+  orig: 36, 26
+  offset: 0, 0
+  index: -1
+partner5_shenti
+  rotate: true
+  xy: 92, 19
+  size: 41, 49
+  orig: 41, 49
+  offset: 0, 0
+  index: -1
+partner5_tou
+  rotate: true
+  xy: 136, 142
+  size: 99, 89
+  orig: 99, 89
+  offset: 0, 0
+  index: -1
+partner5_youdabi
+  rotate: false
+  xy: 227, 211
+  size: 28, 30
+  orig: 29, 31
+  offset: 0, 0
+  index: -1
+partner5_youdatui
+  rotate: false
+  xy: 64, 2
+  size: 30, 26
+  orig: 31, 26
+  offset: 0, 0
+  index: -1
+partner5_youtui
+  rotate: false
+  xy: 0, 0
+  size: 31, 49
+  orig: 31, 49
+  offset: 0, 0
+  index: -1
+partner5_zuotui
+  rotate: false
+  xy: 0, 0
+  size: 31, 49
+  orig: 31, 49
+  offset: 0, 0
+  index: -1
+partner5_youxiaobi
+  rotate: false
+  xy: 143, 23
+  size: 44, 29
+  orig: 44, 30
+  offset: 0, 0
+  index: -1
+partner5_youxiaotui
+  rotate: true
+  xy: 208, 2
+  size: 24, 26
+  orig: 36, 30
+  offset: 0, 0
+  index: -1
+partner5_zuoxiaobi
+  rotate: false
+  xy: 229, 74
+  size: 18, 40
+  orig: 18, 40
+  offset: 0, 0
+  index: -1

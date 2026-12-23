@@ -1,0 +1,48 @@
+
+zhandouzhong.png
+size: 44,288
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+guang_00
+  rotate: true
+  xy: 2, 2
+  size: 37, 40
+  orig: 94, 68
+  offset: 25, 14
+  index: -1
+guang_01
+  rotate: false
+  xy: 2, 158
+  size: 38, 41
+  orig: 94, 68
+  offset: 24, 14
+  index: -1
+guang_02
+  rotate: false
+  xy: 2, 115
+  size: 38, 41
+  orig: 94, 68
+  offset: 24, 14
+  index: -1
+guang_03
+  rotate: false
+  xy: 2, 201
+  size: 39, 41
+  orig: 94, 68
+  offset: 24, 14
+  index: -1
+guang_04
+  rotate: false
+  xy: 2, 244
+  size: 40, 42
+  orig: 94, 68
+  offset: 23, 14
+  index: -1
+jianS_2
+  rotate: false
+  xy: 2, 41
+  size: 32, 72
+  orig: 34, 85
+  offset: 1, 5
+  index: -1

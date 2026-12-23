@@ -1,0 +1,55 @@
+
+104701001atk.png
+size: 512,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+texiao/1026/yingdun_00
+  rotate: true
+  xy: 364, 19
+  size: 144, 138
+  orig: 210, 180
+  offset: 39, 19
+  index: -1
+texiao/1026/yingdun_01
+  rotate: false
+  xy: 2, 21
+  size: 168, 156
+  orig: 210, 180
+  offset: 23, 9
+  index: -1
+texiao/1026/yingdun_02
+  rotate: false
+  xy: 193, 165
+  size: 181, 165
+  orig: 210, 180
+  offset: 15, 4
+  index: -1
+texiao/1026/yingdun_03
+  rotate: false
+  xy: 193, 332
+  size: 187, 170
+  orig: 210, 180
+  offset: 12, 1
+  index: -1
+texiao/1026/yingdun_04
+  rotate: false
+  xy: 2, 331
+  size: 189, 171
+  orig: 210, 180
+  offset: 9, 1
+  index: -1
+texiao/1026/yingdun_05
+  rotate: false
+  xy: 2, 179
+  size: 188, 150
+  orig: 210, 180
+  offset: 8, 21
+  index: -1
+texiao/1026/yingdun_06
+  rotate: false
+  xy: 172, 26
+  size: 190, 137
+  orig: 210, 180
+  offset: 9, 33
+  index: -1

@@ -1,0 +1,41 @@
+
+Tlong.png
+size: 120,132
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+long_00
+  rotate: false
+  xy: 2, 2
+  size: 114, 27
+  orig: 124, 37
+  offset: 7, 5
+  index: -1
+long_01
+  rotate: false
+  xy: 2, 83
+  size: 116, 22
+  orig: 124, 37
+  offset: 7, 7
+  index: -1
+long_02
+  rotate: false
+  xy: 2, 57
+  size: 112, 24
+  orig: 124, 37
+  offset: 7, 7
+  index: -1
+long_03
+  rotate: false
+  xy: 2, 31
+  size: 112, 24
+  orig: 124, 37
+  offset: 7, 6
+  index: -1
+long_04
+  rotate: false
+  xy: 2, 107
+  size: 113, 22
+  orig: 124, 37
+  offset: 7, 8
+  index: -1

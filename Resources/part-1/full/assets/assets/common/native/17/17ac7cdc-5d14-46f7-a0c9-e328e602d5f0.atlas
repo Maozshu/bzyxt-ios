@@ -1,0 +1,97 @@
+
+rw_nlbp_blood.png
+size: 512,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+nlbp_blood_00
+  rotate: true
+  xy: 244, 2
+  size: 50, 121
+  orig: 102, 180
+  offset: 19, 3
+  index: -1
+nlbp_blood_01
+  rotate: true
+  xy: 244, 2
+  size: 50, 121
+  orig: 102, 180
+  offset: 19, 3
+  index: -1
+nlbp_blood_02
+  rotate: false
+  xy: 402, 4
+  size: 73, 140
+  orig: 102, 180
+  offset: 10, 12
+  index: -1
+nlbp_blood_03
+  rotate: true
+  xy: 282, 146
+  size: 89, 154
+  orig: 102, 180
+  offset: 4, 12
+  index: -1
+nlbp_blood_04
+  rotate: true
+  xy: 96, 142
+  size: 89, 153
+  orig: 102, 180
+  offset: 4, 16
+  index: -1
+nlbp_blood_05
+  rotate: false
+  xy: 189, 235
+  size: 91, 152
+  orig: 102, 180
+  offset: 4, 17
+  index: -1
+nlbp_blood_06
+  rotate: false
+  xy: 96, 233
+  size: 91, 154
+  orig: 102, 180
+  offset: 5, 17
+  index: -1
+nlbp_blood_07
+  rotate: false
+  xy: 2, 232
+  size: 92, 155
+  orig: 102, 180
+  offset: 5, 17
+  index: -1
+nlbp_blood_08
+  rotate: false
+  xy: 282, 237
+  size: 92, 150
+  orig: 102, 180
+  offset: 4, 17
+  index: -1
+nlbp_blood_09
+  rotate: false
+  xy: 376, 237
+  size: 92, 150
+  orig: 102, 180
+  offset: 4, 17
+  index: -1
+nlbp_blood_10
+  rotate: true
+  xy: 251, 54
+  size: 90, 149
+  orig: 102, 180
+  offset: 5, 17
+  index: -1
+nlbp_blood_11
+  rotate: false
+  xy: 2, 81
+  size: 91, 149
+  orig: 102, 180
+  offset: 5, 17
+  index: -1
+nlbp_blood_12
+  rotate: true
+  xy: 95, 49
+  size: 91, 147
+  orig: 102, 180
+  offset: 6, 17
+  index: -1

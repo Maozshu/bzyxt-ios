@@ -1,0 +1,62 @@
+
+1276_st.png
+size: 512, 512
+format: RGBA8888
+filter: Linear, Linear
+repeat: none
+Hhuanyun_01
+  rotate: false
+  xy:  161, 316
+  size: 161, 133
+  orig: 215, 161
+  offset: 30, 23
+  index: -1
+Hhuanyun_02
+  rotate: false
+  xy:  161, 165
+  size: 177, 149
+  orig: 215, 161
+  offset: 38, 7
+  index: -1
+Hhuanyun_03
+  rotate: true
+  xy:  340, 212
+  size: 173, 161
+  orig: 215, 161
+  offset: 42, 0
+  index: -1
+Hhuanyun_04
+  rotate: false
+  xy:  2, 2
+  size: 189, 161
+  orig: 215, 161
+  offset: 22, 0
+  index: -1
+Hhuanyun_05
+  rotate: false
+  xy:  193, 2
+  size: 185, 161
+  orig: 215, 161
+  offset: 29, 0
+  index: -1
+Hhuanyun_06
+  rotate: true
+  xy:  2, 212
+  size: 183, 157
+  orig: 215, 161
+  offset: 31, 4
+  index: -1
+cehudie_01
+  rotate: false
+  xy:  380, 110
+  size: 117, 100
+  orig: 133, 182
+  offset: 16, 82
+  index: -1
+cehudie_02
+  rotate: false
+  xy:  380, 2
+  size: 119, 106
+  orig: 133, 182
+  offset: 14, 76
+  index: -1

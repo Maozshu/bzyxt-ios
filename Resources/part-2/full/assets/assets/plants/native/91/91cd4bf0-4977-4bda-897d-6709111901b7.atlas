@@ -1,0 +1,13 @@
+
+shengzhang_3910.png
+size: 104,108
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+gouqi_01
+  rotate: false
+  xy: 2, 2
+  size: 100, 101
+  orig: 150, 150
+  offset: 28, 3
+  index: -1

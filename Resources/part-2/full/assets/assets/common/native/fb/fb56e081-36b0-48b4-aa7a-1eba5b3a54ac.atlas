@@ -1,0 +1,19 @@
+entrance4.png
+size: 568,252
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+wutian_01
+  rotate: true
+  xy: 444, 89
+  size: 160, 123
+  orig: 164, 126
+  offset: 0, 0
+  index: -1
+wutian_02
+  rotate: true
+  xy: 0, 0
+  size: 249, 442
+  orig: 249, 442
+  offset: 0, 0
+  index: -1

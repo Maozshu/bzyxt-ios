@@ -1,0 +1,13 @@
+
+Sdalian.png
+size: 48,40
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+dalian_00
+  rotate: false
+  xy: 2, 2
+  size: 41, 36
+  orig: 47, 47
+  offset: 3, 5
+  index: -1

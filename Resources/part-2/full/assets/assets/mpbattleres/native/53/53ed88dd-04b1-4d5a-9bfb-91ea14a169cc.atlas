@@ -1,0 +1,146 @@
+
+Qhudiefeiwu.png
+size: 480,156
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+hudiefei_00
+  rotate: false
+  xy: 440, 3
+  size: 26, 28
+  orig: 124, 109
+  offset: 64, 76
+  index: -1
+hudiefei_01
+  rotate: false
+  xy: 440, 33
+  size: 36, 32
+  orig: 124, 109
+  offset: 53, 66
+  index: -1
+hudiefei_02
+  rotate: false
+  xy: 400, 27
+  size: 38, 38
+  orig: 124, 109
+  offset: 49, 55
+  index: -1
+hudiefei_03
+  rotate: true
+  xy: 421, 67
+  size: 40, 45
+  orig: 124, 109
+  offset: 49, 42
+  index: -1
+hudiefei_04
+  rotate: true
+  xy: 421, 109
+  size: 45, 53
+  orig: 124, 109
+  offset: 44, 31
+  index: -1
+hudiefei_05
+  rotate: true
+  xy: 267, 3
+  size: 63, 52
+  orig: 124, 109
+  offset: 33, 25
+  index: -1
+hudiefei_06
+  rotate: false
+  xy: 102, 2
+  size: 79, 49
+  orig: 124, 109
+  offset: 24, 23
+  index: -1
+hudiefei_07
+  rotate: true
+  xy: 184, 60
+  size: 94, 43
+  orig: 124, 109
+  offset: 15, 25
+  index: -1
+hudiefei_08
+  rotate: true
+  xy: 84, 53
+  size: 101, 36
+  orig: 124, 109
+  offset: 10, 30
+  index: -1
+hudiefei_09
+  rotate: false
+  xy: 2, 2
+  size: 98, 44
+  orig: 124, 109
+  offset: 10, 29
+  index: -1
+hudiefei_10
+  rotate: true
+  xy: 271, 71
+  size: 83, 46
+  orig: 124, 109
+  offset: 23, 27
+  index: -1
+hudiefei_11
+  rotate: true
+  xy: 319, 74
+  size: 80, 48
+  orig: 124, 109
+  offset: 25, 24
+  index: -1
+hudiefei_12
+  rotate: true
+  xy: 369, 77
+  size: 77, 50
+  orig: 124, 109
+  offset: 26, 22
+  index: -1
+hudiefei_13
+  rotate: false
+  xy: 183, 3
+  size: 82, 55
+  orig: 124, 109
+  offset: 20, 16
+  index: -1
+hudiefei_14
+  rotate: true
+  xy: 122, 60
+  size: 94, 60
+  orig: 124, 109
+  offset: 13, 10
+  index: -1
+hudiefei_15
+  rotate: true
+  xy: 2, 48
+  size: 106, 45
+  orig: 124, 109
+  offset: 6, 20
+  index: -1
+hudiefei_16
+  rotate: true
+  xy: 360, 14
+  size: 58, 38
+  orig: 124, 109
+  offset: 36, 24
+  index: -1
+hudiefei_17
+  rotate: true
+  xy: 321, 3
+  size: 69, 37
+  orig: 124, 109
+  offset: 28, 21
+  index: -1
+hudiefei_18
+  rotate: true
+  xy: 229, 68
+  size: 86, 40
+  orig: 124, 109
+  offset: 18, 11
+  index: -1
+hudiefei_19
+  rotate: true
+  xy: 49, 52
+  size: 102, 33
+  orig: 124, 109
+  offset: 8, 13
+  index: -1

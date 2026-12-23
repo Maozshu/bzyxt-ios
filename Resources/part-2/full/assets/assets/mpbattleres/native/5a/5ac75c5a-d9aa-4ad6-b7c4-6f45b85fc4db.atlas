@@ -1,0 +1,83 @@
+
+Sxxbz.png
+size: 416,164
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+baiquanC
+  rotate: false
+  xy: 368, 49
+  size: 38, 38
+  orig: 38, 38
+  offset: 0, 0
+  index: -1
+xingxing_00
+  rotate: false
+  xy: 254, 85
+  size: 78, 77
+  orig: 93, 93
+  offset: 10, 6
+  index: -1
+xingxing_01
+  rotate: false
+  xy: 2, 2
+  size: 75, 76
+  orig: 93, 93
+  offset: 11, 3
+  index: -1
+xingxing_02
+  rotate: false
+  xy: 79, 3
+  size: 73, 75
+  orig: 93, 93
+  offset: 13, 6
+  index: -1
+xingxing_03
+  rotate: false
+  xy: 154, 4
+  size: 71, 78
+  orig: 93, 93
+  offset: 10, 4
+  index: -1
+xingxing_04
+  rotate: true
+  xy: 170, 87
+  size: 75, 82
+  orig: 93, 93
+  offset: 7, 2
+  index: -1
+xingxing_05
+  rotate: false
+  xy: 334, 89
+  size: 79, 73
+  orig: 93, 93
+  offset: 5, 11
+  index: -1
+xingxing_06
+  rotate: false
+  xy: 88, 84
+  size: 80, 78
+  orig: 93, 93
+  offset: 3, 9
+  index: -1
+xingxing_07
+  rotate: false
+  xy: 2, 80
+  size: 84, 82
+  orig: 93, 93
+  offset: 1, 7
+  index: -1
+xingxing_08
+  rotate: true
+  xy: 293, 5
+  size: 78, 73
+  orig: 93, 93
+  offset: 9, 18
+  index: -1
+xingxing_09
+  rotate: true
+  xy: 227, 2
+  size: 81, 64
+  orig: 93, 93
+  offset: 7, 15
+  index: -1

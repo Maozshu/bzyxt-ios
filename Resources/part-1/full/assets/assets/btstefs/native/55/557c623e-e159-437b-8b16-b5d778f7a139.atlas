@@ -1,0 +1,104 @@
+
+sanhua_eff.png
+size: 256,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+guang
+  rotate: false
+  xy: 1, 218
+  size: 25, 25
+  orig: 25, 25
+  offset: 0, 0
+  index: -1
+huaban
+  rotate: false
+  xy: 239, 1
+  size: 16, 21
+  orig: 16, 21
+  offset: 0, 0
+  index: -1
+sanhua_eff_gz_00
+  rotate: false
+  xy: 188, 64
+  size: 64, 60
+  orig: 78, 62
+  offset: 8, 0
+  index: -1
+sanhua_eff_gz_01
+  rotate: false
+  xy: 188, 126
+  size: 64, 60
+  orig: 78, 62
+  offset: 8, 0
+  index: -1
+sanhua_eff_gz_02
+  rotate: true
+  xy: 62, 64
+  size: 72, 60
+  orig: 78, 62
+  offset: 0, 0
+  index: -1
+sanhua_eff_gz_03
+  rotate: true
+  xy: 64, 138
+  size: 72, 60
+  orig: 78, 62
+  offset: 0, 0
+  index: -1
+sanhua_eff_gz_04
+  rotate: true
+  xy: 1, 142
+  size: 74, 61
+  orig: 78, 62
+  offset: 0, 0
+  index: -1
+sanhua_eff_gz_05
+  rotate: true
+  xy: 1, 64
+  size: 76, 59
+  orig: 78, 62
+  offset: 0, 1
+  index: -1
+sanhua_eff_gz_06
+  rotate: false
+  xy: 1, 1
+  size: 78, 61
+  orig: 78, 62
+  offset: 0, 1
+  index: -1
+sanhua_eff_gz_07
+  rotate: false
+  xy: 81, 1
+  size: 77, 61
+  orig: 78, 62
+  offset: 0, 0
+  index: -1
+sanhua_eff_gz_08
+  rotate: false
+  xy: 160, 1
+  size: 77, 61
+  orig: 78, 62
+  offset: 0, 0
+  index: -1
+sanhua_eff_gz_09
+  rotate: true
+  xy: 124, 64
+  size: 66, 62
+  orig: 78, 62
+  offset: 8, 0
+  index: -1
+xianxian
+  rotate: true
+  xy: 126, 132
+  size: 48, 50
+  orig: 50, 50
+  offset: 1, 0
+  index: -1
+xiaoHD
+  rotate: false
+  xy: 64, 212
+  size: 42, 43
+  orig: 43, 43
+  offset: 1, 0
+  index: -1

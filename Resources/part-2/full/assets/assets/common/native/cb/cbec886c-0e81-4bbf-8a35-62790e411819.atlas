@@ -1,0 +1,167 @@
+
+shabao.png
+size: 968,224
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+XZ_qiang
+  rotate: false
+  xy: 727, 6
+  size: 36, 24
+  orig: 36, 24
+  offset: 0, 0
+  index: -1
+dsb_beijing
+  rotate: false
+  xy: 365, 2
+  size: 360, 220
+  orig: 360, 220
+  offset: 0, 0
+  index: -1
+dsb_dabi
+  rotate: false
+  xy: 814, 54
+  size: 40, 73
+  orig: 40, 73
+  offset: 0, 0
+  index: -1
+dsb_dabiL
+  rotate: true
+  xy: 790, 6
+  size: 24, 15
+  orig: 28, 15
+  offset: 0, 0
+  index: -1
+dsb_dabiZ
+  rotate: true
+  xy: 904, 19
+  size: 20, 17
+  orig: 20, 17
+  offset: 0, 0
+  index: -1
+dsb_datui
+  rotate: false
+  xy: 765, 6
+  size: 23, 24
+  orig: 23, 24
+  offset: 0, 0
+  index: -1
+dsb_f1
+  rotate: false
+  xy: 856, 95
+  size: 65, 43
+  orig: 65, 45
+  offset: 0, 0
+  index: -1
+dsb_f2
+  rotate: false
+  xy: 913, 47
+  size: 42, 42
+  orig: 65, 45
+  offset: 12, 3
+  index: -1
+dsb_jiao
+  rotate: false
+  xy: 822, 7
+  size: 20, 11
+  orig: 20, 11
+  offset: 0, 0
+  index: -1
+dsb_shabao
+  rotate: false
+  xy: 814, 20
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: -1
+dsb_shangshen
+  rotate: true
+  xy: 923, 91
+  size: 47, 43
+  orig: 48, 45
+  offset: 0, 2
+  index: -1
+dsb_shou
+  rotate: true
+  xy: 848, 7
+  size: 32, 54
+  orig: 32, 54
+  offset: 0, 0
+  index: -1
+dsb_shouL
+  rotate: true
+  xy: 952, 148
+  size: 13, 14
+  orig: 13, 14
+  offset: 0, 0
+  index: -1
+dsb_shouZ
+  rotate: false
+  xy: 807, 2
+  size: 13, 16
+  orig: 13, 16
+  offset: 0, 0
+  index: -1
+dsb_tou
+  rotate: false
+  xy: 727, 129
+  size: 108, 93
+  orig: 109, 93
+  offset: 1, 0
+  index: -1
+dsb_xiaobi
+  rotate: false
+  xy: 933, 163
+  size: 30, 59
+  orig: 30, 59
+  offset: 0, 0
+  index: -1
+dsb_xiaobiL
+  rotate: false
+  xy: 904, 4
+  size: 17, 13
+  orig: 17, 13
+  offset: 0, 0
+  index: -1
+dsb_xiaobiZ
+  rotate: false
+  xy: 923, 32
+  size: 13, 13
+  orig: 13, 13
+  offset: 0, 0
+  index: -1
+dsb_xiaotui
+  rotate: false
+  xy: 933, 140
+  size: 17, 21
+  orig: 17, 21
+  offset: 0, 0
+  index: -1
+dsb_xiashen
+  rotate: true
+  xy: 856, 41
+  size: 52, 55
+  orig: 52, 55
+  offset: 0, 0
+  index: -1
+dsb_zhentou1
+  rotate: false
+  xy: 727, 32
+  size: 85, 95
+  orig: 85, 95
+  offset: 0, 0
+  index: -1
+dsb_zhentou2
+  rotate: false
+  xy: 837, 140
+  size: 94, 82
+  orig: 94, 82
+  offset: 0, 0
+  index: -1
+{D113BB14-D181-4017-BE27-D87F75B97366}
+  rotate: false
+  xy: 2, 2
+  size: 361, 220
+  orig: 361, 220
+  offset: 0, 0
+  index: -1

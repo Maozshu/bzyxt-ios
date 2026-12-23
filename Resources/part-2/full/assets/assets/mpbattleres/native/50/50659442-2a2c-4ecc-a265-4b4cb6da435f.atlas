@@ -1,0 +1,167 @@
+
+QaohanLJ.png
+size: 724,292
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+dao112_00
+  rotate: false
+  xy: 81, 20
+  size: 93, 98
+  orig: 150, 105
+  offset: 35, 4
+  index: -1
+dao112_01
+  rotate: true
+  xy: 2, 5
+  size: 113, 77
+  orig: 150, 105
+  offset: 26, 3
+  index: -1
+dao112_02
+  rotate: false
+  xy: 591, 211
+  size: 130, 79
+  orig: 150, 105
+  offset: 15, 2
+  index: -1
+dao112_03
+  rotate: false
+  xy: 395, 67
+  size: 140, 77
+  orig: 150, 105
+  offset: 7, 6
+  index: -1
+dao112_04
+  rotate: false
+  xy: 571, 126
+  size: 146, 83
+  orig: 150, 105
+  offset: 3, 6
+  index: -1
+dao112_05
+  rotate: false
+  xy: 252, 61
+  size: 141, 84
+  orig: 150, 105
+  offset: 5, 6
+  index: -1
+dao112_06
+  rotate: false
+  xy: 537, 63
+  size: 138, 61
+  orig: 150, 105
+  offset: 5, 14
+  index: -1
+dao113_00
+  rotate: true
+  xy: 422, 146
+  size: 75, 147
+  orig: 109, 180
+  offset: 24, 21
+  index: -1
+dao113_01
+  rotate: false
+  xy: 173, 125
+  size: 77, 165
+  orig: 109, 180
+  offset: 21, 5
+  index: -1
+dao113_02
+  rotate: false
+  xy: 2, 120
+  size: 83, 170
+  orig: 109, 180
+  offset: 15, 5
+  index: -1
+dao113_03
+  rotate: false
+  xy: 87, 122
+  size: 84, 168
+  orig: 109, 180
+  offset: 8, 7
+  index: -1
+dao113_04
+  rotate: true
+  xy: 252, 217
+  size: 73, 168
+  orig: 109, 180
+  offset: 18, 7
+  index: -1
+dao113_05
+  rotate: true
+  xy: 252, 147
+  size: 68, 168
+  orig: 109, 180
+  offset: 17, 6
+  index: -1
+dao113_06
+  rotate: true
+  xy: 422, 223
+  size: 67, 167
+  orig: 109, 180
+  offset: 18, 6
+  index: -1
+dao113_07
+  rotate: true
+  xy: 395, 4
+  size: 61, 129
+  orig: 109, 180
+  offset: 24, 5
+  index: -1
+dao113_08
+  rotate: true
+  xy: 176, 13
+  size: 38, 42
+  orig: 109, 180
+  offset: 33, 5
+  index: -1
+dao113_09
+  rotate: false
+  xy: 299, 20
+  size: 37, 39
+  orig: 109, 180
+  offset: 32, 6
+  index: -1
+shupaidaoguang_00
+  rotate: true
+  xy: 570, 4
+  size: 57, 69
+  orig: 93, 93
+  offset: 18, 11
+  index: -1
+shupaidaoguang_01
+  rotate: true
+  xy: 228, 9
+  size: 50, 69
+  orig: 93, 93
+  offset: 26, 14
+  index: -1
+shupaidaoguang_02
+  rotate: false
+  xy: 176, 53
+  size: 50, 70
+  orig: 93, 93
+  offset: 27, 15
+  index: -1
+shupaidaoguang_03
+  rotate: true
+  xy: 641, 9
+  size: 52, 63
+  orig: 93, 93
+  offset: 24, 22
+  index: -1
+shupaidaoguang_04
+  rotate: false
+  xy: 526, 2
+  size: 42, 59
+  orig: 93, 93
+  offset: 32, 22
+  index: -1
+shupaidaoguang_05
+  rotate: true
+  xy: 677, 95
+  size: 29, 45
+  orig: 93, 93
+  offset: 39, 36
+  index: -1

@@ -1,0 +1,34 @@
+
+1500tx2.png
+size: 308,308
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+quanTX/t1
+  rotate: false
+  xy: 0, 188
+  size: 202, 119
+  orig: 202, 119
+  offset: 0, 0
+  index: -1
+quanTX/t2
+  rotate: true
+  xy: 204, 125
+  size: 182, 103
+  orig: 182, 103
+  offset: 0, 0
+  index: -1
+quanTX/t3
+  rotate: false
+  xy: 0, 112
+  size: 141, 74
+  orig: 141, 74
+  offset: 0, 0
+  index: -1
+quanTX/t4
+  rotate: true
+  xy: 143, 111
+  size: 75, 41
+  orig: 75, 41
+  offset: 0, 0
+  index: -1

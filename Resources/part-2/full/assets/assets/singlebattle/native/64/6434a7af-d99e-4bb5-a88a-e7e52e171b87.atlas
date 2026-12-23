@@ -1,0 +1,69 @@
+
+1183atk.png
+size: 1264,160
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+quanTX/1183/1183_tiao_00
+  rotate: false
+  xy: 896, 108
+  size: 240, 50
+  orig: 240, 60
+  offset: 0, 6
+  index: -1
+quanTX/1183/1183_xixiang_00
+  rotate: false
+  xy: 896, 0
+  size: 121, 106
+  orig: 180, 180
+  offset: 9, 44
+  index: -1
+quanTX/1183/1183_xixiang_01
+  rotate: true
+  xy: 1138, 17
+  size: 141, 125
+  orig: 180, 180
+  offset: 9, 25
+  index: -1
+quanTX/1183/1183_xixiang_02
+  rotate: true
+  xy: 363, 3
+  size: 155, 180
+  orig: 180, 180
+  offset: 9, 0
+  index: -1
+quanTX/1183/1183_xixiang_03
+  rotate: true
+  xy: 0, 0
+  size: 158, 180
+  orig: 180, 180
+  offset: 9, 0
+  index: -1
+quanTX/1183/1183_xixiang_04
+  rotate: true
+  xy: 723, 1
+  size: 157, 171
+  orig: 180, 180
+  offset: 10, 0
+  index: -1
+quanTX/1183/1183_xixiang_05
+  rotate: true
+  xy: 182, 0
+  size: 158, 179
+  orig: 180, 180
+  offset: 12, 1
+  index: -1
+quanTX/1183/1183_xixiang_06
+  rotate: true
+  xy: 545, 1
+  size: 157, 176
+  orig: 180, 180
+  offset: 12, 0
+  index: -1
+quanTX/1183/1183_xixiang_07
+  rotate: false
+  xy: 1019, 13
+  size: 117, 93
+  orig: 180, 180
+  offset: 20, 50
+  index: -1

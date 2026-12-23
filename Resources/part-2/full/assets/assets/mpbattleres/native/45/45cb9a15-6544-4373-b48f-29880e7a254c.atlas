@@ -1,0 +1,132 @@
+
+Q130301001.png
+size: 280,472
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+tongyongjuqi_00
+  rotate: true
+  xy: 132, 275
+  size: 40, 73
+  orig: 81, 78
+  offset: 24, 1
+  index: -1
+tongyongjuqi_02
+  rotate: false
+  xy: 207, 216
+  size: 44, 63
+  orig: 81, 78
+  offset: 17, 7
+  index: -1
+tongyongjuqi_04
+  rotate: false
+  xy: 132, 216
+  size: 61, 57
+  orig: 81, 78
+  offset: 11, 10
+  index: -1
+tongyongjuqi_06
+  rotate: false
+  xy: 190, 53
+  size: 54, 54
+  orig: 81, 78
+  offset: 15, 13
+  index: -1
+tongyongjuqi_08
+  rotate: false
+  xy: 190, 2
+  size: 56, 49
+  orig: 81, 78
+  offset: 10, 14
+  index: -1
+tongyongjuqi_10
+  rotate: true
+  xy: 225, 163
+  size: 51, 50
+  orig: 81, 78
+  offset: 10, 8
+  index: -1
+tongyongjuqi_12
+  rotate: false
+  xy: 225, 116
+  size: 45, 45
+  orig: 81, 78
+  offset: 13, 20
+  index: -1
+tongyongjuqi_14
+  rotate: false
+  xy: 230, 430
+  size: 30, 39
+  orig: 81, 78
+  offset: 25, 24
+  index: -1
+yizhijichu_07
+  rotate: false
+  xy: 127, 5
+  size: 37, 18
+  orig: 155, 155
+  offset: 63, 83
+  index: -1
+yizhijichu_08
+  rotate: false
+  xy: 132, 321
+  size: 59, 25
+  orig: 155, 155
+  offset: 58, 77
+  index: -1
+yizhijichu_09
+  rotate: false
+  xy: 128, 109
+  size: 95, 105
+  orig: 155, 155
+  offset: 56, 0
+  index: -1
+yizhijichu_10
+  rotate: true
+  xy: 2, 216
+  size: 112, 128
+  orig: 155, 155
+  offset: 39, 0
+  index: -1
+yizhijichu_11
+  rotate: false
+  xy: 2, 330
+  size: 123, 139
+  orig: 155, 155
+  offset: 28, 1
+  index: -1
+yizhijichu_12
+  rotate: true
+  xy: 2, 110
+  size: 104, 124
+  orig: 155, 155
+  offset: 46, 2
+  index: -1
+yizhijichu_13
+  rotate: true
+  xy: 2, 5
+  size: 103, 123
+  orig: 155, 155
+  offset: 46, 3
+  index: -1
+yizhijichu_14
+  rotate: false
+  xy: 127, 348
+  size: 101, 121
+  orig: 155, 155
+  offset: 47, 5
+  index: -1
+yizhijichu_15
+  rotate: false
+  xy: 127, 25
+  size: 61, 82
+  orig: 155, 155
+  offset: 50, 44
+  index: -1
+yizhijichu_16
+  rotate: false
+  xy: 207, 286
+  size: 44, 60
+  orig: 155, 155
+  offset: 51, 64
+  index: -1

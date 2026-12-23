@@ -1,0 +1,48 @@
+
+124401001atk.png
+size: 512,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+texiao/liumanggun_pugong0112_00013
+  rotate: false
+  xy: 2, 206
+  size: 214, 108
+  orig: 232, 131
+  offset: 14, 3
+  index: -1
+texiao/liumanggun_pugong0112_00014
+  rotate: false
+  xy: 218, 207
+  size: 213, 107
+  orig: 232, 131
+  offset: 15, 4
+  index: -1
+texiao/liumanggun_pugong0112_00015
+  rotate: false
+  xy: 218, 98
+  size: 211, 107
+  orig: 232, 131
+  offset: 17, 4
+  index: -1
+texiao/liumanggun_pugong0112_00016
+  rotate: false
+  xy: 2, 103
+  size: 207, 101
+  orig: 232, 131
+  offset: 21, 5
+  index: -1
+texiao/liumanggun_pugong0112_00017
+  rotate: false
+  xy: 2, 2
+  size: 203, 99
+  orig: 232, 131
+  offset: 25, 6
+  index: -1
+texiao/wdtg_25_00024
+  rotate: false
+  xy: 2, 316
+  size: 404, 158
+  orig: 411, 211
+  offset: 7, 24
+  index: -1

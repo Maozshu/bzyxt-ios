@@ -1,0 +1,29 @@
+name: Build Bzyxt iOS IPA
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [ main ]
+
+jobs:
+  build:
+    runs-on: macos-14
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Show Xcode
+        run: xcodebuild -version
+
+      - name: Compile arm64 Mach-O + Bundle + IPA (unsigned)
+        run: |
+          set -e
+          chmod +x build_ios.sh
+          ./build_ios.sh
+
+      - name: Upload IPA artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: BzyxtIOS-unsigned
+          path: build/BzyxtIOS.ipa
+          if-no-files-found: error

@@ -1,0 +1,41 @@
+
+T105801001.png
+size: 256,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+goudaopo_1_00000
+  rotate: false
+  xy: 0, 170
+  size: 166, 86
+  orig: 192, 90
+  offset: 9, 4
+  index: -1
+goudaopo_1_00001
+  rotate: false
+  xy: 0, 83
+  size: 134, 85
+  orig: 192, 90
+  offset: 41, 5
+  index: -1
+goudaopo_1_00002
+  rotate: true
+  xy: 168, 126
+  size: 130, 84
+  orig: 192, 90
+  offset: 45, 6
+  index: -1
+goudaopo_1_00003
+  rotate: false
+  xy: 128, 3
+  size: 127, 78
+  orig: 192, 90
+  offset: 48, 12
+  index: -1
+goudaopo_1_00004
+  rotate: false
+  xy: 0, 0
+  size: 126, 81
+  orig: 192, 90
+  offset: 49, 9
+  index: -1

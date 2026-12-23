@@ -1,0 +1,62 @@
+
+DaoFiretx2.png
+size: 528,528
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+texiao/lieyandao/htwo_00003
+  rotate: false
+  xy: 370, 116
+  size: 138, 112
+  orig: 272, 176
+  offset: 26, 57
+  index: -1
+texiao/lieyandao/htwo_00004
+  rotate: true
+  xy: 242, 51
+  size: 169, 126
+  orig: 272, 176
+  offset: 40, 43
+  index: -1
+texiao/lieyandao/htwo_00005
+  rotate: false
+  xy: 2, 54
+  size: 238, 166
+  orig: 272, 176
+  offset: 12, 4
+  index: -1
+texiao/lieyandao/htwo_00006
+  rotate: false
+  xy: 2, 222
+  size: 257, 153
+  orig: 272, 176
+  offset: 4, 10
+  index: -1
+texiao/lieyandao/htwo_00008
+  rotate: false
+  xy: 2, 377
+  size: 264, 149
+  orig: 272, 176
+  offset: 4, 8
+  index: -1
+texiao/lieyandao/htwo_00010
+  rotate: false
+  xy: 268, 380
+  size: 258, 146
+  orig: 272, 176
+  offset: 12, 13
+  index: -1
+texiao/lieyandao/htwo_00011
+  rotate: false
+  xy: 268, 230
+  size: 241, 148
+  orig: 272, 176
+  offset: 28, 12
+  index: -1
+texiao/lieyandao/sam_00000
+  rotate: false
+  xy: 370, 33
+  size: 144, 81
+  orig: 256, 180
+  offset: 4, 4
+  index: -1

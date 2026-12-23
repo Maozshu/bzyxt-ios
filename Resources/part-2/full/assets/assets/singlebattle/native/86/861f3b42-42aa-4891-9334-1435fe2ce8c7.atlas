@@ -1,0 +1,146 @@
+
+116401001atk.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+quanTX/70612-11_00006
+  rotate: false
+  xy: 2, 687
+  size: 307, 88
+  orig: 407, 169
+  offset: 56, 38
+  index: -1
+quanTX/70612-11_00007
+  rotate: false
+  xy: 296, 871
+  size: 294, 136
+  orig: 407, 169
+  offset: 56, 25
+  index: -1
+quanTX/70612-11_00008
+  rotate: false
+  xy: 2, 867
+  size: 292, 140
+  orig: 407, 169
+  offset: 56, 21
+  index: -1
+quanTX/70612-11_00009
+  rotate: false
+  xy: 344, 744
+  size: 234, 125
+  orig: 407, 169
+  offset: 107, 36
+  index: -1
+quanTX/70612-11_00010
+  rotate: false
+  xy: 311, 639
+  size: 193, 103
+  orig: 407, 169
+  offset: 126, 45
+  index: -1
+quanTX/70612-11_00011
+  rotate: false
+  xy: 880, 728
+  size: 107, 107
+  orig: 407, 169
+  offset: 186, 43
+  index: -1
+quanTX/70612-11_00012
+  rotate: true
+  xy: 684, 634
+  size: 105, 106
+  orig: 407, 169
+  offset: 179, 54
+  index: -1
+quanTX/70612-11_00013
+  rotate: false
+  xy: 792, 642
+  size: 96, 84
+  orig: 407, 169
+  offset: 185, 72
+  index: -1
+quanTX/bz_00
+  rotate: true
+  xy: 506, 631
+  size: 39, 64
+  orig: 58, 102
+  offset: 11, 16
+  index: -1
+quanTX/bz_01
+  rotate: true
+  xy: 88, 635
+  size: 50, 83
+  orig: 58, 102
+  offset: 5, 8
+  index: -1
+quanTX/bz_02
+  rotate: true
+  xy: 890, 672
+  size: 54, 85
+  orig: 58, 102
+  offset: 4, 9
+  index: -1
+quanTX/bz_03
+  rotate: true
+  xy: 2, 632
+  size: 53, 84
+  orig: 58, 102
+  offset: 3, 9
+  index: -1
+quanTX/bz_04
+  rotate: true
+  xy: 173, 633
+  size: 52, 78
+  orig: 58, 102
+  offset: 3, 12
+  index: -1
+quanTX/bz_05
+  rotate: false
+  xy: 957, 928
+  size: 50, 79
+  orig: 58, 102
+  offset: 4, 11
+  index: -1
+quanTX/bz_06
+  rotate: false
+  xy: 957, 849
+  size: 48, 77
+  orig: 58, 102
+  offset: 6, 12
+  index: -1
+quanTX/chongji_05
+  rotate: true
+  xy: 506, 672
+  size: 67, 176
+  orig: 111, 383
+  offset: 24, 198
+  index: -1
+quanTX/chongji_06
+  rotate: true
+  xy: 580, 741
+  size: 94, 298
+  orig: 111, 383
+  offset: 8, 79
+  index: -1
+quanTX/chongji_07
+  rotate: true
+  xy: 592, 837
+  size: 85, 352
+  orig: 111, 383
+  offset: 15, 25
+  index: -1
+quanTX/chongji_08
+  rotate: true
+  xy: 592, 924
+  size: 83, 363
+  orig: 111, 383
+  offset: 15, 11
+  index: -1
+quanTX/chongji_09
+  rotate: true
+  xy: 2, 777
+  size: 88, 340
+  orig: 111, 383
+  offset: 7, 33
+  index: -1

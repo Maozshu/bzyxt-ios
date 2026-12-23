@@ -1,0 +1,13 @@
+
+chengshu_3913.png
+size: 128,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+luohanguo_02
+  rotate: false
+  xy: 2, 2
+  size: 124, 124
+  orig: 150, 150
+  offset: 1, 1
+  index: -1

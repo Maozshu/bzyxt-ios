@@ -1,0 +1,55 @@
+
+yanmu_eff.png
+size: 256,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+wdtg_22_00001
+  rotate: false
+  xy: 116, 1
+  size: 112, 68
+  orig: 113, 68
+  offset: 1, 0
+  index: -1
+wdtg_22_00003
+  rotate: true
+  xy: 71, 71
+  size: 111, 68
+  orig: 113, 68
+  offset: 2, 0
+  index: -1
+wdtg_22_00005
+  rotate: true
+  xy: 141, 71
+  size: 111, 67
+  orig: 113, 68
+  offset: 2, 0
+  index: -1
+wdtg_22_00007
+  rotate: false
+  xy: 1, 1
+  size: 113, 68
+  orig: 113, 68
+  offset: 0, 0
+  index: -1
+wdtg_22_00009
+  rotate: true
+  xy: 1, 71
+  size: 112, 68
+  orig: 113, 68
+  offset: 1, 0
+  index: -1
+wdtg_22_00011
+  rotate: false
+  xy: 1, 185
+  size: 112, 68
+  orig: 113, 68
+  offset: 1, 0
+  index: -1
+wdtg_22_00013
+  rotate: false
+  xy: 115, 184
+  size: 110, 68
+  orig: 113, 68
+  offset: 3, 0
+  index: -1

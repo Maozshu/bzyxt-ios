@@ -1,0 +1,167 @@
+
+1922atk.png
+size: 992,420
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1905atk_yanwu_0
+  rotate: false
+  xy: 688, 7
+  size: 179, 28
+  orig: 240, 60
+  offset: 6, 3
+  index: -1
+1905atk_yanwu_10
+  rotate: true
+  xy: 965, 92
+  size: 142, 25
+  orig: 240, 60
+  offset: 77, 4
+  index: -1
+1905atk_yanwu_12
+  rotate: true
+  xy: 967, 236
+  size: 148, 23
+  orig: 240, 60
+  offset: 74, 3
+  index: -1
+1905atk_yanwu_14
+  rotate: false
+  xy: 869, 15
+  size: 26, 20
+  orig: 240, 60
+  offset: 196, 3
+  index: -1
+1905atk_yanwu_2
+  rotate: true
+  xy: 899, 5
+  size: 154, 25
+  orig: 240, 60
+  offset: 32, 4
+  index: -1
+1905atk_yanwu_4
+  rotate: true
+  xy: 938, 236
+  size: 181, 27
+  orig: 240, 60
+  offset: 20, 3
+  index: -1
+1905atk_yanwu_6
+  rotate: true
+  xy: 938, 42
+  size: 192, 25
+  orig: 240, 60
+  offset: 11, 3
+  index: -1
+1905atk_yanwu_8
+  rotate: false
+  xy: 688, 37
+  size: 209, 26
+  orig: 240, 60
+  offset: 8, 3
+  index: -1
+bian_fucheng_hit0001
+  rotate: true
+  xy: 628, 65
+  size: 156, 174
+  orig: 240, 240
+  offset: 31, 38
+  index: -1
+bian_fucheng_hit0002
+  rotate: true
+  xy: 442, 209
+  size: 208, 184
+  orig: 240, 240
+  offset: 0, 33
+  index: -1
+bian_fucheng_hit0003
+  rotate: false
+  xy: 628, 223
+  size: 191, 194
+  orig: 240, 240
+  offset: 28, 28
+  index: -1
+bian_fucheng_hit0004
+  rotate: false
+  xy: 2, 210
+  size: 240, 207
+  orig: 240, 240
+  offset: 0, 21
+  index: -1
+bian_fucheng_hit0005
+  rotate: false
+  xy: 244, 218
+  size: 196, 199
+  orig: 240, 240
+  offset: 32, 31
+  index: -1
+yanwuzadi_01
+  rotate: false
+  xy: 498, 8
+  size: 188, 55
+  orig: 190, 56
+  offset: 1, 0
+  index: -1
+yanwuzadi_03
+  rotate: false
+  xy: 260, 6
+  size: 236, 87
+  orig: 238, 89
+  offset: 1, 1
+  index: -1
+yanwuzadi_05
+  rotate: false
+  xy: 2, 4
+  size: 256, 94
+  orig: 256, 97
+  offset: 0, 3
+  index: -1
+yanwuzadi_07
+  rotate: false
+  xy: 2, 100
+  size: 260, 108
+  orig: 262, 108
+  offset: 1, 0
+  index: -1
+yanwuzadi_09
+  rotate: true
+  xy: 821, 161
+  size: 256, 115
+  orig: 256, 119
+  offset: 0, 1
+  index: -1
+yanwuzadi_11
+  rotate: false
+  xy: 264, 95
+  size: 237, 112
+  orig: 241, 113
+  offset: 3, 0
+  index: -1
+yueyinghit2_1
+  rotate: false
+  xy: 926, 75
+  size: 8, 84
+  orig: 10, 105
+  offset: 1, 20
+  index: -1
+yueyinghit2_2
+  rotate: false
+  xy: 965, 6
+  size: 5, 84
+  orig: 10, 105
+  offset: 3, 20
+  index: -1
+yueyinghit2_3
+  rotate: true
+  xy: 498, 2
+  size: 4, 95
+  orig: 10, 105
+  offset: 3, 10
+  index: -1
+yueyinghit2_4
+  rotate: true
+  xy: 244, 212
+  size: 4, 105
+  orig: 10, 105
+  offset: 3, 0
+  index: -1

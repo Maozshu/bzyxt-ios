@@ -1,0 +1,48 @@
+
+Qmantiangun.png
+size: 408,164
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/heiyinggun_01
+  rotate: true
+  xy: 338, 78
+  size: 81, 67
+  orig: 84, 70
+  offset: 1, 0
+  index: -1
+images/heiyinggun_02
+  rotate: false
+  xy: 222, 100
+  size: 114, 59
+  orig: 116, 59
+  offset: 0, 0
+  index: -1
+images/heiyinggun_03
+  rotate: false
+  xy: 2, 2
+  size: 125, 157
+  orig: 128, 157
+  offset: 0, 0
+  index: -1
+images/heiyinggun_04
+  rotate: false
+  xy: 222, 17
+  size: 74, 81
+  orig: 77, 81
+  offset: 2, 0
+  index: -1
+images/heiyinggun_05
+  rotate: false
+  xy: 298, 21
+  size: 91, 55
+  orig: 91, 57
+  offset: 0, 0
+  index: -1
+images/heiyinggun_06
+  rotate: false
+  xy: 129, 7
+  size: 91, 152
+  orig: 95, 153
+  offset: 1, 0
+  index: -1

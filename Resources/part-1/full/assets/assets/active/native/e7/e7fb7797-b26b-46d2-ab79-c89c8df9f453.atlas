@@ -1,0 +1,223 @@
+
+bailianlu.png
+size: 960,896
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+blllinelight_00
+  rotate: true
+  xy: 671, 2
+  size: 113, 130
+  orig: 160, 160
+  offset: 18, 13
+  index: -1
+blllinelight_02
+  rotate: false
+  xy: 789, 117
+  size: 117, 121
+  orig: 160, 160
+  offset: 14, 11
+  index: -1
+blllinelight_04
+  rotate: true
+  xy: 742, 374
+  size: 122, 119
+  orig: 160, 160
+  offset: 12, 18
+  index: -1
+blllinelight_06
+  rotate: true
+  xy: 671, 117
+  size: 128, 116
+  orig: 160, 160
+  offset: 11, 22
+  index: -1
+blllinelight_08
+  rotate: true
+  xy: 719, 247
+  size: 125, 117
+  orig: 160, 160
+  offset: 16, 20
+  index: -1
+blllinelight_10
+  rotate: true
+  xy: 840, 772
+  size: 122, 115
+  orig: 160, 160
+  offset: 19, 19
+  index: -1
+blllinelight_12
+  rotate: false
+  xy: 838, 248
+  size: 114, 124
+  orig: 160, 160
+  offset: 18, 15
+  index: -1
+blllinelight_14
+  rotate: false
+  xy: 547, 536
+  size: 119, 129
+  orig: 160, 160
+  offset: 19, 13
+  index: -1
+blllinelight_16
+  rotate: false
+  xy: 722, 667
+  size: 116, 126
+  orig: 160, 160
+  offset: 22, 19
+  index: -1
+blllinelight_18
+  rotate: false
+  xy: 742, 533
+  size: 109, 132
+  orig: 160, 160
+  offset: 22, 16
+  index: -1
+blllizi2_00
+  rotate: false
+  xy: 259, 424
+  size: 54, 44
+  orig: 256, 256
+  offset: 126, 93
+  index: -1
+blllizi2_02
+  rotate: false
+  xy: 534, 274
+  size: 183, 144
+  orig: 256, 256
+  offset: 53, 48
+  index: -1
+blllizi2_04
+  rotate: true
+  xy: 474, 4
+  size: 241, 195
+  orig: 256, 256
+  offset: 13, 24
+  index: -1
+blllizi2_06
+  rotate: false
+  xy: 2, 245
+  size: 255, 223
+  orig: 256, 256
+  offset: 0, 13
+  index: -1
+blllizi2_08
+  rotate: false
+  xy: 296, 658
+  size: 227, 236
+  orig: 256, 256
+  offset: 26, 8
+  index: -1
+blllizi2_10
+  rotate: false
+  xy: 244, 4
+  size: 228, 239
+  orig: 256, 256
+  offset: 22, 5
+  index: -1
+blllizi2_12
+  rotate: false
+  xy: 318, 420
+  size: 227, 236
+  orig: 256, 256
+  offset: 19, 7
+  index: -1
+blllizi2_14
+  rotate: true
+  xy: 2, 13
+  size: 230, 240
+  orig: 256, 256
+  offset: 13, 4
+  index: -1
+blllizi2_16
+  rotate: true
+  xy: 525, 667
+  size: 227, 195
+  orig: 256, 256
+  offset: 7, 49
+  index: -1
+blllugai
+  rotate: false
+  xy: 259, 256
+  size: 273, 162
+  orig: 273, 162
+  offset: 0, 0
+  index: -1
+blllulight_00
+  rotate: true
+  xy: 668, 455
+  size: 210, 72
+  orig: 256, 128
+  offset: 22, 2
+  index: -1
+blllushen
+  rotate: false
+  xy: 2, 470
+  size: 314, 181
+  orig: 314, 181
+  offset: 0, 0
+  index: -1
+bllshanghuo
+  rotate: false
+  xy: 259, 245
+  size: 53, 9
+  orig: 53, 9
+  offset: 0, 0
+  index: -1
+bllsmoke_00
+  rotate: false
+  xy: 780, 846
+  size: 52, 48
+  orig: 64, 57
+  offset: 6, 1
+  index: -1
+bllsmoke_01
+  rotate: false
+  xy: 722, 843
+  size: 56, 51
+  orig: 64, 57
+  offset: 5, 2
+  index: -1
+bllsmoke_02
+  rotate: false
+  xy: 803, 67
+  size: 58, 48
+  orig: 64, 57
+  offset: 4, 6
+  index: -1
+bllsmoke_03
+  rotate: false
+  xy: 803, 18
+  size: 59, 47
+  orig: 64, 57
+  offset: 4, 7
+  index: -1
+bllsmoke_04
+  rotate: false
+  xy: 722, 798
+  size: 58, 43
+  orig: 64, 57
+  offset: 4, 11
+  index: -1
+bllsmoke_05
+  rotate: false
+  xy: 782, 803
+  size: 52, 41
+  orig: 64, 57
+  offset: 4, 14
+  index: -1
+bllxiahuo
+  rotate: false
+  xy: 547, 459
+  size: 74, 75
+  orig: 74, 75
+  offset: 0, 0
+  index: -1
+lightglow
+  rotate: false
+  xy: 2, 653
+  size: 292, 241
+  orig: 329, 329
+  offset: 22, 60
+  index: -1

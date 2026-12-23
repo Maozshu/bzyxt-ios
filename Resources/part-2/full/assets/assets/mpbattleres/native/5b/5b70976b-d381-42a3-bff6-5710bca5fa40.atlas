@@ -1,0 +1,48 @@
+
+Tshiztz.png
+size: 92,32
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+shikuai_xunhuan0001
+  rotate: false
+  xy: 2, 17
+  size: 28, 11
+  orig: 34, 23
+  offset: 4, 6
+  index: -1
+shikuai_xunhuan0002
+  rotate: false
+  xy: 2, 2
+  size: 25, 13
+  orig: 34, 23
+  offset: 5, 4
+  index: -1
+shikuai_xunhuan0003
+  rotate: false
+  xy: 29, 2
+  size: 28, 13
+  orig: 34, 23
+  offset: 4, 5
+  index: -1
+shikuai_xunhuan0004
+  rotate: false
+  xy: 32, 17
+  size: 27, 11
+  orig: 34, 23
+  offset: 3, 6
+  index: -1
+shikuai_xunhuan0005
+  rotate: false
+  xy: 59, 2
+  size: 28, 13
+  orig: 34, 23
+  offset: 4, 4
+  index: -1
+shikuai_xunhuan0006
+  rotate: false
+  xy: 61, 17
+  size: 26, 11
+  orig: 34, 23
+  offset: 4, 6
+  index: -1

@@ -1,0 +1,41 @@
+
+DDchoujiang2.png
+size: 316,72
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+DDdizuo
+  rotate: false
+  xy: 228, 25
+  size: 86, 44
+  orig: 86, 44
+  offset: 0, 0
+  index: -1
+DDshuzi_01
+  rotate: false
+  xy: 268, 2
+  size: 21, 21
+  orig: 38, 21
+  offset: 8, 0
+  index: -1
+DDshuzi_02
+  rotate: false
+  xy: 228, 2
+  size: 38, 21
+  orig: 38, 21
+  offset: 0, 0
+  index: -1
+DDyaoganL
+  rotate: true
+  xy: 2, 2
+  size: 67, 111
+  orig: 67, 111
+  offset: 0, 0
+  index: -1
+DDyaoganR
+  rotate: true
+  xy: 115, 3
+  size: 66, 111
+  orig: 66, 111
+  offset: 0, 0
+  index: -1

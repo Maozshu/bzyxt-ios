@@ -1,0 +1,132 @@
+
+Qguimei.png
+size: 460,160
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/gmyanwu_00
+  rotate: false
+  xy: 269, 83
+  size: 49, 77
+  orig: 53, 79
+  offset: 0, 0
+  index: -1
+images/gmyanwu_02
+  rotate: false
+  xy: 110, 6
+  size: 51, 76
+  orig: 53, 79
+  offset: 0, 0
+  index: -1
+images/gmyanwu_04
+  rotate: false
+  xy: 217, 84
+  size: 50, 76
+  orig: 53, 79
+  offset: 1, 0
+  index: -1
+images/gmyanwu_06
+  rotate: false
+  xy: 56, 82
+  size: 52, 78
+  orig: 53, 79
+  offset: 0, 0
+  index: -1
+images/gmyanwu_08
+  rotate: false
+  xy: 110, 84
+  size: 52, 76
+  orig: 53, 79
+  offset: 0, 0
+  index: -1
+images/gmyanwu_10
+  rotate: false
+  xy: 163, 6
+  size: 51, 76
+  orig: 53, 79
+  offset: 0, 0
+  index: -1
+images/gmyanwu_12
+  rotate: false
+  xy: 269, 7
+  size: 51, 74
+  orig: 53, 79
+  offset: 1, 0
+  index: -1
+images/gmyanwu_14
+  rotate: false
+  xy: 164, 84
+  size: 51, 76
+  orig: 53, 79
+  offset: 1, 0
+  index: -1
+images/gmyanwu_16
+  rotate: false
+  xy: 216, 7
+  size: 51, 75
+  orig: 53, 79
+  offset: 1, 0
+  index: -1
+images/gmyanwu_18
+  rotate: false
+  xy: 322, 9
+  size: 50, 75
+  orig: 53, 79
+  offset: 1, 0
+  index: -1
+images/guimeit_01
+  rotate: false
+  xy: 55, 2
+  size: 53, 77
+  orig: 79, 93
+  offset: 12, 7
+  index: -1
+images/guimeit_02
+  rotate: false
+  xy: 0, 81
+  size: 54, 79
+  orig: 79, 93
+  offset: 9, 6
+  index: -1
+images/guimeit_03
+  rotate: false
+  xy: 0, 1
+  size: 53, 78
+  orig: 79, 93
+  offset: 9, 7
+  index: -1
+images/guimeit_04
+  rotate: false
+  xy: 320, 86
+  size: 51, 74
+  orig: 79, 93
+  offset: 9, 9
+  index: -1
+images/guimeit_05
+  rotate: true
+  xy: 374, 49
+  size: 50, 66
+  orig: 79, 93
+  offset: 9, 15
+  index: -1
+images/guimeit_06
+  rotate: false
+  xy: 373, 101
+  size: 59, 59
+  orig: 79, 93
+  offset: 0, 15
+  index: -1
+images/guimeiyuan_00
+  rotate: false
+  xy: 374, 0
+  size: 47, 47
+  orig: 47, 47
+  offset: 0, 0
+  index: -1
+images/shuiwen2
+  rotate: false
+  xy: 423, 10
+  size: 37, 37
+  orig: 40, 40
+  offset: 2, 1
+  index: -1

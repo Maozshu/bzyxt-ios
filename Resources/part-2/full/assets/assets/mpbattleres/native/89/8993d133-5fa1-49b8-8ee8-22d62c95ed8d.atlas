@@ -1,0 +1,27 @@
+
+Q143201001.png
+size: 236,284
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+huaban_00000
+  rotate: false
+  xy: 52, 16
+  size: 42, 28
+  orig: 56, 47
+  offset: 7, 9
+  index: -1
+juhua2_00000
+  rotate: false
+  xy: 2, 46
+  size: 230, 234
+  orig: 248, 248
+  offset: 13, 3
+  index: -1
+xiaohua_00000
+  rotate: true
+  xy: 2, 2
+  size: 42, 48
+  orig: 62, 62
+  offset: 12, 8
+  index: -1
