@@ -1,4 +1,4 @@
-name: Build Bzyxt iOS IPA
+﻿name: Build Bzyxt iOS IPA
 
 on:
   workflow_dispatch:
@@ -7,7 +7,7 @@ on:
 
 jobs:
   build:
-    runs-on: macos-14
+    runs-on: macos-latest
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -27,3 +27,4 @@ jobs:
           name: BzyxtIOS-unsigned
           path: build/BzyxtIOS.ipa
           if-no-files-found: error
+
