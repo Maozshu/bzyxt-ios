@@ -1,4 +1,4 @@
-﻿name: Build Bzyxt iOS IPA
+name: Build Bzyxt iOS IPA
 
 on:
   workflow_dispatch:
@@ -7,7 +7,12 @@ on:
 
 jobs:
   build:
-    runs-on: macos-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-13, macos-14, macos-15]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 45
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -24,7 +29,6 @@ jobs:
       - name: Upload IPA artifact
         uses: actions/upload-artifact@v4
         with:
-          name: BzyxtIOS-unsigned
+          name: BzyxtIOS-unsigned-${{ matrix.os }}
           path: build/BzyxtIOS.ipa
           if-no-files-found: error
-
