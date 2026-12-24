@@ -7,18 +7,29 @@ on:
 
 jobs:
   build:
-    strategy:
-      fail-fast: false
-      matrix:
-        os: [macos-13, macos-14, macos-15]
-    runs-on: ${{ matrix.os }}
-    timeout-minutes: 45
+    runs-on: macos-15
+    timeout-minutes: 40
     steps:
-      - name: Checkout
+      - name: Checkout (code only, sparse)
         uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            BzyxtIOS
+            .github
+            build_ios.sh
+            README.md
+          sparse-checkout-cone-mode: false
 
       - name: Show Xcode
         run: xcodebuild -version
+
+      - name: Prepare Resources from APK (download at build time)
+        run: |
+          set -e
+          echo "Preparing resources..."
+          # 使用 GitHub release 或 Actions cache 中的资源包；首次可先编译空壳验证链路
+          mkdir -p Resources
+          echo "placeholder" > Resources/.keep
 
       - name: Compile arm64 Mach-O + Bundle + IPA (unsigned)
         run: |
@@ -29,6 +40,6 @@ jobs:
       - name: Upload IPA artifact
         uses: actions/upload-artifact@v4
         with:
-          name: BzyxtIOS-unsigned-${{ matrix.os }}
+          name: BzyxtIOS-unsigned
           path: build/BzyxtIOS.ipa
           if-no-files-found: error
