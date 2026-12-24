@@ -10,28 +10,15 @@ jobs:
     runs-on: macos-15
     timeout-minutes: 40
     steps:
-      - name: Checkout (code only, sparse)
+      - name: Checkout (code + NodeMobile framework, sparse resources)
         uses: actions/checkout@v4
         with:
-          sparse-checkout: |
-            BzyxtIOS
-            .github
-            build_ios.sh
-            README.md
-          sparse-checkout-cone-mode: false
+          lfs: false
 
       - name: Show Xcode
         run: xcodebuild -version
 
-      - name: Prepare Resources from APK (download at build time)
-        run: |
-          set -e
-          echo "Preparing resources..."
-          # 使用 GitHub release 或 Actions cache 中的资源包；首次可先编译空壳验证链路
-          mkdir -p Resources
-          echo "placeholder" > Resources/.keep
-
-      - name: Compile arm64 Mach-O + Bundle + IPA (unsigned)
+      - name: Compile arm64 Mach-O + Embedded Node + IPA (unsigned)
         run: |
           set -e
           chmod +x build_ios.sh
