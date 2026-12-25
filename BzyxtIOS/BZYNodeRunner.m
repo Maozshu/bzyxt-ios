@@ -4,7 +4,6 @@
 @implementation BZYNodeRunner
 
 + (void)startWithProjectDir:(NSString *)projectDir {
-    // 把存档目录指向 App 的 Documents/data，使 save.json 本地保留
     NSString *docs = NSSearchPathForDirectoriesInDomains(NSDocumentDirectory, NSUserDomainMask, YES).firstObject;
     NSString *saveDir = [docs stringByAppendingPathComponent:@"data"];
     [[NSFileManager defaultManager] createDirectoryAtPath:saveDir withIntermediateDirectories:YES attributes:nil error:nil];
@@ -13,6 +12,9 @@
     setenv("HOST", "127.0.0.1", 1);
     setenv("BZYXT_RELEASE", "0", 1);
     setenv("BZYXT_WS_PORT", "9899", 1);
+    // 三个 part zip 留在 App Bundle 只读，bootstrap 从此处流式解压
+    NSString *parts = [[NSBundle mainBundle] pathForResource:@"nodejs-project/parts" ofType:nil];
+    if (parts) setenv("BZYXT_PARTS_DIR", [parts UTF8String], 1);
 
     NSThread *th = [[NSThread alloc] initWithBlock:^{
         NSString *mainPath = [projectDir stringByAppendingPathComponent:@"main.js"];
