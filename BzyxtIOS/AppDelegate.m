@@ -6,16 +6,20 @@
 
 - (BOOL)application:(UIApplication *)application
 didFinishLaunchingWithOptions:(NSDictionary *)launchOptions {
-    // 把 Resource 里的 nodejs-project 拷到 Documents（可写，供 save.json 与热更新）
     NSString *docs = NSSearchPathForDirectoriesInDomains(NSDocumentDirectory, NSUserDomainMask, YES).firstObject;
     NSString *proj = [docs stringByAppendingPathComponent:@"nodejs-project"];
     NSFileManager *fm = [NSFileManager defaultManager];
-    if (![fm fileExistsAtPath:[proj stringByAppendingPathComponent:@"main.js"]]) {
-        NSString *bundleProj = [[NSBundle mainBundle] pathForResource:@"nodejs-project" ofType:nil];
-        [fm copyItemAtPath:bundleProj toPath:proj error:nil];
+    [fm createDirectoryAtPath:proj withIntermediateDirectories:YES attributes:nil error:nil];
+
+    // 只拷贝极小的 bootstrap main.js（绝不整体拷贝 1GB 的 parts zip）
+    NSString *bundleMain = [[[NSBundle mainBundle] pathForResource:@"nodejs-project" ofType:nil]
+                            stringByAppendingPathComponent:@"main.js"];
+    NSString *docMain = [proj stringByAppendingPathComponent:@"main.js"];
+    if (bundleMain && ![fm fileExistsAtPath:docMain]) {
+        [fm copyItemAtPath:bundleMain toPath:docMain error:nil];
     }
 
-    // 启动内嵌 Node 服务器（127.0.0.1:9898），与 Android 版完全一致
+    // 启动内嵌 Node 服务器（127.0.0.1:9898）
     [BZYNodeRunner startWithProjectDir:proj];
 
     self.window = [[UIWindow alloc] initWithFrame:[UIScreen mainScreen].bounds];
@@ -23,9 +27,8 @@ didFinishLaunchingWithOptions:(NSDictionary *)launchOptions {
     [cfg.preferences setJavaScriptEnabled:YES];
     WKWebView *web = [[WKWebView alloc] initWithFrame:self.window.bounds configuration:cfg];
     web.scrollView.contentInsetAdjustmentBehavior = UIScrollViewContentInsetAdjustmentNever;
-    // 等本地服务器就绪后加载真实游戏首页
     dispatch_async(dispatch_get_global_queue(DISPATCH_QUEUE_PRIORITY_DEFAULT, 0), ^{
-        for (int i = 0; i < 100; i++) {
+        for (int i = 0; i < 120; i++) {
             NSURL *u = [NSURL URLWithString:@"http://127.0.0.1:9898/"];
             NSURLRequest *r = [NSURLRequest requestWithURL:u cachePolicy:NSURLRequestReloadIgnoringCacheData timeoutInterval:1];
             NSURLResponse *resp = nil; NSError *err = nil;
