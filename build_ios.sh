@@ -5,7 +5,7 @@ SDK=$(xcrun --sdk iphoneos --show-sdk-path)
 cd "$(dirname "$0")"
 
 if [ ! -d nm_src ]; then
-  git clone --depth 1 --branch nodejs-mobile-v18.20.4 \
+  git clone --depth 1 --branch nodejs-mobile-v0.3.3 \
     https://github.com/janeasystems/nodejs-mobile.git nm_src
 fi
 
