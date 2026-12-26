@@ -12,7 +12,7 @@ fi
 cd nm_src
 if [ ! -f out/Release/libnode.a ]; then
   export GYP_DEFINES="target_arch=arm64 host_os=mac target_os=ios"
-  python3 ./configure --dest-os=ios --dest-cpu=arm64 --with-intl=none \
+  /usr/bin/python3 ./configure --dest-os=ios --dest-cpu=arm64 --with-intl=none \
     --cross-compiling --enable-static --openssl-no-asm \
     --v8-options=--jitless --without-node-code-cache --without-node-snapshot
   make -j$(sysctl -n hw.ncpu)
