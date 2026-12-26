@@ -1,30 +1,40 @@
 #!/bin/bash
-# 把 NodeMobile.framework/NodeMobile (MH_DYLIB) 用 ld -r 转成静态对象并链入主程序，IPA 无 dylib
+# 从 nodejs-mobile 源码编译静态库，把 Node 引擎静态链接进主程序（IPA 无 dylib）
 set -e
 SDK=$(xcrun --sdk iphoneos --show-sdk-path)
 cd "$(dirname "$0")"
-FW=NodeMobile.xcframework/ios-arm64/NodeMobile.framework/NodeMobile
 
-xcrun -sdk iphoneos ld -arch arm64 -r -o node_static.o "$FW" 2>&1 | grep -v 'ignoring unexpected dylib' || true
-echo "=== node_static.o ==="
-file node_static.o
+if [ ! -d nm_src ]; then
+  git clone --depth 1 --branch nodejs-mobile-v0.3.3 \
+    https://github.com/janeasystems/nodejs-mobile.git nm_src
+fi
+
+cd nm_src
+if [ ! -f out/Release/libnode.a ]; then
+  # Python 3.12 移除了 distutils，改为 shutil.which
+  sed -i '' 's/from distutils.spawn import find_executable as which/from shutil import which/' configure
+  sed -i '' 's/from distutils.spawn import find_executable as which/from shutil import which/' configure.py 2>/dev/null || true
+  export GYP_DEFINES="target_arch=arm64 host_os=mac target_os=ios"
+  python3 ./configure --dest-os=ios --dest-cpu=arm64 --with-intl=none \
+    --cross-compiling --enable-static --openssl-no-asm \
+    --v8-options=--jitless --without-node-code-cache --without-node-snapshot
+  make -j$(sysctl -n hw.ncpu)
+fi
+cd ..
+
+LIBS=$(ls nm_src/out/Release/*.a | tr '\n' ' ')
+echo "STATIC LIBS: $LIBS"
 
 mkdir -p build/Payload/BzyxtIOS.app
-cat > _node_start.mm <<'EOF'
-extern "C" int node_start(int argc, char *argv[]);
-// node_start 已由 node_static.o 提供，这里仅占位确保 C++ 链接
-EOF
-
 xcrun -sdk iphoneos clang -arch arm64 \
   -isysroot "$SDK" -miphoneos-version-min=13.0 -fobjc-arc \
+  -Inm_src/src -Inm_src/deps/v8/include -Inm_src/deps/uv/include \
   -framework UIKit -framework WebKit -framework Foundation \
   -o build/Payload/BzyxtIOS.app/BzyxtIOS \
   BzyxtIOS/main.m BzyxtIOS/AppDelegate.m BzyxtIOS/BZYNodeRunner.m \
-  node_static.o
-
-echo "=== linked executable ==="
-file build/Payload/BzyxtIOS.app/BzyxtIOS
-otool -L build/Payload/BzyxtIOS.app/BzyxtIOS
+  _node_start.mm \
+  -Wl,-force_load,nm_src/out/Release/libnode.a \
+  $LIBS
 
 cp BzyxtIOS/Info.plist build/Payload/BzyxtIOS.app/Info.plist
 mkdir -p build/Payload/BzyxtIOS.app/nodejs-project
