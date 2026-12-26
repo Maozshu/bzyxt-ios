@@ -14,6 +14,9 @@ if [ ! -f out/Release/libnode.a ]; then
   # Python 3.12 移除了 distutils，改为 shutil.which
   sed -i '' 's/from distutils.spawn import find_executable as which/from shutil import which/' configure
   sed -i '' 's/if sys.version_info\[:2\] != (2, 7):/if False:/' configure
+  # Python 3.12 移除了 pipes 模块；提供 shlex.quote 兼容
+  echo 'import shlex, sys, types; _p = types.ModuleType("pipes"); _p.quote = shlex.quote; sys.modules["pipes"] = _p' > _compat.py
+  sed -i '' '1i import _compat' configure.py
   export GYP_DEFINES="target_arch=arm64 host_os=mac target_os=ios"
   python3 ./configure --dest-os=ios --dest-cpu=arm64 --with-intl=none \
     --cross-compiling --enable-static --openssl-no-asm \
