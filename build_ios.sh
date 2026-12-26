@@ -13,7 +13,7 @@ cd nm_src
 if [ ! -f out/Release/libnode.a ]; then
   # Python 3.12 移除了 distutils，改为 shutil.which
   sed -i '' 's/from distutils.spawn import find_executable as which/from shutil import which/' configure
-  sed -i '' 's/from distutils.spawn import find_executable as which/from shutil import which/' configure.py 2>/dev/null || true
+  sed -i '' 's/if sys.version_info\[:2\] != (2, 7):/if False:/' configure
   export GYP_DEFINES="target_arch=arm64 host_os=mac target_os=ios"
   python3 ./configure --dest-os=ios --dest-cpu=arm64 --with-intl=none \
     --cross-compiling --enable-static --openssl-no-asm \
