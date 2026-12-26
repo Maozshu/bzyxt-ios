@@ -1,37 +1,53 @@
 #!/bin/bash
-# macOS + Xcode 编译 arm64 iOS App（内嵌 NodeMobile + bootstrap main.js），打未签名 IPA
+# 纯 UIKit 诊断壳：不含 NodeMobile.framework、不含 Node、不含资源
 set -e
-APP=BzyxtIOS
 SDK=$(xcrun --sdk iphoneos --show-sdk-path)
-MINOS=13.0
-FW=NodeMobile.xcframework/ios-arm64/NodeMobile.framework
-
-rm -rf build && mkdir -p "build/$APP.app"
-
-xcrun -sdk iphoneos clang -arch arm64 \
-  -isysroot "$SDK" -miphoneos-version-min=$MINOS \
-  -F NodeMobile.xcframework/ios-arm64 \
-  -framework NodeMobile -framework UIKit -framework WebKit -framework Foundation \
-  -Wl,-rpath,@executable_path/Frameworks \
-  -Wl,-rpath,@loader_path/Frameworks \
-  -o "build/$APP.app/$APP" \
-  "$APP/main.m" "$APP/AppDelegate.m" "$APP/BZYNodeRunner.m"
-
-cp "$APP/Info.plist" "build/$APP.app/Info.plist"
-mkdir -p "build/$APP.app/Frameworks"
-cp -R "$FW" "build/$APP.app/Frameworks/NodeMobile.framework"
-
-# 极简 nodejs-project：只放 bootstrap main.js（资源由 parts/*.zip 首次启动解压）
-mkdir -p "build/$APP.app/nodejs-project" "build/$APP.app/parts"
-cp bootstrap_main.js "build/$APP.app/nodejs-project/main.js"
-
-# 三个完整 part zip 作为整文件放入（IPA 仅 ~10 个条目，全能签可轻松重签）
-cp Resources/part-1.zip "build/$APP.app/nodejs-project/parts/part-1.zip" 2>/dev/null || true
-cp Resources/part-2.zip "build/$APP.app/nodejs-project/parts/part-2.zip" 2>/dev/null || true
-cp Resources/part-3.zip "build/$APP.app/nodejs-project/parts/part-3.zip" 2>/dev/null || true
-
-mkdir -p build/Payload
-cp -R "build/$APP.app" build/Payload/
+rm -rf build && mkdir -p build/Payload/Pure.app
+cat > _PureApp.m <<'EOF'
+#import <UIKit/UIKit.h>
+@interface PureDelegate : UIResponder <UIApplicationDelegate>
+@property (strong, nonatomic) UIWindow *window;
+@end
+@implementation PureDelegate
+- (BOOL)application:(UIApplication *)application didFinishLaunchingWithOptions:(NSDictionary *)launchOptions {
+  self.window = [[UIWindow alloc] initWithFrame:[UIScreen mainScreen].bounds];
+  UIView *v = [[UIView alloc] initWithFrame:self.window.bounds];
+  v.backgroundColor = [UIColor colorWithRed:0.1 green:0.2 blue:0.1 alpha:1];
+  UILabel *l = [[UILabel alloc] initWithFrame:CGRectMake(0, 120, self.window.bounds.size.width, 80)];
+  l.text = @"PURE OK";
+  l.textColor = [UIColor greenColor];
+  l.font = [UIFont systemFontOfSize:48];
+  l.textAlignment = NSTextAlignmentCenter;
+  [v addSubview:l];
+  UIViewController *vc = [[UIViewController alloc] init];
+  vc.view = v;
+  self.window.rootViewController = vc;
+  [self.window makeKeyAndVisible];
+  return YES;
+}
+@end
+EOF
+cat > _PureMain.m <<'EOF'
+#import <UIKit/UIKit.h>
+int main(int argc, char *argv[]) { @autoreleasepool { return UIApplicationMain(argc, argv, nil, @"PureDelegate"); } }
+EOF
+cat > _PureInfo.plist <<'EOF'
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleIdentifier</key><string>com.bzyxt.pure</string>
+<key>CFBundleName</key><string>Pure</string>
+<key>CFBundleExecutable</key><string>Pure</string>
+<key>CFBundleShortVersionString</key><string>1.0</string>
+<key>CFBundleVersion</key><string>1</string>
+<key>MinimumOSVersion</key><string>13.0</string>
+<key>UILaunchScreen</key><dict/>
+</dict></plist>
+EOF
+xcrun -sdk iphoneos clang -arch arm64 -isysroot "$SDK" \
+  -miphoneos-version-min=13.0 -fobjc-arc \
+  -framework UIKit -framework Foundation \
+  -o build/Payload/Pure.app/Pure _PureMain.m _PureApp.m
+cp _PureInfo.plist build/Payload/Pure.app/Info.plist
 (cd build && zip -qry BzyxtIOS.ipa Payload)
-echo "IPA: build/BzyxtIOS.ipa"
 ls -lh build/BzyxtIOS.ipa
