@@ -1,5 +1,5 @@
 #import "BZYNodeRunner.h"
-#import <NodeMobile/NodeMobile.h>
+extern "C" int node_start(int argc, char *argv[]);
 
 @implementation BZYNodeRunner
 
